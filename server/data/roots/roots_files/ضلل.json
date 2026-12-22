@@ -1,770 +1,770 @@
 {
-  "description_bh": "",
+  "description_bh": "ض (ḍād) – ل (lām) – ل (lām). Osnovno značenje: skrenuti s puta, izgubiti se. Suprotno od هُدًى (uputa).",
   "id": 51,
   "lemmas": [
     {
       "description_bh": "",
       "lemma": "ضالّ",
-      "translation_bh": ""
+      "translation_bh": "zalutali"
     },
     {
       "description_bh": "",
       "lemma": "ضَلالَة",
-      "translation_bh": ""
+      "translation_bh": "zabluda"
     },
     {
-      "description_bh": "",
+      "description_bh": "IV glagolska vrsta.",
       "lemma": "أَضَلَّ",
-      "translation_bh": ""
+      "translation_bh": "odvesti u zabludu"
     },
     {
       "description_bh": "",
       "lemma": "ضَلَّ",
-      "translation_bh": ""
+      "translation_bh": "zalutati"
     },
     {
       "description_bh": "",
       "lemma": "ضَلال",
-      "translation_bh": ""
+      "translation_bh": "zabluda"
     },
     {
       "description_bh": "",
       "lemma": "أَضَلّ",
-      "translation_bh": ""
+      "translation_bh": "koji je u većoj zabludi"
     },
     {
       "description_bh": "",
       "lemma": "مُضِلّ",
-      "translation_bh": ""
+      "translation_bh": "onaj koji odvodi u zabludu"
     },
     {
       "description_bh": "",
       "lemma": "تَضْلِيل",
-      "translation_bh": ""
+      "translation_bh": "promašaj, propast"
     }
   ],
   "root": "ضلل",
-  "translation_bh": "",
+  "translation_bh": "zalutati; zabluda",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\nOsnovna riječ: ضالّ (korijen ض – ل – ل)",
       "lemma": "ضالّ",
       "occurrences": 6,
       "part_of_speech": "N",
       "text": "ٱلضَّآلِّينَ",
-      "translation_bh": "",
+      "translation_bh": "zalutalih",
       "translation_en": "(of) those who go astray"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ\nOsnovna riječ: ضَلالَة (korijen ض – ل – ل)",
       "lemma": "ضَلالَة",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "ٱلضَّلَـٰلَةَ",
-      "translation_bh": "",
+      "translation_bh": "zabludu",
       "translation_en": "[the] astraying"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: أَضَلَّ (korijen ض – ل – ل)",
       "lemma": "أَضَلَّ",
       "occurrences": 8,
       "part_of_speech": "V",
       "text": "يُضِلُّ",
-      "translation_bh": "",
+      "translation_bh": "odvodi u zabludu",
       "translation_en": "He lets go astray"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)\nOsnovna riječ: ضَلَّ (korijen ض – ل – ل)",
       "lemma": "ضَلَّ",
       "occurrences": 18,
       "part_of_speech": "V",
       "text": "ضَلَّ",
-      "translation_bh": "",
+      "translation_bh": "zalutao je / skrenuo",
       "translation_en": "he went astray (from)"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nKonjunktiv (mensub)\nOsnovna riječ: ضَلَّ (korijen ض – ل – ل)",
       "lemma": "ضَلَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَضِلَّ",
-      "translation_bh": "",
+      "translation_bh": "(ako) ona pogriješi",
       "translation_en": "[she] errs"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nـكُمْ = zamjenica „vas“, „vaš“\nOsnovna riječ: أَضَلَّ (korijen ض – ل – ل)",
       "lemma": "أَضَلَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُضِلُّونَكُمْ",
-      "translation_bh": "",
+      "translation_bh": "oni vas odvode u zabludu",
       "translation_en": "they could lead you astray"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: أَضَلَّ (korijen ض – ل – ل)",
       "lemma": "أَضَلَّ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يُضِلُّونَ",
-      "translation_bh": "",
+      "translation_bh": "oni odvode u zabludu",
       "translation_en": "they lead astray"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak muške množine\nNominativ\nOsnovna riječ: ضالّ (korijen ض – ل – ل)",
       "lemma": "ضالّ",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "ٱلضَّآلُّونَ",
-      "translation_bh": "",
+      "translation_bh": "zalutali",
       "translation_en": "(are) those who have gone astray"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\nOsnovna riječ: ضَلال (korijen ض – ل – ل)",
       "lemma": "ضَلال",
       "occurrences": 23,
       "part_of_speech": "N",
       "text": "ضَلَـٰلٍۢ",
-      "translation_bh": "",
+      "translation_bh": "zabludi",
       "translation_en": "(the) error"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)\nOsnovna riječ: ضَلَّ (korijen ض – ل – ل)",
       "lemma": "ضَلَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَضِلُّوا۟",
-      "translation_bh": "",
+      "translation_bh": "(da) zalutate",
       "translation_en": "you stray"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nKonjunktiv (mensub)\nOsnovna riječ: أَضَلَّ (korijen ض – ل – ل)",
       "lemma": "أَضَلَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُضِلَّهُمْ",
-      "translation_bh": "",
+      "translation_bh": "(da) ih odvede u zabludu",
       "translation_en": "mislead them"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: ضَلال (korijen ض – ل – ل)",
       "lemma": "ضَلال",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "ضَلَـٰلًۢا",
-      "translation_bh": "",
+      "translation_bh": "zabludom",
       "translation_en": "astray "
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)\nOsnovna riječ: أَضَلَّ (korijen ض – ل – ل)",
       "lemma": "أَضَلَّ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "أَضَلَّ",
-      "translation_bh": "",
+      "translation_bh": "odveo je u zabludu",
       "translation_en": "is let astray"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)\nOsnovna riječ: أَضَلَّ (korijen ض – ل – ل)\nKesra na kraju je zbog spajanja s idućom riječju.",
       "lemma": "أَضَلَّ",
       "occurrences": 9,
       "part_of_speech": "V",
       "text": "يُضْلِلِ",
-      "translation_bh": "",
+      "translation_bh": "(koga) ostavi u zabludi",
       "translation_en": "is let astray"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nـكَ = zamjenica „tebe“, „tvoj“\nKonjunktiv (mensub)\nOsnovna riječ: أَضَلَّ (korijen ض – ل – ل)",
       "lemma": "أَضَلَّ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يُضِلُّوكَ",
-      "translation_bh": "",
+      "translation_bh": "(da) te zavedu",
       "translation_en": "mislead you"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nلَ = čestica potvrde („zaista“, „sigurno“)\nأَ / أُ = prefiks 1. lica jednine („ja“)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nOsnovna riječ: أَضَلَّ (korijen ض – ل – ل)\nـَنَّ = pojačajni nun („sigurno“).",
       "lemma": "أَضَلَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَلَأُضِلَّنَّهُمْ",
-      "translation_bh": "",
+      "translation_bh": "i sigurno ću ih zavoditi",
       "translation_en": "And I will surely mislead them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: ضَلَّ (korijen ض – ل – ل)",
       "lemma": "ضَلَّ",
       "occurrences": 8,
       "part_of_speech": "V",
       "text": "ضَلُّوا۟",
-      "translation_bh": "",
+      "translation_bh": "zalutali su",
       "translation_en": "they have strayed"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)\nOsnovna riječ: ضَلَّ (korijen ض – ل – ل)",
       "lemma": "ضَلَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَضِلُّوا۟ ۗ",
-      "translation_bh": "",
+      "translation_bh": "(da) zalutate",
       "translation_en": "you go astray"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nNominativ\nOsnovna riječ: أَضَلّ (korijen ض – ل – ل)",
       "lemma": "أَضَلّ",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "وَأَضَلُّ",
-      "translation_bh": "",
+      "translation_bh": "i u većoj zabludi",
       "translation_en": "and farthest astray"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: أَضَلَّ (korijen ض – ل – ل)",
       "lemma": "أَضَلَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَأَضَلُّوا۟",
-      "translation_bh": "",
+      "translation_bh": "i odveli su u zabludu",
       "translation_en": "and they misled"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: ضَلَّ (korijen ض – ل – ل)",
       "lemma": "ضَلَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَضَلُّوا۟",
-      "translation_bh": "",
+      "translation_bh": "i zalutali su",
       "translation_en": "and they have strayed"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: ضَلَّ (korijen ض – ل – ل)",
       "lemma": "ضَلَّ",
       "occurrences": 8,
       "part_of_speech": "V",
       "text": "وَضَلَّ",
-      "translation_bh": "",
+      "translation_bh": "i izgubi se",
       "translation_en": "And lost"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nJusiv (medžzum)\nOsnovna riječ: أَضَلَّ (korijen ض – ل – ل)",
       "lemma": "أَضَلَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُضْلِلْهُ",
-      "translation_bh": "",
+      "translation_bh": "(koga) On ostavi u zabludi",
       "translation_en": "He lets him go astray"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُ = „ja“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: ضَلَّ (korijen ض – ل – ل)",
       "lemma": "ضَلَّ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "ضَلَلْتُ",
-      "translation_bh": "",
+      "translation_bh": "ja bih zalutao",
       "translation_en": "I would go astray"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: ضَلَّ (korijen ض – ل – ل)",
       "lemma": "ضَلَّ",
       "occurrences": 6,
       "part_of_speech": "V",
       "text": "يَضِلُّ",
-      "translation_bh": "",
+      "translation_bh": "zaluta",
       "translation_en": "strays"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nOsnovna riječ: أَضَلَّ (korijen ض – ل – ل)",
       "lemma": "أَضَلَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَّيُضِلُّونَ",
-      "translation_bh": "",
+      "translation_bh": "sigurno odvode u zabludu",
       "translation_en": "surely lead astray"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nJusiv (medžzum)\nOsnovna riječ: أَضَلَّ (korijen ض – ل – ل)",
       "lemma": "أَضَلَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُضِلَّهُۥ",
-      "translation_bh": "",
+      "translation_bh": "(da) ga ostavi u zabludi",
       "translation_en": "He lets him go astray"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)\nOsnovna riječ: أَضَلَّ (korijen ض – ل – ل)",
       "lemma": "أَضَلَّ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "لِّيُضِلَّ",
-      "translation_bh": "",
+      "translation_bh": "da bi zaveo",
       "translation_en": "to mislead"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ\nOsnovna riječ: ضَلالَة (korijen ض – ل – ل)",
       "lemma": "ضَلالَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلضَّلَـٰلَةُ ۗ",
-      "translation_bh": "",
+      "translation_bh": "zabluda",
       "translation_en": "the astraying"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nـنَا = zamjenica „nas“, „naš“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: أَضَلَّ (korijen ض – ل – ل)",
       "lemma": "أَضَلَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَضَلُّونَا",
-      "translation_bh": "",
+      "translation_bh": "zaveli su nas",
       "translation_en": "misled us"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: ضَلالَة (korijen ض – ل – ل)",
       "lemma": "ضَلالَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ضَلَـٰلَةٌۭ",
-      "translation_bh": "",
+      "translation_bh": "zabluda",
       "translation_en": "error"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: أَضَلَّ (korijen ض – ل – ل)",
       "lemma": "أَضَلَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُضِلُّ",
-      "translation_bh": "",
+      "translation_bh": "Ti ostavljaš u zabludi",
       "translation_en": "You let go astray"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)\nOsnovna riječ: أَضَلَّ (korijen ض – ل – ل)",
       "lemma": "أَضَلَّ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "يُضْلِلْ",
-      "translation_bh": "",
+      "translation_bh": "(koga) ostavi u zabludi",
       "translation_en": "He lets go astray"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ\nOsnovna riječ: أَضَلّ (korijen ض – ل – ل)",
       "lemma": "أَضَلّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَضَلُّ ۚ",
-      "translation_bh": "",
+      "translation_bh": "u još većoj zabludi",
       "translation_en": "(are) more astray"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nPasiv\nOsnovna riječ: ضَلَّ (korijen ض – ل – ل)",
       "lemma": "ضَلَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُضَلُّ",
-      "translation_bh": "",
+      "translation_bh": "bivaju zavedeni",
       "translation_en": "are led astray"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)\nOsnovna riječ: أَضَلَّ (korijen ض – ل – ل)",
       "lemma": "أَضَلَّ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "لِيُضِلَّ",
-      "translation_bh": "",
+      "translation_bh": "da bi zaveo",
       "translation_en": "that He lets go astray"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ\nOsnovna riječ: ضَلال (korijen ض – ل – ل)",
       "lemma": "ضَلال",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلضَّلَـٰلُ ۖ",
-      "translation_bh": "",
+      "translation_bh": "zabluda",
       "translation_en": "the error"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)\nOsnovna riječ: أَضَلَّ (korijen ض – ل – ل)",
       "lemma": "أَضَلَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِيُضِلُّوا۟",
-      "translation_bh": "",
+      "translation_bh": "da bi zavodili",
       "translation_en": "That they may lead astray"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nGenitiv\nOsnovna riječ: ضَلال (korijen ض – ل – ل)",
       "lemma": "ضَلال",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ضَلَـٰلِكَ",
-      "translation_bh": "",
+      "translation_bh": "tvojoj zabludi",
       "translation_en": "your error"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\nOsnovna riječ: ضَلال (korijen ض – ل – ل)",
       "lemma": "ضَلال",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "ضَلَـٰلٍۭ",
-      "translation_bh": "",
+      "translation_bh": "zabludi",
       "translation_en": "(are) far astray"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: أَضَلَّ (korijen ض – ل – ل)",
       "lemma": "أَضَلَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَيُضِلُّ",
-      "translation_bh": "",
+      "translation_bh": "pa ostavlja u zabludi",
       "translation_en": "Then Allah lets go astray"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ\nOsnovna riječ: ضَلال (korijen ض – ل – ل)",
       "lemma": "ضَلال",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلضَّلَـٰلُ",
-      "translation_bh": "",
+      "translation_bh": "zabluda",
       "translation_en": "(is) the straying"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: أَضَلَّ (korijen ض – ل – ل)",
       "lemma": "أَضَلَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيُضِلُّ",
-      "translation_bh": "",
+      "translation_bh": "i ostavlja u zabludi",
       "translation_en": "And Allah lets go astray"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)\nOsnovna riječ: أَضَلَّ (korijen ض – ل – ل)",
       "lemma": "أَضَلَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِّيُضِلُّوا۟",
-      "translation_bh": "",
+      "translation_bh": "da bi zavodili",
       "translation_en": "so that they mislead"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَ = nastavak ženske množine\nPerfekt (prošlo vrijeme)\nOsnovna riječ: أَضَلَّ (korijen ض – ل – ل)",
       "lemma": "أَضَلَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَضْلَلْنَ",
-      "translation_bh": "",
+      "translation_bh": "zaveli su (mnoge)",
       "translation_en": "have led astray"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nOsnovna riječ: أَضَلَّ (korijen ض – ل – ل)",
       "lemma": "أَضَلَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُضِلُّونَهُم",
-      "translation_bh": "",
+      "translation_bh": "oni ih zavode",
       "translation_en": "they misled [them]"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ\nOsnovna riječ: ضَلالَة (korijen ض – ل – ل)",
       "lemma": "ضَلالَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلضَّلَـٰلَةُ ۚ",
-      "translation_bh": "",
+      "translation_bh": "zabluda",
       "translation_en": "the straying"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: أَضَلَّ (korijen ض – ل – ل)",
       "lemma": "أَضَلَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُضِلُّ ۖ",
-      "translation_bh": "",
+      "translation_bh": "odvodi u zabludu",
       "translation_en": "He lets go astray"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: ضَلَّ (korijen ض – ل – ل)",
       "lemma": "ضَلَّ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "فَضَلُّوا۟",
-      "translation_bh": "",
+      "translation_bh": "pa su zalutali",
       "translation_en": "but they have gone astray"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nOsnovna riječ: مُضِلّ (korijen ض – ل – ل)",
       "lemma": "مُضِلّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْمُضِلِّينَ",
-      "translation_bh": "",
+      "translation_bh": "one koji zavode",
       "translation_en": "the misleaders"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\nOsnovna riječ: ضَلالَة (korijen ض – ل – ل)",
       "lemma": "ضَلالَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلضَّلَـٰلَةِ",
-      "translation_bh": "",
+      "translation_bh": "zablude",
       "translation_en": "[the] error"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: أَضَلَّ (korijen ض – ل – ل)",
       "lemma": "أَضَلَّ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "وَأَضَلَّ",
-      "translation_bh": "",
+      "translation_bh": "i odveo je u zabludu",
       "translation_en": "And led astray"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: أَضَلَّ (korijen ض – ل – ل)",
       "lemma": "أَضَلَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَأَضَلَّهُمُ",
-      "translation_bh": "",
+      "translation_bh": "i zaveo ih je",
       "translation_en": "and has led them astray"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: ضَلَّ (korijen ض – ل – ل)",
       "lemma": "ضَلَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ضَلُّوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "zalutali su",
       "translation_en": "going astray"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: أَضَلَّ (korijen ض – ل – ل)",
       "lemma": "أَضَلَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُضِلُّهُۥ",
-      "translation_bh": "",
+      "translation_bh": "zavest će ga",
       "translation_en": "will misguide him"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِينَ = muška množina (akuzativ / genitiv)\nNeodređeno (tanvin)\nOsnovna riječ: ضالّ (korijen ض – ل – ل)",
       "lemma": "ضالّ",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ضَآلِّينَ",
-      "translation_bh": "",
+      "translation_bh": "zalutali",
       "translation_en": "astray"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: أَضَلَّ (korijen ض – ل – ل)",
       "lemma": "أَضَلَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَضْلَلْتُمْ",
-      "translation_bh": "",
+      "translation_bh": "vi ste zaveli",
       "translation_en": "[you] mislead"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنِى = zamjenica „mene“, „me“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: أَضَلَّ (korijen ض – ل – ل)",
       "lemma": "أَضَلَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَضَلَّنِى",
-      "translation_bh": "",
+      "translation_bh": "zaveo me je",
       "translation_en": "he led me astray"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـنَا = zamjenica „nas“, „naš“\nOsnovna riječ: أَضَلَّ (korijen ض – ل – ل)",
       "lemma": "أَضَلَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَيُضِلُّنَا",
-      "translation_bh": "",
+      "translation_bh": "zamalo da nas zavede",
       "translation_en": "[surely] misled us"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ\nOsnovna riječ: أَضَلّ (korijen ض – ل – ل)",
       "lemma": "أَضَلّ",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "أَضَلُّ",
-      "translation_bh": "",
+      "translation_bh": "u još većoj zabludi",
       "translation_en": "(is) more astray"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: أَضَلَّ (korijen ض – ل – ل)",
       "lemma": "أَضَلَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَضَلَّنَآ",
-      "translation_bh": "",
+      "translation_bh": "zaveo nas je",
       "translation_en": "misguided us"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv\nOsnovna riječ: ضَلالَة (korijen ض – ل – ل)",
       "lemma": "ضَلالَة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ضَلَـٰلَتِهِمْ ۖ",
-      "translation_bh": "",
+      "translation_bh": "njihove zablude",
       "translation_en": "their error"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: مُضِلّ (korijen ض – ل – ل)",
       "lemma": "مُضِلّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُّضِلٌّۭ",
-      "translation_bh": "",
+      "translation_bh": "onaj koji zavodi",
       "translation_en": "one who misleads"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: ضَلَّ (korijen ض – ل – ل)",
       "lemma": "ضَلَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ضَلَلْنَا",
-      "translation_bh": "",
+      "translation_bh": "izgubimo se / nestanemo",
       "translation_en": "we are lost"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: ضَلال (korijen ض – ل – ل)",
       "lemma": "ضَلال",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ضَلَـٰلًۭا",
-      "translation_bh": "",
+      "translation_bh": "zabludom",
       "translation_en": "(into) error"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nـنَا = zamjenica „nas“, „naš“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: أَضَلَّ (korijen ض – ل – ل)",
       "lemma": "أَضَلَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَأَضَلُّونَا",
-      "translation_bh": "",
+      "translation_bh": "pa su nas zaveli",
       "translation_en": "and they misled us"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nGenitiv\nOsnovna riječ: ضَلال (korijen ض – ل – ل)",
       "lemma": "ضَلال",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلضَّلَـٰلِ",
-      "translation_bh": "",
+      "translation_bh": "i zablude",
       "translation_en": "and error"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: ضَلَّ (korijen ض – ل – ل)",
       "lemma": "ضَلَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَضِلُّ",
-      "translation_bh": "",
+      "translation_bh": "zalutat ću",
       "translation_en": "I will err"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـكَ = zamjenica „tebe“, „tvoj“\nKonjunktiv (mensub)\nOsnovna riječ: أَضَلَّ (korijen ض – ل – ل)",
       "lemma": "أَضَلَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَيُضِلَّكَ",
-      "translation_bh": "",
+      "translation_bh": "pa će te odvesti",
       "translation_en": "for it will lead you astray"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: ضَلَّ (korijen ض – ل – ل)",
       "lemma": "ضَلَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَضِلُّونَ",
-      "translation_bh": "",
+      "translation_bh": "oni lutaju",
       "translation_en": "go astray"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\nOsnovna riječ: مُضِلّ (korijen ض – ل – ل)",
       "lemma": "مُضِلّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُّضِلٍّ ۗ",
-      "translation_bh": "",
+      "translation_bh": "onoga koji zavodi",
       "translation_en": "misleader"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\nOsnovna riječ: ضَلال (korijen ض – ل – ل)",
       "lemma": "ضَلال",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ضَلَـٰلٍ",
-      "translation_bh": "",
+      "translation_bh": "zabludi",
       "translation_en": "error"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَا = nastavak dvojine („njih dvojica“ / „vas dvojica“)\nـنَا = zamjenica „nas“, „naš“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: أَضَلَّ (korijen ض – ل – ل)",
       "lemma": "أَضَلَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَضَلَّانَا",
-      "translation_bh": "",
+      "translation_bh": "njih dvojica su nas zavela",
       "translation_en": "misled us"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: أَضَلَّ (korijen ض – ل – ل)",
       "lemma": "أَضَلَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَأَضَلَّهُ",
-      "translation_bh": "",
+      "translation_bh": "i ostavio ga je u zabludi",
       "translation_en": "and Allah lets him go astray"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: أَضَلَّ (korijen ض – ل – ل)",
       "lemma": "أَضَلَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُضِلَّ",
-      "translation_bh": "",
+      "translation_bh": "(da) učini da propadne",
       "translation_en": "He will cause to be lost"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـُونَ = nastavak muške množine\nNominativ\nOsnovna riječ: ضالّ (korijen ض – ل – ل)",
       "lemma": "ضالّ",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "لَضَآلُّونَ",
-      "translation_bh": "",
+      "translation_bh": "doista zalutali",
       "translation_en": "(are) surely lost"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: أَضَلَّ (korijen ض – ل – ل)",
       "lemma": "أَضَلَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَضَلُّوا۟",
-      "translation_bh": "",
+      "translation_bh": "zaveli su",
       "translation_en": "they have led astray"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)\nOsnovna riječ: أَضَلَّ (korijen ض – ل – ل)",
       "lemma": "أَضَلَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُضِلُّوا۟",
-      "translation_bh": "",
+      "translation_bh": "(da) zavedu",
       "translation_en": "they will mislead"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: ضالّ (korijen ض – ل – ل)",
       "lemma": "ضالّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ضَآلًّۭا",
-      "translation_bh": "",
+      "translation_bh": "zalutalog",
       "translation_en": "lost"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\nOsnovna riječ: تَضْلِيل (korijen ض – ل – ل)",
       "lemma": "تَضْلِيل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "تَضْلِيلٍۢ",
-      "translation_bh": "",
+      "translation_bh": "promašaj / propast",
       "translation_en": "astray"
     }
   ]

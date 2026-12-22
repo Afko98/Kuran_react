@@ -1,55 +1,55 @@
 {
-  "description_bh": "",
+  "description_bh": "م (mīm) – ل (lām) – ك (kāf). Osnovno značenje: imati nešto u vlasti i moći raspolagati time.",
   "id": 45,
   "lemmas": [
     {
       "description_bh": "",
       "lemma": "مالِك",
-      "translation_bh": ""
+      "translation_bh": "vlasnik, posjednik, vladar"
     },
     {
-      "description_bh": "",
+      "description_bh": "množina: مَلَائِكَة (meleci). Dio jezikoslovaca izvodi ovu riječ iz korijena ء – ل – ك (poslanica), tj. „izaslanik“.",
       "lemma": "مَلَك",
-      "translation_bh": ""
+      "translation_bh": "melek (anđeo)"
     },
     {
       "description_bh": "",
       "lemma": "مُلْك",
-      "translation_bh": ""
+      "translation_bh": "vlast, carstvo"
     },
     {
-      "description_bh": "",
+      "description_bh": "množina: مُلُوك",
       "lemma": "مَلِك",
-      "translation_bh": ""
+      "translation_bh": "kralj, vladar"
     },
     {
-      "description_bh": "",
+      "description_bh": "Često u izrazu مَا مَلَكَتْ أَيْمَانُكُمْ = „ono što posjeduju desnice vaše“.",
       "lemma": "مَلَكَتْ",
-      "translation_bh": ""
+      "translation_bh": "posjedovati, imati u vlasti"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pojačani oblik od مُلْك.",
       "lemma": "مَلَكُوت",
-      "translation_bh": ""
+      "translation_bh": "vrhovna vlast, carstvo"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasivni particip.",
       "lemma": "مَمْلُوك",
-      "translation_bh": ""
+      "translation_bh": "rob, onaj koji je u vlasništvu"
     },
     {
       "description_bh": "",
       "lemma": "مَلْك",
-      "translation_bh": ""
+      "translation_bh": "vlastita volja, moć raspolaganja"
     },
     {
       "description_bh": "",
       "lemma": "مَلِيك",
-      "translation_bh": ""
+      "translation_bh": "Vladar (svemoćni)"
     }
   ],
   "root": "ملك",
-  "translation_bh": "",
+  "translation_bh": "posjedovati, vladati",
   "translation_en": "",
   "words": [
     {
@@ -94,7 +94,7 @@
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُلْكِ",
-      "translation_bh": "",
+      "translation_bh": "vlasti / kraljevstvuu",
       "translation_en": "(the) kingdom"
     },
     {
@@ -103,7 +103,7 @@
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْمَلَكَيْنِ",
-      "translation_bh": "",
+      "translation_bh": "dvojci meleka",
       "translation_en": "the two angels"
     },
     {
@@ -112,25 +112,25 @@
       "occurrences": 19,
       "part_of_speech": "N",
       "text": "مُلْكُ",
-      "translation_bh": "",
+      "translation_bh": "vlast / kraljevstvo",
       "translation_en": "(is the) Kingdom"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv\n„meleki“ je bliže fonetskom obliku\n„Meleci“ bi bila veća adaptacija koja nije doslovna i manje sliči izvornom arapskom obliku",
       "lemma": "مَلَك",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "وَٱلْمَلَـٰٓئِكَةِ",
-      "translation_bh": "",
+      "translation_bh": "i meleke / i meleka",
       "translation_en": "and the Angels"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nomenativ\n„meleki“ je bliže fonetskom obliku\n„Meleci“ bi bila veća adaptacija koja nije doslovna i manje sliči izvornom arapskom obliku",
       "lemma": "مَلَك",
       "occurrences": 10,
       "part_of_speech": "N",
       "text": "وَٱلْمَلَـٰٓئِكَةُ",
-      "translation_bh": "",
+      "translation_bh": "i meleki",
       "translation_en": "and the Angels"
     },
     {
@@ -139,7 +139,7 @@
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَلِكًۭا",
-      "translation_bh": "",
+      "translation_bh": "kralja / kralj",
       "translation_en": "a king"
     },
     {
@@ -148,7 +148,7 @@
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَلِكًۭا ۚ",
-      "translation_bh": "",
+      "translation_bh": "kralja / kralj",
       "translation_en": "(as) a king"
     },
     {
@@ -157,7 +157,7 @@
       "occurrences": 8,
       "part_of_speech": "N",
       "text": "ٱلْمُلْكُ",
-      "translation_bh": "",
+      "translation_bh": "vlast / kraljevstvo (određeno)",
       "translation_en": "the kingship"
     },
     {
@@ -166,7 +166,7 @@
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِٱلْمُلْكِ",
-      "translation_bh": "",
+      "translation_bh": "(u / sa) vlasti",
       "translation_en": "to kingship"
     },
     {
@@ -175,7 +175,7 @@
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "مُلْكَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "njegovo carstvo / vlast",
       "translation_en": "His kingdom"
     },
     {
@@ -184,349 +184,349 @@
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُلْكِهِۦٓ",
-      "translation_bh": "",
+      "translation_bh": "njegove vlasti",
       "translation_en": "(of) his kingship"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ\nOsnovna riječ: مَلَك (korijen م – ل – ك)",
       "lemma": "مَلَك",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْمَلَـٰٓئِكَةُ ۚ",
-      "translation_bh": "",
+      "translation_bh": "meleci",
       "translation_en": "the Angels"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ\nOsnovna riječ: مُلْك (korijen م – ل – ك)",
       "lemma": "مُلْك",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "ٱلْمُلْكَ",
-      "translation_bh": "",
+      "translation_bh": "vlast / carstvo",
       "translation_en": "the kingdom"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ\nOsnovna riječ: مالِك (korijen م – ل – ك)\nAkuzativ zbog dozivanja u genitivnoj vezi (مَالِكَ ٱلْمُلْكِ = Vlasniče sve vlasti).",
       "lemma": "مالِك",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَـٰلِكَ",
-      "translation_bh": "",
+      "translation_bh": "Vlasniče",
       "translation_en": "Owner"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\nOsnovna riječ: مُلْك (korijen م – ل – ك)",
       "lemma": "مُلْك",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "ٱلْمُلْكِ",
-      "translation_bh": "",
+      "translation_bh": "vlasti / carstva",
       "translation_en": "(of) the Dominion"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ\nOsnovna riječ: مَلَك (korijen م – ل – ك)",
       "lemma": "مَلَك",
       "occurrences": 20,
       "part_of_speech": "N",
       "text": "ٱلْمَلَـٰٓئِكَةُ",
-      "translation_bh": "",
+      "translation_bh": "meleci",
       "translation_en": "the Angels"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ\nOsnovna riječ: مَلَك (korijen م – ل – ك)",
       "lemma": "مَلَك",
       "occurrences": 9,
       "part_of_speech": "N",
       "text": "ٱلْمَلَـٰٓئِكَةَ",
-      "translation_bh": "",
+      "translation_bh": "meleke",
       "translation_en": "the Angels"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: مَلَكَتْ (korijen م – ل – ك)",
       "lemma": "مَلَكَتْ",
       "occurrences": 15,
       "part_of_speech": "V",
       "text": "مَلَكَتْ",
-      "translation_bh": "",
+      "translation_bh": "posjeduju (posjedovala je)",
       "translation_en": "possesses"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: مُلْك (korijen م – ل – ك)",
       "lemma": "مُلْك",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُّلْكًا",
-      "translation_bh": "",
+      "translation_bh": "vlast / carstvo",
       "translation_en": "a kingdom"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: مَلَكَتْ (korijen م – ل – ك)",
       "lemma": "مَلَكَتْ",
       "occurrences": 8,
       "part_of_speech": "V",
       "text": "يَمْلِكُ",
-      "translation_bh": "",
+      "translation_bh": "on posjeduje / ima moć",
       "translation_en": "has power"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: مَلِك (korijen م – ل – ك)",
       "lemma": "مَلِك",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُّلُوكًۭا",
-      "translation_bh": "",
+      "translation_bh": "vladarima / kraljeve",
       "translation_en": "kings"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: مَلَكَتْ (korijen م – ل – ك)",
       "lemma": "مَلَكَتْ",
       "occurrences": 5,
       "part_of_speech": "V",
       "text": "أَمْلِكُ",
-      "translation_bh": "",
+      "translation_bh": "ja imam moć",
       "translation_en": "(have) power"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)\nOsnovna riječ: مَلَكَتْ (korijen م – ل – ك)",
       "lemma": "مَلَكَتْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَمْلِكَ",
-      "translation_bh": "",
+      "translation_bh": "ti možeš (učiniti)",
       "translation_en": "will you have power"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: مَلَك (korijen م – ل – ك)",
       "lemma": "مَلَك",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَلَكٌۭ ۖ",
-      "translation_bh": "",
+      "translation_bh": "melek",
       "translation_en": "an Angel"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: مَلَك (korijen م – ل – ك)",
       "lemma": "مَلَك",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "مَلَكًۭا",
-      "translation_bh": "",
+      "translation_bh": "meleka",
       "translation_en": "an Angel"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: مَلَك (korijen م – ل – ك)",
       "lemma": "مَلَك",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَلَكٌ ۖ",
-      "translation_bh": "",
+      "translation_bh": "melek",
       "translation_en": "an Angel"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ\nOsnovna riječ: مَلَكُوت (korijen م – ل – ك)",
       "lemma": "مَلَكُوت",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَلَكُوتَ",
-      "translation_bh": "",
+      "translation_bh": "carstvo / vlast",
       "translation_en": "the kingdom"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَيْنِ = dvojina (akuzativ / genitiv)\nOsnovna riječ: مَلَك (korijen م – ل – ك)",
       "lemma": "مَلَك",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَلَكَيْنِ",
-      "translation_bh": "",
+      "translation_bh": "dva meleka",
       "translation_en": "Angels"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv\nOsnovna riječ: مَلَكُوت (korijen م – ل – ك)",
       "lemma": "مَلَكُوت",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَلَكُوتِ",
-      "translation_bh": "",
+      "translation_bh": "carstva / vlasti",
       "translation_en": "(the) dominion"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: مَلَك (korijen م – ل – ك)",
       "lemma": "مَلَك",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَلَكٌ ۚ",
-      "translation_bh": "",
+      "translation_bh": "melek",
       "translation_en": "an Angel"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: مَلَك (korijen م – ل – ك)",
       "lemma": "مَلَك",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "مَلَكٌۭ",
-      "translation_bh": "",
+      "translation_bh": "melek",
       "translation_en": "an Angel"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ\nOsnovna riječ: مَلِك (korijen م – ل – ك)",
       "lemma": "مَلِك",
       "occurrences": 6,
       "part_of_speech": "N",
       "text": "ٱلْمَلِكُ",
-      "translation_bh": "",
+      "translation_bh": "vladar / kralj",
       "translation_en": "the king"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\nOsnovna riječ: مَلِك (korijen م – ل – ك)",
       "lemma": "مَلِك",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "ٱلْمَلِكِ",
-      "translation_bh": "",
+      "translation_bh": "vladara / kralja",
       "translation_en": "(of) the king"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: مَلَكَتْ (korijen م – ل – ك)",
       "lemma": "مَلَكَتْ",
       "occurrences": 10,
       "part_of_speech": "V",
       "text": "يَمْلِكُونَ",
-      "translation_bh": "",
+      "translation_bh": "oni posjeduju / imaju moć",
       "translation_en": "they have power"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nGenitiv\nOsnovna riječ: مَلَك (korijen م – ل – ك)",
       "lemma": "مَلَك",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِٱلْمَلَـٰٓئِكَةِ",
-      "translation_bh": "",
+      "translation_bh": "s melecima",
       "translation_en": "the Angels"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: مَمْلُوك (korijen م – ل – ك)",
       "lemma": "مَمْلُوك",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَّمْلُوكًۭا",
-      "translation_bh": "",
+      "translation_bh": "koji je u vlasništvu (roba)",
       "translation_en": "(who is) owned"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: مَلَك (korijen م – ل – ك)",
       "lemma": "مَلَك",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَلَـٰٓئِكَةٌۭ",
-      "translation_bh": "",
+      "translation_bh": "meleci",
       "translation_en": "Angels"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: مَلَكَتْ (korijen م – ل – ك)",
       "lemma": "مَلَكَتْ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "تَمْلِكُونَ",
-      "translation_bh": "",
+      "translation_bh": "vi posjedujete / imate moć",
       "translation_en": "possess"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: مَلِك (korijen م – ل – ك)",
       "lemma": "مَلِك",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَّلِكٌۭ",
-      "translation_bh": "",
+      "translation_bh": "kralj / vladar",
       "translation_en": "a king"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـنَا = zamjenica „nas“, „naš“\nGenitiv\nOsnovna riječ: مَلْك (korijen م – ل – ك)",
       "lemma": "مَلْك",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِمَلْكِنَا",
-      "translation_bh": "",
+      "translation_bh": "svojom voljom",
       "translation_en": "by our will"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nGenitiv, neodređeno (tanvin)\nOsnovna riječ: مُلْك (korijen م – ل – ك)",
       "lemma": "مُلْك",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَمُلْكٍۢ",
-      "translation_bh": "",
+      "translation_bh": "i vlast / i carstvo",
       "translation_en": "and a kingdom"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: مَلَك (korijen م – ل – ك)",
       "lemma": "مَلَك",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "مَلَـٰٓئِكَةًۭ",
-      "translation_bh": "",
+      "translation_bh": "meleke",
       "translation_en": "Angels"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ\nOsnovna riječ: مَلَكُوت (korijen م – ل – ك)",
       "lemma": "مَلَكُوت",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "مَلَكُوتُ",
-      "translation_bh": "",
+      "translation_bh": "vlast / carstvo",
       "translation_en": "(is the) dominion"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: مَلَكَتْ (korijen م – ل – ك)",
       "lemma": "مَلَكَتْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "مَلَكْتُم",
-      "translation_bh": "",
+      "translation_bh": "vi posjedujete",
       "translation_en": "you possess"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: مَلَكَتْ (korijen م – ل – ك)",
       "lemma": "مَلَكَتْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَمْلِكُهُمْ",
-      "translation_bh": "",
+      "translation_bh": "koja njima vlada",
       "translation_en": "ruling them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ\nOsnovna riječ: مَلِك (korijen م – ل – ك)",
       "lemma": "مَلِك",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْمُلُوكَ",
-      "translation_bh": "",
+      "translation_bh": "kraljevi / vladari",
       "translation_en": "the kings"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ\nOsnovna riječ: مَلَك (korijen م – ل – ك)",
       "lemma": "مَلَك",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَّلَكُ",
-      "translation_bh": "",
+      "translation_bh": "melek",
       "translation_en": "(the) Angel"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ\nOsnovna riječ: مَلَك (korijen م – ل – ك)",
       "lemma": "مَلَك",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَمَلَـٰٓئِكَتُهُۥ",
-      "translation_bh": "",
+      "translation_bh": "i Njegovi meleci",
       "translation_en": "and His Angels"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ\nOsnovna riječ: مَلَك (korijen م – ل – ك)",
       "lemma": "مَلَك",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَمَلَـٰٓئِكَتَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "i Njegove meleke",
       "translation_en": "and His Angels"
     },
     {
@@ -535,16 +535,16 @@
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْمُلْكُ ۚ",
-      "translation_bh": "",
+      "translation_bh": "vlast / kraljevstvo (određeno)",
       "translation_en": "(is) the Dominion"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُونَ = nastavak muške množine\nNominativ\nOsnovna riječ: مالِك (korijen م – ل – ك)",
       "lemma": "مالِك",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَـٰلِكُونَ",
-      "translation_bh": "",
+      "translation_bh": "vlasnici / oni posjeduju",
       "translation_en": "(are the) owners"
     },
     {
@@ -553,16 +553,16 @@
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُّلْكُ",
-      "translation_bh": "",
+      "translation_bh": "vlast / kraljevstvo",
       "translation_en": "(is the) dominion"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: مُلْك (korijen م – ل – ك)",
       "lemma": "مُلْك",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُلْكًۭا",
-      "translation_bh": "",
+      "translation_bh": "vlast / carstvo",
       "translation_en": "a kingdom"
     },
     {
@@ -571,97 +571,97 @@
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْمُلْكُ ۖ",
-      "translation_bh": "",
+      "translation_bh": "vlast / kraljevstvo (određeno)",
       "translation_en": "(is) the dominion"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: مَلَك (korijen م – ل – ك)",
       "lemma": "مَلَك",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَّلَـٰٓئِكَةًۭ",
-      "translation_bh": "",
+      "translation_bh": "meleke",
       "translation_en": "Angels"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَا = čestica dozivanja („o“)\nNominativ\nOsnovna riječ: مالِك (korijen م – ل – ك)\nMalik je ime meleka, čuvara Džehennema (43:77).",
       "lemma": "مالِك",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "يَـٰمَـٰلِكُ",
-      "translation_bh": "",
+      "translation_bh": "o Malik!",
       "translation_en": "O Malik"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\nOsnovna riječ: مَلَك (korijen م – ل – ك)",
       "lemma": "مَلَك",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَّلَكٍۢ",
-      "translation_bh": "",
+      "translation_bh": "meleka / meleku",
       "translation_en": "(the) Angels"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\nOsnovna riječ: مَلِيك (korijen م – ل – ك)",
       "lemma": "مَلِيك",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَلِيكٍۢ",
-      "translation_bh": "",
+      "translation_bh": "Vladara",
       "translation_en": "a King"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: مَلَك (korijen م – ل – ك)",
       "lemma": "مَلَك",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَلَـٰٓئِكَةٌ",
-      "translation_bh": "",
+      "translation_bh": "meleci",
       "translation_en": "(are) Angels"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nNominativ\nOsnovna riječ: مَلَك (korijen م – ل – ك)\nOblik je jednina, a ima značenje množine.",
       "lemma": "مَلَك",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَٱلْمَلَكُ",
-      "translation_bh": "",
+      "translation_bh": "a meleci",
       "translation_en": "And the Angels"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: مَلَك (korijen م – ل – ك)",
       "lemma": "مَلَك",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَلَـٰٓئِكَةًۭ ۙ",
-      "translation_bh": "",
+      "translation_bh": "meleke",
       "translation_en": "Angels"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ, neodređeno (tanvin)\nOsnovna riječ: مُلْك (korijen م – ل – ك)",
       "lemma": "مُلْك",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَمُلْكًۭا",
-      "translation_bh": "",
+      "translation_bh": "i vlast / i carstvo",
       "translation_en": "and a kingdom"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: مَلَكَتْ (korijen م – ل – ك)",
       "lemma": "مَلَكَتْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَمْلِكُ",
-      "translation_bh": "",
+      "translation_bh": "imaće moć",
       "translation_en": "will have power"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv\nOsnovna riječ: مَلِك (korijen م – ل – ك)",
       "lemma": "مَلِك",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَلِكِ",
-      "translation_bh": "",
+      "translation_bh": "Vladara / Vladaru",
       "translation_en": "(The) King"
     }
   ]

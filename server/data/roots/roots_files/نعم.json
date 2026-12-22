@@ -1,244 +1,244 @@
 {
-  "description_bh": "",
+  "description_bh": "ن (nūn) – ع (ʿayn) – م (mīm). Osnovno značenje: ugodnost i blagostanje.\nOdatle: نِعْمَة (blagodat), نَعِيم (uživanje), أَنْعَام (stoka), نِعْمَ (divan li je).",
   "id": 78,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "IV glagolska vrsta.",
       "lemma": "أَنْعَمَ",
-      "translation_bh": ""
+      "translation_bh": "obasuti blagodatima"
     },
     {
       "description_bh": "",
       "lemma": "نِعْمَة",
-      "translation_bh": ""
+      "translation_bh": "blagodat"
     },
     {
-      "description_bh": "",
+      "description_bh": "Riječ pohvale.",
       "lemma": "نِعْمَ",
-      "translation_bh": ""
+      "translation_bh": "divan li je, kako je dobar"
     },
     {
-      "description_bh": "",
+      "description_bh": "množina: أَنْعَام",
       "lemma": "نَعَم",
-      "translation_bh": ""
+      "translation_bh": "stoka (deve, goveda, ovce, koze)"
     },
     {
       "description_bh": "",
       "lemma": "نَعِيم",
-      "translation_bh": ""
+      "translation_bh": "uživanje (džennetsko)"
     },
     {
       "description_bh": "",
       "lemma": "نَعْماء",
-      "translation_bh": ""
+      "translation_bh": "blagostanje, dobro"
     },
     {
       "description_bh": "",
       "lemma": "نَعْمَة",
-      "translation_bh": ""
+      "translation_bh": "udoban život"
     },
     {
       "description_bh": "",
       "lemma": "ناعِمَة",
-      "translation_bh": ""
+      "translation_bh": "radosna, zadovoljna"
     },
     {
-      "description_bh": "",
+      "description_bh": "II glagolska vrsta.",
       "lemma": "نَعَّمَ",
-      "translation_bh": ""
+      "translation_bh": "obasipati blagodatima, ugoditi"
     }
   ],
   "root": "نعم",
-  "translation_bh": "",
+  "translation_bh": "blagodat, uživanje, dobrota",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "ـتَ = „ti“ (m. r., perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: أَنْعَمَ (korijen ن – ع – م)",
       "lemma": "أَنْعَمَ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "أَنْعَمْتَ",
-      "translation_bh": "",
+      "translation_bh": "obasuo si blagodatima",
       "translation_en": "You have bestowed (Your) Favors"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِى = zamjenica „moj“\nOsnovna riječ: نِعْمَة (korijen ن – ع – م)",
       "lemma": "نِعْمَة",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "نِعْمَتِىَ",
-      "translation_bh": "",
+      "translation_bh": "Moju blagodat",
       "translation_en": "My Favor"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُ = „ja“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: أَنْعَمَ (korijen ن – ع – م)",
       "lemma": "أَنْعَمَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "أَنْعَمْتُ",
-      "translation_bh": "",
+      "translation_bh": "Ja sam podario blagodat",
       "translation_en": "I bestowed"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِى = zamjenica „moj“\nOsnovna riječ: نِعْمَة (korijen ن – ع – م)",
       "lemma": "نِعْمَة",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "نِعْمَتِى",
-      "translation_bh": "",
+      "translation_bh": "Moju blagodat",
       "translation_en": "My favor"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ\nOsnovna riječ: نِعْمَة (korijen ن – ع – م)",
       "lemma": "نِعْمَة",
       "occurrences": 7,
       "part_of_speech": "N",
       "text": "نِعْمَةَ",
-      "translation_bh": "",
+      "translation_bh": "blagodat",
       "translation_en": "Favor"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ\nOsnovna riječ: نِعْمَة (korijen ن – ع – م)\nOvdje se ة piše kao otvoreno ت (mushafski pravopis).",
       "lemma": "نِعْمَة",
       "occurrences": 8,
       "part_of_speech": "N",
       "text": "نِعْمَتَ",
-      "translation_bh": "",
+      "translation_bh": "blagodat",
       "translation_en": "(the) Favors"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nOsnovna riječ: نِعْمَ (korijen ن – ع – م)\nفَنِعِمَّا = فَ + نِعْمَ + مَا",
       "lemma": "نِعْمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَنِعِمَّا",
-      "translation_bh": "",
+      "translation_bh": "pa lijepo je to",
       "translation_en": "then good"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nGenitiv\nOsnovna riječ: نَعَم (korijen ن – ع – م)",
       "lemma": "نَعَم",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "وَٱلْأَنْعَـٰمِ",
-      "translation_bh": "",
+      "translation_bh": "i stoke",
       "translation_en": "and [the] cattle"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\nOsnovna riječ: نِعْمَة (korijen ن – ع – م)",
       "lemma": "نِعْمَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِنِعْمَتِهِۦٓ",
-      "translation_bh": "",
+      "translation_bh": "Njegovom blagodati",
       "translation_en": "by His Favor"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nOsnovna riječ: نِعْمَ (korijen ن – ع – م)",
       "lemma": "نِعْمَ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "وَنِعْمَ",
-      "translation_bh": "",
+      "translation_bh": "a divan li je",
       "translation_en": "And an excellent"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)\nOsnovna riječ: نِعْمَة (korijen ن – ع – م)",
       "lemma": "نِعْمَة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بِنِعْمَةٍۢ",
-      "translation_bh": "",
+      "translation_bh": "s blagodati",
       "translation_en": "of Favor"
     },
     {
-      "description_bh": "",
+      "description_bh": "نِعِمَّا = نِعْمَ + مَا",
       "lemma": "نِعْمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نِعِمَّا",
-      "translation_bh": "",
+      "translation_bh": "divno li je",
       "translation_en": "excellently"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)\nOsnovna riječ: أَنْعَمَ (korijen ن – ع – م)",
       "lemma": "أَنْعَمَ",
       "occurrences": 5,
       "part_of_speech": "V",
       "text": "أَنْعَمَ",
-      "translation_bh": "",
+      "translation_bh": "obasuo je blagodatima",
       "translation_en": "has bestowed (His) Favor"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\nOsnovna riječ: نَعَم (korijen ن – ع – م)",
       "lemma": "نَعَم",
       "occurrences": 9,
       "part_of_speech": "N",
       "text": "ٱلْأَنْعَـٰمِ",
-      "translation_bh": "",
+      "translation_bh": "stoke",
       "translation_en": "(of) the cattle"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ\nOsnovna riječ: نِعْمَة (korijen ن – ع – م)",
       "lemma": "نِعْمَة",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "نِعْمَتَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "Njegovu blagodat",
       "translation_en": "His Favor"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\nOsnovna riječ: نَعِيم (korijen ن – ع – م)",
       "lemma": "نَعِيم",
       "occurrences": 10,
       "part_of_speech": "N",
       "text": "ٱلنَّعِيمِ",
-      "translation_bh": "",
+      "translation_bh": "uživanja",
       "translation_en": "(of) Bliss"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\nOsnovna riječ: نَعَم (korijen ن – ع – م)",
       "lemma": "نَعَم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلنَّعَمِ",
-      "translation_bh": "",
+      "translation_bh": "stoke",
       "translation_en": "the cattle"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: نَعَم (korijen ن – ع – م)",
       "lemma": "نَعَم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَنْعَـٰمٌۭ",
-      "translation_bh": "",
+      "translation_bh": "stoka",
       "translation_en": "(are) cattle"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nNominativ\nOsnovna riječ: نَعَم (korijen ن – ع – م)",
       "lemma": "نَعَم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَأَنْعَـٰمٌ",
-      "translation_bh": "",
+      "translation_bh": "i stoka",
       "translation_en": "And cattle"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nNominativ\nOsnovna riječ: نَعَم (korijen ن – ع – م)",
       "lemma": "نَعَم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَأَنْعَـٰمٌۭ",
-      "translation_bh": "",
+      "translation_bh": "i stoka",
       "translation_en": "and cattle"
     },
     {
-      "description_bh": "",
+      "description_bh": "كَ = prijedlog „kao“, „poput“\nٱلْ = određeni član\nGenitiv\nOsnovna riječ: نَعَم (korijen ن – ع – م)",
       "lemma": "نَعَم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كَٱلْأَنْعَـٰمِ",
-      "translation_bh": "",
+      "translation_bh": "poput stoke",
       "translation_en": "(are) like cattle"
     },
     {
@@ -247,277 +247,277 @@
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "نِعْمَ",
-      "translation_bh": "",
+      "translation_bh": "divan li je",
       "translation_en": "Excellent"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: نِعْمَة (korijen ن – ع – م)",
       "lemma": "نِعْمَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نِّعْمَةً",
-      "translation_bh": "",
+      "translation_bh": "blagodat",
       "translation_en": "a favor"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: أَنْعَمَ (korijen ن – ع – م)",
       "lemma": "أَنْعَمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَنْعَمَهَا",
-      "translation_bh": "",
+      "translation_bh": "kojom je obdario",
       "translation_en": "which He had bestowed"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: نَعِيم (korijen ن – ع – م)",
       "lemma": "نَعِيم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نَعِيمٌۭ",
-      "translation_bh": "",
+      "translation_bh": "uživanje",
       "translation_en": "(is) bliss"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nNominativ\nOsnovna riječ: نَعَم (korijen ن – ع – م)",
       "lemma": "نَعَم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلْأَنْعَـٰمُ",
-      "translation_bh": "",
+      "translation_bh": "i stoka",
       "translation_en": "and the cattle"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ\nOsnovna riječ: نَعْماء (korijen ن – ع – م)",
       "lemma": "نَعْماء",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نَعْمَآءَ",
-      "translation_bh": "",
+      "translation_bh": "blagostanje",
       "translation_en": "(of) favor"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nOsnovna riječ: نِعْمَ (korijen ن – ع – م)",
       "lemma": "نِعْمَ",
       "occurrences": 5,
       "part_of_speech": "V",
       "text": "فَنِعْمَ",
-      "translation_bh": "",
+      "translation_bh": "a divna li je",
       "translation_en": "And excellent"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nAkuzativ\nOsnovna riječ: نَعَم (korijen ن – ع – م)",
       "lemma": "نَعَم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلْأَنْعَـٰمَ",
-      "translation_bh": "",
+      "translation_bh": "i stoku",
       "translation_en": "And the cattle"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nلَ = čestica potvrde („zaista“, „sigurno“)\nOsnovna riječ: نِعْمَ (korijen ن – ع – م)",
       "lemma": "نِعْمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَلَنِعْمَ",
-      "translation_bh": "",
+      "translation_bh": "a doista je divan",
       "translation_en": "And surely excellent"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\nOsnovna riječ: نِعْمَة (korijen ن – ع – م)",
       "lemma": "نِعْمَة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "نِّعْمَةٍۢ",
-      "translation_bh": "",
+      "translation_bh": "blagodati",
       "translation_en": "favor"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nفَ = veznik „pa“ / „zato“\nبِ = prijedlog „s“, „u“, „pomoću“\nGenitiv\nOsnovna riječ: نِعْمَة (korijen ن – ع – م)",
       "lemma": "نِعْمَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَفَبِنِعْمَةِ",
-      "translation_bh": "",
+      "translation_bh": "pa zar u blagodat",
       "translation_en": "Then is it the Favor"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nبِ = prijedlog „s“, „u“, „pomoću“\nGenitiv\nOsnovna riječ: نِعْمَة (korijen ن – ع – م)",
       "lemma": "نِعْمَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَبِنِعْمَتِ",
-      "translation_bh": "",
+      "translation_bh": "i u blagodat",
       "translation_en": "and the Favor"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv\nOsnovna riječ: نِعْمَة (korijen ن – ع – م)",
       "lemma": "نِعْمَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِأَنْعُمِ",
-      "translation_bh": "",
+      "translation_bh": "na blagodatima",
       "translation_en": "(the) Favors of Allah"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\nOsnovna riječ: نِعْمَة (korijen ن – ع – م)",
       "lemma": "نِعْمَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لِّأَنْعُمِهِ ۚ",
-      "translation_bh": "",
+      "translation_bh": "na blagodatima Njegovim",
       "translation_en": "for His favors"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: أَنْعَمَ (korijen ن – ع – م)",
       "lemma": "أَنْعَمَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "أَنْعَمْنَا",
-      "translation_bh": "",
+      "translation_bh": "Mi podarimo blagodati",
       "translation_en": "We bestow favor"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nAkuzativ\nOsnovna riječ: نَعَم (korijen ن – ع – م)",
       "lemma": "نَعَم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَنْعَـٰمَكُمْ ۗ",
-      "translation_bh": "",
+      "translation_bh": "vašu stoku",
       "translation_en": "your cattle"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\nOsnovna riječ: نَعَم (korijen ن – ع – م)",
       "lemma": "نَعَم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْأَنْعَـٰمِ ۖ",
-      "translation_bh": "",
+      "translation_bh": "stoke",
       "translation_en": "(of) cattle"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ\nOsnovna riječ: نَعَم (korijen ن – ع – م)",
       "lemma": "نَعَم",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْأَنْعَـٰمُ",
-      "translation_bh": "",
+      "translation_bh": "stoka",
       "translation_en": "the cattle"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\nOsnovna riječ: نَعَم (korijen ن – ع – م)",
       "lemma": "نَعَم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْأَنْعَـٰمِ ۗ",
-      "translation_bh": "",
+      "translation_bh": "stoke",
       "translation_en": "(of) cattle"
     },
     {
-      "description_bh": "",
+      "description_bh": "كَ = prijedlog „kao“, „poput“\nٱلْ = određeni član\nGenitiv\nOsnovna riječ: نَعَم (korijen ن – ع – م)",
       "lemma": "نَعَم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كَٱلْأَنْعَـٰمِ ۖ",
-      "translation_bh": "",
+      "translation_bh": "poput stoke",
       "translation_en": "like cattle"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: نَعَم (korijen ن – ع – م)",
       "lemma": "نَعَم",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "أَنْعَـٰمًۭا",
-      "translation_bh": "",
+      "translation_bh": "stoku",
       "translation_en": "cattle"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: نِعْمَة (korijen ن – ع – م)",
       "lemma": "نِعْمَة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "نِعْمَةٌۭ",
-      "translation_bh": "",
+      "translation_bh": "blagodat",
       "translation_en": "(is the) favor"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)\nOsnovna riječ: نَعَم (korijen ن – ع – م)",
       "lemma": "نَعَم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِأَنْعَـٰمٍۢ",
-      "translation_bh": "",
+      "translation_bh": "stokom",
       "translation_en": "with cattle"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nAkuzativ\nOsnovna riječ: نِعْمَة (korijen ن – ع – م)",
       "lemma": "نِعْمَة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "نِعْمَتَكَ",
-      "translation_bh": "",
+      "translation_bh": "Tvojoj blagodati / Tvoju blagodat",
       "translation_en": "(for) Your Favor"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nبِ = prijedlog „s“, „u“, „pomoću“\nGenitiv\nOsnovna riječ: نِعْمَة (korijen ن – ع – م)",
       "lemma": "نِعْمَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَبِنِعْمَةِ",
-      "translation_bh": "",
+      "translation_bh": "i blagodaću",
       "translation_en": "and in (the) Favor"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ\nOsnovna riječ: نِعْمَة (korijen ن – ع – م)",
       "lemma": "نِعْمَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نِعَمَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "Svoje blagodati",
       "translation_en": "His Bounties"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv\nOsnovna riječ: نِعْمَة (korijen ن – ع – م)",
       "lemma": "نِعْمَة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بِنِعْمَتِ",
-      "translation_bh": "",
+      "translation_bh": "blagodaću",
       "translation_en": "by (the) Grace"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ\nOsnovna riječ: نَعَم (korijen ن – ع – م)",
       "lemma": "نَعَم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَنْعَـٰمُهُمْ",
-      "translation_bh": "",
+      "translation_bh": "njihova stoka",
       "translation_en": "their cattle"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـتَ = „ti“ (m. r., perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: أَنْعَمَ (korijen ن – ع – م)",
       "lemma": "أَنْعَمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَأَنْعَمْتَ",
-      "translation_bh": "",
+      "translation_bh": "i ti si obdario",
       "translation_en": "and you bestowed favor"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ\nOsnovna riječ: نِعْمَة (korijen ن – ع – م)",
       "lemma": "نِعْمَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نِعْمَةُ",
-      "translation_bh": "",
+      "translation_bh": "blagodat",
       "translation_en": "(for the) Grace"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nلَ = čestica potvrde („zaista“, „sigurno“)\nOsnovna riječ: نِعْمَ (korijen ن – ع – م)",
       "lemma": "نِعْمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَلَنِعْمَ",
-      "translation_bh": "",
+      "translation_bh": "a doista je divno",
       "translation_en": "and Best"
     },
     {
@@ -526,133 +526,133 @@
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نِّعْمَ",
-      "translation_bh": "",
+      "translation_bh": "divan li je",
       "translation_en": "an excellent"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: نِعْمَة (korijen ن – ع – م)",
       "lemma": "نِعْمَة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "نِعْمَةًۭ",
-      "translation_bh": "",
+      "translation_bh": "blagodat",
       "translation_en": "a favor"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ\nOsnovna riječ: نَعَم (korijen ن – ع – م)",
       "lemma": "نَعَم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْأَنْعَـٰمَ",
-      "translation_bh": "",
+      "translation_bh": "stoku",
       "translation_en": "the cattle"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nGenitiv, neodređeno (tanvin)\nOsnovna riječ: نَعْمَة (korijen ن – ع – م)",
       "lemma": "نَعْمَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَنَعْمَةٍۢ",
-      "translation_bh": "",
+      "translation_bh": "i udobnosti",
       "translation_en": "And pleasant things"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ, neodređeno (tanvin)\nOsnovna riječ: نِعْمَة (korijen ن – ع – م)",
       "lemma": "نِعْمَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَنِعْمَةًۭ ۚ",
-      "translation_bh": "",
+      "translation_bh": "i blagodat",
       "translation_en": "and favor"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nGenitiv, neodređeno (tanvin)\nOsnovna riječ: نَعِيم (korijen ن – ع – م)",
       "lemma": "نَعِيم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَنَعِيمٍۢ",
-      "translation_bh": "",
+      "translation_bh": "i uživanja",
       "translation_en": "and pleasure"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: نِعْمَة (korijen ن – ع – م)",
       "lemma": "نِعْمَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نِّعْمَةًۭ",
-      "translation_bh": "",
+      "translation_bh": "blagodat",
       "translation_en": "(As) a favor"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\nOsnovna riječ: نَعِيم (korijen ن – ع – م)",
       "lemma": "نَعِيم",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "نَعِيمٍۢ",
-      "translation_bh": "",
+      "translation_bh": "uživanja",
       "translation_en": "(of) Pleasure"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv\nOsnovna riječ: نِعْمَة (korijen ن – ع – م)",
       "lemma": "نِعْمَة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بِنِعْمَةِ",
-      "translation_bh": "",
+      "translation_bh": "blagodaću",
       "translation_en": "by (the) Grace"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\nOsnovna riječ: نَعْمَة (korijen ن – ع – م)",
       "lemma": "نَعْمَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلنَّعْمَةِ",
-      "translation_bh": "",
+      "translation_bh": "udobnosti",
       "translation_en": "(of) the ease"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: نَعِيم (korijen ن – ع – م)",
       "lemma": "نَعِيم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نَعِيمًۭا",
-      "translation_bh": "",
+      "translation_bh": "uživanje",
       "translation_en": "blessings"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nلِ = prijedlog „za“, „radi“, „pripada“\nـكُمْ = zamjenica „vas“, „vaš“\nGenitiv\nOsnovna riječ: نَعَم (korijen ن – ع – م)",
       "lemma": "نَعَم",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَلِأَنْعَـٰمِكُمْ",
-      "translation_bh": "",
+      "translation_bh": "i za vašu stoku",
       "translation_en": "and for your cattle"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\nOsnovna riječ: نَعِيم (korijen ن – ع – م)",
       "lemma": "نَعِيم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نَعِيمٍ",
-      "translation_bh": "",
+      "translation_bh": "uživanja",
       "translation_en": "bliss"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: ناعِمَة (korijen ن – ع – م)",
       "lemma": "ناعِمَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نَّاعِمَةٌۭ",
-      "translation_bh": "",
+      "translation_bh": "radosna / zadovoljna",
       "translation_en": "(will be) joyful"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: نَعَّمَ (korijen ن – ع – م)",
       "lemma": "نَعَّمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَنَعَّمَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "i obaspe ga blagodatima",
       "translation_en": "and favors him"
     }
   ]

@@ -1,1263 +1,1263 @@
 {
-  "description_bh": "",
+  "description_bh": "ك (kāf) – ف (fāʾ) – ر (rāʾ). Osnovno značenje: prekriti, sakriti.\nOdatle: كُفْر (nevjerovanje, nezahvalnost – „prekrivanje“ istine ili blagodati), كَفَّارَة (otkup koji „pokriva“ grijeh).",
   "id": 10,
   "lemmas": [
     {
       "description_bh": "",
       "lemma": "كَفَرَ",
-      "translation_bh": ""
+      "translation_bh": "ne vjerovati, poricati; biti nezahvalan"
     },
     {
       "description_bh": "",
       "lemma": "كافِر",
-      "translation_bh": ""
+      "translation_bh": "nevjernik"
     },
     {
       "description_bh": "",
       "lemma": "كُفْر",
-      "translation_bh": ""
+      "translation_bh": "nevjerovanje"
     },
     {
-      "description_bh": "",
+      "description_bh": "II glagolska vrsta.",
       "lemma": "كَفَّرَ",
-      "translation_bh": ""
+      "translation_bh": "pokriti (grijeh), izbrisati"
     },
     {
-      "description_bh": "",
+      "description_bh": "Intenzivni oblik.",
       "lemma": "كَفّار",
-      "translation_bh": ""
+      "translation_bh": "veliki nevjernik; vrlo nezahvalan"
     },
     {
       "description_bh": "",
       "lemma": "كافِرَة",
-      "translation_bh": ""
+      "translation_bh": "nevjernica"
     },
     {
       "description_bh": "",
       "lemma": "كَفّارَة",
-      "translation_bh": ""
+      "translation_bh": "otkup (kefaret)"
     },
     {
-      "description_bh": "",
+      "description_bh": "Intenzivni oblik.",
       "lemma": "كَفُور",
-      "translation_bh": ""
+      "translation_bh": "nezahvalan"
     },
     {
       "description_bh": "",
       "lemma": "كُفُور",
-      "translation_bh": ""
+      "translation_bh": "nevjerovanje, poricanje"
     },
     {
       "description_bh": "",
       "lemma": "كُفْران",
-      "translation_bh": ""
+      "translation_bh": "nepriznavanje, nezahvalnost"
     },
     {
       "description_bh": "",
       "lemma": "كَوافِر",
-      "translation_bh": ""
+      "translation_bh": "nevjernice"
     },
     {
       "description_bh": "",
       "lemma": "كافُور",
-      "translation_bh": ""
+      "translation_bh": "kafur (mirisna tvar)"
     },
     {
-      "description_bh": "",
+      "description_bh": "Oblik čuđenja.",
       "lemma": "أَكْفَرَ",
-      "translation_bh": ""
+      "translation_bh": "kako je samo nezahvalan"
     }
   ],
   "root": "كفر",
-  "translation_bh": "",
+  "translation_bh": "prekriti, zanijekati; nevjerovanje, nezahvalnost",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كَفَرَ (korijen ك – ف – ر)",
       "lemma": "كَفَرَ",
       "occurrences": 156,
       "part_of_speech": "V",
       "text": "كَفَرُوا۟",
-      "translation_bh": "",
+      "translation_bh": "koji ne vjeruju / koji su zanijekali",
       "translation_en": "disbelieve[d]"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nOsnovna riječ: كافِر (korijen ك – ف – ر)",
       "lemma": "كافِر",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "بِٱلْكَـٰفِرِينَ",
-      "translation_bh": "",
+      "translation_bh": "nevjernike",
       "translation_en": "the disbelievers"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nOsnovna riječ: كافِر (korijen ك – ف – ر)",
       "lemma": "كافِر",
       "occurrences": 16,
       "part_of_speech": "N",
       "text": "لِلْكَـٰفِرِينَ",
-      "translation_bh": "",
+      "translation_bh": "za nevjernike",
       "translation_en": "for the disbelievers"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: كَفَرَ (korijen ك – ف – ر)",
       "lemma": "كَفَرَ",
       "occurrences": 11,
       "part_of_speech": "V",
       "text": "تَكْفُرُونَ",
-      "translation_bh": "",
+      "translation_bh": "ne vjerujete",
       "translation_en": "(can) you disbelieve"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nOsnovna riječ: كافِر (korijen ك – ف – ر)",
       "lemma": "كافِر",
       "occurrences": 52,
       "part_of_speech": "N",
       "text": "ٱلْكَـٰفِرِينَ",
-      "translation_bh": "",
+      "translation_bh": "nevjernika",
       "translation_en": "the disbelievers"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\nOsnovna riječ: كافِر (korijen ك – ف – ر)",
       "lemma": "كافِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كَافِرٍۭ",
-      "translation_bh": "",
+      "translation_bh": "nevjernik",
       "translation_en": "disbeliever"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: كَفَرَ (korijen ك – ف – ر)",
       "lemma": "كَفَرَ",
       "occurrences": 12,
       "part_of_speech": "V",
       "text": "يَكْفُرُونَ",
-      "translation_bh": "",
+      "translation_bh": "oni ne vjeruju",
       "translation_en": "disbelieve"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: كَفَرَ (korijen ك – ف – ر)",
       "lemma": "كَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَتَكْفُرُونَ",
-      "translation_bh": "",
+      "translation_bh": "i ne vjerujete",
       "translation_en": "and disbelieve"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv\nOsnovna riječ: كُفْر (korijen ك – ف – ر)",
       "lemma": "كُفْر",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "بِكُفْرِهِمْ",
-      "translation_bh": "",
+      "translation_bh": "zbog njihovog nevjerovanja",
       "translation_en": "for their disbelief"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)\nOsnovna riječ: كَفَرَ (korijen ك – ف – ر)",
       "lemma": "كَفَرَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "يَكْفُرُوا۟",
-      "translation_bh": "",
+      "translation_bh": "(da) ne vjeruju",
       "translation_en": "they disbelieve"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nلِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nOsnovna riječ: كافِر (korijen ك – ف – ر)",
       "lemma": "كافِر",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "وَلِلْكَـٰفِرِينَ",
-      "translation_bh": "",
+      "translation_bh": "a za nevjernike",
       "translation_en": "And for the disbelievers"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: كَفَرَ (korijen ك – ف – ر)",
       "lemma": "كَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيَكْفُرُونَ",
-      "translation_bh": "",
+      "translation_bh": "i ne vjeruju",
       "translation_en": "And they disbelieve"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv\nOsnovna riječ: كُفْر (korijen ك – ف – ر)",
       "lemma": "كُفْر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِكُفْرِهِمْ ۚ",
-      "translation_bh": "",
+      "translation_bh": "zbog njihovog nevjerovanja",
       "translation_en": "because of their disbelief"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nOsnovna riječ: كافِر (korijen ك – ف – ر)",
       "lemma": "كافِر",
       "occurrences": 7,
       "part_of_speech": "N",
       "text": "لِّلْكَـٰفِرِينَ",
-      "translation_bh": "",
+      "translation_bh": "za nevjernike",
       "translation_en": "to the disbelievers"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: كَفَرَ (korijen ك – ف – ر)",
       "lemma": "كَفَرَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "يَكْفُرُ",
-      "translation_bh": "",
+      "translation_bh": "ne vjeruje",
       "translation_en": "disbelieves"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)\nOsnovna riječ: كَفَرَ (korijen ك – ف – ر)",
       "lemma": "كَفَرَ",
       "occurrences": 16,
       "part_of_speech": "V",
       "text": "كَفَرَ",
-      "translation_bh": "",
+      "translation_bh": "ne vjerova / zanijeka",
       "translation_en": "disbelieved"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nJusiv (medžzum)\nOsnovna riječ: كَفَرَ (korijen ك – ف – ر)",
       "lemma": "كَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَكْفُرْ ۖ",
-      "translation_bh": "",
+      "translation_bh": "(ne) budi nevjernik",
       "translation_en": "disbelieve"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ\nOsnovna riječ: كُفْر (korijen ك – ف – ر)",
       "lemma": "كُفْر",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "ٱلْكُفْرَ",
-      "translation_bh": "",
+      "translation_bh": "nevjerovanje",
       "translation_en": "[the] disbelief"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: كافِر (korijen ك – ف – ر)",
       "lemma": "كافِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كُفَّارًا",
-      "translation_bh": "",
+      "translation_bh": "nevjernicima",
       "translation_en": "(to) disbelievers"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)\nOsnovna riječ: كَفَرَ (korijen ك – ف – ر)",
       "lemma": "كَفَرَ",
       "occurrences": 8,
       "part_of_speech": "V",
       "text": "يَكْفُرْ",
-      "translation_bh": "",
+      "translation_bh": "(ko) ne vjeruje",
       "translation_en": "disbelieves"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nJusiv (medžzum)\nOsnovna riječ: كَفَرَ (korijen ك – ف – ر)\nـنِ je skraćeno ـنِى („Meni“).",
       "lemma": "كَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَكْفُرُونِ",
-      "translation_bh": "",
+      "translation_bh": "budete Mi nezahvalni (uz لَا: ne budite)",
       "translation_en": "(be) ungrateful to Me"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: كافِر (korijen ك – ف – ر)",
       "lemma": "كافِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كُفَّارٌ",
-      "translation_bh": "",
+      "translation_bh": "nevjernici",
       "translation_en": "(were) disbelievers"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nNominativ, neodređeno (tanvin)\nOsnovna riječ: كُفْر (korijen ك – ف – ر)",
       "lemma": "كُفْر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَكُفْرٌۢ",
-      "translation_bh": "",
+      "translation_bh": "i nevjerovanje",
       "translation_en": "and disbelief"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: كافِر (korijen ك – ف – ر)",
       "lemma": "كافِر",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "كَافِرٌۭ",
-      "translation_bh": "",
+      "translation_bh": "nevjernik",
       "translation_en": "(is) a disbeliever"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)\nOsnovna riječ: كَفَرَ (korijen ك – ف – ر)",
       "lemma": "كَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "كَفَرَ ۚ",
-      "translation_bh": "",
+      "translation_bh": "ne vjerova / zanijeka",
       "translation_en": "denied"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـُونَ = nastavak muške množine\nNominativ\nOsnovna riječ: كافِر (korijen ك – ف – ر)",
       "lemma": "كافِر",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "وَٱلْكَـٰفِرُونَ",
-      "translation_bh": "",
+      "translation_bh": "a nevjernici",
       "translation_en": "And the deniers "
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كَفَرَ (korijen ك – ف – ر)",
       "lemma": "كَفَرَ",
       "occurrences": 22,
       "part_of_speech": "V",
       "text": "كَفَرُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "koji ne vjeruju / koji su zanijekali",
       "translation_en": "disbelieve(d)"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)\nOsnovna riječ: كَفَرَ (korijen ك – ف – ر)",
       "lemma": "كَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "كَفَرَ ۗ",
-      "translation_bh": "",
+      "translation_bh": "ne vjerova / zanijeka",
       "translation_en": "disbelieved"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: كَفَّرَ (korijen ك – ف – ر)",
       "lemma": "كَفَّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيُكَفِّرُ",
-      "translation_bh": "",
+      "translation_bh": "i On će pokriti (oprostiti)",
       "translation_en": "And He will remove"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\nOsnovna riječ: كَفّار (korijen ك – ف – ر)",
       "lemma": "كَفّار",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "كَفَّارٍ",
-      "translation_bh": "",
+      "translation_bh": "velikog nezahvalnika",
       "translation_en": "ungrateful"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: كافِرَة (korijen ك – ف – ر)",
       "lemma": "كافِرَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كَافِرَةٌۭ",
-      "translation_bh": "",
+      "translation_bh": "nevjernička",
       "translation_en": "disbelievers"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)\nOsnovna riječ: كَفَرَ (korijen ك – ف – ر)",
       "lemma": "كَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَٱكْفُرُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "i ne vjerujte!",
       "translation_en": "and reject"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nGenitiv\nOsnovna riječ: كُفْر (korijen ك – ف – ر)",
       "lemma": "كُفْر",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "بِٱلْكُفْرِ",
-      "translation_bh": "",
+      "translation_bh": "u nevjerovanje",
       "translation_en": "to [the] disbelief"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: كُفْر (korijen ك – ف – ر)",
       "lemma": "كُفْر",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "كُفْرًۭا",
-      "translation_bh": "",
+      "translation_bh": "nevjerovanjem",
       "translation_en": "(in) disbelief"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: كافِر (korijen ك – ف – ر)",
       "lemma": "كافِر",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "كُفَّارٌۭ",
-      "translation_bh": "",
+      "translation_bh": "nevjernici",
       "translation_en": "(are) disbelievers"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِينَ = muška množina (akuzativ / genitiv)\nNeodređeno (tanvin)\nOsnovna riječ: كافِر (korijen ك – ف – ر)",
       "lemma": "كافِر",
       "occurrences": 8,
       "part_of_speech": "N",
       "text": "كَـٰفِرِينَ",
-      "translation_bh": "",
+      "translation_bh": "nevjernici",
       "translation_en": "(as) disbelievers"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كَفَرَ (korijen ك – ف – ر)",
       "lemma": "كَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَكَفَرْتُم",
-      "translation_bh": "",
+      "translation_bh": "zar ste prestali vjerovati?",
       "translation_en": "Did you disbelieve"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPasiv\nOsnovna riječ: كَفَرَ (korijen ك – ف – ر)",
       "lemma": "كَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُكْفَرُوهُ ۗ",
-      "translation_bh": "",
+      "translation_bh": "neće im biti uskraćeno",
       "translation_en": "will they be denied it"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nGenitiv\nOsnovna riječ: كُفْر (korijen ك – ف – ر)",
       "lemma": "كُفْر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لِلْكُفْرِ",
-      "translation_bh": "",
+      "translation_bh": "nevjerovanju",
       "translation_en": "to disbelief"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\nOsnovna riječ: كُفْر (korijen ك – ف – ر)",
       "lemma": "كُفْر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْكُفْرِ ۚ",
-      "translation_bh": "",
+      "translation_bh": "nevjerovanja",
       "translation_en": "[the] disbelief"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)\nOsnovna riječ: كَفَّرَ (korijen ك – ف – ر)",
       "lemma": "كَفَّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَكَفِّرْ",
-      "translation_bh": "",
+      "translation_bh": "i pokrij (izbriši)!",
       "translation_en": "and remove"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nأَ / أُ = prefiks 1. lica jednine („ja“)\nOsnovna riječ: كَفَّرَ (korijen ك – ف – ر)\nـَنَّ = pojačajni nun („sigurno“).",
       "lemma": "كَفَّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَأُكَفِّرَنَّ",
-      "translation_bh": "",
+      "translation_bh": "sigurno ću izbrisati",
       "translation_en": "surely I (will) remove"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: كافِر (korijen ك – ف – ر)",
       "lemma": "كافِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كُفَّارٌ ۚ",
-      "translation_bh": "",
+      "translation_bh": "nevjernici",
       "translation_en": "(are) disbelievers"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nJusiv (medžzum)\nOsnovna riječ: كَفَّرَ (korijen ك – ف – ر)",
       "lemma": "كَفَّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نُكَفِّرْ",
-      "translation_bh": "",
+      "translation_bh": "izbrisat ćemo",
       "translation_en": "We will remove"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كَفَرَ (korijen ك – ف – ر)",
       "lemma": "كَفَرَ",
       "occurrences": 6,
       "part_of_speech": "V",
       "text": "كَفَرُوا۟ ۚ",
-      "translation_bh": "",
+      "translation_bh": "koji ne vjeruju / koji su zanijekali",
       "translation_en": "disbelieved"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كَفَرَ (korijen ك – ف – ر)",
       "lemma": "كَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "كَفَرُوٓا۟ ۚ",
-      "translation_bh": "",
+      "translation_bh": "koji ne vjeruju / koji su zanijekali",
       "translation_en": "disbelieved"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)\nOsnovna riječ: كَفَرَ (korijen ك – ف – ر)",
       "lemma": "كَفَرَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "تَكْفُرُوا۟",
-      "translation_bh": "",
+      "translation_bh": "(da) budete nezahvalni",
       "translation_en": "you disbelieve "
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nPasiv, imperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: كَفَرَ (korijen ك – ف – ر)",
       "lemma": "كَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُكْفَرُ",
-      "translation_bh": "",
+      "translation_bh": "poriče se",
       "translation_en": "being rejected"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nOsnovna riječ: كافِر (korijen ك – ف – ر)",
       "lemma": "كافِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلْكَـٰفِرِينَ",
-      "translation_bh": "",
+      "translation_bh": "i nevjernike",
       "translation_en": "and the disbelievers"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: كَفَرَ (korijen ك – ف – ر)",
       "lemma": "كَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَنَكْفُرُ",
-      "translation_bh": "",
+      "translation_bh": "i ne vjerujemo",
       "translation_en": "and we disbelieve"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak muške množine\nNominativ\nOsnovna riječ: كافِر (korijen ك – ف – ر)",
       "lemma": "كافِر",
       "occurrences": 17,
       "part_of_speech": "N",
       "text": "ٱلْكَـٰفِرُونَ",
-      "translation_bh": "",
+      "translation_bh": "nevjernici",
       "translation_en": "(are) the disbelievers"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv\nOsnovna riječ: كُفْر (korijen ك – ف – ر)",
       "lemma": "كُفْر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَكُفْرِهِم",
-      "translation_bh": "",
+      "translation_bh": "i njihovog nevjerovanja",
       "translation_en": "and their disbelief"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nبِ = prijedlog „s“, „u“, „pomoću“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv\nOsnovna riječ: كُفْر (korijen ك – ف – ر)",
       "lemma": "كُفْر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَبِكُفْرِهِمْ",
-      "translation_bh": "",
+      "translation_bh": "i zbog njihovog nevjerovanja",
       "translation_en": "And for their disbelief"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nأَ / أُ = prefiks 1. lica jednine („ja“)\nOsnovna riječ: كَفَّرَ (korijen ك – ف – ر)\nـَنَّ = pojačajni nun („sigurno“).",
       "lemma": "كَفَّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَّأُكَفِّرَنَّ",
-      "translation_bh": "",
+      "translation_bh": "sigurno ću izbrisati",
       "translation_en": "surely I will remove"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\nOsnovna riječ: كُفْر (korijen ك – ف – ر)",
       "lemma": "كُفْر",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْكُفْرِ",
-      "translation_bh": "",
+      "translation_bh": "nevjerovanja",
       "translation_en": "[the] disbelief "
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: كَفّارَة (korijen ك – ف – ر)",
       "lemma": "كَفّارَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كَفَّارَةٌۭ",
-      "translation_bh": "",
+      "translation_bh": "otkup",
       "translation_en": "an expiation"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nAkuzativ\nOsnovna riječ: كافِر (korijen ك – ف – ر)",
       "lemma": "كافِر",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَٱلْكُفَّارَ",
-      "translation_bh": "",
+      "translation_bh": "i nevjernike",
       "translation_en": "and the disbelievers"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ, neodređeno (tanvin)\nOsnovna riječ: كُفْر (korijen ك – ف – ر)",
       "lemma": "كُفْر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَكُفْرًۭا ۚ",
-      "translation_bh": "",
+      "translation_bh": "i nevjerovanje",
       "translation_en": "and disbelief"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كَفَّرَ (korijen ك – ف – ر)",
       "lemma": "كَفَّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَكَفَّرْنَا",
-      "translation_bh": "",
+      "translation_bh": "doista bismo izbrisali",
       "translation_en": "surely We (would have) removed"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ, neodređeno (tanvin)\nOsnovna riječ: كُفْر (korijen ك – ف – ر)",
       "lemma": "كُفْر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَكُفْرًۭا ۖ",
-      "translation_bh": "",
+      "translation_bh": "i nevjerovanje",
       "translation_en": "and disbelief"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ\nOsnovna riječ: كَفّارَة (korijen ك – ف – ر)",
       "lemma": "كَفّارَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "فَكَفَّـٰرَتُهُۥٓ",
-      "translation_bh": "",
+      "translation_bh": "pa je njegov otkup",
       "translation_en": "So its expiation"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ\nOsnovna riječ: كَفّارَة (korijen ك – ف – ر)",
       "lemma": "كَفّارَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كَفَّـٰرَةُ",
-      "translation_bh": "",
+      "translation_bh": "otkup",
       "translation_en": "(is the) expiation"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: كَفّارَة (korijen ك – ف – ر)",
       "lemma": "كَفّارَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كَفَّـٰرَةٌۭ",
-      "translation_bh": "",
+      "translation_bh": "otkup",
       "translation_en": "an expiation "
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـِينَ = muška množina (akuzativ / genitiv)\nOsnovna riječ: كافِر (korijen ك – ف – ر)",
       "lemma": "كافِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِكَـٰفِرِينَ",
-      "translation_bh": "",
+      "translation_bh": "nevjernici (koji ne vjeruju)",
       "translation_en": "disbelievers"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُونَ = nastavak muške množine\nNominativ\nOsnovna riječ: كافِر (korijen ك – ف – ر)",
       "lemma": "كافِر",
       "occurrences": 15,
       "part_of_speech": "N",
       "text": "كَـٰفِرُونَ",
-      "translation_bh": "",
+      "translation_bh": "nevjernici",
       "translation_en": "disbelievers"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)\nOsnovna riječ: كَفَّرَ (korijen ك – ف – ر)",
       "lemma": "كَفَّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيُكَفِّرْ",
-      "translation_bh": "",
+      "translation_bh": "i pokrit će",
       "translation_en": "and will remove"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كَفَرَ (korijen ك – ف – ر)",
       "lemma": "كَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "كَفَرُوا۟ ۙ",
-      "translation_bh": "",
+      "translation_bh": "koji ne vjeruju / koji su zanijekali",
       "translation_en": "disbelieve"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\nOsnovna riječ: كُفْر (korijen ك – ف – ر)",
       "lemma": "كُفْر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْكُفْرِ ۙ",
-      "translation_bh": "",
+      "translation_bh": "nevjerovanja",
       "translation_en": "(of) [the] disbelief"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nGenitiv\nOsnovna riječ: كُفْر (korijen ك – ف – ر)",
       "lemma": "كُفْر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِٱلْكُفْرِ ۚ",
-      "translation_bh": "",
+      "translation_bh": "u nevjerovanje",
       "translation_en": "[with] disbelief"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\nOsnovna riječ: كُفْر (korijen ك – ف – ر)",
       "lemma": "كُفْر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْكُفْرِ ۖ",
-      "translation_bh": "",
+      "translation_bh": "nevjerovanja",
       "translation_en": "the disbelief"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كَفَرَ (korijen ك – ف – ر)",
       "lemma": "كَفَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "كَفَرْتُم",
-      "translation_bh": "",
+      "translation_bh": "ne vjerujete / zanijekali ste",
       "translation_en": "you have disbelieved"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ\nOsnovna riječ: كافِر (korijen ك – ف – ر)",
       "lemma": "كافِر",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "ٱلْكُفَّارَ",
-      "translation_bh": "",
+      "translation_bh": "nevjernike",
       "translation_en": "the disbelievers"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كَفَرَ (korijen ك – ف – ر)",
       "lemma": "كَفَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "وَكَفَرُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i ne vjeruju",
       "translation_en": "and disbelieved"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ, neodređeno (tanvin)\nOsnovna riječ: كُفْر (korijen ك – ف – ر)",
       "lemma": "كُفْر",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَكُفْرًۭا",
-      "translation_bh": "",
+      "translation_bh": "i nevjerovanje",
       "translation_en": "and (for) disbelief"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\nOsnovna riječ: كافِر (korijen ك – ف – ر)",
       "lemma": "كافِر",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "ٱلْكُفَّارِ",
-      "translation_bh": "",
+      "translation_bh": "nevjernika",
       "translation_en": "the disbelievers"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: كَفُور (korijen ك – ف – ر)",
       "lemma": "كَفُور",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "كَفُورٌۭ",
-      "translation_bh": "",
+      "translation_bh": "nezahvalan",
       "translation_en": "(and) ungrateful"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ\nOsnovna riječ: كافِر (korijen ك – ف – ر)",
       "lemma": "كافِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْكُفَّـٰرُ",
-      "translation_bh": "",
+      "translation_bh": "nevjernici",
       "translation_en": "the disbelievers"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كَفَرَ (korijen ك – ف – ر)",
       "lemma": "كَفَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "كَفَرْتُمْ",
-      "translation_bh": "",
+      "translation_bh": "bili ste nezahvalni",
       "translation_en": "you are ungrateful"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)\nOsnovna riječ: كَفَرَ (korijen ك – ف – ر)",
       "lemma": "كَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَكْفُرُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "(da) budete nezahvalni",
       "translation_en": "you disbelieve"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كَفَرَ (korijen ك – ف – ر)",
       "lemma": "كَفَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "كَفَرْنَا",
-      "translation_bh": "",
+      "translation_bh": "ne vjerujemo",
       "translation_en": "[we] disbelieve"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُ = „ja“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كَفَرَ (korijen ك – ف – ر)",
       "lemma": "كَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "كَفَرْتُ",
-      "translation_bh": "",
+      "translation_bh": "ja poričem",
       "translation_en": "deny"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: كَفّار (korijen ك – ف – ر)",
       "lemma": "كَفّار",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "كَفَّارٌۭ",
-      "translation_bh": "",
+      "translation_bh": "veliki nezahvalnik",
       "translation_en": "(and) ungrateful"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)\nOsnovna riječ: كَفَرَ (korijen ك – ف – ر)",
       "lemma": "كَفَرَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "لِيَكْفُرُوا۟",
-      "translation_bh": "",
+      "translation_bh": "da bi bili nezahvalni",
       "translation_en": "So as to deny"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كَفَرَ (korijen ك – ف – ر)",
       "lemma": "كَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَكَفَرَتْ",
-      "translation_bh": "",
+      "translation_bh": "pa je poreklo",
       "translation_en": "but it denied"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: كَفُور (korijen ك – ف – ر)",
       "lemma": "كَفُور",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "كَفُورًۭا",
-      "translation_bh": "",
+      "translation_bh": "nezahvalan",
       "translation_en": "ungrateful"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: كَفُور (korijen ك – ف – ر)",
       "lemma": "كَفُور",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "كَفُورًا",
-      "translation_bh": "",
+      "translation_bh": "nezahvalan",
       "translation_en": "ungrateful"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كَفَرَ (korijen ك – ف – ر)",
       "lemma": "كَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "كَفَرْتُمْ ۙ",
-      "translation_bh": "",
+      "translation_bh": "bili ste nezahvalni",
       "translation_en": "you disbelieved"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: كُفُور (korijen ك – ف – ر)",
       "lemma": "كُفُور",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "كُفُورًۭا",
-      "translation_bh": "",
+      "translation_bh": "nevjerovanje / nezahvalnost",
       "translation_en": "disbelief"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)\nOsnovna riječ: كَفَرَ (korijen ك – ف – ر)",
       "lemma": "كَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَلْيَكْفُرْ ۚ",
-      "translation_bh": "",
+      "translation_bh": "pa neka ne vjeruje",
       "translation_en": "let him disbelieve"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nـتَ = „ti“ (m. r., perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كَفَرَ (korijen ك – ف – ر)",
       "lemma": "كَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَكَفَرْتَ",
-      "translation_bh": "",
+      "translation_bh": "zar ne vjeruješ?",
       "translation_en": "Do you disbelieve"
     },
     {
-      "description_bh": "",
+      "description_bh": "سَ = čestica budućeg vremena („će“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nOsnovna riječ: كَفَرَ (korijen ك – ف – ر)",
       "lemma": "كَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "سَيَكْفُرُونَ",
-      "translation_bh": "",
+      "translation_bh": "oni će zanijekati",
       "translation_en": "they will deny"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ\nOsnovna riječ: كُفْران (korijen ك – ف – ر)",
       "lemma": "كُفْران",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كُفْرَانَ",
-      "translation_bh": "",
+      "translation_bh": "nepriznavanje",
       "translation_en": "(will be) rejected"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\nOsnovna riječ: كَفُور (korijen ك – ف – ر)",
       "lemma": "كَفُور",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كَفُورٍ",
-      "translation_bh": "",
+      "translation_bh": "nezahvalnog",
       "translation_en": "ungrateful"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nNominativ, neodređeno (tanvin)\nOsnovna riječ: كَفُور (korijen ك – ف – ر)",
       "lemma": "كَفُور",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "لَكَفُورٌۭ",
-      "translation_bh": "",
+      "translation_bh": "doista nezahvalan",
       "translation_en": "(is) surely ungrateful"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كَفَرَ (korijen ك – ف – ر)",
       "lemma": "كَفَرَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "كَفَرُوا۟ ۖ",
-      "translation_bh": "",
+      "translation_bh": "koji ne vjeruju / koji su zanijekali",
       "translation_en": "disbelieve"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ\nOsnovna riječ: كافِر (korijen ك – ف – ر)",
       "lemma": "كافِر",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْكَافِرُ",
-      "translation_bh": "",
+      "translation_bh": "nevjernik",
       "translation_en": "the disbeliever"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: كَفَرَ (korijen ك – ف – ر)",
       "lemma": "كَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَكْفُرُ ۖ",
-      "translation_bh": "",
+      "translation_bh": "(ili) sam nezahvalan",
       "translation_en": "I am ungrateful"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nOsnovna riječ: كَفَّرَ (korijen ك – ف – ر)\nـَنَّ = pojačajni nun („sigurno“).",
       "lemma": "كَفَّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَنُكَفِّرَنَّ",
-      "translation_bh": "",
+      "translation_bh": "sigurno ćemo izbrisati",
       "translation_en": "surely, We will remove"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـُونَ = nastavak muške množine\nNominativ\nOsnovna riječ: كافِر (korijen ك – ف – ر)",
       "lemma": "كافِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لَكَـٰفِرُونَ",
-      "translation_bh": "",
+      "translation_bh": "doista ne vjerujemo",
       "translation_en": "surely (are) disbelievers"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ\nOsnovna riječ: كُفْر (korijen ك – ف – ر)",
       "lemma": "كُفْر",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "كُفْرُهُۥ ۖ",
-      "translation_bh": "",
+      "translation_bh": "njegovo nevjerovanje",
       "translation_en": "(is) his disbelief"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ\nOsnovna riječ: كُفْر (korijen ك – ف – ر)",
       "lemma": "كُفْر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كُفْرُهُۥٓ ۚ",
-      "translation_bh": "",
+      "translation_bh": "njegovo nevjerovanje",
       "translation_en": "his disbelief"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\nOsnovna riječ: كَفُور (korijen ك – ف – ر)",
       "lemma": "كَفُور",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "كَفُورٍۢ",
-      "translation_bh": "",
+      "translation_bh": "nezahvalnog",
       "translation_en": "ungrateful"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ\nOsnovna riječ: كَفُور (korijen ك – ف – ر)",
       "lemma": "كَفُور",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْكَفُورَ",
-      "translation_bh": "",
+      "translation_bh": "nezahvalnika",
       "translation_en": "the ungrateful"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nKonjunktiv (mensub)\nOsnovna riječ: كَفَرَ (korijen ك – ف – ر)",
       "lemma": "كَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَّكْفُرَ",
-      "translation_bh": "",
+      "translation_bh": "(da) ne vjerujemo",
       "translation_en": "we disbelieve"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ\nOsnovna riječ: كُفْر (korijen ك – ف – ر)",
       "lemma": "كُفْر",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "كُفْرُهُمْ",
-      "translation_bh": "",
+      "translation_bh": "njihovo nevjerovanje",
       "translation_en": "their disbelief"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كَفَرَ (korijen ك – ف – ر)",
       "lemma": "كَفَرَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "فَكَفَرُوا۟",
-      "translation_bh": "",
+      "translation_bh": "pa nisu povjerovali",
       "translation_en": "But they disbelieved"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ\nOsnovna riječ: كُفْر (korijen ك – ف – ر)",
       "lemma": "كُفْر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْكُفْرَ ۖ",
-      "translation_bh": "",
+      "translation_bh": "nevjerovanje",
       "translation_en": "ungratefulness"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـكَ = zamjenica „tebe“, „tvoj“\nGenitiv\nOsnovna riječ: كُفْر (korijen ك – ف – ر)",
       "lemma": "كُفْر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِكُفْرِكَ",
-      "translation_bh": "",
+      "translation_bh": "u svom nevjerovanju",
       "translation_en": "in your disbelief"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)\nOsnovna riječ: كَفَّرَ (korijen ك – ف – ر)",
       "lemma": "كَفَّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِيُكَفِّرَ",
-      "translation_bh": "",
+      "translation_bh": "da bi Allah izbrisao",
       "translation_en": "That Allah will remove"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: كَفَرَ (korijen ك – ف – ر)",
       "lemma": "كَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَتَكْفُرُونَ",
-      "translation_bh": "",
+      "translation_bh": "pa ne vjerujete",
       "translation_en": "and you disbelieved"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كَفَرَ (korijen ك – ف – ر)",
       "lemma": "كَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "كَفَرْتُمْ ۖ",
-      "translation_bh": "",
+      "translation_bh": "bili ste nezahvalni",
       "translation_en": "you disbelieved"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nأَ / أُ = prefiks 1. lica jednine („ja“)\nKonjunktiv (mensub)\nOsnovna riječ: كَفَرَ (korijen ك – ف – ر)",
       "lemma": "كَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِأَكْفُرَ",
-      "translation_bh": "",
+      "translation_bh": "da ne vjerujem",
       "translation_en": "that I disbelieve"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كَفَرَ (korijen ك – ف – ر)",
       "lemma": "كَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَكَفَرْنَا",
-      "translation_bh": "",
+      "translation_bh": "i ne vjerujemo",
       "translation_en": "and we disbelieve"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: كَفَرَ (korijen ك – ف – ر)",
       "lemma": "كَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَتَكْفُرُونَ",
-      "translation_bh": "",
+      "translation_bh": "doista ne vjerujete",
       "translation_en": "[surely] disbelieve"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كَفَرَ (korijen ك – ف – ر)",
       "lemma": "كَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَكَفَرْتُم",
-      "translation_bh": "",
+      "translation_bh": "i niste vjerovali",
       "translation_en": "and you disbelieve"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)\nOsnovna riječ: كَفَّرَ (korijen ك – ف – ر)",
       "lemma": "كَفَّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "كَفَّرَ",
-      "translation_bh": "",
+      "translation_bh": "On će pokriti (izbrisati)",
       "translation_en": "He will remove"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)\nOsnovna riječ: كَفَّرَ (korijen ك – ف – ر)",
       "lemma": "كَفَّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيُكَفِّرَ",
-      "translation_bh": "",
+      "translation_bh": "i (da) izbriše",
       "translation_en": "and (to) remove"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ\nOsnovna riječ: كافِر (korijen ك – ف – ر)",
       "lemma": "كافِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْكُفَّارَ ۗ",
-      "translation_bh": "",
+      "translation_bh": "nevjernike",
       "translation_en": "the disbelievers"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasiv, perfekt (prošlo vrijeme)\nOsnovna riječ: كَفَرَ (korijen ك – ف – ر)",
       "lemma": "كَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "كُفِرَ",
-      "translation_bh": "",
+      "translation_bh": "bio odbačen",
       "translation_en": "denied"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nـكُمْ = zamjenica „vas“, „vaš“\nNominativ\nOsnovna riječ: كافِر (korijen ك – ف – ر)",
       "lemma": "كافِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَكُفَّارُكُمْ",
-      "translation_bh": "",
+      "translation_bh": "zar su vaši nevjernici?",
       "translation_en": "Are your disbelievers"
     },
     {
-      "description_bh": "",
+      "description_bh": "Imperativ (zapovijed)\nOsnovna riječ: كَفَرَ (korijen ك – ف – ر)",
       "lemma": "كَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱكْفُرْ",
-      "translation_bh": "",
+      "translation_bh": "„Ne vjeruj!“",
       "translation_en": "Disbelieve"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\nOsnovna riječ: كافِر (korijen ك – ف – ر)",
       "lemma": "كافِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْكُفَّارِ ۖ",
-      "translation_bh": "",
+      "translation_bh": "nevjernika",
       "translation_en": "the disbelievers"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\nOsnovna riječ: كَوافِر (korijen ك – ف – ر)",
       "lemma": "كَوافِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْكَوَافِرِ",
-      "translation_bh": "",
+      "translation_bh": "nevjernica (s nevjernicama)",
       "translation_en": "(with) disbelieving women"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ\nOsnovna riječ: كافِر (korijen ك – ف – ر)",
       "lemma": "كافِر",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْكُفَّارُ",
-      "translation_bh": "",
+      "translation_bh": "nevjernici",
       "translation_en": "the disbelievers"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كَفَرَ (korijen ك – ف – ر)",
       "lemma": "كَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَكَفَرَت",
-      "translation_bh": "",
+      "translation_bh": "i nije vjerovala",
       "translation_en": "and disbelieved"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)\nOsnovna riječ: كَفَّرَ (korijen ك – ف – ر)",
       "lemma": "كَفَّرَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يُكَفِّرْ",
-      "translation_bh": "",
+      "translation_bh": "izbrisat će",
       "translation_en": "He will remove"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)\nOsnovna riječ: كَفَّرَ (korijen ك – ف – ر)",
       "lemma": "كَفَّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُكَفِّرَ",
-      "translation_bh": "",
+      "translation_bh": "(da) izbriše",
       "translation_en": "remove"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: كَفّار (korijen ك – ف – ر)",
       "lemma": "كَفّار",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كَفَّارًۭا",
-      "translation_bh": "",
+      "translation_bh": "veliki nevjernik",
       "translation_en": "a disbeliever"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: كافُور (korijen ك – ف – ر)",
       "lemma": "كافُور",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كَافُورًا",
-      "translation_bh": "",
+      "translation_bh": "kafura",
       "translation_en": "(of) Kafur"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nOsnovna riječ: أَكْفَرَ (korijen ك – ف – ر)",
       "lemma": "أَكْفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَكْفَرَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "kako je nezahvalan!",
       "translation_en": "ungrateful is he"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ\nOsnovna riječ: كافِر (korijen ك – ف – ر)",
       "lemma": "كافِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْكَفَرَةُ",
-      "translation_bh": "",
+      "translation_bh": "nevjernici",
       "translation_en": "(are) the disbelievers"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كَفَرَ (korijen ك – ف – ر)",
       "lemma": "كَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَكَفَرَ",
-      "translation_bh": "",
+      "translation_bh": "i ne vjeruje",
       "translation_en": "and disbelieves"
     }
   ]

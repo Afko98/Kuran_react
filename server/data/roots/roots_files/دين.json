@@ -1,368 +1,368 @@
 {
-  "description_bh": "",
+  "description_bh": "د (dāl) – ي (yāʾ) – ن (nūn). Osnovna ideja: pokornost i obaveza.\nOdatle: دِين (vjera; sud, obračun), دَيْن (dug), مَدِين (onaj koji polaže račun).",
   "id": 114,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "يَوْمِ ٱلدِّينِ = Sudnji dan.",
       "lemma": "دِين",
-      "translation_bh": ""
+      "translation_bh": "vjera; sud, obračun"
     },
     {
-      "description_bh": "",
+      "description_bh": "VI glagolska vrsta.",
       "lemma": "تَدايَن",
-      "translation_bh": ""
+      "translation_bh": "međusobno se zaduživati"
     },
     {
       "description_bh": "",
       "lemma": "دَيْن",
-      "translation_bh": ""
+      "translation_bh": "dug"
     },
     {
       "description_bh": "",
       "lemma": "يَدِينُ",
-      "translation_bh": ""
+      "translation_bh": "ispovijedati (vjeru), pokoravati se"
     },
     {
       "description_bh": "",
       "lemma": "مَدِين",
-      "translation_bh": ""
+      "translation_bh": "onaj koji polaže račun"
     }
   ],
   "root": "دين",
-  "translation_bh": "",
+  "translation_bh": "vjera, pokornost; sud i obračun; dug",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\nOsnovna riječ: دِين (korijen د – ي – ن)\nيَوْمِ ٱلدِّينِ = Sudnjeg dana",
       "lemma": "دِين",
       "occurrences": 24,
       "part_of_speech": "N",
       "text": "ٱلدِّينِ",
-      "translation_bh": "",
+      "translation_bh": "suda (obračuna) / vjere",
       "translation_en": "(of the) Judgment"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ\nOsnovna riječ: دِين (korijen د – ي – ن)",
       "lemma": "دِين",
       "occurrences": 11,
       "part_of_speech": "N",
       "text": "ٱلدِّينَ",
-      "translation_bh": "",
+      "translation_bh": "vjeru",
       "translation_en": "the religion"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ\nOsnovna riječ: دِين (korijen د – ي – ن)",
       "lemma": "دِين",
       "occurrences": 7,
       "part_of_speech": "N",
       "text": "ٱلدِّينُ",
-      "translation_bh": "",
+      "translation_bh": "vjera",
       "translation_en": "the religion"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nGenitiv\nOsnovna riječ: دِين (korijen د – ي – ن)",
       "lemma": "دِين",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "دِينِكُمْ",
-      "translation_bh": "",
+      "translation_bh": "vaše vjere",
       "translation_en": "your religion"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\nOsnovna riječ: دِين (korijen د – ي – ن)",
       "lemma": "دِين",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "دِينِهِۦ",
-      "translation_bh": "",
+      "translation_bh": "svoje vjere / njegove vjere",
       "translation_en": "his religion"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\nOsnovna riječ: دِين (korijen د – ي – ن)\nيَوْمِ ٱلدِّينِ = Sudnjeg dana",
       "lemma": "دِين",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلدِّينِ ۖ",
-      "translation_bh": "",
+      "translation_bh": "suda (obračuna) / vjere",
       "translation_en": "the religion"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: تَدايَن (korijen د – ي – ن)",
       "lemma": "تَدايَن",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَدَايَنتُم",
-      "translation_bh": "",
+      "translation_bh": "zadužite se jedni kod drugih",
       "translation_en": "you contract with one another"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)\nOsnovna riječ: دَيْن (korijen د – ي – ن)",
       "lemma": "دَيْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِدَيْنٍ",
-      "translation_bh": "",
+      "translation_bh": "na dug",
       "translation_en": "any debt"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv\nOsnovna riječ: دِين (korijen د – ي – ن)",
       "lemma": "دِين",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "دِينِهِم",
-      "translation_bh": "",
+      "translation_bh": "njihove vjere",
       "translation_en": "their religion"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nAkuzativ\nOsnovna riječ: دِين (korijen د – ي – ن)",
       "lemma": "دِين",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "دِينَكُمْ",
-      "translation_bh": "",
+      "translation_bh": "vašu vjeru",
       "translation_en": "your religion"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv\nOsnovna riječ: دِين (korijen د – ي – ن)",
       "lemma": "دِين",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "دِينِ",
-      "translation_bh": "",
+      "translation_bh": "vjere / vjeri",
       "translation_en": "(the) religion"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: دِين (korijen د – ي – ن)",
       "lemma": "دِين",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "دِينًۭا",
-      "translation_bh": "",
+      "translation_bh": "vjeru / kao vjeru",
       "translation_en": "(as) religion"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\nOsnovna riječ: دَيْن (korijen د – ي – ن)",
       "lemma": "دَيْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "دَيْنٍ ۗ",
-      "translation_bh": "",
+      "translation_bh": "duga",
       "translation_en": "any debt"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\nOsnovna riječ: دَيْن (korijen د – ي – ن)",
       "lemma": "دَيْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "دَيْنٍۢ ۚ",
-      "translation_bh": "",
+      "translation_bh": "duga",
       "translation_en": "any debt"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\nOsnovna riječ: دَيْن (korijen د – ي – ن)",
       "lemma": "دَيْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "دَيْنٍۢ ۗ",
-      "translation_bh": "",
+      "translation_bh": "duga",
       "translation_en": "any debt"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\nOsnovna riječ: دَيْن (korijen د – ي – ن)",
       "lemma": "دَيْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "دَيْنٍ",
-      "translation_bh": "",
+      "translation_bh": "duga",
       "translation_en": "any debt"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\nOsnovna riječ: دِين (korijen د – ي – ن)\nيَوْمِ ٱلدِّينِ = Sudnjeg dana",
       "lemma": "دِين",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلدِّينِ ۚ",
-      "translation_bh": "",
+      "translation_bh": "suda (obračuna) / vjere",
       "translation_en": "the religion"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ\nOsnovna riječ: دِين (korijen د – ي – ن)",
       "lemma": "دِين",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "دِينَهُمْ",
-      "translation_bh": "",
+      "translation_bh": "njihovu vjeru / svoju vjeru",
       "translation_en": "(in) their religion"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: دِين (korijen د – ي – ن)",
       "lemma": "دِين",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "دِينًۭا ۚ",
-      "translation_bh": "",
+      "translation_bh": "vjeru / kao vjeru",
       "translation_en": "(as) a religion"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ\nOsnovna riječ: دِين (korijen د – ي – ن)",
       "lemma": "دِين",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "دِينَهُمْ ۖ",
-      "translation_bh": "",
+      "translation_bh": "njihovu vjeru / svoju vjeru",
       "translation_en": "their religion"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ\nOsnovna riječ: دِين (korijen د – ي – ن)",
       "lemma": "دِين",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلدِّينَ ۚ",
-      "translation_bh": "",
+      "translation_bh": "vjeru",
       "translation_en": "(in) the religion"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ\nOsnovna riječ: دِين (korijen د – ي – ن)",
       "lemma": "دِين",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "دِينُهُمْ ۗ",
-      "translation_bh": "",
+      "translation_bh": "njihova vjera",
       "translation_en": "their religion"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\nOsnovna riječ: دِين (korijen د – ي – ن)\nيَوْمِ ٱلدِّينِ = Sudnjeg dana",
       "lemma": "دِين",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلدِّينِ ۗ",
-      "translation_bh": "",
+      "translation_bh": "suda (obračuna) / vjere",
       "translation_en": "[the] religion"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: يَدِينُ (korijen د – ي – ن)",
       "lemma": "يَدِينُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَدِينُونَ",
-      "translation_bh": "",
+      "translation_bh": "oni ispovijedaju (vjeru)",
       "translation_en": "they acknowledge"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ\nOsnovna riječ: دِين (korijen د – ي – ن)",
       "lemma": "دِين",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "دِينَ",
-      "translation_bh": "",
+      "translation_bh": "vjeru",
       "translation_en": "(the) religion"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nGenitiv\nOsnovna riječ: دِين (korijen د – ي – ن)",
       "lemma": "دِين",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "وَدِينِ",
-      "translation_bh": "",
+      "translation_bh": "i vjerom",
       "translation_en": "and the religion"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِى = zamjenica „moj“\nGenitiv\nOsnovna riječ: دِين (korijen د – ي – ن)",
       "lemma": "دِين",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "دِينِى",
-      "translation_bh": "",
+      "translation_bh": "moje vjere",
       "translation_en": "my religion"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nGenitiv\nOsnovna riječ: دِين (korijen د – ي – ن)",
       "lemma": "دِين",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "لِلدِّينِ",
-      "translation_bh": "",
+      "translation_bh": "vjeri",
       "translation_en": "to the religion"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ\nOsnovna riječ: دِين (korijen د – ي – ن)",
       "lemma": "دِين",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "دِينَهُمُ",
-      "translation_bh": "",
+      "translation_bh": "njihovu (zasluženu) nagradu",
       "translation_en": "their recompense"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـُونَ = nastavak muške množine\nNominativ\nOsnovna riječ: مَدِين (korijen د – ي – ن)",
       "lemma": "مَدِين",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لَمَدِينُونَ",
-      "translation_bh": "",
+      "translation_bh": "zaista ćemo polagati račun",
       "translation_en": "surely be brought to Judgment"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ\nOsnovna riječ: دِين (korijen د – ي – ن)",
       "lemma": "دِين",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلدِّينَ ۗ",
-      "translation_bh": "",
+      "translation_bh": "vjeru",
       "translation_en": "(in) the religion"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـكُمْ = zamjenica „vas“, „vaš“\nGenitiv\nOsnovna riječ: دِين (korijen د – ي – ن)",
       "lemma": "دِين",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِدِينِكُمْ",
-      "translation_bh": "",
+      "translation_bh": "o vašoj vjeri",
       "translation_en": "with your religion"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِينَ = muška množina (akuzativ / genitiv)\nOsnovna riječ: مَدِين (korijen د – ي – ن)",
       "lemma": "مَدِين",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَدِينِينَ",
-      "translation_bh": "",
+      "translation_bh": "oni koji će račun polagati",
       "translation_en": "to be recompensed"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nGenitiv\nOsnovna riječ: دِين (korijen د – ي – ن)",
       "lemma": "دِين",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بِٱلدِّينِ",
-      "translation_bh": "",
+      "translation_bh": "u Sudnji dan / u sud",
       "translation_en": "the Judgment"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ\nOsnovna riječ: دِين (korijen د – ي – ن)",
       "lemma": "دِين",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "دِينُ",
-      "translation_bh": "",
+      "translation_bh": "vjera",
       "translation_en": "(is the) religion"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nGenitiv\nOsnovna riječ: دِين (korijen د – ي – ن)",
       "lemma": "دِين",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِٱلدِّينِ",
-      "translation_bh": "",
+      "translation_bh": "u Sudnji dan / u sud",
       "translation_en": "the Judgment"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nNominativ\nOsnovna riječ: دِين (korijen د – ي – ن)",
       "lemma": "دِين",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "دِينُكُمْ",
-      "translation_bh": "",
+      "translation_bh": "vaša vjera",
       "translation_en": "(is) your religion"
     }
   ]

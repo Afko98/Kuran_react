@@ -1,508 +1,508 @@
 {
-  "description_bh": "",
+  "description_bh": "س (sīn) – م (mīm) – و (wāw). Osnovno značenje: visina, uzdignutost.\nOdatle: سَمَاء (nebo – ono što je iznad), ٱسْم (ime – po mišljenju većine jezikoslovaca: ono što imenovanog ističe), سَمَّىٰ (imenovati).",
   "id": 16,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "množina: أَسْمَاء (imena)",
       "lemma": "اسْم",
-      "translation_bh": ""
+      "translation_bh": "ime"
     },
     {
-      "description_bh": "",
+      "description_bh": "množina: سَمَاوَات (nebesa)",
       "lemma": "سَماء",
-      "translation_bh": ""
+      "translation_bh": "nebo"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasivni particip od سَمَّىٰ. أَجَلٍ مُسَمًّى = „određeni rok“.",
       "lemma": "مُسَمًّى",
-      "translation_bh": ""
+      "translation_bh": "određen, imenovan"
     },
     {
-      "description_bh": "",
+      "description_bh": "II glagolska vrsta.",
       "lemma": "سَمَّى",
-      "translation_bh": ""
+      "translation_bh": "imenovati, dati ime, nazvati"
     },
     {
       "description_bh": "",
       "lemma": "سَمِيّ",
-      "translation_bh": ""
+      "translation_bh": "imenjak; onaj koji je ravan"
     },
     {
-      "description_bh": "",
+      "description_bh": "Glagolska imenica od سَمَّىٰ.",
       "lemma": "تَسْمِيَة",
-      "translation_bh": ""
+      "translation_bh": "imenovanje, davanje imena"
     }
   ],
   "root": "سمو",
-  "translation_bh": "",
+  "translation_bh": "biti visok, uzvišen; (odatle) nebo i ime",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv\nOsnovna riječ: اسْم (korijen س – م – و)\nU besmeli se hemze (ٱ) iz riječi ٱسْم ne piše.",
       "lemma": "اسْم",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "بِسْمِ",
-      "translation_bh": "",
+      "translation_bh": "u ime",
       "translation_en": "In (the) name"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\nOsnovna riječ: سَماء (korijen س – م – و)",
       "lemma": "سَماء",
       "occurrences": 75,
       "part_of_speech": "N",
       "text": "ٱلسَّمَآءِ",
-      "translation_bh": "",
+      "translation_bh": "neba / nebu",
       "translation_en": "the sky"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nAkuzativ\nOsnovna riječ: سَماء (korijen س – م – و)",
       "lemma": "سَماء",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "وَٱلسَّمَآءَ",
-      "translation_bh": "",
+      "translation_bh": "i nebo",
       "translation_en": "and the sky"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru), neodređeno (tanvin)\nOsnovna riječ: سَماء (korijen س – م – و)",
       "lemma": "سَماء",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "سَمَـٰوَٰتٍۢ ۚ",
-      "translation_bh": "",
+      "translation_bh": "nebesa",
       "translation_en": "heavens"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ\nOsnovna riječ: اسْم (korijen س – م – و)",
       "lemma": "اسْم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْأَسْمَآءَ",
-      "translation_bh": "",
+      "translation_bh": "imena",
       "translation_en": "the names "
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv\nOsnovna riječ: اسْم (korijen س – م – و)",
       "lemma": "اسْم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِأَسْمَآءِ",
-      "translation_bh": "",
+      "translation_bh": "imenima",
       "translation_en": "of (the) names"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv\nOsnovna riječ: اسْم (korijen س – م – و)",
       "lemma": "اسْم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِأَسْمَآئِهِمْ ۖ",
-      "translation_bh": "",
+      "translation_bh": "njihovim imenima",
       "translation_en": "of their names"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv\nOsnovna riječ: اسْم (korijen س – م – و)",
       "lemma": "اسْم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِأَسْمَآئِهِمْ",
-      "translation_bh": "",
+      "translation_bh": "njihovim imenima",
       "translation_en": "of their names"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)\nOsnovna riječ: سَماء (korijen س – م – و)",
       "lemma": "سَماء",
       "occurrences": 174,
       "part_of_speech": "N",
       "text": "ٱلسَّمَـٰوَٰتِ",
-      "translation_bh": "",
+      "translation_bh": "nebesa / nebesâ",
       "translation_en": "(of) the heavens"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ\nOsnovna riječ: اسْم (korijen س – م – و)",
       "lemma": "اسْم",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "ٱسْمُهُۥ",
-      "translation_bh": "",
+      "translation_bh": "Njegovo ime",
       "translation_en": "His name"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\nOsnovna riječ: سَماء (korijen س – م – و)",
       "lemma": "سَماء",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "ٱلسَّمَآءِ ۖ",
-      "translation_bh": "",
+      "translation_bh": "neba / nebu",
       "translation_en": "the heaven"
     },
     {
-      "description_bh": "",
+      "description_bh": "Neodređeno (tanvin)\nOsnovna riječ: مُسَمًّى (korijen س – م – و)",
       "lemma": "مُسَمًّى",
       "occurrences": 9,
       "part_of_speech": "N",
       "text": "مُّسَمًّۭى",
-      "translation_bh": "",
+      "translation_bh": "određen / imenovan (rok)",
       "translation_en": "fixed"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُ = „ja“ (perfekt)\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: سَمَّى (korijen س – م – و)",
       "lemma": "سَمَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "سَمَّيْتُهَا",
-      "translation_bh": "",
+      "translation_bh": "nazvala sam je",
       "translation_en": "[I] (have) named her"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ\nOsnovna riječ: اسْم (korijen س – م – و)",
       "lemma": "اسْم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱسْمُهُ",
-      "translation_bh": "",
+      "translation_bh": "Njegovo ime",
       "translation_en": "his name"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـَات = ženski nastavak za množinu\nNominativ\nOsnovna riječ: سَماء (korijen س – م – و)",
       "lemma": "سَماء",
       "occurrences": 7,
       "part_of_speech": "N",
       "text": "ٱلسَّمَـٰوَٰتُ",
-      "translation_bh": "",
+      "translation_bh": "nebesa",
       "translation_en": "(is like that of) the heavens"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\nOsnovna riječ: سَماء (korijen س – م – و)",
       "lemma": "سَماء",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "ٱلسَّمَآءِ ۚ",
-      "translation_bh": "",
+      "translation_bh": "neba / nebu",
       "translation_en": "the heaven"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ\nOsnovna riječ: اسْم (korijen س – م – و)",
       "lemma": "اسْم",
       "occurrences": 9,
       "part_of_speech": "N",
       "text": "ٱسْمَ",
-      "translation_bh": "",
+      "translation_bh": "ime",
       "translation_en": "(the) name"
     },
     {
-      "description_bh": "",
+      "description_bh": "Neodređeno (tanvin)\nOsnovna riječ: مُسَمًّى (korijen س – م – و)",
       "lemma": "مُسَمًّى",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُّسَمًّى",
-      "translation_bh": "",
+      "translation_bh": "određen / imenovan (rok)",
       "translation_en": "specified"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ\nOsnovna riječ: سَماء (korijen س – م – و)",
       "lemma": "سَماء",
       "occurrences": 13,
       "part_of_speech": "N",
       "text": "ٱلسَّمَآءَ",
-      "translation_bh": "",
+      "translation_bh": "nebo",
       "translation_en": "(rain from) the sky"
     },
     {
-      "description_bh": "",
+      "description_bh": "Neodređeno (tanvin)\nOsnovna riječ: مُسَمًّى (korijen س – م – و)",
       "lemma": "مُسَمًّى",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "مُّسَمًّۭى ۖ",
-      "translation_bh": "",
+      "translation_bh": "određen / imenovan (rok)",
       "translation_en": "specified"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ\nOsnovna riječ: اسْم (korijen س – م – و)",
       "lemma": "اسْم",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "ٱسْمُ",
-      "translation_bh": "",
+      "translation_bh": "ime",
       "translation_en": "(the) name"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\nOsnovna riječ: اسْم (korijen س – م – و)",
       "lemma": "اسْم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَسْمَآءٍۢ",
-      "translation_bh": "",
+      "translation_bh": "imena",
       "translation_en": "names"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = „vi“ (perfekt)\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: سَمَّى (korijen س – م – و)\nSlovo و između ـتُمْ i ـهَا dodaje se radi spajanja.",
       "lemma": "سَمَّى",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "سَمَّيْتُمُوهَآ",
-      "translation_bh": "",
+      "translation_bh": "vi ste ih nazvali",
       "translation_en": "you have named them "
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ\nOsnovna riječ: اسْم (korijen س – م – و)",
       "lemma": "اسْم",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "ٱلْأَسْمَآءُ",
-      "translation_bh": "",
+      "translation_bh": "imena",
       "translation_en": "(are) the names "
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\nOsnovna riječ: اسْم (korijen س – م – و)",
       "lemma": "اسْم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَسْمَـٰٓئِهِۦ ۚ",
-      "translation_bh": "",
+      "translation_bh": "Njegovih imena / Njegovim imenima",
       "translation_en": "His names"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَا = čestica dozivanja („o“)\nNominativ\nOsnovna riječ: سَماء (korijen س – م – و)",
       "lemma": "سَماء",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَيَـٰسَمَآءُ",
-      "translation_bh": "",
+      "translation_bh": "a ti, o nebo",
       "translation_en": "and O sky"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: اسْم (korijen س – م – و)",
       "lemma": "اسْم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَسْمَآءًۭ",
-      "translation_bh": "",
+      "translation_bh": "imena",
       "translation_en": "names"
     },
     {
-      "description_bh": "",
+      "description_bh": "Neodređeno (tanvin)\nOsnovna riječ: مُسَمًّى (korijen س – م – و)",
       "lemma": "مُسَمًّى",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "مُّسَمًّۭى ۚ",
-      "translation_bh": "",
+      "translation_bh": "određen / imenovan (rok)",
       "translation_en": "appointed"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperativ (zapovijed)\nOsnovna riječ: سَمَّى (korijen س – م – و)",
       "lemma": "سَمَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "سَمُّوهُمْ ۚ",
-      "translation_bh": "",
+      "translation_bh": "imenujte ih!",
       "translation_en": "Name them"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـَات = ženski nastavak za množinu\nNominativ\nOsnovna riječ: سَماء (korijen س – م – و)",
       "lemma": "سَماء",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلسَّمَـٰوَٰتُ ۖ",
-      "translation_bh": "",
+      "translation_bh": "i nebesa",
       "translation_en": "and the heavens"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: سَمِيّ (korijen س – م – و)",
       "lemma": "سَمِيّ",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "سَمِيًّۭا",
-      "translation_bh": "",
+      "translation_bh": "imenjaka / nekoga njemu ravna",
       "translation_en": "(this) name"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)\nOsnovna riječ: سَماء (korijen س – م – و)",
       "lemma": "سَماء",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلسَّمَـٰوَٰتِ",
-      "translation_bh": "",
+      "translation_bh": "i nebesa / i nebesâ",
       "translation_en": "and the heavens"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: سَمَّى (korijen س – م – و)",
       "lemma": "سَمَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "سَمَّىٰكُمُ",
-      "translation_bh": "",
+      "translation_bh": "nazvao vas je",
       "translation_en": "named you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ\nOsnovna riječ: سَماء (korijen س – م – و)",
       "lemma": "سَماء",
       "occurrences": 13,
       "part_of_speech": "N",
       "text": "ٱلسَّمَآءُ",
-      "translation_bh": "",
+      "translation_bh": "nebo",
       "translation_en": "the heavens"
     },
     {
-      "description_bh": "",
+      "description_bh": "Neodređeno (tanvin)\nOsnovna riječ: مُسَمًّى (korijen س – م – و)",
       "lemma": "مُسَمًّى",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُّسَمًّۭى ۗ",
-      "translation_bh": "",
+      "translation_bh": "određen / imenovan (rok)",
       "translation_en": "appointed"
     },
     {
-      "description_bh": "",
+      "description_bh": "Neodređeno (tanvin)\nOsnovna riječ: مُسَمًّى (korijen س – م – و)",
       "lemma": "مُسَمًّى",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُّسَمًّى ۗ",
-      "translation_bh": "",
+      "translation_bh": "određen / imenovan (rok)",
       "translation_en": "specified"
     },
     {
-      "description_bh": "",
+      "description_bh": "Neodređeno (tanvin)\nOsnovna riječ: مُسَمًّى (korijen س – م – و)",
       "lemma": "مُسَمًّى",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "مُّسَمًّى ۚ",
-      "translation_bh": "",
+      "translation_bh": "određen / imenovan (rok)",
       "translation_en": "specified"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـَات = ženski nastavak za množinu\nNominativ\nOsnovna riječ: سَماء (korijen س – م – و)",
       "lemma": "سَماء",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلسَّمَـٰوَٰتُ",
-      "translation_bh": "",
+      "translation_bh": "i nebesa",
       "translation_en": "and the heavens"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru), neodređeno (tanvin)\nOsnovna riječ: سَماء (korijen س – م – و)",
       "lemma": "سَماء",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "سَمَـٰوَاتٍۢ",
-      "translation_bh": "",
+      "translation_bh": "nebesa",
       "translation_en": "heavens"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\nOsnovna riječ: سَماء (korijen س – م – و)",
       "lemma": "سَماء",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "سَمَآءٍ",
-      "translation_bh": "",
+      "translation_bh": "neba / nebu",
       "translation_en": "heaven"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)\nOsnovna riječ: سَماء (korijen س – م – و)",
       "lemma": "سَماء",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلسَّمَـٰوَٰتِ ۖ",
-      "translation_bh": "",
+      "translation_bh": "nebesa / nebesâ",
       "translation_en": "the heavens"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ\nOsnovna riječ: اسْم (korijen س – م – و)",
       "lemma": "اسْم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلِٱسْمُ",
-      "translation_bh": "",
+      "translation_bh": "ime / naziv",
       "translation_en": "the name"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = čestica zakletve („tako mi“)\nٱلْ = određeni član\nGenitiv\nOsnovna riječ: سَماء (korijen س – م – و)",
       "lemma": "سَماء",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "وَٱلسَّمَآءِ",
-      "translation_bh": "",
+      "translation_bh": "tako mi neba",
       "translation_en": "By the heaven"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: اسْم (korijen س – م – و)",
       "lemma": "اسْم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَسْمَآءٌۭ",
-      "translation_bh": "",
+      "translation_bh": "imena (samo nazivi)",
       "translation_en": "names"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: سَمَّى (korijen س – م – و)",
       "lemma": "سَمَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَيُسَمُّونَ",
-      "translation_bh": "",
+      "translation_bh": "doista nazivaju",
       "translation_en": "surely they name"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ\nOsnovna riječ: تَسْمِيَة (korijen س – م – و)",
       "lemma": "تَسْمِيَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "تَسْمِيَةَ",
-      "translation_bh": "",
+      "translation_bh": "imenovanjem",
       "translation_en": "name(s)"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv\nOsnovna riječ: اسْم (korijen س – م – و)",
       "lemma": "اسْم",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "بِٱسْمِ",
-      "translation_bh": "",
+      "translation_bh": "u ime / imenom",
       "translation_en": "(the) name"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ\nOsnovna riječ: اسْم (korijen س – م – و)",
       "lemma": "اسْم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱسْمُهُۥٓ",
-      "translation_bh": "",
+      "translation_bh": "Njegovo ime",
       "translation_en": "whose name (will be)"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru), neodređeno (tanvin)\nOsnovna riječ: سَماء (korijen س – م – و)",
       "lemma": "سَماء",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "سَمَـٰوَٰتٍۢ",
-      "translation_bh": "",
+      "translation_bh": "nebesa",
       "translation_en": "heavens"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), pasiv\nOsnovna riječ: سَمَّى (korijen س – م – و)",
       "lemma": "سَمَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُسَمَّىٰ",
-      "translation_bh": "",
+      "translation_bh": "koji se zove",
       "translation_en": "named"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ\nOsnovna riječ: سَماء (korijen س – م – و)",
       "lemma": "سَماء",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلسَّمَآءُ ۚ",
-      "translation_bh": "",
+      "translation_bh": "nebo",
       "translation_en": "the heaven"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ\nOsnovna riječ: سَماء (korijen س – م – و)",
       "lemma": "سَماء",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلسَّمَآءُ",
-      "translation_bh": "",
+      "translation_bh": "nebo",
       "translation_en": "the sky"
     }
   ]

@@ -1,1785 +1,1785 @@
 {
-  "description_bh": "",
+  "description_bh": "ق (qāf) – و (wāw) – م (mīm). Osnovno značenje: stajati uspravno.\nOdatle: قَوْم (narod), قِيَامَة (ustajanje, Sudnji dan), مُسْتَقِيم (prav), أَقَامَ الصَّلَاةَ (obavljati namaz).",
   "id": 7,
   "lemmas": [
     {
       "description_bh": "",
       "lemma": "مُسْتَقِيم",
-      "translation_bh": ""
+      "translation_bh": "prav, ispravan"
     },
     {
-      "description_bh": "",
+      "description_bh": "IV glagolska vrsta. Uz ٱلصَّلَاة: „obavljati namaz“.",
       "lemma": "أَقامَ",
-      "translation_bh": ""
+      "translation_bh": "uspostaviti, obavljati"
     },
     {
       "description_bh": "",
       "lemma": "قامَ",
-      "translation_bh": ""
+      "translation_bh": "ustati, stajati"
     },
     {
       "description_bh": "",
       "lemma": "قَوْم",
-      "translation_bh": ""
+      "translation_bh": "narod, ljudi"
     },
     {
       "description_bh": "",
       "lemma": "قِيامَة",
-      "translation_bh": ""
+      "translation_bh": "ustajanje; Sudnji dan"
     },
     {
       "description_bh": "",
       "lemma": "مَقام",
-      "translation_bh": ""
+      "translation_bh": "mjesto stajanja; položaj"
     },
     {
-      "description_bh": "",
+      "description_bh": "Allahovo ime.",
       "lemma": "قَيُّوم",
-      "translation_bh": ""
+      "translation_bh": "Onaj koji sve održava (Vječni)"
     },
     {
       "description_bh": "",
       "lemma": "أَقْوَم",
-      "translation_bh": ""
+      "translation_bh": "ispravniji"
     },
     {
       "description_bh": "",
       "lemma": "قائِم",
-      "translation_bh": ""
+      "translation_bh": "onaj koji stoji"
     },
     {
       "description_bh": "",
       "lemma": "قائِمَة",
-      "translation_bh": ""
+      "translation_bh": "ona koja stoji, postojana"
     },
     {
       "description_bh": "",
       "lemma": "قَوّام",
-      "translation_bh": ""
+      "translation_bh": "onaj koji se brine i postojano čuva"
     },
     {
       "description_bh": "",
       "lemma": "مُقِيم",
-      "translation_bh": ""
+      "translation_bh": "trajan; onaj koji obavlja"
     },
     {
       "description_bh": "",
       "lemma": "قِيَم",
-      "translation_bh": ""
+      "translation_bh": "ispravna (vjera)"
     },
     {
-      "description_bh": "",
+      "description_bh": "X glagolska vrsta.",
       "lemma": "اسْتَقامُ",
-      "translation_bh": ""
+      "translation_bh": "biti ustrajan, držati se pravog puta"
     },
     {
       "description_bh": "",
       "lemma": "قَيِّم",
-      "translation_bh": ""
+      "translation_bh": "ispravan, prav"
     },
     {
       "description_bh": "",
       "lemma": "إِقامَت",
-      "translation_bh": ""
+      "translation_bh": "boravak, zadržavanje"
     },
     {
       "description_bh": "",
       "lemma": "إِقام",
-      "translation_bh": ""
+      "translation_bh": "obavljanje (namaza)"
     },
     {
       "description_bh": "",
       "lemma": "مُقام",
-      "translation_bh": ""
+      "translation_bh": "boravište"
     },
     {
       "description_bh": "",
       "lemma": "قَوام",
-      "translation_bh": ""
+      "translation_bh": "srednja mjera"
     },
     {
       "description_bh": "",
       "lemma": "مُقامَة",
-      "translation_bh": ""
+      "translation_bh": "vječni boravak"
     },
     {
       "description_bh": "",
       "lemma": "تَقْوِيم",
-      "translation_bh": ""
+      "translation_bh": "oblik, sklad"
     },
     {
       "description_bh": "",
       "lemma": "قَيِّمَة",
-      "translation_bh": ""
+      "translation_bh": "ispravna"
     }
   ],
   "root": "قوم",
-  "translation_bh": "",
+  "translation_bh": "stajati, ustati; uspostaviti; narod",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ\nOsnovna riječ: مُسْتَقِيم (korijen ق – و – م)",
       "lemma": "مُسْتَقِيم",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "ٱلْمُسْتَقِيمَ",
-      "translation_bh": "",
+      "translation_bh": "Pravi",
       "translation_en": "the straight"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: أَقامَ (korijen ق – و – م)",
       "lemma": "أَقامَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "وَيُقِيمُونَ",
-      "translation_bh": "",
+      "translation_bh": "i obavljaju (namaz)",
       "translation_en": "and establish"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: قامَ (korijen ق – و – م)",
       "lemma": "قامَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "قَامُوا۟ ۚ",
-      "translation_bh": "",
+      "translation_bh": "stali su",
       "translation_en": "they stand (still)"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)\nOsnovna riječ: أَقامَ (korijen ق – و – م)",
       "lemma": "أَقامَ",
       "occurrences": 11,
       "part_of_speech": "V",
       "text": "وَأَقِيمُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i obavljajte!",
       "translation_en": "And establish"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "لِقَوْمِهِۦ",
-      "translation_bh": "",
+      "translation_bh": "svom narodu",
       "translation_en": "to his people"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَا = čestica dozivanja („o“)\nOsnovna riječ: قَوْم (korijen ق – و – م)\nKesra na kraju zamjenjuje ispušteno „moj“.",
       "lemma": "قَوْم",
       "occurrences": 38,
       "part_of_speech": "N",
       "text": "يَـٰقَوْمِ",
-      "translation_bh": "",
+      "translation_bh": "o narode moj!",
       "translation_en": "O my people"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "لِقَوْمِهِۦٓ",
-      "translation_bh": "",
+      "translation_bh": "svom narodu",
       "translation_en": "to his people"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\nOsnovna riječ: قِيامَة (korijen ق – و – م)",
       "lemma": "قِيامَة",
       "occurrences": 48,
       "part_of_speech": "N",
       "text": "ٱلْقِيَـٰمَةِ",
-      "translation_bh": "",
+      "translation_bh": "Sudnjeg dana",
       "translation_en": "of [the] Resurrection"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nGenitiv, neodređeno (tanvin)\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 14,
       "part_of_speech": "N",
       "text": "لِقَوْمٍۢ",
-      "translation_bh": "",
+      "translation_bh": "za ljude (narod) koji",
       "translation_en": "for people"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv\nOsnovna riječ: مَقام (korijen ق – و – م)",
       "lemma": "مَقام",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَّقَامِ",
-      "translation_bh": "",
+      "translation_bh": "mjesta (stajanja)",
       "translation_en": "(the) standing place"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\nOsnovna riječ: مُسْتَقِيم (korijen ق – و – م)",
       "lemma": "مُسْتَقِيم",
       "occurrences": 19,
       "part_of_speech": "N",
       "text": "مُّسْتَقِيمٍۢ",
-      "translation_bh": "",
+      "translation_bh": "pravom",
       "translation_en": "straight"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nGenitiv, neodređeno (tanvin)\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 35,
       "part_of_speech": "N",
       "text": "لِّقَوْمٍۢ",
-      "translation_bh": "",
+      "translation_bh": "za ljude (narod) koji",
       "translation_en": "for a people"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: أَقامَ (korijen ق – و – م)",
       "lemma": "أَقامَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "وَأَقَامَ",
-      "translation_bh": "",
+      "translation_bh": "i obavljao (namaz)",
       "translation_en": "and (who) establish"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\nOsnovna riječ: قِيامَة (korijen ق – و – م)",
       "lemma": "قِيامَة",
       "occurrences": 9,
       "part_of_speech": "N",
       "text": "ٱلْقِيَـٰمَةِ ۗ",
-      "translation_bh": "",
+      "translation_bh": "Sudnjeg dana",
       "translation_en": "(of) Resurrection"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\nOsnovna riječ: مُسْتَقِيم (korijen ق – و – م)",
       "lemma": "مُسْتَقِيم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُّسْتَقِيمٍ",
-      "translation_bh": "",
+      "translation_bh": "pravom",
       "translation_en": "straight"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـَا = nastavak dvojine („njih dvojica“ / „vas dvojica“)\nKonjunktiv (mensub)\nOsnovna riječ: أَقامَ (korijen ق – و – م)",
       "lemma": "أَقامَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "يُقِيمَا",
-      "translation_bh": "",
+      "translation_bh": "(da) njih dvoje održe",
       "translation_en": "they both (can) keep"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)\nOsnovna riječ: قامَ (korijen ق – و – م)",
       "lemma": "قامَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَقُومُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i stanite!",
       "translation_en": "and stand up"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 30,
       "part_of_speech": "N",
       "text": "ٱلْقَوْمِ",
-      "translation_bh": "",
+      "translation_bh": "naroda / narodu",
       "translation_en": "the people"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ\nOsnovna riječ: قَيُّوم (korijen ق – و – م)",
       "lemma": "قَيُّوم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْقَيُّومُ ۚ",
-      "translation_bh": "",
+      "translation_bh": "Vječni Održavatelj",
       "translation_en": "the Sustainer of all that exists"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 26,
       "part_of_speech": "N",
       "text": "ٱلْقَوْمَ",
-      "translation_bh": "",
+      "translation_bh": "narod",
       "translation_en": "the people"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: قامَ (korijen ق – و – م)",
       "lemma": "قامَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَقُومُونَ",
-      "translation_bh": "",
+      "translation_bh": "oni ustaju",
       "translation_en": "they can stand"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: قامَ (korijen ق – و – م)",
       "lemma": "قامَ",
       "occurrences": 5,
       "part_of_speech": "V",
       "text": "يَقُومُ",
-      "translation_bh": "",
+      "translation_bh": "ustaje / stoji",
       "translation_en": "stands"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: أَقامَ (korijen ق – و – م)",
       "lemma": "أَقامَ",
       "occurrences": 8,
       "part_of_speech": "V",
       "text": "وَأَقَامُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i obavljali su",
       "translation_en": "and established"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nNominativ\nOsnovna riječ: أَقْوَم (korijen ق – و – م)",
       "lemma": "أَقْوَم",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَأَقْوَمُ",
-      "translation_bh": "",
+      "translation_bh": "i ispravnije",
       "translation_en": "and more upright"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ\nOsnovna riječ: قَيُّوم (korijen ق – و – م)",
       "lemma": "قَيُّوم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْقَيُّومُ",
-      "translation_bh": "",
+      "translation_bh": "Vječni Održavatelj",
       "translation_en": "the Sustainer of all that exists"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: قائِم (korijen ق – و – م)",
       "lemma": "قائِم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَآئِمًۢا",
-      "translation_bh": "",
+      "translation_bh": "stojeći",
       "translation_en": "standing"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: قائِم (korijen ق – و – م)",
       "lemma": "قائِم",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "قَآئِمٌۭ",
-      "translation_bh": "",
+      "translation_bh": "stojeći",
       "translation_en": "(was) standing "
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: مُسْتَقِيم (korijen ق – و – م)",
       "lemma": "مُسْتَقِيم",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "مُّسْتَقِيمٌۭ",
-      "translation_bh": "",
+      "translation_bh": "prav",
       "translation_en": "straight"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\nOsnovna riječ: قِيامَة (korijen ق – و – م)",
       "lemma": "قِيامَة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْقِيَـٰمَةِ ۖ",
-      "translation_bh": "",
+      "translation_bh": "Sudnjeg dana",
       "translation_en": "(of) [the] Resurrection"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: قائِم (korijen ق – و – م)",
       "lemma": "قائِم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَآئِمًۭا ۗ",
-      "translation_bh": "",
+      "translation_bh": "stojeći",
       "translation_en": "standing"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 24,
       "part_of_speech": "N",
       "text": "قَوْمًۭا",
-      "translation_bh": "",
+      "translation_bh": "narod",
       "translation_en": "a people"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ\nOsnovna riječ: مَقام (korijen ق – و – م)",
       "lemma": "مَقام",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَّقَامُ",
-      "translation_bh": "",
+      "translation_bh": "mjesto (stajanja)",
       "translation_en": "standing place"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: قائِمَة (korijen ق – و – م)",
       "lemma": "قائِمَة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "قَآئِمَةٌۭ",
-      "translation_bh": "",
+      "translation_bh": "postojana / koja stoji",
       "translation_en": "standing"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 11,
       "part_of_speech": "N",
       "text": "قَوْمٍۢ",
-      "translation_bh": "",
+      "translation_bh": "naroda",
       "translation_en": "(of) a people"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\nOsnovna riječ: قِيامَة (korijen ق – و – م)",
       "lemma": "قِيامَة",
       "occurrences": 9,
       "part_of_speech": "N",
       "text": "ٱلْقِيَـٰمَةِ ۚ",
-      "translation_bh": "",
+      "translation_bh": "Sudnjeg dana",
       "translation_en": "(of) Resurrection"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: قائِم (korijen ق – و – م)",
       "lemma": "قائِم",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "قِيَـٰمًۭا",
-      "translation_bh": "",
+      "translation_bh": "stojeći / kao oslonac (za život)",
       "translation_en": "standing"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُونَ = nastavak muške množine\nNominativ\nOsnovna riječ: قَوّام (korijen ق – و – م)",
       "lemma": "قَوّام",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَوَّٰمُونَ",
-      "translation_bh": "",
+      "translation_bh": "oni koji se brinu (staraju)",
       "translation_en": "(are) protectors"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ\nOsnovna riječ: أَقْوَم (korijen ق – و – م)",
       "lemma": "أَقْوَم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَأَقْوَمَ",
-      "translation_bh": "",
+      "translation_bh": "i pouzdanije",
       "translation_en": "and more suitable"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: مُسْتَقِيم (korijen ق – و – م)",
       "lemma": "مُسْتَقِيم",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "مُّسْتَقِيمًۭا",
-      "translation_bh": "",
+      "translation_bh": "pravim",
       "translation_en": "(the) straight"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "قَوْمٍۭ",
-      "translation_bh": "",
+      "translation_bh": "naroda",
       "translation_en": "a group"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَوْمَهُمْ ۚ",
-      "translation_bh": "",
+      "translation_bh": "svoj narod",
       "translation_en": "their people"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "قَوْمَهُمْ",
-      "translation_bh": "",
+      "translation_bh": "svoj narod",
       "translation_en": "their people"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 9,
       "part_of_speech": "N",
       "text": "قَوْمٍ",
-      "translation_bh": "",
+      "translation_bh": "naroda",
       "translation_en": "a people"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـتَ = „ti“ (m. r., perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: أَقامَ (korijen ق – و – م)",
       "lemma": "أَقامَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَأَقَمْتَ",
-      "translation_bh": "",
+      "translation_bh": "pa im obaviš (namaz)",
       "translation_en": "and you lead"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nلْ / لِ = lam zapovijedi („neka“)\nتَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nJusiv (medžzum)\nOsnovna riječ: قامَ (korijen ق – و – م)",
       "lemma": "قامَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَلْتَقُمْ",
-      "translation_bh": "",
+      "translation_bh": "pa neka stane",
       "translation_en": "then let stand"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)\nOsnovna riječ: أَقامَ (korijen ق – و – م)",
       "lemma": "أَقامَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "فَأَقِيمُوا۟",
-      "translation_bh": "",
+      "translation_bh": "pa obavljajte!",
       "translation_en": "then establish"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْقَوْمِ ۖ",
-      "translation_bh": "",
+      "translation_bh": "naroda / narodu",
       "translation_en": "(of) the people"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)\nOsnovna riječ: قامَ (korijen ق – و – م)",
       "lemma": "قامَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "تَقُومُوا۟",
-      "translation_bh": "",
+      "translation_bh": "(da) stojite / ustanete",
       "translation_en": "stand"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِينَ = muška množina (akuzativ / genitiv)\nOsnovna riječ: قَوّام (korijen ق – و – م)",
       "lemma": "قَوّام",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "قَوَّٰمِينَ",
-      "translation_bh": "",
+      "translation_bh": "postojani",
       "translation_en": "custodians"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: قامَ (korijen ق – و – م)",
       "lemma": "قامَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "قَامُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "stali su",
       "translation_en": "they stand"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: قامَ (korijen ق – و – م)",
       "lemma": "قامَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "قَامُوا۟",
-      "translation_bh": "",
+      "translation_bh": "stali su",
       "translation_en": "they stand"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nOsnovna riječ: مُقِيم (korijen ق – و – م)",
       "lemma": "مُقِيم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلْمُقِيمِينَ",
-      "translation_bh": "",
+      "translation_bh": "a one koji obavljaju (namaz)",
       "translation_en": "And the ones who establish"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: قامَ (korijen ق – و – م)",
       "lemma": "قامَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "قُمْتُمْ",
-      "translation_bh": "",
+      "translation_bh": "ustanete (kada ustanete)",
       "translation_en": "you stand up"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "قَوْمٌ",
-      "translation_bh": "",
+      "translation_bh": "narod",
       "translation_en": "a people"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: أَقامَ (korijen ق – و – م)",
       "lemma": "أَقامَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَقَمْتُمُ",
-      "translation_bh": "",
+      "translation_bh": "obavite (namaz)",
       "translation_en": "you establish"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: مُقِيم (korijen ق – و – م)",
       "lemma": "مُقِيم",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "مُّقِيمٌۭ",
-      "translation_bh": "",
+      "translation_bh": "trajna",
       "translation_en": "lasting"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nGenitiv, neodređeno (tanvin)\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لِقَوْمٍ",
-      "translation_bh": "",
+      "translation_bh": "za ljude (narod) koji",
       "translation_en": "for people"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بِقَوْمٍۢ",
-      "translation_bh": "",
+      "translation_bh": "ljudima / narodom",
       "translation_en": "a people"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: أَقامَ (korijen ق – و – م)",
       "lemma": "أَقامَ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "يُقِيمُونَ",
-      "translation_bh": "",
+      "translation_bh": "obavljaju",
       "translation_en": "establish"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 22,
       "part_of_speech": "N",
       "text": "قَوْمٌۭ",
-      "translation_bh": "",
+      "translation_bh": "narod",
       "translation_en": "(are) a people"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: أَقامَ (korijen ق – و – م)",
       "lemma": "أَقامَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "أَقَامُوا۟",
-      "translation_bh": "",
+      "translation_bh": "ustrajali su",
       "translation_en": "had stood firmly"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)\nOsnovna riječ: أَقامَ (korijen ق – و – م)",
       "lemma": "أَقامَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُقِيمُوا۟",
-      "translation_bh": "",
+      "translation_bh": "(da) primjenjujete / izvršavate",
       "translation_en": "you stand firmly"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـَانِ = dvojina (nominativ)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: قامَ (korijen ق – و – م)",
       "lemma": "قامَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَقُومَانِ",
-      "translation_bh": "",
+      "translation_bh": "njih dvojica stanu",
       "translation_en": "stand"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمَا = zamjenica „njih dvoje“, „njihov“\nAkuzativ\nOsnovna riječ: مَقام (korijen ق – و – م)",
       "lemma": "مَقام",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَقَامَهُمَا",
-      "translation_bh": "",
+      "translation_bh": "njihovo mjesto (njih dvojice)",
       "translation_en": "(in) their place"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "ٱلْقَوْمُ",
-      "translation_bh": "",
+      "translation_bh": "narod / ljudi",
       "translation_en": "the people "
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nNominativ\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "قَوْمُكَ",
-      "translation_bh": "",
+      "translation_bh": "tvoj narod",
       "translation_en": "your people"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)\nOsnovna riječ: أَقامَ (korijen ق – و – م)",
       "lemma": "أَقامَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "أَقِيمُوا۟",
-      "translation_bh": "",
+      "translation_bh": "obavljajte!",
       "translation_en": "establish"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـكَ = zamjenica „tebe“, „tvoj“\nAkuzativ\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَقَوْمَكَ",
-      "translation_bh": "",
+      "translation_bh": "i tvoj narod",
       "translation_en": "and your people"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَوْمُهُۥ ۚ",
-      "translation_bh": "",
+      "translation_bh": "njegov narod",
       "translation_en": "his people"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَوْمِهِۦ ۚ",
-      "translation_bh": "",
+      "translation_bh": "svom narodu",
       "translation_en": "his people"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: مُسْتَقِيم (korijen ق – و – م)",
       "lemma": "مُسْتَقِيم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُسْتَقِيمًۭا ۗ",
-      "translation_bh": "",
+      "translation_bh": "pravim",
       "translation_en": "straight"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: مُسْتَقِيم (korijen ق – و – م)",
       "lemma": "مُسْتَقِيم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُسْتَقِيمًۭا",
-      "translation_bh": "",
+      "translation_bh": "pravim",
       "translation_en": "straight"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: قِيَم (korijen ق – و – م)",
       "lemma": "قِيَم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قِيَمًۭا",
-      "translation_bh": "",
+      "translation_bh": "ispravnu (vjeru)",
       "translation_en": "right"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 17,
       "part_of_speech": "N",
       "text": "قَوْمِهِۦ",
-      "translation_bh": "",
+      "translation_bh": "svom narodu",
       "translation_en": "his people"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 8,
       "part_of_speech": "N",
       "text": "قَوْمِهِۦٓ",
-      "translation_bh": "",
+      "translation_bh": "svom narodu",
       "translation_en": "his people"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 9,
       "part_of_speech": "N",
       "text": "قَوْمًا",
-      "translation_bh": "",
+      "translation_bh": "narod",
       "translation_en": "a people"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 11,
       "part_of_speech": "N",
       "text": "قَوْمِ",
-      "translation_bh": "",
+      "translation_bh": "naroda / narode moj",
       "translation_en": "(the) people"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nGenitiv\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَوْمِنَا",
-      "translation_bh": "",
+      "translation_bh": "našeg naroda",
       "translation_en": "our people"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَقَوْمَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "i njegov narod",
       "translation_en": "and his people"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "لِقَوْمِهِ",
-      "translation_bh": "",
+      "translation_bh": "svom narodu",
       "translation_en": "to his people"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَقَوْمُهُۥ",
-      "translation_bh": "",
+      "translation_bh": "i njegov narod",
       "translation_en": "and his people"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِى = zamjenica „moj“\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "قَوْمِى",
-      "translation_bh": "",
+      "translation_bh": "moj narod",
       "translation_en": "my people"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nAkuzativ\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "قَوْمَكَ",
-      "translation_bh": "",
+      "translation_bh": "tvoj narod",
       "translation_en": "your people"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 11,
       "part_of_speech": "N",
       "text": "قَوْمُ",
-      "translation_bh": "",
+      "translation_bh": "narod",
       "translation_en": "(the) people"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "قَوْمَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "svoj narod",
       "translation_en": "(from) his people"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَوْمُهُۥٓ",
-      "translation_bh": "",
+      "translation_bh": "njegov narod",
       "translation_en": "his people"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَوْمًا ۙ",
-      "translation_bh": "",
+      "translation_bh": "narod",
       "translation_en": "a people"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: اسْتَقامُ (korijen ق – و – م)",
       "lemma": "اسْتَقامُ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "ٱسْتَقَـٰمُوا۟",
-      "translation_bh": "",
+      "translation_bh": "ustrajali su",
       "translation_en": "they are upright"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)\nOsnovna riječ: اسْتَقامُ (korijen ق – و – م)",
       "lemma": "اسْتَقامُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَٱسْتَقِيمُوا۟",
-      "translation_bh": "",
+      "translation_bh": "pa budite ustrajni!",
       "translation_en": "then you be upright"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: مُقِيم (korijen ق – و – م)",
       "lemma": "مُقِيم",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "مُّقِيمٌ",
-      "translation_bh": "",
+      "translation_bh": "trajna",
       "translation_en": "enduring"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ\nOsnovna riječ: قَيِّم (korijen ق – و – م)",
       "lemma": "قَيِّم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْقَيِّمُ ۚ",
-      "translation_bh": "",
+      "translation_bh": "prava (vjera)",
       "translation_en": "the upright"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nGenitiv\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَقَوْمِ",
-      "translation_bh": "",
+      "translation_bh": "i narodu / i naroda",
       "translation_en": "and (the) people"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nJusiv (medžzum)\nOsnovna riječ: قامَ (korijen ق – و – م)",
       "lemma": "قامَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "تَقُمْ",
-      "translation_bh": "",
+      "translation_bh": "stani (uz لَا: nikad ne stani)",
       "translation_en": "you stand"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nKonjunktiv (mensub)\nOsnovna riječ: قامَ (korijen ق – و – م)",
       "lemma": "قامَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "تَقُومَ",
-      "translation_bh": "",
+      "translation_bh": "(da) staješ / ustaneš",
       "translation_en": "you stand"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "قَوْمًۢا",
-      "translation_bh": "",
+      "translation_bh": "narod",
       "translation_en": "a people"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: قائِم (korijen ق – و – م)",
       "lemma": "قائِم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَآئِمًۭا",
-      "translation_bh": "",
+      "translation_bh": "stojeći",
       "translation_en": "standing"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِى = zamjenica „moj“\nOsnovna riječ: مَقام (korijen ق – و – م)",
       "lemma": "مَقام",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَّقَامِى",
-      "translation_bh": "",
+      "translation_bh": "moj boravak (među vama)",
       "translation_en": "my stay"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "قَوْمِهِمْ",
-      "translation_bh": "",
+      "translation_bh": "njihovog naroda",
       "translation_en": "their people"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nGenitiv\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "لِّلْقَوْمِ",
-      "translation_bh": "",
+      "translation_bh": "ljudima / za narod",
       "translation_en": "for the people "
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـكُمَا = zamjenica „vas dvoje“\nGenitiv\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لِقَوْمِكُمَا",
-      "translation_bh": "",
+      "translation_bh": "narodu vas dvojice",
       "translation_en": "your people"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـَا = nastavak dvojine („njih dvojica“ / „vas dvojica“)\nImperativ (zapovijed)\nOsnovna riječ: اسْتَقامُ (korijen ق – و – م)",
       "lemma": "اسْتَقامُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَٱسْتَقِيمَا",
-      "translation_bh": "",
+      "translation_bh": "pa vas dvojica ustrajte!",
       "translation_en": "So you two (keep to the) straight way"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 8,
       "part_of_speech": "N",
       "text": "قَوْمَ",
-      "translation_bh": "",
+      "translation_bh": "narod",
       "translation_en": "the people"
     },
     {
-      "description_bh": "",
+      "description_bh": "Imperativ (zapovijed)\nOsnovna riječ: أَقامَ (korijen ق – و – م)",
       "lemma": "أَقامَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَقِمْ",
-      "translation_bh": "",
+      "translation_bh": "obavljaj! / okreni!",
       "translation_en": "Direct"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَا = čestica dozivanja („o“)\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 8,
       "part_of_speech": "N",
       "text": "وَيَـٰقَوْمِ",
-      "translation_bh": "",
+      "translation_bh": "a o narode moj",
       "translation_en": "And O my people"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nGenitiv\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "قَوْمِكَ",
-      "translation_bh": "",
+      "translation_bh": "tvog naroda",
       "translation_en": "your people"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "قَوْمُهُۥ",
-      "translation_bh": "",
+      "translation_bh": "njegov narod",
       "translation_en": "his people"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)\nOsnovna riječ: اسْتَقامُ (korijen ق – و – م)",
       "lemma": "اسْتَقامُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَٱسْتَقِمْ",
-      "translation_bh": "",
+      "translation_bh": "pa budi ustrajan!",
       "translation_en": "So stand firm"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)\nOsnovna riječ: أَقامَ (korijen ق – و – م)\nKesra na kraju je zbog spajanja s idućom riječju.",
       "lemma": "أَقامَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "وَأَقِمِ",
-      "translation_bh": "",
+      "translation_bh": "i obavljaj!",
       "translation_en": "And establish"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ\nOsnovna riječ: قَيِّم (korijen ق – و – م)",
       "lemma": "قَيِّم",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْقَيِّمُ",
-      "translation_bh": "",
+      "translation_bh": "prava (vjera)",
       "translation_en": "the right"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِقَوْمٍ",
-      "translation_bh": "",
+      "translation_bh": "ljudima / narodom",
       "translation_en": "of a people"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: قائِم (korijen ق – و – م)",
       "lemma": "قائِم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَآئِمٌ",
-      "translation_bh": "",
+      "translation_bh": "stojeći",
       "translation_en": "(is) a Maintainer"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِى = zamjenica „moj“\nOsnovna riječ: مَقام (korijen ق – و – م)",
       "lemma": "مَقام",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَقَامِى",
-      "translation_bh": "",
+      "translation_bh": "moj boravak (među vama)",
       "translation_en": "standing before Me"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)\nOsnovna riječ: أَقامَ (korijen ق – و – م)",
       "lemma": "أَقامَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُقِيمُوا۟",
-      "translation_bh": "",
+      "translation_bh": "(da) obavljaju",
       "translation_en": "(to) establish"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)\nOsnovna riječ: أَقامَ (korijen ق – و – م)",
       "lemma": "أَقامَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِيُقِيمُوا۟",
-      "translation_bh": "",
+      "translation_bh": "da bi obavljali",
       "translation_en": "That they may establish"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ\nOsnovna riječ: مُقِيم (korijen ق – و – م)",
       "lemma": "مُقِيم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُقِيمَ",
-      "translation_bh": "",
+      "translation_bh": "onim koji obavlja",
       "translation_en": "an establisher"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: مُسْتَقِيم (korijen ق – و – م)",
       "lemma": "مُسْتَقِيم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُسْتَقِيمٌ",
-      "translation_bh": "",
+      "translation_bh": "prav",
       "translation_en": "straight"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\nOsnovna riječ: مُقِيم (korijen ق – و – م)",
       "lemma": "مُقِيم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُّقِيمٍ",
-      "translation_bh": "",
+      "translation_bh": "trajnoj / stalnoj",
       "translation_en": "established"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\nOsnovna riječ: قِيامَة (korijen ق – و – م)",
       "lemma": "قِيامَة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْقِيَـٰمَةِ ۙ",
-      "translation_bh": "",
+      "translation_bh": "Sudnjeg dana",
       "translation_en": "(of) the Resurrection"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nGenitiv\nOsnovna riječ: إِقامَت (korijen ق – و – م)",
       "lemma": "إِقامَت",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "إِقَامَتِكُمْ ۙ",
-      "translation_bh": "",
+      "translation_bh": "vašeg boravka",
       "translation_en": "(of) your encampment"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ\nOsnovna riječ: أَقْوَم (korijen ق – و – م)",
       "lemma": "أَقْوَم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَقْوَمُ",
-      "translation_bh": "",
+      "translation_bh": "najispravnije",
       "translation_en": "(is) most straight"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\nOsnovna riječ: مُسْتَقِيم (korijen ق – و – م)",
       "lemma": "مُسْتَقِيم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْمُسْتَقِيمِ ۚ",
-      "translation_bh": "",
+      "translation_bh": "Pravom",
       "translation_en": "the straight"
     },
     {
-      "description_bh": "",
+      "description_bh": "Imperativ (zapovijed)\nOsnovna riječ: أَقامَ (korijen ق – و – م)",
       "lemma": "أَقامَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "أَقِمِ",
-      "translation_bh": "",
+      "translation_bh": "obavljaj!",
       "translation_en": "Establish"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: مَقام (korijen ق – و – م)",
       "lemma": "مَقام",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَقَامًۭا",
-      "translation_bh": "",
+      "translation_bh": "mjesto / položaj",
       "translation_en": "(to) a station"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: قَيِّم (korijen ق – و – م)",
       "lemma": "قَيِّم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَيِّمًۭا",
-      "translation_bh": "",
+      "translation_bh": "ispravnu (Knjigu)",
       "translation_en": "Straight"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nNominativ\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَوْمُنَا",
-      "translation_bh": "",
+      "translation_bh": "naš narod",
       "translation_en": "our people"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: قائِمَة (korijen ق – و – م)",
       "lemma": "قائِمَة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "قَآئِمَةًۭ",
-      "translation_bh": "",
+      "translation_bh": "(da će) nastupiti",
       "translation_en": "will occur"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: أَقامَ (korijen ق – و – م)",
       "lemma": "أَقامَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَأَقَامَهُۥ ۖ",
-      "translation_bh": "",
+      "translation_bh": "pa ga je uspravio",
       "translation_en": "so he set it straight"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَوْمًۭا ۗ",
-      "translation_bh": "",
+      "translation_bh": "narod",
       "translation_en": "a community"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: أَقامَ (korijen ق – و – م)",
       "lemma": "أَقامَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نُقِيمُ",
-      "translation_bh": "",
+      "translation_bh": "dat ćemo (težinu, vrijednost)",
       "translation_en": "We will assign"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nAkuzativ\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَوْمَهَا",
-      "translation_bh": "",
+      "translation_bh": "svom narodu / njen narod",
       "translation_en": "(to) her people"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: مَقام (korijen ق – و – م)",
       "lemma": "مَقام",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَّقَامًۭا",
-      "translation_bh": "",
+      "translation_bh": "mjesto / položaj",
       "translation_en": "(in) position"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\nOsnovna riječ: قَيُّوم (korijen ق – و – م)",
       "lemma": "قَيُّوم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْقَيُّومِ ۖ",
-      "translation_bh": "",
+      "translation_bh": "Vječnom Održavatelju",
       "translation_en": "the Self-Subsisting"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "وَقَوْمِهِۦ",
-      "translation_bh": "",
+      "translation_bh": "i njegovog naroda",
       "translation_en": "and his people"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ\nOsnovna riječ: إِقام (korijen ق – و – م)",
       "lemma": "إِقام",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَإِقَامَ",
-      "translation_bh": "",
+      "translation_bh": "i obavljanje",
       "translation_en": "and establishment"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nGenitiv, neodređeno (tanvin)\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لِّقَوْمٍ",
-      "translation_bh": "",
+      "translation_bh": "za ljude (narod) koji",
       "translation_en": "for a people"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nOsnovna riječ: قائِم (korijen ق – و – م)",
       "lemma": "قائِم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلْقَآئِمِينَ",
-      "translation_bh": "",
+      "translation_bh": "i one koji stoje",
       "translation_en": "and those who stand"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nOsnovna riječ: مُقِيم (korijen ق – و – م)\nـِى = muška množina ـِينَ kojoj je ن otpao u genitivnoj vezi.",
       "lemma": "مُقِيم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلْمُقِيمِى",
-      "translation_bh": "",
+      "translation_bh": "i one koji obavljaju (namaz)",
       "translation_en": "and those who establish"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nNominativ\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "وَقَوْمُ",
-      "translation_bh": "",
+      "translation_bh": "i narod",
       "translation_en": "And (the) people"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَوْمِهِ",
-      "translation_bh": "",
+      "translation_bh": "svom narodu",
       "translation_en": "his people"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik stanja („a“, „dok“)\nـهُمَا = zamjenica „njih dvoje“, „njihov“\nNominativ\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَقَوْمُهُمَا",
-      "translation_bh": "",
+      "translation_bh": "a njihov narod (njih dvojice)",
       "translation_en": "while their people"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nGenitiv\nOsnovna riječ: إِقام (korijen ق – و – م)",
       "lemma": "إِقام",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَإِقَامِ",
-      "translation_bh": "",
+      "translation_bh": "i obavljanja",
       "translation_en": "and (from) establishing"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "وَقَوْمَ",
-      "translation_bh": "",
+      "translation_bh": "i narod",
       "translation_en": "And (the) people"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ, neodređeno (tanvin)\nOsnovna riječ: قائِم (korijen ق – و – م)",
       "lemma": "قائِم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَقِيَـٰمًۭا",
-      "translation_bh": "",
+      "translation_bh": "i stojeći",
       "translation_en": "and standing"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ, neodređeno (tanvin)\nOsnovna riječ: مُقام (korijen ق – و – م)",
       "lemma": "مُقام",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَمُقَامًۭا",
-      "translation_bh": "",
+      "translation_bh": "i boravište",
       "translation_en": "and resting place"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: قَوام (korijen ق – و – م)",
       "lemma": "قَوام",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَوَامًۭا",
-      "translation_bh": "",
+      "translation_bh": "srednja mjera",
       "translation_en": "moderate"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nGenitiv, neodređeno (tanvin)\nOsnovna riječ: مَقام (korijen ق – و – م)",
       "lemma": "مَقام",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَمَقَامٍۢ",
-      "translation_bh": "",
+      "translation_bh": "i mjesto",
       "translation_en": "and a place"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\nOsnovna riječ: مُسْتَقِيم (korijen ق – و – م)",
       "lemma": "مُسْتَقِيم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْمُسْتَقِيمِ",
-      "translation_bh": "",
+      "translation_bh": "Pravom",
       "translation_en": "[the] even"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: قامَ (korijen ق – و – م)",
       "lemma": "قامَ",
       "occurrences": 8,
       "part_of_speech": "V",
       "text": "تَقُومُ",
-      "translation_bh": "",
+      "translation_bh": "ustaješ / (Čas) nastupi",
       "translation_en": "you stand up"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَقَوْمِهِۦٓ ۚ",
-      "translation_bh": "",
+      "translation_bh": "i njegovog naroda",
       "translation_en": "and his people"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nAkuzativ\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَقَوْمَهَا",
-      "translation_bh": "",
+      "translation_bh": "i njen narod",
       "translation_en": "and her people"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nGenitiv\nOsnovna riječ: مَقام (korijen ق – و – م)",
       "lemma": "مَقام",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَّقَامِكَ ۖ",
-      "translation_bh": "",
+      "translation_bh": "svog mjesta",
       "translation_en": "your place"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَقَوْمَهُمْ",
-      "translation_bh": "",
+      "translation_bh": "i njihov narod",
       "translation_en": "and their people"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)\nOsnovna riječ: أَقامَ (korijen ق – و – م)",
       "lemma": "أَقامَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "فَأَقِمْ",
-      "translation_bh": "",
+      "translation_bh": "pa okreni (upravi)!",
       "translation_en": "So set"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\nOsnovna riječ: قَيِّم (korijen ق – و – م)",
       "lemma": "قَيِّم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْقَيِّمِ",
-      "translation_bh": "",
+      "translation_bh": "pravoj (vjeri)",
       "translation_en": "right"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ\nOsnovna riječ: مُقام (korijen ق – و – م)",
       "lemma": "مُقام",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُقَامَ",
-      "translation_bh": "",
+      "translation_bh": "opstanka / mjesta boravka",
       "translation_en": "stand"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَ = nastavak ženske množine\nImperativ (zapovijed)\nOsnovna riječ: أَقامَ (korijen ق – و – م)",
       "lemma": "أَقامَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَأَقِمْنَ",
-      "translation_bh": "",
+      "translation_bh": "i obavljajte (ž. r.)!",
       "translation_en": "And establish"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\nOsnovna riječ: مُقامَة (korijen ق – و – م)",
       "lemma": "مُقامَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْمُقَامَةِ",
-      "translation_bh": "",
+      "translation_bh": "vječnog boravka",
       "translation_en": "(of) Eternity"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُمَا = zamjenica „njih dvoje“, „njihov“\nAkuzativ\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَقَوْمَهُمَا",
-      "translation_bh": "",
+      "translation_bh": "i njihov narod (njih dvojice)",
       "translation_en": "and their people"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: مَقام (korijen ق – و – م)",
       "lemma": "مَقام",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَقَامٌۭ",
-      "translation_bh": "",
+      "translation_bh": "mjesto / položaj",
       "translation_en": "(is) a position"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ, neodređeno (tanvin)\nOsnovna riječ: قائِم (korijen ق – و – م)",
       "lemma": "قائِم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَقَآئِمًۭا",
-      "translation_bh": "",
+      "translation_bh": "i stojeći",
       "translation_en": "and standing"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: قائِم (korijen ق – و – م)",
       "lemma": "قائِم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قِيَامٌۭ",
-      "translation_bh": "",
+      "translation_bh": "stojeći",
       "translation_en": "(will be) standing"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَا = čestica dozivanja („o“)\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "۞ وَيَـٰقَوْمِ",
-      "translation_bh": "",
+      "translation_bh": "a o narode moj",
       "translation_en": "And O my people"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)\nOsnovna riječ: اسْتَقامُ (korijen ق – و – م)",
       "lemma": "اسْتَقامُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَٱسْتَقِيمُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "pa budite ustrajni!",
       "translation_en": "so take a Straight Path"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)\nOsnovna riječ: اسْتَقامُ (korijen ق – و – م)",
       "lemma": "اسْتَقامُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَٱسْتَقِمْ",
-      "translation_bh": "",
+      "translation_bh": "i budi ustrajan!",
       "translation_en": "and stand firm"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\nOsnovna riječ: مُقِيم (korijen ق – و – م)",
       "lemma": "مُقِيم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُّقِيمٍۢ",
-      "translation_bh": "",
+      "translation_bh": "trajnoj / stalnoj",
       "translation_en": "lasting"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَقَوْمِهِۦٓ",
-      "translation_bh": "",
+      "translation_bh": "i njegovog naroda",
       "translation_en": "and his people"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nلِ = prijedlog „za“, „radi“, „pripada“\nـكَ = zamjenica „tebe“, „tvoj“\nGenitiv\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَلِقَوْمِكَ ۖ",
-      "translation_bh": "",
+      "translation_bh": "i za tvoj narod",
       "translation_en": "and your people"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\nOsnovna riječ: مَقام (korijen ق – و – م)",
       "lemma": "مَقام",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَقَامٍ",
-      "translation_bh": "",
+      "translation_bh": "mjesta / boravištu",
       "translation_en": "a place"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَوْمِهِم",
-      "translation_bh": "",
+      "translation_bh": "njihovog naroda",
       "translation_en": "their people"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَا = čestica dozivanja („o“)\nـنَا = zamjenica „nas“, „naš“\nAkuzativ\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "يَـٰقَوْمَنَآ",
-      "translation_bh": "",
+      "translation_bh": "o narode naš!",
       "translation_en": "O our people"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\nOsnovna riječ: قائِم (korijen ق – و – م)",
       "lemma": "قائِم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قِيَامٍۢ",
-      "translation_bh": "",
+      "translation_bh": "ustajanja",
       "translation_en": "stand"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ\nOsnovna riječ: مَقام (korijen ق – و – م)",
       "lemma": "مَقام",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "مَقَامَ",
-      "translation_bh": "",
+      "translation_bh": "mjesto / položaj",
       "translation_en": "(the) standing"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)\nOsnovna riječ: قامَ (korijen ق – و – م)",
       "lemma": "قامَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِيَقُومَ",
-      "translation_bh": "",
+      "translation_bh": "da bi postupali",
       "translation_en": "that may establish"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: قائِمَة (korijen ق – و – م)",
       "lemma": "قائِمَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَآئِمَةً",
-      "translation_bh": "",
+      "translation_bh": "(da će) nastupiti",
       "translation_en": "standing"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv\nOsnovna riječ: قَوْم (korijen ق – و – م)",
       "lemma": "قَوْم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لِقَوْمِهِمْ",
-      "translation_bh": "",
+      "translation_bh": "svom narodu",
       "translation_en": "to their people"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: قائِم (korijen ق – و – م)",
       "lemma": "قائِم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَآئِمًۭا ۚ",
-      "translation_bh": "",
+      "translation_bh": "stojeći",
       "translation_en": "standing"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُونَ = nastavak muške množine\nNominativ\nOsnovna riječ: قائِم (korijen ق – و – م)",
       "lemma": "قائِم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَآئِمُونَ",
-      "translation_bh": "",
+      "translation_bh": "postojani",
       "translation_en": "stand firm"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)\nOsnovna riječ: قامَ (korijen ق – و – م)",
       "lemma": "قامَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "قَامَ",
-      "translation_bh": "",
+      "translation_bh": "ustao je",
       "translation_en": "stood up"
     },
     {
-      "description_bh": "",
+      "description_bh": "Imperativ (zapovijed)\nOsnovna riječ: قامَ (korijen ق – و – م)\nKesra na kraju je zbog spajanja s idućom riječju.",
       "lemma": "قامَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "قُمِ",
-      "translation_bh": "",
+      "translation_bh": "ustani!",
       "translation_en": "Stand"
     },
     {
-      "description_bh": "",
+      "description_bh": "Imperativ (zapovijed)\nOsnovna riječ: قامَ (korijen ق – و – م)",
       "lemma": "قامَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "قُمْ",
-      "translation_bh": "",
+      "translation_bh": "ustani!",
       "translation_en": "Stand up"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)\nOsnovna riječ: اسْتَقامُ (korijen ق – و – م)",
       "lemma": "اسْتَقامُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَسْتَقِيمَ",
-      "translation_bh": "",
+      "translation_bh": "(da) ide pravim putem",
       "translation_en": "take a straight way"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\nOsnovna riječ: تَقْوِيم (korijen ق – و – م)",
       "lemma": "تَقْوِيم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "تَقْوِيمٍۢ",
-      "translation_bh": "",
+      "translation_bh": "skladu / obliku",
       "translation_en": "mould"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: قَيِّمَة (korijen ق – و – م)",
       "lemma": "قَيِّمَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَيِّمَةٌۭ",
-      "translation_bh": "",
+      "translation_bh": "ispravni",
       "translation_en": "correct"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)\nOsnovna riječ: أَقامَ (korijen ق – و – م)",
       "lemma": "أَقامَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيُقِيمُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i (da) obavljaju",
       "translation_en": "and to establish"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\nOsnovna riječ: قَيِّمَة (korijen ق – و – م)",
       "lemma": "قَيِّمَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْقَيِّمَةِ",
-      "translation_bh": "",
+      "translation_bh": "ispravne (vjere)",
       "translation_en": "the correct"
     }
   ]

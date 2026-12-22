@@ -1,287 +1,287 @@
 {
-  "description_bh": "",
+  "description_bh": "غ (ġayn) – ي (yāʾ) – ر (rāʾ). Osnovno značenje: drugačiji, različit.\nOdatle: غَيْر (drugi, osim, ne-), غَيَّرَ (promijeniti).",
   "id": 72,
   "lemmas": [
     {
       "description_bh": "",
       "lemma": "غَيْر",
-      "translation_bh": ""
+      "translation_bh": "osim, drugi, ne-"
     },
     {
-      "description_bh": "",
+      "description_bh": "II glagolska vrsta.",
       "lemma": "يُغَيِّرُ",
-      "translation_bh": ""
+      "translation_bh": "mijenjati"
     },
     {
       "description_bh": "",
       "lemma": "مُغَيِّر",
-      "translation_bh": ""
+      "translation_bh": "onaj koji mijenja"
     },
     {
       "description_bh": "",
       "lemma": "يَتَغَيَّرْ",
-      "translation_bh": ""
+      "translation_bh": "promijeniti se"
     },
     {
-      "description_bh": "",
+      "description_bh": "Vezano za أَغَارَ = izvršiti prepad.",
       "lemma": "مُغِيرَة",
-      "translation_bh": ""
+      "translation_bh": "one koje jurišaju (konji u prepadu)"
     }
   ],
   "root": "غير",
-  "translation_bh": "",
+  "translation_bh": "drugi, drugačiji; mijenjati",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "Genitiv\nOsnovna riječ: غَيْر (korijen غ – ي – ر)",
       "lemma": "غَيْر",
       "occurrences": 10,
       "part_of_speech": "N",
       "text": "غَيْرِ",
-      "translation_bh": "",
+      "translation_bh": "a ne (onih) / osim",
       "translation_en": "not (of)"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ\nOsnovna riječ: غَيْر (korijen غ – ي – ر)",
       "lemma": "غَيْر",
       "occurrences": 39,
       "part_of_speech": "N",
       "text": "غَيْرَ",
-      "translation_bh": "",
+      "translation_bh": "a ne / drugo osim",
       "translation_en": "other (than)"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv\nOsnovna riječ: غَيْر (korijen غ – ي – ر)",
       "lemma": "غَيْر",
       "occurrences": 41,
       "part_of_speech": "N",
       "text": "بِغَيْرِ",
-      "translation_bh": "",
+      "translation_bh": "bez",
       "translation_en": "without (any)"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nGenitiv\nOsnovna riječ: غَيْر (korijen غ – ي – ر)",
       "lemma": "غَيْر",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "لِغَيْرِ",
-      "translation_bh": "",
+      "translation_bh": "nekom drugom osim",
       "translation_en": "to other than"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ\nOsnovna riječ: غَيْر (korijen غ – ي – ر)",
       "lemma": "غَيْر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "غَيْرَهُۥ ۗ",
-      "translation_bh": "",
+      "translation_bh": "drugog osim Njega",
       "translation_en": "other than him"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nفَ = veznik „pa“ / „zato“\nAkuzativ\nOsnovna riječ: غَيْر (korijen غ – ي – ر)",
       "lemma": "غَيْر",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "أَفَغَيْرَ",
-      "translation_bh": "",
+      "translation_bh": "zar nešto drugo osim",
       "translation_en": "So is (it) other than"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nAkuzativ\nOsnovna riječ: غَيْر (korijen غ – ي – ر)",
       "lemma": "غَيْر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "غَيْرَهَا",
-      "translation_bh": "",
+      "translation_bh": "drugi osim nje",
       "translation_en": "for other (than) that"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ\nOsnovna riječ: غَيْر (korijen غ – ي – ر)",
       "lemma": "غَيْر",
       "occurrences": 20,
       "part_of_speech": "N",
       "text": "غَيْرُ",
-      "translation_bh": "",
+      "translation_bh": "osim",
       "translation_en": "other than"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nلَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nOsnovna riječ: يُغَيِّرُ (korijen غ – ي – ر)\nـُنَّ = pojačajni nun uz mušku množinu.",
       "lemma": "يُغَيِّرُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَلَيُغَيِّرُنَّ",
-      "translation_bh": "",
+      "translation_bh": "pa će sigurno mijenjati",
       "translation_en": "so they will surely change"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\nOsnovna riječ: غَيْر (korijen غ – ي – ر)",
       "lemma": "غَيْر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "غَيْرِهِۦٓ ۚ",
-      "translation_bh": "",
+      "translation_bh": "osim toga",
       "translation_en": "other than that"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nGenitiv\nOsnovna riječ: غَيْر (korijen غ – ي – ر)",
       "lemma": "غَيْر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "غَيْرِكُمْ",
-      "translation_bh": "",
+      "translation_bh": "osim vas",
       "translation_en": "other than you"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nAkuzativ\nOsnovna riječ: غَيْر (korijen غ – ي – ر)",
       "lemma": "غَيْر",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "أَغَيْرَ",
-      "translation_bh": "",
+      "translation_bh": "zar osim",
       "translation_en": "Is it other than"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\nOsnovna riječ: غَيْر (korijen غ – ي – ر)",
       "lemma": "غَيْر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "غَيْرِهِۦ ۚ",
-      "translation_bh": "",
+      "translation_bh": "osim toga",
       "translation_en": "other than it"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ\nOsnovna riječ: غَيْر (korijen غ – ي – ر)",
       "lemma": "غَيْر",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "وَغَيْرَ",
-      "translation_bh": "",
+      "translation_bh": "a ne",
       "translation_en": "and not"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ\nOsnovna riječ: غَيْر (korijen غ – ي – ر)",
       "lemma": "غَيْر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "غَيْرُهُۥٓ",
-      "translation_bh": "",
+      "translation_bh": "osim Njega",
       "translation_en": "other than Him"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ\nOsnovna riječ: غَيْر (korijen غ – ي – ر)",
       "lemma": "غَيْر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "غَيْرُهُۥٓ ۚ",
-      "translation_bh": "",
+      "translation_bh": "osim Njega",
       "translation_en": "other than Him"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ\nOsnovna riječ: غَيْر (korijen غ – ي – ر)",
       "lemma": "غَيْر",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "غَيْرُهُۥ ۖ",
-      "translation_bh": "",
+      "translation_bh": "osim Njega",
       "translation_en": "other than Him"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: مُغَيِّر (korijen غ – ي – ر)",
       "lemma": "مُغَيِّر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُغَيِّرًۭا",
-      "translation_bh": "",
+      "translation_bh": "onaj koji mijenja",
       "translation_en": "One Who changes"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)\nOsnovna riječ: يُغَيِّرُ (korijen غ – ي – ر)",
       "lemma": "يُغَيِّرُ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يُغَيِّرُوا۟",
-      "translation_bh": "",
+      "translation_bh": "(da) promijene",
       "translation_en": "they change"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nAkuzativ\nOsnovna riječ: غَيْر (korijen غ – ي – ر)",
       "lemma": "غَيْر",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "غَيْرَكُمْ",
-      "translation_bh": "",
+      "translation_bh": "osim vas",
       "translation_en": "other than you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ\nOsnovna riječ: غَيْر (korijen غ – ي – ر)",
       "lemma": "غَيْر",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "غَيْرُهُۥٓ ۖ",
-      "translation_bh": "",
+      "translation_bh": "osim Njega",
       "translation_en": "other than Him"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nNominativ\nOsnovna riječ: غَيْر (korijen غ – ي – ر)",
       "lemma": "غَيْر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَغَيْرُ",
-      "translation_bh": "",
+      "translation_bh": "a ne",
       "translation_en": "and not"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: يُغَيِّرُ (korijen غ – ي – ر)",
       "lemma": "يُغَيِّرُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُغَيِّرُ",
-      "translation_bh": "",
+      "translation_bh": "mijenja",
       "translation_en": "change"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ\nOsnovna riječ: غَيْر (korijen غ – ي – ر)",
       "lemma": "غَيْر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "غَيْرَهُۥ ۖ",
-      "translation_bh": "",
+      "translation_bh": "drugog osim Njega",
       "translation_en": "other (than) it"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nGenitiv\nOsnovna riječ: غَيْر (korijen غ – ي – ر)",
       "lemma": "غَيْر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَغَيْرِ",
-      "translation_bh": "",
+      "translation_bh": "i ne",
       "translation_en": "and unformed"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِى = zamjenica „moj“\nOsnovna riječ: غَيْر (korijen غ – ي – ر)",
       "lemma": "غَيْر",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "غَيْرِى",
-      "translation_bh": "",
+      "translation_bh": "osim mene",
       "translation_en": "other than me"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)\nOsnovna riječ: يَتَغَيَّرْ (korijen غ – ي – ر)",
       "lemma": "يَتَغَيَّرْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَتَغَيَّرْ",
-      "translation_bh": "",
+      "translation_bh": "promijeniti se",
       "translation_en": "changes"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nٱلْ = određeni član\nـَات = ženski nastavak za množinu\nGenitiv\nOsnovna riječ: مُغِيرَة (korijen غ – ي – ر)",
       "lemma": "مُغِيرَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "فَٱلْمُغِيرَٰتِ",
-      "translation_bh": "",
+      "translation_bh": "i onih (konja) što jurišaju",
       "translation_en": "And the chargers"
     }
   ]

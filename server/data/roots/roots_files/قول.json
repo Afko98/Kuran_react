@@ -1,5 +1,5 @@
 {
-  "description_bh": "",
+  "description_bh": "ق (qāf) – و (wāw) – ل (lām). Osnovno značenje: izgovaranje, govor.\nOdatle: قَالَ (rekao je), قَوْل (riječ, govor), قَائِل (onaj koji govori).",
   "id": 2,
   "lemmas": [
     {
@@ -34,7 +34,7 @@
     }
   ],
   "root": "قول",
-  "translation_bh": "",
+  "translation_bh": "govoriti, reći; riječ",
   "translation_en": "",
   "words": [
     {
@@ -398,57 +398,57 @@
       "translation_en": "And they say"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: قالَ (korijen ق – و – ل)",
       "lemma": "قالَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "تَقُولُ",
-      "translation_bh": "",
+      "translation_bh": "govoriš / ti ćeš reći",
       "translation_en": "you said"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ\nOsnovna riječ: قَوْل (korijen ق – و – ل)",
       "lemma": "قَوْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَوْلَهُمْ",
-      "translation_bh": "",
+      "translation_bh": "njihove riječi",
       "translation_en": "their words"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nPasiv, perfekt (prošlo vrijeme)\nOsnovna riječ: قالَ (korijen ق – و – ل)",
       "lemma": "قالَ",
       "occurrences": 14,
       "part_of_speech": "V",
       "text": "وَقِيلَ",
-      "translation_bh": "",
+      "translation_bh": "i bi rečeno",
       "translation_en": "And it was said"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ\nOsnovna riječ: قَوْل (korijen ق – و – ل)",
       "lemma": "قَوْل",
       "occurrences": 7,
       "part_of_speech": "N",
       "text": "قَوْلَ",
-      "translation_bh": "",
+      "translation_bh": "riječ / govor",
       "translation_en": "(the) saying"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: قالَ (korijen ق – و – ل)",
       "lemma": "قالَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "وَنَقُولُ",
-      "translation_bh": "",
+      "translation_bh": "i reći ćemo",
       "translation_en": "and We will say"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)\nOsnovna riječ: قالَ (korijen ق – و – ل)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَلْيَقُولُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i neka govore",
       "translation_en": "and let them speak"
     },
     {
@@ -457,97 +457,97 @@
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَوْلًۢا",
-      "translation_bh": "",
+      "translation_bh": "riječ / govor / izreka",
       "translation_en": "a word"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nOsnovna riječ: قالَ (korijen ق – و – ل)\nـَنَّ = pojačajni nun („sigurno“).",
       "lemma": "قالَ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "لَيَقُولَنَّ",
-      "translation_bh": "",
+      "translation_bh": "on će sigurno reći",
       "translation_en": "he would surely say"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)\nOsnovna riječ: قالَ (korijen ق – و – ل)",
       "lemma": "قالَ",
       "occurrences": 10,
       "part_of_speech": "V",
       "text": "يَقُولُوا۟",
-      "translation_bh": "",
+      "translation_bh": "(da) kažu",
       "translation_en": "they say"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: قالَ (korijen ق – و – ل)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَقُولُ ۖ",
-      "translation_bh": "",
+      "translation_bh": "govoriš / ti ćeš reći",
       "translation_en": "you say"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\nOsnovna riječ: قَوْل (korijen ق – و – ل)",
       "lemma": "قَوْل",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْقَوْلِ ۚ",
-      "translation_bh": "",
+      "translation_bh": "riječi / govora",
       "translation_en": "the word"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: قِيل (korijen ق – و – ل)",
       "lemma": "قِيل",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "قِيلًۭا",
-      "translation_bh": "",
+      "translation_bh": "po govoru",
       "translation_en": "(in) statement"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\nOsnovna riječ: قَوْل (korijen ق – و – ل)",
       "lemma": "قَوْل",
       "occurrences": 6,
       "part_of_speech": "N",
       "text": "ٱلْقَوْلِ",
-      "translation_bh": "",
+      "translation_bh": "riječi / govora",
       "translation_en": "[the] words"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: قالَ (korijen ق – و – ل)",
       "lemma": "قالَ",
       "occurrences": 7,
       "part_of_speech": "V",
       "text": "فَقَالُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "pa su rekli",
       "translation_en": "for they said"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv\nOsnovna riječ: قَوْل (korijen ق – و – ل)",
       "lemma": "قَوْل",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "وَقَوْلِهِمْ",
-      "translation_bh": "",
+      "translation_bh": "i njihovog govora",
       "translation_en": "and their saying"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: قالَ (korijen ق – و – ل)",
       "lemma": "قالَ",
       "occurrences": 11,
       "part_of_speech": "V",
       "text": "وَيَقُولُ",
-      "translation_bh": "",
+      "translation_bh": "i reći će",
       "translation_en": "And will say"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv\nOsnovna riječ: قَوْل (korijen ق – و – ل)",
       "lemma": "قَوْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَوْلِهِمُ",
-      "translation_bh": "",
+      "translation_bh": "njihovog govora",
       "translation_en": "their saying"
     },
     {
@@ -556,79 +556,79 @@
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "قَالُوا۟ ۘ",
-      "translation_bh": "",
+      "translation_bh": "rekli su",
       "translation_en": "they said"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: قالَ (korijen ق – و – ل)",
       "lemma": "قالَ",
       "occurrences": 12,
       "part_of_speech": "V",
       "text": "فَيَقُولُ",
-      "translation_bh": "",
+      "translation_bh": "pa će reći",
       "translation_en": "and He will say"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتَ = „ti“ (m. r., perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: قالَ (korijen ق – و – ل)",
       "lemma": "قالَ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "قُلْتَ",
-      "translation_bh": "",
+      "translation_bh": "ti si rekao",
       "translation_en": "say"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nKonjunktiv (mensub)\nOsnovna riječ: قالَ (korijen ق – و – ل)",
       "lemma": "قالَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "أَقُولَ",
-      "translation_bh": "",
+      "translation_bh": "(da) kažem",
       "translation_en": "I say"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُ = „ja“ (perfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: قالَ (korijen ق – و – ل)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "قُلْتُهُۥ",
-      "translation_bh": "",
+      "translation_bh": "ja sam to rekao",
       "translation_en": "said it"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُ = „ja“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: قالَ (korijen ق – و – ل)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "قُلْتُ",
-      "translation_bh": "",
+      "translation_bh": "ja sam rekao",
       "translation_en": "I said"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: قالَ (korijen ق – و – ل)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَقَالَ",
-      "translation_bh": "",
+      "translation_bh": "sigurno bi rekao",
       "translation_en": "surely (would) have said"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: قالَ (korijen ق – و – ل)",
       "lemma": "قالَ",
       "occurrences": 5,
       "part_of_speech": "V",
       "text": "نَقُولُ",
-      "translation_bh": "",
+      "translation_bh": "mi kažemo / reći ćemo",
       "translation_en": "We will say"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: قالَ (korijen ق – و – ل)",
       "lemma": "قالَ",
       "occurrences": 11,
       "part_of_speech": "V",
       "text": "فَقَالُوا۟",
-      "translation_bh": "",
+      "translation_bh": "pa su rekli",
       "translation_en": "then they (will) say"
     },
     {
@@ -637,34 +637,34 @@
       "occurrences": 11,
       "part_of_speech": "V",
       "text": "وَقَالُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "i rekli su / i oni su govorili",
       "translation_en": "And they said"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَ = prefiks 3. lice\nقُولُ = korijen glagola\nونَ = sufiks 3. lice množine muškog roda",
       "lemma": "قالَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "يَقُولُونَ ۖ",
-      "translation_bh": "",
+      "translation_bh": "oni govore / oni će govoriti",
       "translation_en": "they say"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: قالَ (korijen ق – و – ل)",
       "lemma": "قالَ",
       "occurrences": 7,
       "part_of_speech": "V",
       "text": "أَقُولُ",
-      "translation_bh": "",
+      "translation_bh": "ja govorim / kažem",
       "translation_en": "(do) I say"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)\nOsnovna riječ: قالَ (korijen ق – و – ل)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِّيَقُولُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "da bi rekli",
       "translation_en": "that they say"
     },
     {
@@ -673,79 +673,79 @@
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَوْلُهُ",
-      "translation_bh": "",
+      "translation_bh": "njegova riječ",
       "translation_en": "His word"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nلِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)\nOsnovna riječ: قالَ (korijen ق – و – ل)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَلِيَقُولُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i da bi rekli",
       "translation_en": "that they (may) say"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)\nOsnovna riječ: قالَ (korijen ق – و – ل)",
       "lemma": "قالَ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "فَقُل",
-      "translation_bh": "",
+      "translation_bh": "pa reci!",
       "translation_en": "then say"
     },
     {
-      "description_bh": "",
+      "description_bh": "سَـ prefiks budućeg vremena „će“\nيَ prefiks 3. lice jednina muškog roda",
       "lemma": "قالَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "سَيَقُولُ",
-      "translation_bh": "",
+      "translation_bh": "on će reći",
       "translation_en": "Will say"
     },
     {
-      "description_bh": "",
+      "description_bh": "imperativ \nوا lice množina muškog roda",
       "lemma": "قالَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "تَقُولُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "vi recite / govorite!",
       "translation_en": "you say"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nأَ / أُ = prefiks 1. lica jednine („ja“)\nJusiv (medžzum)\nOsnovna riječ: قالَ (korijen ق – و – ل)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَأَقُل",
-      "translation_bh": "",
+      "translation_bh": "i (zar ne) rekoh",
       "translation_en": "and [I] say"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَا = nastavak dvojine („njih dvojica“ / „vas dvojica“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: قالَ (korijen ق – و – ل)",
       "lemma": "قالَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "قَالَا",
-      "translation_bh": "",
+      "translation_bh": "njih dvoje rekoše",
       "translation_en": "Both of them said"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: قالَ (korijen ق – و – ل)",
       "lemma": "قالَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "أَتَقُولُونَ",
-      "translation_bh": "",
+      "translation_bh": "zar govorite?",
       "translation_en": "Do you say"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: قالَ (korijen ق – و – ل)",
       "lemma": "قالَ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "وَقَالَتْ",
-      "translation_bh": "",
+      "translation_bh": "i reče (ona) / i rekoše",
       "translation_en": "And (will) say"
     },
     {
@@ -754,7 +754,7 @@
       "occurrences": 5,
       "part_of_speech": "V",
       "text": "۞ قَالَ",
-      "translation_bh": "",
+      "translation_bh": "rekao je",
       "translation_en": "Said"
     },
     {
@@ -763,79 +763,79 @@
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَّقَالُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i rekli su / i oni su govorili",
       "translation_en": "and said"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: قالَ (korijen ق – و – ل)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَقُلْنَا",
-      "translation_bh": "",
+      "translation_bh": "sigurno bismo rekli",
       "translation_en": "surely, we could say"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ\nOsnovna riječ: قَوْل (korijen ق – و – ل)",
       "lemma": "قَوْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَوْلُهُم",
-      "translation_bh": "",
+      "translation_bh": "njihov govor",
       "translation_en": "(is) their saying"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nOsnovna riječ: قالَ (korijen ق – و – ل)\nـُنَّ = pojačajni nun uz mušku množinu.",
       "lemma": "قالَ",
       "occurrences": 9,
       "part_of_speech": "V",
       "text": "لَيَقُولُنَّ",
-      "translation_bh": "",
+      "translation_bh": "oni će sigurno reći",
       "translation_en": "surely they will say"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)\nOsnovna riječ: قالَ (korijen ق – و – ل)\nKesra na kraju je zbog spajanja s idućom riječju (nije ženski rod).",
       "lemma": "قالَ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "وَقُلِ",
-      "translation_bh": "",
+      "translation_bh": "i reci!",
       "translation_en": "And say"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nسَ = čestica budućeg vremena („će“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nOsnovna riječ: قالَ (korijen ق – و – ل)",
       "lemma": "قالَ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "فَسَيَقُولُونَ",
-      "translation_bh": "",
+      "translation_bh": "pa će reći",
       "translation_en": "Then they will say"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ\nOsnovna riječ: قَوْل (korijen ق – و – ل)",
       "lemma": "قَوْل",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "قَوْلُهُمْ ۘ",
-      "translation_bh": "",
+      "translation_bh": "njihov govor",
       "translation_en": "their speech"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nOsnovna riječ: قالَ (korijen ق – و – ل)\nـُنَّ = pojačajni nun uz mušku množinu.",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَّيَقُولُنَّ",
-      "translation_bh": "",
+      "translation_bh": "oni će sigurno reći",
       "translation_en": "they will surely say"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ\nOsnovna riječ: قَوْل (korijen ق – و – ل)",
       "lemma": "قَوْل",
       "occurrences": 12,
       "part_of_speech": "N",
       "text": "ٱلْقَوْلُ",
-      "translation_bh": "",
+      "translation_bh": "riječ",
       "translation_en": "the word"
     },
     {
@@ -844,52 +844,52 @@
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "۞ وَقَالَ",
-      "translation_bh": "",
+      "translation_bh": "i rekao je",
       "translation_en": "And he said"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nGenitiv\nOsnovna riječ: قَوْل (korijen ق – و – ل)",
       "lemma": "قَوْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَوْلِكَ",
-      "translation_bh": "",
+      "translation_bh": "tvog govora / tvojoj riječi",
       "translation_en": "your saying"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: قالَ (korijen ق – و – ل)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَّقُولُ",
-      "translation_bh": "",
+      "translation_bh": "mi kažemo / reći ćemo",
       "translation_en": "we say"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: قائِل (korijen ق – و – ل)",
       "lemma": "قائِل",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "قَآئِلٌۭ",
-      "translation_bh": "",
+      "translation_bh": "onaj koji govori",
       "translation_en": "a speaker"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَ = nastavak ženske množine\nPerfekt (prošlo vrijeme)\nOsnovna riječ: قالَ (korijen ق – و – ل)",
       "lemma": "قالَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "وَقُلْنَ",
-      "translation_bh": "",
+      "translation_bh": "i rekle su",
       "translation_en": "they said"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَ = nastavak ženske množine\nPerfekt (prošlo vrijeme)\nOsnovna riječ: قالَ (korijen ق – و – ل)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "قُلْنَ",
-      "translation_bh": "",
+      "translation_bh": "rekle su",
       "translation_en": "They said"
     },
     {
@@ -898,34 +898,34 @@
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "۞ قَالُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "rekli su",
       "translation_en": "They said"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ\nOsnovna riječ: قَوْل (korijen ق – و – ل)",
       "lemma": "قَوْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَوْلُهُمْ",
-      "translation_bh": "",
+      "translation_bh": "njihov govor",
       "translation_en": "(is) their saying"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ\nOsnovna riječ: قَوْل (korijen ق – و – ل)",
       "lemma": "قَوْل",
       "occurrences": 7,
       "part_of_speech": "N",
       "text": "ٱلْقَوْلَ",
-      "translation_bh": "",
+      "translation_bh": "riječ / govor",
       "translation_en": "the speech"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\nOsnovna riječ: قَوْل (korijen ق – و – ل)",
       "lemma": "قَوْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْقَوْلِ ۗ",
-      "translation_bh": "",
+      "translation_bh": "riječi / govora",
       "translation_en": "the words"
     },
     {
@@ -934,79 +934,79 @@
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "۞ قَالَتْ",
-      "translation_bh": "",
+      "translation_bh": "rekla je",
       "translation_en": "Said"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nGenitiv\nOsnovna riječ: قَوْل (korijen ق – و – ل)",
       "lemma": "قَوْل",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "بِٱلْقَوْلِ",
-      "translation_bh": "",
+      "translation_bh": "riječju",
       "translation_en": "with the firm word"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: قالَ (korijen ق – و – ل)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَقَالُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "sigurno bi rekli",
       "translation_en": "They would surely say"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)\nOsnovna riječ: قالَ (korijen ق – و – ل)",
       "lemma": "قالَ",
       "occurrences": 5,
       "part_of_speech": "V",
       "text": "وَقُلْ",
-      "translation_bh": "",
+      "translation_bh": "i reci!",
       "translation_en": "And say"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nPasiv, perfekt (prošlo vrijeme)\nOsnovna riječ: قالَ (korijen ق – و – ل)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "۞ وَقِيلَ",
-      "translation_bh": "",
+      "translation_bh": "i bi rečeno",
       "translation_en": "And it will be said"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nNominativ\nOsnovna riječ: قَوْل (korijen ق – و – ل)",
       "lemma": "قَوْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَوْلُنَا",
-      "translation_bh": "",
+      "translation_bh": "Naša riječ",
       "translation_en": "Our Word"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nKonjunktiv (mensub)\nOsnovna riječ: قالَ (korijen ق – و – ل)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَّقُولَ",
-      "translation_bh": "",
+      "translation_bh": "(da) kažemo",
       "translation_en": "We say"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nJusiv (medžzum)\nOsnovna riječ: قالَ (korijen ق – و – ل)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَقُل",
-      "translation_bh": "",
+      "translation_bh": "reci (uz لَا: ne reci)",
       "translation_en": "say"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: قالَ (korijen ق – و – ل)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَتَقُولُونَ",
-      "translation_bh": "",
+      "translation_bh": "vi doista govorite",
       "translation_en": "surely say"
     },
     {
@@ -1015,277 +1015,277 @@
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "قُلْنَآ",
-      "translation_bh": "",
+      "translation_bh": "mi govorimo / rekli smo mi",
       "translation_en": "we would have said"
     },
     {
-      "description_bh": "",
+      "description_bh": "سَ = čestica budućeg vremena („će“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: قالَ (korijen ق – و – ل)",
       "lemma": "قالَ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "سَيَقُولُونَ",
-      "translation_bh": "",
+      "translation_bh": "reći će",
       "translation_en": "They say"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nOsnovna riječ: قالَ (korijen ق – و – ل)\nUz لَا: ـَنَّ pojačava zabranu.",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَقُولَنَّ",
-      "translation_bh": "",
+      "translation_bh": "nikako ne reci",
       "translation_en": "say"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nJusiv (medžzum)\nOsnovna riječ: قالَ (korijen ق – و – ل)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَقُلْ",
-      "translation_bh": "",
+      "translation_bh": "(zar ne) rekoh",
       "translation_en": "I say"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nسَ = čestica budućeg vremena („će“)\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: قالَ (korijen ق – و – ل)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَسَنَقُولُ",
-      "translation_bh": "",
+      "translation_bh": "i reći ćemo",
       "translation_en": "And we will speak"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)\nOsnovna riječ: قالَ (korijen ق – و – ل)\nـِى = nastavak za ženski rod („ti“).",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَقُولِىٓ",
-      "translation_bh": "",
+      "translation_bh": "pa reci! (ž. r.)",
       "translation_en": "then say"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِى = zamjenica „moj“\nOsnovna riječ: قَوْل (korijen ق – و – ل)",
       "lemma": "قَوْل",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "قَوْلِى",
-      "translation_bh": "",
+      "translation_bh": "moj govor / moje riječi",
       "translation_en": "my speech"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nتَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: قالَ (korijen ق – و – ل)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَتَقُولُ",
-      "translation_bh": "",
+      "translation_bh": "pa (ona) kaže",
       "translation_en": "and she said"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـَا = nastavak dvojine („njih dvojica“ / „vas dvojica“)\nImperativ (zapovijed)\nOsnovna riječ: قالَ (korijen ق – و – ل)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَقُولَا",
-      "translation_bh": "",
+      "translation_bh": "pa vas dvojica recite!",
       "translation_en": "And speak"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـَا = nastavak dvojine („njih dvojica“ / „vas dvojica“)\nImperativ (zapovijed)\nOsnovna riječ: قالَ (korijen ق – و – ل)",
       "lemma": "قالَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "فَقُولَآ",
-      "translation_bh": "",
+      "translation_bh": "pa vas dvojica recite!",
       "translation_en": "and say"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nKonjunktiv (mensub)\nOsnovna riječ: قالَ (korijen ق – و – ل)",
       "lemma": "قالَ",
       "occurrences": 6,
       "part_of_speech": "V",
       "text": "تَقُولَ",
-      "translation_bh": "",
+      "translation_bh": "(da) ti kažeš / (da) ona kaže",
       "translation_en": "you would say"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: قالَ (korijen ق – و – ل)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَقَالُوا۟",
-      "translation_bh": "",
+      "translation_bh": "sigurno bi rekli",
       "translation_en": "surely they (would) have said"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)\nOsnovna riječ: قالَ (korijen ق – و – ل)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَقُلْ",
-      "translation_bh": "",
+      "translation_bh": "kaže / rekne",
       "translation_en": "says"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nPasiv, imperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: قالَ (korijen ق – و – ل)",
       "lemma": "قالَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "يُقَالُ",
-      "translation_bh": "",
+      "translation_bh": "kaže se / zove se",
       "translation_en": "he is called"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)\nOsnovna riječ: قالَ (korijen ق – و – ل)",
       "lemma": "قالَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "قَـٰلَ",
-      "translation_bh": "",
+      "translation_bh": "rekao je",
       "translation_en": "He said"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)\nOsnovna riječ: قالَ (korijen ق – و – ل)\nKesra na kraju je zbog spajanja s idućom riječju.",
       "lemma": "قالَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "فَقُلِ",
-      "translation_bh": "",
+      "translation_bh": "pa reci!",
       "translation_en": "then say"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nNominativ\nOsnovna riječ: قائِل (korijen ق – و – ل)",
       "lemma": "قائِل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَآئِلُهَا ۖ",
-      "translation_bh": "",
+      "translation_bh": "koji je izgovara",
       "translation_en": "speaks it"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: قالَ (korijen ق – و – ل)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَتَقُولُونَ",
-      "translation_bh": "",
+      "translation_bh": "i govorite",
       "translation_en": "and you said"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: قالَ (korijen ق – و – ل)",
       "lemma": "قالَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "قُلْتُم",
-      "translation_bh": "",
+      "translation_bh": "rekli ste",
       "translation_en": "you said"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)\nOsnovna riječ: قالَ (korijen ق – و – ل)",
       "lemma": "قالَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "فَيَقُولُوا۟",
-      "translation_bh": "",
+      "translation_bh": "pa će reći",
       "translation_en": "Then they will say"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـَا = nastavak dvojine („njih dvojica“ / „vas dvojica“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: قالَ (korijen ق – و – ل)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَقَالَا",
-      "translation_bh": "",
+      "translation_bh": "i njih dvojica rekoše",
       "translation_en": "and they said"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nGenitiv\nOsnovna riječ: قَوْل (korijen ق – و – ل)",
       "lemma": "قَوْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَوْلِهَا",
-      "translation_bh": "",
+      "translation_bh": "njenog govora / njene riječi",
       "translation_en": "her speech"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nOsnovna riječ: قالَ (korijen ق – و – ل)\nـَنَّ = pojačajni nun („sigurno“).",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَنَقُولَنَّ",
-      "translation_bh": "",
+      "translation_bh": "sigurno ćemo reći",
       "translation_en": "we will surely say"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: قالَ (korijen ق – و – ل)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَقَالَتْ",
-      "translation_bh": "",
+      "translation_bh": "pa (ona) reče",
       "translation_en": "so she said"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)\nOsnovna riječ: قالَ (korijen ق – و – ل)\nـَتَا = dvojina ženskog roda.",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "قَالَتَا",
-      "translation_bh": "",
+      "translation_bh": "njih dvije rekoše",
       "translation_en": "They said"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)\nOsnovna riječ: قالَ (korijen ق – و – ل)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَقُولُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "(da) kažu",
       "translation_en": "they say"
     },
     {
-      "description_bh": "",
+      "description_bh": "وا lice množina muškog roda",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَقُولُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "i recite!",
       "translation_en": "and say"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nOsnovna riječ: قالَ (korijen ق – و – ل)\nـَنَّ = pojačajni nun („sigurno“).",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَّيَقُولَنَّ",
-      "translation_bh": "",
+      "translation_bh": "on će sigurno reći",
       "translation_en": "surely will say"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nNominativ\nOsnovna riječ: قَوْل (korijen ق – و – ل)",
       "lemma": "قَوْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَوْلُكُم",
-      "translation_bh": "",
+      "translation_bh": "vaš govor / vaše riječi",
       "translation_en": "(is) your saying"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: قالَ (korijen ق – و – ل)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "قَالَت",
-      "translation_bh": "",
+      "translation_bh": "rekla je",
       "translation_en": "said"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nOsnovna riječ: قائِل (korijen ق – و – ل)",
       "lemma": "قائِل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلْقَآئِلِينَ",
-      "translation_bh": "",
+      "translation_bh": "i onima koji govore",
       "translation_en": "and those who say"
     },
     {
@@ -1294,88 +1294,88 @@
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "قَالُوا۟ ۚ",
-      "translation_bh": "",
+      "translation_bh": "rekli su",
       "translation_en": "they said"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ\nOsnovna riječ: قَوْل (korijen ق – و – ل)",
       "lemma": "قَوْل",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "قَوْلُ",
-      "translation_bh": "",
+      "translation_bh": "riječ",
       "translation_en": "(the) Word"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: قالَ (korijen ق – و – ل)",
       "lemma": "قالَ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "لَيَقُولُونَ",
-      "translation_bh": "",
+      "translation_bh": "oni doista govore",
       "translation_en": "[they] say"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: قالَ (korijen ق – و – ل)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "قَالَهَا",
-      "translation_bh": "",
+      "translation_bh": "rekao je to",
       "translation_en": "said it"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)\nOsnovna riječ: قالَ (korijen ق – و – ل)\nـَتَا = dvojina ženskog roda.",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "قَالَتَآ",
-      "translation_bh": "",
+      "translation_bh": "njih dvije rekoše",
       "translation_en": "They both said"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: قالَ (korijen ق – و – ل)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَّقَالُوا۟",
-      "translation_bh": "",
+      "translation_bh": "sigurno bi rekli",
       "translation_en": "they (would have) said"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)\nOsnovna riječ: قالَ (korijen ق – و – ل)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَتَقُولُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i (da) govorite",
       "translation_en": "and say"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)\nOsnovna riječ: قالَ (korijen ق – و – ل)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "۞ قَـٰلَ",
-      "translation_bh": "",
+      "translation_bh": "rekao je",
       "translation_en": "He said"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\nOsnovna riječ: قِيل (korijen ق – و – ل)",
       "lemma": "قِيل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَقِيلِهِۦ",
-      "translation_bh": "",
+      "translation_bh": "i (tako Mi) njegove riječi",
       "translation_en": "And his saying"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nNominativ, neodređeno (tanvin)\nOsnovna riječ: قَوْل (korijen ق – و – ل)",
       "lemma": "قَوْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَقَوْلٌۭ",
-      "translation_bh": "",
+      "translation_bh": "i riječ",
       "translation_en": "and a word"
     },
     {
@@ -1384,160 +1384,160 @@
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "۞ قَالَتِ",
-      "translation_bh": "",
+      "translation_bh": "rekla je",
       "translation_en": "Say"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\nOsnovna riječ: قَوْل (korijen ق – و – ل)",
       "lemma": "قَوْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَوْلٍ",
-      "translation_bh": "",
+      "translation_bh": "riječi / govora",
       "translation_en": "word"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: قالَ (korijen ق – و – ل)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَتَقُولُ",
-      "translation_bh": "",
+      "translation_bh": "i govoriće (Džehennem)",
       "translation_en": "And it will say"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\nOsnovna riječ: قَوْل (korijen ق – و – ل)",
       "lemma": "قَوْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَوْلٍۢ",
-      "translation_bh": "",
+      "translation_bh": "riječi / govora",
       "translation_en": "a speech"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: تَقَوَّلَ (korijen ق – و – ل)\nV vrsta تَقَوَّلَ: pripisati nekome riječi koje nije rekao.",
       "lemma": "تَقَوَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَقَوَّلَهُۥ ۚ",
-      "translation_bh": "",
+      "translation_bh": "izmislio ga je",
       "translation_en": "He has made it up"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nOsnovna riječ: قالَ (korijen ق – و – ل)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيَقُولُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i (da) govore",
       "translation_en": "and say"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: قالَ (korijen ق – و – ل)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَقُولُ ۚ",
-      "translation_bh": "",
+      "translation_bh": "mi kažemo / reći ćemo",
       "translation_en": "we say"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv\nOsnovna riječ: قَوْل (korijen ق – و – ل)",
       "lemma": "قَوْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لِقَوْلِهِمْ ۖ",
-      "translation_bh": "",
+      "translation_bh": "njihov govor / na njihove riječi",
       "translation_en": "to their speech"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)\nOsnovna riječ: قالَ (korijen ق – و – ل)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَيَقُولَ",
-      "translation_bh": "",
+      "translation_bh": "pa da kaže",
       "translation_en": "and he says"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nAkuzativ\nOsnovna riječ: قَوْل (korijen ق – و – ل)",
       "lemma": "قَوْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَوْلَكُمْ",
-      "translation_bh": "",
+      "translation_bh": "vaš govor / vaše riječi",
       "translation_en": "your speech"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nNominativ\nOsnovna riječ: قَوْل (korijen ق – و – ل)",
       "lemma": "قَوْل",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "لَقَوْلُ",
-      "translation_bh": "",
+      "translation_bh": "doista riječ",
       "translation_en": "surely (the) Word"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv\nOsnovna riječ: قَوْل (korijen ق – و – ل)",
       "lemma": "قَوْل",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "بِقَوْلِ",
-      "translation_bh": "",
+      "translation_bh": "riječ / govor",
       "translation_en": "(is the) word"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)\nOsnovna riječ: تَقَوَّلَ (korijen ق – و – ل)",
       "lemma": "تَقَوَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَقَوَّلَ",
-      "translation_bh": "",
+      "translation_bh": "izmislio je (i pripisao)",
       "translation_en": "he (had) fabricated"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\nOsnovna riječ: أَقاوِيل (korijen ق – و – ل)",
       "lemma": "أَقاوِيل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْأَقَاوِيلِ",
-      "translation_bh": "",
+      "translation_bh": "izmišljene riječi",
       "translation_en": "sayings"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـتُ = „ja“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: قالَ (korijen ق – و – ل)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَقُلْتُ",
-      "translation_bh": "",
+      "translation_bh": "pa rekoh",
       "translation_en": "Then I said"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: قِيل (korijen ق – و – ل)",
       "lemma": "قِيل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قِيلًا",
-      "translation_bh": "",
+      "translation_bh": "po govoru",
       "translation_en": "(for) Word"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nلِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)\nOsnovna riječ: قالَ (korijen ق – و – ل)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَلِيَقُولَ",
-      "translation_bh": "",
+      "translation_bh": "i da kaže",
       "translation_en": "and that may say"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nNominativ, neodređeno (tanvin)\nOsnovna riječ: قَوْل (korijen ق – و – ل)",
       "lemma": "قَوْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لَقَوْلٌۭ",
-      "translation_bh": "",
+      "translation_bh": "doista riječ",
       "translation_en": "(is) surely a Word"
     }
   ]

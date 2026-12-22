@@ -1,130 +1,130 @@
 {
-  "description_bh": "",
+  "description_bh": "ع (ʿayn) – و (wāw) – ن (nūn). Osnovno značenje: pomoć i potpora.",
   "id": 509,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "X glagolska vrsta (ٱسْتَفْعَلَ) često znači „tražiti nešto“.",
       "lemma": "اسْتَعِينُ",
-      "translation_bh": ""
+      "translation_bh": "tražiti pomoć"
     },
     {
       "description_bh": "",
       "lemma": "عَوان",
-      "translation_bh": ""
+      "translation_bh": "srednjih godina"
     },
     {
-      "description_bh": "",
+      "description_bh": "VI glagolska vrsta.",
       "lemma": "تَعاوَنُ",
-      "translation_bh": ""
+      "translation_bh": "međusobno se pomagati"
     },
     {
       "description_bh": "",
       "lemma": "مُسْتَعان",
-      "translation_bh": ""
+      "translation_bh": "onaj od koga se pomoć traži"
     },
     {
-      "description_bh": "",
+      "description_bh": "IV glagolska vrsta.",
       "lemma": "أَعانَ",
-      "translation_bh": ""
+      "translation_bh": "pomoći"
     },
     {
       "description_bh": "",
       "lemma": "ماعُون",
-      "translation_bh": ""
+      "translation_bh": "sitna pomoć, potrepštine koje se posuđuju"
     }
   ],
   "root": "عون",
-  "translation_bh": "",
+  "translation_bh": "pomoć, pomaganje",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: اسْتَعِينُ (korijen ع – و – ن)\nـسْتَـ je dodatak X vrste sa značenjem „tražiti“.",
       "lemma": "اسْتَعِينُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَسْتَعِينُ",
-      "translation_bh": "",
+      "translation_bh": "mi tražimo pomoć",
       "translation_en": "we ask for help"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)\nOsnovna riječ: اسْتَعِينُ (korijen ع – و – ن)",
       "lemma": "اسْتَعِينُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَٱسْتَعِينُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i tražite pomoć!",
       "translation_en": "And seek help"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: عَوان (korijen ع – و – ن)",
       "lemma": "عَوان",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عَوَانٌۢ",
-      "translation_bh": "",
+      "translation_bh": "srednjih godina",
       "translation_en": "middle aged"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)\nOsnovna riječ: اسْتَعِينُ (korijen ع – و – ن)",
       "lemma": "اسْتَعِينُ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "ٱسْتَعِينُوا۟",
-      "translation_bh": "",
+      "translation_bh": "tražite pomoć!",
       "translation_en": "Seek help"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)\nOsnovna riječ: تَعاوَنُ (korijen ع – و – ن)",
       "lemma": "تَعاوَنُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَتَعَاوَنُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i pomažite jedni drugima!",
       "translation_en": "And help one another"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)\nOsnovna riječ: تَعاوَنُ (korijen ع – و – ن)",
       "lemma": "تَعاوَنُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَعَاوَنُوا۟",
-      "translation_bh": "",
+      "translation_bh": "pomažite jedni drugima (uz لَا: ne pomažite)",
       "translation_en": "help one another"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ\nOsnovna riječ: مُسْتَعان (korijen ع – و – ن)",
       "lemma": "مُسْتَعان",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْمُسْتَعَانُ",
-      "translation_bh": "",
+      "translation_bh": "Onaj od koga se pomoć traži",
       "translation_en": "(is) the One sought for help"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nـنِى = zamjenica „mene“, „me“\nImperativ (zapovijed)\nOsnovna riječ: أَعانَ (korijen ع – و – ن)",
       "lemma": "أَعانَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَأَعِينُونِى",
-      "translation_bh": "",
+      "translation_bh": "pa pomozite mi!",
       "translation_en": "but assist me"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: أَعانَ (korijen ع – و – ن)",
       "lemma": "أَعانَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَأَعَانَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "i pomogli su mu",
       "translation_en": "and helped him"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ\nOsnovna riječ: ماعُون (korijen ع – و – ن)",
       "lemma": "ماعُون",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْمَاعُونَ",
-      "translation_bh": "",
+      "translation_bh": "sitnu pomoć (potrepštine)",
       "translation_en": "[the] small kindnesses"
     }
   ]
