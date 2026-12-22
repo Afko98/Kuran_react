@@ -1,5 +1,6 @@
 {
   "page_number": 500,
+  "juz_number": 25,
   "chapters": [
     {
       "chapter_id": 45,
@@ -36,8 +37,7 @@
               "part_of_speech": "V",
               "addons": [],
               "translation_en": "Say",
-              "translation_bh": "reci!",
-              "text": "ﭑ"
+              "translation_bh": "reci!"
             },
             {
               "id": 15888,
@@ -56,8 +56,7 @@
                 "لِّ"
               ],
               "translation_en": "to those who",
-              "translation_bh": "",
-              "text": "ﭒ"
+              "translation_bh": ""
             },
             {
               "id": 15889,
@@ -74,8 +73,7 @@
               "part_of_speech": "V",
               "addons": [],
               "translation_en": "believe",
-              "translation_bh": "",
-              "text": "ﭓ"
+              "translation_bh": "koji vjeruju / povjerovali su"
             },
             {
               "id": 15890,
@@ -92,8 +90,7 @@
               "part_of_speech": "V",
               "addons": [],
               "translation_en": "(to) forgive",
-              "translation_bh": "",
-              "text": "ﭔ"
+              "translation_bh": ""
             },
             {
               "id": 15891,
@@ -112,8 +109,7 @@
                 "لِ"
               ],
               "translation_en": "those who",
-              "translation_bh": "",
-              "text": "ﭕ"
+              "translation_bh": ""
             },
             {
               "id": 15892,
@@ -130,8 +126,7 @@
               "part_of_speech": "",
               "addons": [],
               "translation_en": "(do) not",
-              "translation_bh": "",
-              "text": "ﭖ"
+              "translation_bh": ""
             },
             {
               "id": 15893,
@@ -148,8 +143,7 @@
               "part_of_speech": "V",
               "addons": [],
               "translation_en": "hope",
-              "translation_bh": "",
-              "text": "ﭗ"
+              "translation_bh": ""
             },
             {
               "id": 15894,
@@ -166,8 +160,7 @@
               "part_of_speech": "N",
               "addons": [],
               "translation_en": "(for the) days",
-              "translation_bh": "",
-              "text": "ﭘ"
+              "translation_bh": "dane / danima"
             },
             {
               "id": 15895,
@@ -184,8 +177,7 @@
               "part_of_speech": "N",
               "addons": [],
               "translation_en": "(of) Allah",
-              "translation_bh": "Allaha / od Allaha / Allahov (Genitiv)",
-              "text": "ﭙ"
+              "translation_bh": "Allaha / od Allaha / Allahov (Genitiv)"
             },
             {
               "id": 15896,
@@ -204,8 +196,7 @@
                 "لِ"
               ],
               "translation_en": "that He may recompense",
-              "translation_bh": "",
-              "text": "ﭚ"
+              "translation_bh": ""
             },
             {
               "id": 15897,
@@ -222,8 +213,7 @@
               "part_of_speech": "N",
               "addons": [],
               "translation_en": "a people",
-              "translation_bh": "",
-              "text": "ﭛ"
+              "translation_bh": "narod"
             },
             {
               "id": 15898,
@@ -242,8 +232,7 @@
                 "بِ"
               ],
               "translation_en": "for what",
-              "translation_bh": "",
-              "text": "ﭜ"
+              "translation_bh": ""
             },
             {
               "id": 15899,
@@ -260,8 +249,7 @@
               "part_of_speech": "V",
               "addons": [],
               "translation_en": "they used to",
-              "translation_bh": "",
-              "text": "ﭝ"
+              "translation_bh": "bili su"
             },
             {
               "id": 15900,
@@ -278,8 +266,7 @@
               "part_of_speech": "V",
               "addons": [],
               "translation_en": "earn",
-              "translation_bh": "",
-              "text": "ﭞ"
+              "translation_bh": ""
             },
             {
               "id": 15901,
@@ -296,8 +283,7 @@
               "part_of_speech": "",
               "addons": [],
               "translation_en": "(14)",
-              "translation_bh": "",
-              "text": "ﭟ"
+              "translation_bh": ""
             }
           ],
           "translation": "Reci onima koji vjeruju da oproste onima koji se ne nadaju Allahovim blagodatima da bi On \"nagradio\" te ljude za ono što su radili."
@@ -329,8 +315,7 @@
               "part_of_speech": "",
               "addons": [],
               "translation_en": "Whoever",
-              "translation_bh": "",
-              "text": "ﭠ"
+              "translation_bh": ""
             },
             {
               "id": 17009,
@@ -347,8 +332,7 @@
               "part_of_speech": "V",
               "addons": [],
               "translation_en": "does",
-              "translation_bh": "",
-              "text": "ﭡ"
+              "translation_bh": ""
             },
             {
               "id": 17010,
@@ -365,8 +349,7 @@
               "part_of_speech": "N",
               "addons": [],
               "translation_en": "a righteous deed",
-              "translation_bh": "",
-              "text": "ﭢ"
+              "translation_bh": ""
             },
             {
               "id": 17011,
@@ -386,8 +369,7 @@
                 "لِ"
               ],
               "translation_en": "then it is for his soul",
-              "translation_bh": "",
-              "text": "ﭣﭤ"
+              "translation_bh": ""
             },
             {
               "id": 17013,
@@ -406,8 +388,7 @@
                 "وَ"
               ],
               "translation_en": "and whoever",
-              "translation_bh": "",
-              "text": "ﭥ"
+              "translation_bh": ""
             },
             {
               "id": 17014,
@@ -424,8 +405,7 @@
               "part_of_speech": "V",
               "addons": [],
               "translation_en": "does evil",
-              "translation_bh": "",
-              "text": "ﭦ"
+              "translation_bh": ""
             },
             {
               "id": 17015,
@@ -444,8 +424,7 @@
                 "فَ"
               ],
               "translation_en": "then it (is) against it",
-              "translation_bh": "",
-              "text": "ﭧﭨ"
+              "translation_bh": ""
             },
             {
               "id": 17017,
@@ -462,8 +441,7 @@
               "part_of_speech": "",
               "addons": [],
               "translation_en": "Then",
-              "translation_bh": "",
-              "text": "ﭩ"
+              "translation_bh": ""
             },
             {
               "id": 17018,
@@ -480,8 +458,7 @@
               "part_of_speech": "",
               "addons": [],
               "translation_en": "to",
-              "translation_bh": "",
-              "text": "ﭪ"
+              "translation_bh": ""
             },
             {
               "id": 17019,
@@ -498,8 +475,7 @@
               "part_of_speech": "N",
               "addons": [],
               "translation_en": "your Lord",
-              "translation_bh": "Gospodara vašeg",
-              "text": "ﭫ"
+              "translation_bh": "Gospodara vašeg"
             },
             {
               "id": 17020,
@@ -516,8 +492,7 @@
               "part_of_speech": "V",
               "addons": [],
               "translation_en": "you will be returned",
-              "translation_bh": "",
-              "text": "ﭬ"
+              "translation_bh": ""
             },
             {
               "id": 17021,
@@ -534,8 +509,7 @@
               "part_of_speech": "",
               "addons": [],
               "translation_en": "(15)",
-              "translation_bh": "",
-              "text": "ﭭ"
+              "translation_bh": ""
             }
           ],
           "translation": "Onaj koji čini dobro - sebi ga čini, a onaj koji čini zlo - protiv sebe radi; a na kraju ćete se Gospodaru svome vratiti."
@@ -570,8 +544,7 @@
                 "لَ"
               ],
               "translation_en": "And certainly",
-              "translation_bh": "",
-              "text": "ﭮ"
+              "translation_bh": ""
             },
             {
               "id": 18114,
@@ -588,8 +561,7 @@
               "part_of_speech": "V",
               "addons": [],
               "translation_en": "We gave",
-              "translation_bh": "",
-              "text": "ﭯ"
+              "translation_bh": "dali smo"
             },
             {
               "id": 18115,
@@ -606,8 +578,7 @@
               "part_of_speech": "N",
               "addons": [],
               "translation_en": "(the) Children of Israel",
-              "translation_bh": "",
-              "text": "ﭰ"
+              "translation_bh": ""
             },
             {
               "id": 18116,
@@ -624,8 +595,7 @@
               "part_of_speech": "",
               "addons": [],
               "translation_en": "(the) Children of Israel",
-              "translation_bh": "",
-              "text": "ﭱ"
+              "translation_bh": ""
             },
             {
               "id": 18117,
@@ -644,8 +614,7 @@
                 "ٱلْ"
               ],
               "translation_en": "the Book",
-              "translation_bh": "",
-              "text": "ﭲ"
+              "translation_bh": ""
             },
             {
               "id": 18118,
@@ -665,8 +634,7 @@
                 "ٱلْ"
               ],
               "translation_en": "and the wisdom",
-              "translation_bh": "",
-              "text": "ﭳ"
+              "translation_bh": ""
             },
             {
               "id": 18119,
@@ -686,8 +654,7 @@
                 "ٱل"
               ],
               "translation_en": "and the Prophethood",
-              "translation_bh": "",
-              "text": "ﭴ"
+              "translation_bh": ""
             },
             {
               "id": 18120,
@@ -706,8 +673,7 @@
                 "وَ"
               ],
               "translation_en": "and We provided them",
-              "translation_bh": "",
-              "text": "ﭵ"
+              "translation_bh": ""
             },
             {
               "id": 18121,
@@ -724,8 +690,7 @@
               "part_of_speech": "",
               "addons": [],
               "translation_en": "of",
-              "translation_bh": "",
-              "text": "ﭶ"
+              "translation_bh": ""
             },
             {
               "id": 18122,
@@ -744,8 +709,7 @@
                 "ٱل"
               ],
               "translation_en": "the good things",
-              "translation_bh": "",
-              "text": "ﭷ"
+              "translation_bh": ""
             },
             {
               "id": 18123,
@@ -764,8 +728,7 @@
                 "وَ"
               ],
               "translation_en": "and We preferred them",
-              "translation_bh": "",
-              "text": "ﭸ"
+              "translation_bh": ""
             },
             {
               "id": 18124,
@@ -782,8 +745,7 @@
               "part_of_speech": "",
               "addons": [],
               "translation_en": "over",
-              "translation_bh": "",
-              "text": "ﭹ"
+              "translation_bh": ""
             },
             {
               "id": 18125,
@@ -802,8 +764,7 @@
                 "ٱلْ"
               ],
               "translation_en": "the worlds",
-              "translation_bh": "svjetovima",
-              "text": "ﭺ"
+              "translation_bh": "svjetovima"
             },
             {
               "id": 18126,
@@ -820,8 +781,7 @@
               "part_of_speech": "",
               "addons": [],
               "translation_en": "(16)",
-              "translation_bh": "",
-              "text": "ﭻ"
+              "translation_bh": ""
             }
           ],
           "translation": "Sinovima smo Israilovim Knjigu i vlast, i vjerovjesništvo dali, i iz ljepota ih opskrbili, i nad ostalim svjetovima ih odlikovali!"
@@ -855,8 +815,7 @@
                 "وَ"
               ],
               "translation_en": "And We gave them",
-              "translation_bh": "",
-              "text": "ﭼ"
+              "translation_bh": "i dali smo im"
             },
             {
               "id": 19142,
@@ -873,8 +832,7 @@
               "part_of_speech": "N",
               "addons": [],
               "translation_en": "clear proofs",
-              "translation_bh": "",
-              "text": "ﭽ"
+              "translation_bh": ""
             },
             {
               "id": 19143,
@@ -891,8 +849,7 @@
               "part_of_speech": "",
               "addons": [],
               "translation_en": "of",
-              "translation_bh": "",
-              "text": "ﭾ"
+              "translation_bh": ""
             },
             {
               "id": 19144,
@@ -911,8 +868,7 @@
                 "ٱلْ"
               ],
               "translation_en": "the matter",
-              "translation_bh": "",
-              "text": "ﭿﮀ"
+              "translation_bh": ""
             },
             {
               "id": 19146,
@@ -931,8 +887,7 @@
                 "فَ"
               ],
               "translation_en": "And not",
-              "translation_bh": "",
-              "text": "ﮁ"
+              "translation_bh": ""
             },
             {
               "id": 19147,
@@ -949,8 +904,7 @@
               "part_of_speech": "V",
               "addons": [],
               "translation_en": "they differed",
-              "translation_bh": "",
-              "text": "ﮂ"
+              "translation_bh": ""
             },
             {
               "id": 19148,
@@ -967,8 +921,7 @@
               "part_of_speech": "",
               "addons": [],
               "translation_en": "except",
-              "translation_bh": "",
-              "text": "ﮃ"
+              "translation_bh": ""
             },
             {
               "id": 19149,
@@ -985,8 +938,7 @@
               "part_of_speech": "",
               "addons": [],
               "translation_en": "after",
-              "translation_bh": "",
-              "text": "ﮄ"
+              "translation_bh": ""
             },
             {
               "id": 19150,
@@ -1003,8 +955,7 @@
               "part_of_speech": "N",
               "addons": [],
               "translation_en": "after",
-              "translation_bh": "",
-              "text": "ﮅ"
+              "translation_bh": ""
             },
             {
               "id": 19151,
@@ -1021,8 +972,7 @@
               "part_of_speech": "",
               "addons": [],
               "translation_en": "[what]",
-              "translation_bh": "",
-              "text": "ﮆ"
+              "translation_bh": ""
             },
             {
               "id": 19152,
@@ -1039,8 +989,7 @@
               "part_of_speech": "V",
               "addons": [],
               "translation_en": "came to them",
-              "translation_bh": "",
-              "text": "ﮇ"
+              "translation_bh": ""
             },
             {
               "id": 19153,
@@ -1059,8 +1008,7 @@
                 "ٱلْ"
               ],
               "translation_en": "the knowledge",
-              "translation_bh": "(to) znanje",
-              "text": "ﮈ"
+              "translation_bh": "(to) znanje"
             },
             {
               "id": 19154,
@@ -1077,8 +1025,7 @@
               "part_of_speech": "N",
               "addons": [],
               "translation_en": "(out of) envy",
-              "translation_bh": "",
-              "text": "ﮉ"
+              "translation_bh": ""
             },
             {
               "id": 19155,
@@ -1095,8 +1042,7 @@
               "part_of_speech": "N",
               "addons": [],
               "translation_en": "between themselves",
-              "translation_bh": "",
-              "text": "ﮊﮋ"
+              "translation_bh": ""
             },
             {
               "id": 19157,
@@ -1113,8 +1059,7 @@
               "part_of_speech": "",
               "addons": [],
               "translation_en": "Indeed",
-              "translation_bh": "",
-              "text": "ﮌ"
+              "translation_bh": ""
             },
             {
               "id": 19158,
@@ -1131,8 +1076,7 @@
               "part_of_speech": "N",
               "addons": [],
               "translation_en": "your Lord",
-              "translation_bh": "Gospodar tvoj",
-              "text": "ﮍ"
+              "translation_bh": "Gospodar tvoj"
             },
             {
               "id": 19159,
@@ -1149,8 +1093,7 @@
               "part_of_speech": "V",
               "addons": [],
               "translation_en": "will judge",
-              "translation_bh": "",
-              "text": "ﮎ"
+              "translation_bh": ""
             },
             {
               "id": 19160,
@@ -1167,8 +1110,7 @@
               "part_of_speech": "N",
               "addons": [],
               "translation_en": "between them",
-              "translation_bh": "",
-              "text": "ﮏ"
+              "translation_bh": ""
             },
             {
               "id": 19161,
@@ -1185,8 +1127,7 @@
               "part_of_speech": "N",
               "addons": [],
               "translation_en": "(on the) Day",
-              "translation_bh": "",
-              "text": "ﮐ"
+              "translation_bh": "na Dan / onoga Dana"
             },
             {
               "id": 19162,
@@ -1205,8 +1146,7 @@
                 "ٱلْ"
               ],
               "translation_en": "(of) the Resurrection",
-              "translation_bh": "",
-              "text": "ﮑ"
+              "translation_bh": "Sudnjeg dana"
             },
             {
               "id": 19163,
@@ -1223,8 +1163,7 @@
               "part_of_speech": "",
               "addons": [],
               "translation_en": "about what",
-              "translation_bh": "",
-              "text": "ﮒ"
+              "translation_bh": ""
             },
             {
               "id": 19164,
@@ -1241,8 +1180,7 @@
               "part_of_speech": "V",
               "addons": [],
               "translation_en": "they used to",
-              "translation_bh": "",
-              "text": "ﮓ"
+              "translation_bh": "bili su"
             },
             {
               "id": 19165,
@@ -1259,8 +1197,7 @@
               "part_of_speech": "",
               "addons": [],
               "translation_en": "therein",
-              "translation_bh": "",
-              "text": "ﮔ"
+              "translation_bh": ""
             },
             {
               "id": 19166,
@@ -1277,8 +1214,7 @@
               "part_of_speech": "V",
               "addons": [],
               "translation_en": "differ",
-              "translation_bh": "",
-              "text": "ﮕ"
+              "translation_bh": ""
             },
             {
               "id": 19167,
@@ -1295,8 +1231,7 @@
               "part_of_speech": "",
               "addons": [],
               "translation_en": "(17)",
-              "translation_bh": "",
-              "text": "ﮖ"
+              "translation_bh": ""
             }
           ],
           "translation": "I jasne smo im dokaze o vjeri dali, a oni su se podvojili baš onda kad su do saznanja došli, i to zbog neprijateljstva i međusobne zavisti. Gospodar tvoj će im na Kijametskom danu sigurno presuditi u vezi s onim u čemu su se razilazili."
@@ -1328,8 +1263,7 @@
               "part_of_speech": "",
               "addons": [],
               "translation_en": "Then",
-              "translation_bh": "",
-              "text": "ﮗ"
+              "translation_bh": ""
             },
             {
               "id": 20256,
@@ -1346,8 +1280,7 @@
               "part_of_speech": "V",
               "addons": [],
               "translation_en": "We put you",
-              "translation_bh": "",
-              "text": "ﮘ"
+              "translation_bh": ""
             },
             {
               "id": 20257,
@@ -1364,8 +1297,7 @@
               "part_of_speech": "",
               "addons": [],
               "translation_en": "on",
-              "translation_bh": "",
-              "text": "ﮙ"
+              "translation_bh": ""
             },
             {
               "id": 20258,
@@ -1382,8 +1314,7 @@
               "part_of_speech": "N",
               "addons": [],
               "translation_en": "an ordained way",
-              "translation_bh": "",
-              "text": "ﮚ"
+              "translation_bh": ""
             },
             {
               "id": 20259,
@@ -1400,8 +1331,7 @@
               "part_of_speech": "",
               "addons": [],
               "translation_en": "of",
-              "translation_bh": "",
-              "text": "ﮛ"
+              "translation_bh": ""
             },
             {
               "id": 20260,
@@ -1420,8 +1350,7 @@
                 "ٱلْ"
               ],
               "translation_en": "the matter",
-              "translation_bh": "",
-              "text": "ﮜ"
+              "translation_bh": ""
             },
             {
               "id": 20261,
@@ -1440,8 +1369,7 @@
                 "فَ"
               ],
               "translation_en": "so follow it",
-              "translation_bh": "",
-              "text": "ﮝ"
+              "translation_bh": ""
             },
             {
               "id": 20262,
@@ -1460,8 +1388,7 @@
                 "وَ"
               ],
               "translation_en": "and (do) not",
-              "translation_bh": "",
-              "text": "ﮞ"
+              "translation_bh": ""
             },
             {
               "id": 20263,
@@ -1478,8 +1405,7 @@
               "part_of_speech": "V",
               "addons": [],
               "translation_en": "follow",
-              "translation_bh": "",
-              "text": "ﮟ"
+              "translation_bh": ""
             },
             {
               "id": 20264,
@@ -1496,8 +1422,7 @@
               "part_of_speech": "N",
               "addons": [],
               "translation_en": "(the) desires",
-              "translation_bh": "",
-              "text": "ﮠ"
+              "translation_bh": ""
             },
             {
               "id": 20265,
@@ -1514,8 +1439,7 @@
               "part_of_speech": "",
               "addons": [],
               "translation_en": "(of) those who",
-              "translation_bh": "",
-              "text": "ﮡ"
+              "translation_bh": ""
             },
             {
               "id": 20266,
@@ -1532,8 +1456,7 @@
               "part_of_speech": "",
               "addons": [],
               "translation_en": "(do) not",
-              "translation_bh": "",
-              "text": "ﮢ"
+              "translation_bh": ""
             },
             {
               "id": 20267,
@@ -1550,8 +1473,7 @@
               "part_of_speech": "V",
               "addons": [],
               "translation_en": "know",
-              "translation_bh": "oni znaju",
-              "text": "ﮣ"
+              "translation_bh": "oni znaju"
             },
             {
               "id": 20268,
@@ -1568,8 +1490,7 @@
               "part_of_speech": "",
               "addons": [],
               "translation_en": "(18)",
-              "translation_bh": "",
-              "text": "ﮤ"
+              "translation_bh": ""
             }
           ],
           "translation": "A tebi smo poslije odredili da u vjeri ideš pravcem određenim, zato ga slijedi i ne povodi se za hirovima onih koji ne znaju,"
@@ -1601,8 +1522,7 @@
               "part_of_speech": "",
               "addons": [],
               "translation_en": "Indeed, they",
-              "translation_bh": "",
-              "text": "ﮥ"
+              "translation_bh": ""
             },
             {
               "id": 21359,
@@ -1619,8 +1539,7 @@
               "part_of_speech": "",
               "addons": [],
               "translation_en": "never",
-              "translation_bh": "",
-              "text": "ﮦ"
+              "translation_bh": ""
             },
             {
               "id": 21360,
@@ -1637,8 +1556,7 @@
               "part_of_speech": "V",
               "addons": [],
               "translation_en": "will avail",
-              "translation_bh": "",
-              "text": "ﮧ"
+              "translation_bh": ""
             },
             {
               "id": 21361,
@@ -1655,8 +1573,7 @@
               "part_of_speech": "",
               "addons": [],
               "translation_en": "you",
-              "translation_bh": "",
-              "text": "ﮨ"
+              "translation_bh": ""
             },
             {
               "id": 21362,
@@ -1673,8 +1590,7 @@
               "part_of_speech": "",
               "addons": [],
               "translation_en": "against",
-              "translation_bh": "",
-              "text": "ﮩ"
+              "translation_bh": ""
             },
             {
               "id": 21363,
@@ -1691,8 +1607,7 @@
               "part_of_speech": "N",
               "addons": [],
               "translation_en": "Allah",
-              "translation_bh": "Allaha / od Allaha / Allahov (Genitiv)",
-              "text": "ﮪ"
+              "translation_bh": "Allaha / od Allaha / Allahov (Genitiv)"
             },
             {
               "id": 21364,
@@ -1709,8 +1624,7 @@
               "part_of_speech": "N",
               "addons": [],
               "translation_en": "(in) anything",
-              "translation_bh": "",
-              "text": "ﮫﮬ"
+              "translation_bh": ""
             },
             {
               "id": 21366,
@@ -1729,8 +1643,7 @@
                 "وَ"
               ],
               "translation_en": "And indeed",
-              "translation_bh": "",
-              "text": "ﮭ"
+              "translation_bh": ""
             },
             {
               "id": 21367,
@@ -1749,8 +1662,7 @@
                 "ٱل"
               ],
               "translation_en": "the wrongdoers",
-              "translation_bh": "",
-              "text": "ﮮ"
+              "translation_bh": ""
             },
             {
               "id": 21368,
@@ -1767,8 +1679,7 @@
               "part_of_speech": "N",
               "addons": [],
               "translation_en": "some of them",
-              "translation_bh": "",
-              "text": "ﮯ"
+              "translation_bh": ""
             },
             {
               "id": 21369,
@@ -1785,8 +1696,7 @@
               "part_of_speech": "N",
               "addons": [],
               "translation_en": "(are) allies",
-              "translation_bh": "",
-              "text": "ﮰ"
+              "translation_bh": ""
             },
             {
               "id": 21370,
@@ -1803,8 +1713,7 @@
               "part_of_speech": "N",
               "addons": [],
               "translation_en": "(of) others",
-              "translation_bh": "",
-              "text": "ﮱﯓ"
+              "translation_bh": ""
             },
             {
               "id": 21372,
@@ -1823,8 +1732,7 @@
                 "وَ"
               ],
               "translation_en": "and Allah",
-              "translation_bh": "I Allah",
-              "text": "ﯔ"
+              "translation_bh": "I Allah"
             },
             {
               "id": 21373,
@@ -1841,8 +1749,7 @@
               "part_of_speech": "N",
               "addons": [],
               "translation_en": "(is the) Protector",
-              "translation_bh": "",
-              "text": "ﯕ"
+              "translation_bh": ""
             },
             {
               "id": 21374,
@@ -1861,8 +1768,7 @@
                 "ٱلْ"
               ],
               "translation_en": "(of) the righteous",
-              "translation_bh": "",
-              "text": "ﯖ"
+              "translation_bh": ""
             },
             {
               "id": 21375,
@@ -1879,8 +1785,7 @@
               "part_of_speech": "",
               "addons": [],
               "translation_en": "(19)",
-              "translation_bh": "",
-              "text": "ﯗ"
+              "translation_bh": ""
             }
           ],
           "translation": "oni te, zbilja, od Allaha nimalo odbraniti ne mogu! Zulumćari su jedni drugima zaštitnici, a Allah je zaštitnik bogobojaznih."
@@ -1914,8 +1819,7 @@
                 "هَٰ"
               ],
               "translation_en": "This",
-              "translation_bh": "",
-              "text": "ﯘ"
+              "translation_bh": ""
             },
             {
               "id": 22409,
@@ -1932,8 +1836,7 @@
               "part_of_speech": "N",
               "addons": [],
               "translation_en": "(is) enlightenment",
-              "translation_bh": "",
-              "text": "ﯙ"
+              "translation_bh": ""
             },
             {
               "id": 22410,
@@ -1953,8 +1856,7 @@
                 "ل"
               ],
               "translation_en": "for mankind",
-              "translation_bh": "",
-              "text": "ﯚ"
+              "translation_bh": ""
             },
             {
               "id": 22411,
@@ -1973,8 +1875,7 @@
                 "وَ"
               ],
               "translation_en": "and guidance",
-              "translation_bh": "",
-              "text": "ﯛ"
+              "translation_bh": "i uputa"
             },
             {
               "id": 22412,
@@ -1993,8 +1894,7 @@
                 "وَ"
               ],
               "translation_en": "and mercy",
-              "translation_bh": "i Milost",
-              "text": "ﯜ"
+              "translation_bh": "i Milost"
             },
             {
               "id": 22413,
@@ -2013,8 +1913,7 @@
                 "لِّ"
               ],
               "translation_en": "for a people",
-              "translation_bh": "",
-              "text": "ﯝ"
+              "translation_bh": "za ljude (narod) koji"
             },
             {
               "id": 22414,
@@ -2031,8 +1930,7 @@
               "part_of_speech": "V",
               "addons": [],
               "translation_en": "who are certain",
-              "translation_bh": "",
-              "text": "ﯞ"
+              "translation_bh": ""
             },
             {
               "id": 22415,
@@ -2049,8 +1947,7 @@
               "part_of_speech": "",
               "addons": [],
               "translation_en": "(20)",
-              "translation_bh": "",
-              "text": "ﯟ"
+              "translation_bh": ""
             }
           ],
           "translation": "Ovaj Kur' an putokaz je ljudima, i uputa i milost onima koji čvrsto vjeruju."
@@ -2082,8 +1979,7 @@
               "part_of_speech": "",
               "addons": [],
               "translation_en": "Do",
-              "translation_bh": "",
-              "text": "ﯠ"
+              "translation_bh": ""
             },
             {
               "id": 23540,
@@ -2100,8 +1996,7 @@
               "part_of_speech": "V",
               "addons": [],
               "translation_en": "think",
-              "translation_bh": "",
-              "text": "ﯡ"
+              "translation_bh": ""
             },
             {
               "id": 23541,
@@ -2118,8 +2013,7 @@
               "part_of_speech": "",
               "addons": [],
               "translation_en": "those who",
-              "translation_bh": "",
-              "text": "ﯢ"
+              "translation_bh": ""
             },
             {
               "id": 23542,
@@ -2136,8 +2030,7 @@
               "part_of_speech": "V",
               "addons": [],
               "translation_en": "commit",
-              "translation_bh": "",
-              "text": "ﯣ"
+              "translation_bh": ""
             },
             {
               "id": 23543,
@@ -2156,8 +2049,7 @@
                 "ٱل"
               ],
               "translation_en": "evil deeds",
-              "translation_bh": "",
-              "text": "ﯤ"
+              "translation_bh": ""
             },
             {
               "id": 23544,
@@ -2174,8 +2066,7 @@
               "part_of_speech": "",
               "addons": [],
               "translation_en": "that",
-              "translation_bh": "",
-              "text": "ﯥ"
+              "translation_bh": ""
             },
             {
               "id": 23545,
@@ -2192,8 +2083,7 @@
               "part_of_speech": "V",
               "addons": [],
               "translation_en": "We will make them",
-              "translation_bh": "",
-              "text": "ﯦ"
+              "translation_bh": ""
             },
             {
               "id": 23546,
@@ -2212,8 +2102,7 @@
                 "كَ"
               ],
               "translation_en": "like those who",
-              "translation_bh": "",
-              "text": "ﯧ"
+              "translation_bh": ""
             },
             {
               "id": 23547,
@@ -2230,8 +2119,7 @@
               "part_of_speech": "V",
               "addons": [],
               "translation_en": "believed",
-              "translation_bh": "",
-              "text": "ﯨ"
+              "translation_bh": "koji vjeruju / povjerovali su"
             },
             {
               "id": 23548,
@@ -2250,8 +2138,7 @@
                 "وَ"
               ],
               "translation_en": "and did",
-              "translation_bh": "",
-              "text": "ﯩ"
+              "translation_bh": ""
             },
             {
               "id": 23549,
@@ -2270,8 +2157,7 @@
                 "ٱل"
               ],
               "translation_en": "righteous deeds",
-              "translation_bh": "",
-              "text": "ﯪ"
+              "translation_bh": ""
             },
             {
               "id": 23550,
@@ -2288,8 +2174,7 @@
               "part_of_speech": "N",
               "addons": [],
               "translation_en": "equal",
-              "translation_bh": "",
-              "text": "ﯫ"
+              "translation_bh": ""
             },
             {
               "id": 23551,
@@ -2306,8 +2191,7 @@
               "part_of_speech": "N",
               "addons": [],
               "translation_en": "(in) their life",
-              "translation_bh": "",
-              "text": "ﯬ"
+              "translation_bh": ""
             },
             {
               "id": 23552,
@@ -2326,8 +2210,7 @@
                 "وَ"
               ],
               "translation_en": "and their death",
-              "translation_bh": "",
-              "text": "ﯭﯮ"
+              "translation_bh": ""
             },
             {
               "id": 23554,
@@ -2344,8 +2227,7 @@
               "part_of_speech": "V",
               "addons": [],
               "translation_en": "Evil is",
-              "translation_bh": "",
-              "text": "ﯯ"
+              "translation_bh": ""
             },
             {
               "id": 23555,
@@ -2362,8 +2244,7 @@
               "part_of_speech": "",
               "addons": [],
               "translation_en": "what",
-              "translation_bh": "",
-              "text": "ﯰ"
+              "translation_bh": ""
             },
             {
               "id": 23556,
@@ -2380,8 +2261,7 @@
               "part_of_speech": "V",
               "addons": [],
               "translation_en": "they judge",
-              "translation_bh": "",
-              "text": "ﯱ"
+              "translation_bh": ""
             },
             {
               "id": 23557,
@@ -2398,8 +2278,7 @@
               "part_of_speech": "",
               "addons": [],
               "translation_en": "(21)",
-              "translation_bh": "",
-              "text": "ﯲ"
+              "translation_bh": ""
             }
           ],
           "translation": "Misle li oni koji čine zla djela da ćemo s njima postupiti jednako kao s onima koji vjeruju i dobra djela čine, da će u ovom životu i nakon smrti biti isti?! Kako loše rasuđuju!"
@@ -2433,8 +2312,7 @@
                 "وَ"
               ],
               "translation_en": "And Allah created",
-              "translation_bh": "",
-              "text": "ﯳ"
+              "translation_bh": ""
             },
             {
               "id": 24576,
@@ -2451,8 +2329,7 @@
               "part_of_speech": "N",
               "addons": [],
               "translation_en": "And Allah created",
-              "translation_bh": "Allah (Nomenativ)",
-              "text": "ﯴ"
+              "translation_bh": "Allah (Nomenativ)"
             },
             {
               "id": 24577,
@@ -2471,8 +2348,7 @@
                 "ٱل"
               ],
               "translation_en": "the heavens",
-              "translation_bh": "",
-              "text": "ﯵ"
+              "translation_bh": "nebesa / nebesâ"
             },
             {
               "id": 24578,
@@ -2492,8 +2368,7 @@
                 "ٱلْ"
               ],
               "translation_en": "and the earth",
-              "translation_bh": "",
-              "text": "ﯶ"
+              "translation_bh": ""
             },
             {
               "id": 24579,
@@ -2513,8 +2388,7 @@
                 "ٱلْ"
               ],
               "translation_en": "in truth",
-              "translation_bh": "",
-              "text": "ﯷ"
+              "translation_bh": ""
             },
             {
               "id": 24580,
@@ -2534,8 +2408,7 @@
                 "لِ"
               ],
               "translation_en": "and that may be recompensed",
-              "translation_bh": "",
-              "text": "ﯸ"
+              "translation_bh": ""
             },
             {
               "id": 24581,
@@ -2552,8 +2425,7 @@
               "part_of_speech": "N",
               "addons": [],
               "translation_en": "every",
-              "translation_bh": "",
-              "text": "ﯹ"
+              "translation_bh": ""
             },
             {
               "id": 24582,
@@ -2570,8 +2442,7 @@
               "part_of_speech": "N",
               "addons": [],
               "translation_en": "soul",
-              "translation_bh": "",
-              "text": "ﯺ"
+              "translation_bh": ""
             },
             {
               "id": 24583,
@@ -2590,8 +2461,7 @@
                 "بِ"
               ],
               "translation_en": "for what",
-              "translation_bh": "",
-              "text": "ﯻ"
+              "translation_bh": ""
             },
             {
               "id": 24584,
@@ -2608,8 +2478,7 @@
               "part_of_speech": "V",
               "addons": [],
               "translation_en": "it has earned",
-              "translation_bh": "",
-              "text": "ﯼ"
+              "translation_bh": ""
             },
             {
               "id": 24585,
@@ -2628,8 +2497,7 @@
                 "وَ"
               ],
               "translation_en": "and they",
-              "translation_bh": "",
-              "text": "ﯽ"
+              "translation_bh": ""
             },
             {
               "id": 24586,
@@ -2646,8 +2514,7 @@
               "part_of_speech": "",
               "addons": [],
               "translation_en": "will not be wronged",
-              "translation_bh": "",
-              "text": "ﯾ"
+              "translation_bh": ""
             },
             {
               "id": 24587,
@@ -2664,8 +2531,7 @@
               "part_of_speech": "V",
               "addons": [],
               "translation_en": "will not be wronged",
-              "translation_bh": "",
-              "text": "ﯿ"
+              "translation_bh": ""
             },
             {
               "id": 24588,
@@ -2682,8 +2548,7 @@
               "part_of_speech": "",
               "addons": [],
               "translation_en": "(22)",
-              "translation_bh": "",
-              "text": "ﰀ"
+              "translation_bh": ""
             }
           ],
           "translation": "A Allah je nebesa i Zemlju s Istinom stvorio i zato da bi svaka osoba bila nagrađena ili kažnjena prema onom šta je zaradila, i njima zulum učinjen neće biti."
