@@ -1,417 +1,417 @@
 {
-  "description_bh": "",
+  "description_bh": "ك (kāf) – ل (lām) – ل (lām). Osnovna ideja: obuhvatanje cjeline.",
   "id": 17,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "كُلَّ + مَا",
       "lemma": "كُلَّما",
-      "translation_bh": ""
+      "translation_bh": "kad god"
     },
     {
-      "description_bh": "",
+      "description_bh": "Uz neodređenu imenicu znači „svaki“, a uz određenu imenicu ili zamjenicu „sav, cijeli“.",
       "lemma": "كُلّ",
-      "translation_bh": ""
+      "translation_bh": "svaki, sav"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pravni termin iz nasljednog prava.",
       "lemma": "كَلالَة",
-      "translation_bh": ""
+      "translation_bh": "kelala (umrli bez potomka i oca)"
     },
     {
       "description_bh": "",
       "lemma": "كَلّ",
-      "translation_bh": ""
+      "translation_bh": "teret, breme"
     }
   ],
   "root": "كلل",
-  "translation_bh": "",
+  "translation_bh": "sav, svaki",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "كُلَّمَا = كُلَّ + مَا",
       "lemma": "كُلَّما",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "كُلَّمَآ",
-      "translation_bh": "",
+      "translation_bh": "kad god",
       "translation_en": "Whenever"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv\nOsnovna riječ: كُلّ (korijen ك – ل – ل)",
       "lemma": "كُلّ",
       "occurrences": 123,
       "part_of_speech": "N",
       "text": "كُلِّ",
-      "translation_bh": "",
+      "translation_bh": "svake / svakoj",
       "translation_en": "every"
     },
     {
-      "description_bh": "",
+      "description_bh": "كُلَّمَا = كُلَّ + مَا",
       "lemma": "كُلَّما",
       "occurrences": 7,
       "part_of_speech": "N",
       "text": "كُلَّمَا",
-      "translation_bh": "",
+      "translation_bh": "kad god",
       "translation_en": "Every time"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv\nOsnovna riječ: كُلّ (korijen ك – ل – ل)\nبِكُلِّ شَيْءٍ عَلِيمٌ = „sve dobro zna“.",
       "lemma": "كُلّ",
       "occurrences": 33,
       "part_of_speech": "N",
       "text": "بِكُلِّ",
-      "translation_bh": "",
+      "translation_bh": "svaku / o svemu",
       "translation_en": "of every"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nOsnovna riječ: كُلّ (korijen ك – ل – ل)",
       "lemma": "كُلّ",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "كُلَّهَا",
-      "translation_bh": "",
+      "translation_bh": "sva (ona)",
       "translation_en": "all of them"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ\nOsnovna riječ: كُلّ (korijen ك – ل – ل)",
       "lemma": "كُلّ",
       "occurrences": 46,
       "part_of_speech": "N",
       "text": "كُلُّ",
-      "translation_bh": "",
+      "translation_bh": "svaki / svi",
       "translation_en": "all"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nفَ = veznik „pa“ / „zato“\nOsnovna riječ: كُلَّما (korijen ك – ل – ل)",
       "lemma": "كُلَّما",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَفَكُلَّمَا",
-      "translation_bh": "",
+      "translation_bh": "zar kad god",
       "translation_en": "Is it (not) so (that) whenever"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nوَ = veznik „i“ / „a“\nOsnovna riječ: كُلَّما (korijen ك – ل – ل)",
       "lemma": "كُلَّما",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَوَكُلَّمَا",
-      "translation_bh": "",
+      "translation_bh": "zar kad god",
       "translation_en": "And is (it not that) whenever"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: كُلّ (korijen ك – ل – ل)",
       "lemma": "كُلّ",
       "occurrences": 19,
       "part_of_speech": "N",
       "text": "كُلٌّۭ",
-      "translation_bh": "",
+      "translation_bh": "svi / svaki",
       "translation_en": "All"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nلِ = prijedlog „za“, „radi“, „pripada“\nGenitiv, neodređeno (tanvin)\nOsnovna riječ: كُلّ (korijen ك – ل – ل)",
       "lemma": "كُلّ",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "وَلِكُلٍّۢ",
-      "translation_bh": "",
+      "translation_bh": "i svakome",
       "translation_en": "And for everyone"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ\nOsnovna riječ: كُلّ (korijen ك – ل – ل)",
       "lemma": "كُلّ",
       "occurrences": 49,
       "part_of_speech": "N",
       "text": "كُلَّ",
-      "translation_bh": "",
+      "translation_bh": "svaku",
       "translation_en": "every"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: كُلّ (korijen ك – ل – ل)",
       "lemma": "كُلّ",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "كُلٌّ",
-      "translation_bh": "",
+      "translation_bh": "svi / svaki",
       "translation_en": "All"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ\nOsnovna riječ: كُلّ (korijen ك – ل – ل)",
       "lemma": "كُلّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "۞ كُلُّ",
-      "translation_bh": "",
+      "translation_bh": "svaki / svi",
       "translation_en": "All"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\nOsnovna riječ: كُلّ (korijen ك – ل – ل)",
       "lemma": "كُلّ",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "كُلِّهِۦ",
-      "translation_bh": "",
+      "translation_bh": "cijele / sve",
       "translation_en": "all of it"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ\nOsnovna riječ: كُلّ (korijen ك – ل – ل)",
       "lemma": "كُلّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كُلَّهُۥ",
-      "translation_bh": "",
+      "translation_bh": "svu / sve",
       "translation_en": "all (of) it"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nGenitiv\nOsnovna riječ: كُلّ (korijen ك – ل – ل)",
       "lemma": "كُلّ",
       "occurrences": 12,
       "part_of_speech": "N",
       "text": "لِكُلِّ",
-      "translation_bh": "",
+      "translation_bh": "svakom / za svaki",
       "translation_en": "for each"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: كَلالَة (korijen ك – ل – ل)",
       "lemma": "كَلالَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كَلَـٰلَةً",
-      "translation_bh": "",
+      "translation_bh": "kelala (bez potomka i oca)",
       "translation_en": "(has) no parent or child"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nلِ = prijedlog „za“, „radi“, „pripada“\nGenitiv\nOsnovna riječ: كُلّ (korijen ك – ل – ل)",
       "lemma": "كُلّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "فَلِكُلِّ",
-      "translation_bh": "",
+      "translation_bh": "pa svakom",
       "translation_en": "then for each"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ, neodređeno (tanvin)\nOsnovna riječ: كُلّ (korijen ك – ل – ل)",
       "lemma": "كُلّ",
       "occurrences": 8,
       "part_of_speech": "N",
       "text": "وَكُلًّۭا",
-      "translation_bh": "",
+      "translation_bh": "a svima",
       "translation_en": "And (to) all"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: كُلّ (korijen ك – ل – ل)",
       "lemma": "كُلّ",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "كُلًّۭا",
-      "translation_bh": "",
+      "translation_bh": "svakog / sve",
       "translation_en": "each (of them)"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\nOsnovna riječ: كَلالَة (korijen ك – ل – ل)",
       "lemma": "كَلالَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْكَلَـٰلَةِ ۚ",
-      "translation_bh": "",
+      "translation_bh": "kelali",
       "translation_en": "the Kalala"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nGenitiv, neodređeno (tanvin)\nOsnovna riječ: كُلّ (korijen ك – ل – ل)",
       "lemma": "كُلّ",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "لِكُلٍّۢ",
-      "translation_bh": "",
+      "translation_bh": "za svakoga",
       "translation_en": "For each"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nGenitiv\nOsnovna riječ: كُلّ (korijen ك – ل – ل)",
       "lemma": "كُلّ",
       "occurrences": 12,
       "part_of_speech": "N",
       "text": "لِّكُلِّ",
-      "translation_bh": "",
+      "translation_bh": "svakom / za svaki",
       "translation_en": "For every"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: كُلّ (korijen ك – ل – ل)",
       "lemma": "كُلّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كُلًّا",
-      "translation_bh": "",
+      "translation_bh": "svakog / sve",
       "translation_en": "all"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nلِ = prijedlog „za“, „radi“, „pripada“\nGenitiv\nOsnovna riječ: كُلّ (korijen ك – ل – ل)",
       "lemma": "كُلّ",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "وَلِكُلِّ",
-      "translation_bh": "",
+      "translation_bh": "i za svaki",
       "translation_en": "And for every"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: كُلّ (korijen ك – ل – ل)",
       "lemma": "كُلّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كُلًّۢا",
-      "translation_bh": "",
+      "translation_bh": "svakog / sve",
       "translation_en": "all"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ\nOsnovna riječ: كُلّ (korijen ك – ل – ل)",
       "lemma": "كُلّ",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "كُلُّهُۥ",
-      "translation_bh": "",
+      "translation_bh": "sve to / sav",
       "translation_en": "all of it"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nNominativ, neodređeno (tanvin)\nOsnovna riječ: كُلّ (korijen ك – ل – ل)",
       "lemma": "كُلّ",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "وَكُلٌّۭ",
-      "translation_bh": "",
+      "translation_bh": "i svi",
       "translation_en": "and (they) all"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ\nOsnovna riječ: كُلّ (korijen ك – ل – ل)",
       "lemma": "كُلّ",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "كُلُّهُمْ",
-      "translation_bh": "",
+      "translation_bh": "svi oni",
       "translation_en": "all of them"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nOsnovna riječ: كُلَّما (korijen ك – ل – ل)",
       "lemma": "كُلَّما",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَكُلَّمَا",
-      "translation_bh": "",
+      "translation_bh": "i kad god",
       "translation_en": "and every time"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\nOsnovna riječ: كُلّ (korijen ك – ل – ل)",
       "lemma": "كُلّ",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "كُلٍّۢ",
-      "translation_bh": "",
+      "translation_bh": "svake (vrste) / svega",
       "translation_en": "every kind"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nNominativ\nOsnovna riječ: كُلّ (korijen ك – ل – ل)",
       "lemma": "كُلّ",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "وَكُلُّ",
-      "translation_bh": "",
+      "translation_bh": "a svaki / i svi",
       "translation_en": "And every"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: كَلّ (korijen ك – ل – ل)",
       "lemma": "كَلّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كَلٌّ",
-      "translation_bh": "",
+      "translation_bh": "teret",
       "translation_en": "(is) a burden"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ\nOsnovna riječ: كُلّ (korijen ك – ل – ل)",
       "lemma": "كُلّ",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "وَكُلَّ",
-      "translation_bh": "",
+      "translation_bh": "i svaku",
       "translation_en": "And every"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ\nOsnovna riječ: كُلّ (korijen ك – ل – ل)",
       "lemma": "كُلّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَكُلُّهُمْ",
-      "translation_bh": "",
+      "translation_bh": "i svi oni",
       "translation_en": "And all of them"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ, neodređeno (tanvin)\nOsnovna riječ: كُلّ (korijen ك – ل – ل)",
       "lemma": "كُلّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَكُلًّا",
-      "translation_bh": "",
+      "translation_bh": "a svima",
       "translation_en": "and (to) each"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nNominativ, neodređeno (tanvin)\nOsnovna riječ: كُلّ (korijen ك – ل – ل)",
       "lemma": "كُلّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَكُلٌّ",
-      "translation_bh": "",
+      "translation_bh": "i svi",
       "translation_en": "And all"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)\nOsnovna riječ: كُلّ (korijen ك – ل – ل)",
       "lemma": "كُلّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِكُلٍّۢ",
-      "translation_bh": "",
+      "translation_bh": "sve / o svemu",
       "translation_en": "in all"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nAkuzativ, neodređeno (tanvin)\nOsnovna riječ: كُلّ (korijen ك – ل – ل)",
       "lemma": "كُلّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "فَكُلًّا",
-      "translation_bh": "",
+      "translation_bh": "pa svakoga",
       "translation_en": "So each"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُنَّ = zamjenica „njih“, „njihov“ (ž. r.)\nNominativ\nOsnovna riječ: كُلّ (korijen ك – ل – ل)",
       "lemma": "كُلّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كُلُّهُنَّ ۚ",
-      "translation_bh": "",
+      "translation_bh": "sve one",
       "translation_en": "all of them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\nOsnovna riječ: كُلّ (korijen ك – ل – ل)",
       "lemma": "كُلّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كُلِّهِۦ ۚ",
-      "translation_bh": "",
+      "translation_bh": "cijele / sve",
       "translation_en": "all"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nGenitiv\nOsnovna riječ: كُلّ (korijen ك – ل – ل)",
       "lemma": "كُلّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كُلِّهَا",
-      "translation_bh": "",
+      "translation_bh": "sve (vrste)",
       "translation_en": "all of them"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nGenitiv\nOsnovna riječ: كُلّ (korijen ك – ل – ل)",
       "lemma": "كُلّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لِّكُلِّ",
-      "translation_bh": "",
+      "translation_bh": "svakom / za svaki",
       "translation_en": "to every"
     }
   ]

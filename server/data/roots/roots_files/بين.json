@@ -1,1123 +1,1123 @@
 {
-  "description_bh": "",
+  "description_bh": "ب (bāʾ) – ي (yāʾ) – ن (nūn). Osnovno značenje: razdvojenost, a otuda i jasnoća.\nOdatle: بَيْن (između), بَيَّنَ (objasniti), بَيِّنَة (jasan dokaz), مُبِين (jasan).",
   "id": 11,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "Izraz بَيْنَ يَدَيْهِ (doslovno „između njegovih ruku“) znači „ispred njega“ ili „ono što je bilo prije njega“.",
       "lemma": "بَيْن",
-      "translation_bh": ""
+      "translation_bh": "između, među"
     },
     {
-      "description_bh": "",
+      "description_bh": "II glagolska vrsta.",
       "lemma": "بَيَّنُ",
-      "translation_bh": ""
+      "translation_bh": "objasniti, razjasniti"
     },
     {
       "description_bh": "",
       "lemma": "بَيِّنَة",
-      "translation_bh": ""
+      "translation_bh": "jasan dokaz"
     },
     {
-      "description_bh": "",
+      "description_bh": "Dva značenja zavisno od konteksta: „postati jasno“ i „ispitati, provjeriti“.",
       "lemma": "تَبَيَّنَ",
-      "translation_bh": ""
+      "translation_bh": "postati jasno; provjeriti"
     },
     {
       "description_bh": "",
       "lemma": "مُبِين",
-      "translation_bh": ""
+      "translation_bh": "jasan, očit"
     },
     {
       "description_bh": "",
       "lemma": "بَيان",
-      "translation_bh": ""
+      "translation_bh": "objašnjenje; govor"
     },
     {
       "description_bh": "",
       "lemma": "مُبَيِّنَة",
-      "translation_bh": ""
+      "translation_bh": "očita; koja objašnjava"
     },
     {
-      "description_bh": "",
+      "description_bh": "X glagolska vrsta.",
       "lemma": "تَسْتَبِينَ",
-      "translation_bh": ""
+      "translation_bh": "postati očito"
     },
     {
       "description_bh": "",
       "lemma": "تِبْيان",
-      "translation_bh": ""
+      "translation_bh": "objašnjenje"
     },
     {
       "description_bh": "",
       "lemma": "بَيِّن",
-      "translation_bh": ""
+      "translation_bh": "jasan"
     },
     {
       "description_bh": "",
       "lemma": "مُسْتَبِين",
-      "translation_bh": ""
+      "translation_bh": "vrlo jasan"
     },
     {
       "description_bh": "",
       "lemma": "يُبِينُ",
-      "translation_bh": ""
+      "translation_bh": "jasno se izražavati"
     }
   ],
   "root": "بين",
-  "translation_bh": "",
+  "translation_bh": "razdvajati, biti jasan; između",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "Zavisno od ajeta: „između“, „među“. U izrazu بَيْنَ يَدَيْهِ znači „ispred njega“ ili „prije njega“.",
       "lemma": "بَيْن",
       "occurrences": 70,
       "part_of_speech": "N",
       "text": "بَيْنَ",
-      "translation_bh": "",
+      "translation_bh": "između / među",
       "translation_en": "(in) front"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)\nOsnovna riječ: بَيَّنُ (korijen ب – ي – ن)",
       "lemma": "بَيَّنُ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "يُبَيِّن",
-      "translation_bh": "",
+      "translation_bh": "(da) objasni",
       "translation_en": "to make clear"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)\nOsnovna riječ: بَيِّنَة (korijen ب – ي – ن)",
       "lemma": "بَيِّنَة",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "ٱلْبَيِّنَـٰتِ",
-      "translation_bh": "",
+      "translation_bh": "jasne dokaze / jasnih dokaza",
       "translation_en": "[the] clear signs"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nـَات = ženski nastavak za množinu\nGenitiv\nOsnovna riječ: بَيِّنَة (korijen ب – ي – ن)",
       "lemma": "بَيِّنَة",
       "occurrences": 21,
       "part_of_speech": "N",
       "text": "بِٱلْبَيِّنَـٰتِ",
-      "translation_bh": "",
+      "translation_bh": "s jasnim dokazima",
       "translation_en": "with [the] clear signs"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَات = ženski nastavak za množinu\nNeodređeno (tanvin), genitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)\nOsnovna riječ: بَيِّنَة (korijen ب – ي – ن)",
       "lemma": "بَيِّنَة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بَيِّنَـٰتٍۢ ۖ",
-      "translation_bh": "",
+      "translation_bh": "jasni (ajeti, dokazi)",
       "translation_en": "clear"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)\nOsnovna riječ: تَبَيَّنَ (korijen ب – ي – ن)",
       "lemma": "تَبَيَّنَ",
       "occurrences": 8,
       "part_of_speech": "V",
       "text": "تَبَيَّنَ",
-      "translation_bh": "",
+      "translation_bh": "postalo je jasno",
       "translation_en": "became clear"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nOsnovna riječ: بَيْن (korijen ب – ي – ن)",
       "lemma": "بَيْن",
       "occurrences": 25,
       "part_of_speech": "N",
       "text": "بَيْنَهُمْ",
-      "translation_bh": "",
+      "translation_bh": "među njima",
       "translation_en": "between them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: بَيَّنُ (korijen ب – ي – ن)",
       "lemma": "بَيَّنُ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "بَيَّنَّا",
-      "translation_bh": "",
+      "translation_bh": "objasnili smo",
       "translation_en": "We have made clear"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: بَيَّنُ (korijen ب – ي – ن)",
       "lemma": "بَيَّنُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "بَيَّنَّـٰهُ",
-      "translation_bh": "",
+      "translation_bh": "objasnili smo ga",
       "translation_en": "We made clear"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: بَيَّنُ (korijen ب – ي – ن)",
       "lemma": "بَيَّنُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَبَيَّنُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i objasne / obznane",
       "translation_en": "and openly declar[ed]"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: مُبِين (korijen ب – ي – ن)",
       "lemma": "مُبِين",
       "occurrences": 12,
       "part_of_speech": "N",
       "text": "مُّبِينٌ",
-      "translation_bh": "",
+      "translation_bh": "jasan / očit",
       "translation_en": "clear"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـَات = ženski nastavak za množinu\nNeodređeno (tanvin), genitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)\nOsnovna riječ: بَيِّنَة (korijen ب – ي – ن)",
       "lemma": "بَيِّنَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَبَيِّنَـٰتٍۢ",
-      "translation_bh": "",
+      "translation_bh": "i jasni dokazi",
       "translation_en": "and clear proofs"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)\nOsnovna riječ: تَبَيَّنَ (korijen ب – ي – ن)",
       "lemma": "تَبَيَّنَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "يَتَبَيَّنَ",
-      "translation_bh": "",
+      "translation_bh": "(dok ne) postane jasno",
       "translation_en": "becomes distinct"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: بَيَّنُ (korijen ب – ي – ن)",
       "lemma": "بَيَّنُ",
       "occurrences": 12,
       "part_of_speech": "V",
       "text": "يُبَيِّنُ",
-      "translation_bh": "",
+      "translation_bh": "objašnjava",
       "translation_en": "makes clear"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nOsnovna riječ: بَيْن (korijen ب – ي – ن)",
       "lemma": "بَيْن",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "بَيْنَكُم",
-      "translation_bh": "",
+      "translation_bh": "među vama / među sobom",
       "translation_en": "among yourselves"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: مُبِين (korijen ب – ي – ن)",
       "lemma": "مُبِين",
       "occurrences": 32,
       "part_of_speech": "N",
       "text": "مُّبِينٌۭ",
-      "translation_bh": "",
+      "translation_bh": "jasan / očit",
       "translation_en": "open"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـَات = ženski nastavak za množinu\nNominativ\nOsnovna riječ: بَيِّنَة (korijen ب – ي – ن)",
       "lemma": "بَيِّنَة",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "ٱلْبَيِّنَـٰتُ",
-      "translation_bh": "",
+      "translation_bh": "jasni dokazi",
       "translation_en": "(from) the clear proofs"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\nOsnovna riječ: بَيِّنَة (korijen ب – ي – ن)",
       "lemma": "بَيِّنَة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بَيِّنَةٍۢ ۗ",
-      "translation_bh": "",
+      "translation_bh": "jasnog (dokaza)",
       "translation_en": "clear"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nOsnovna riječ: بَيْن (korijen ب – ي – ن)",
       "lemma": "بَيْن",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "بَيْنَهُمْ ۖ",
-      "translation_bh": "",
+      "translation_bh": "među njima",
       "translation_en": "among themselves"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: بَيَّنُ (korijen ب – ي – ن)",
       "lemma": "بَيَّنُ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "وَيُبَيِّنُ",
-      "translation_bh": "",
+      "translation_bh": "i objašnjava",
       "translation_en": "And He makes clear"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: بَيَّنُ (korijen ب – ي – ن)",
       "lemma": "بَيَّنُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُبَيِّنُهَا",
-      "translation_bh": "",
+      "translation_bh": "objašnjava ih",
       "translation_en": "He makes them clear"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nOsnovna riječ: بَيْن (korijen ب – ي – ن)",
       "lemma": "بَيْن",
       "occurrences": 12,
       "part_of_speech": "N",
       "text": "بَيْنَهُم",
-      "translation_bh": "",
+      "translation_bh": "među njima / među sobom",
       "translation_en": "between themselves"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nOsnovna riječ: بَيْن (korijen ب – ي – ن)",
       "lemma": "بَيْن",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "بَيْنَكُمْ ۚ",
-      "translation_bh": "",
+      "translation_bh": "među vama",
       "translation_en": "among you"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)\nOsnovna riječ: تَبَيَّنَ (korijen ب – ي – ن)",
       "lemma": "تَبَيَّنَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "تَّبَيَّنَ",
-      "translation_bh": "",
+      "translation_bh": "postalo je jasno",
       "translation_en": "has become distinct"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nOsnovna riječ: بَيْن (korijen ب – ي – ن)",
       "lemma": "بَيْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَّيْنَكُمْ",
-      "translation_bh": "",
+      "translation_bh": "među vama",
       "translation_en": "between you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nOsnovna riječ: بَيْن (korijen ب – ي – ن)",
       "lemma": "بَيْن",
       "occurrences": 15,
       "part_of_speech": "N",
       "text": "بَيْنَكُمْ",
-      "translation_bh": "",
+      "translation_bh": "među vama",
       "translation_en": "among you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nOsnovna riječ: بَيْن (korijen ب – ي – ن)",
       "lemma": "بَيْن",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بَيْنَهُمْ ۗ",
-      "translation_bh": "",
+      "translation_bh": "među njima",
       "translation_en": "among them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nOsnovna riječ: بَيْن (korijen ب – ي – ن)",
       "lemma": "بَيْن",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بَيْنَهَا",
-      "translation_bh": "",
+      "translation_bh": "između nje (njih)",
       "translation_en": "between itself"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nOsnovna riječ: بَيْن (korijen ب – ي – ن)",
       "lemma": "بَيْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَبَيْنَهُۥٓ",
-      "translation_bh": "",
+      "translation_bh": "i između njega",
       "translation_en": "and between it (evil)"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nOsnovna riječ: بَيْن (korijen ب – ي – ن)",
       "lemma": "بَيْن",
       "occurrences": 11,
       "part_of_speech": "N",
       "text": "بَيْنَنَا",
-      "translation_bh": "",
+      "translation_bh": "među nama",
       "translation_en": "between us"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـكُمْ = zamjenica „vas“, „vaš“\nOsnovna riječ: بَيْن (korijen ب – ي – ن)",
       "lemma": "بَيْن",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "وَبَيْنَكُمْ",
-      "translation_bh": "",
+      "translation_bh": "i među vama / i vas",
       "translation_en": "and between you "
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـَات = ženski nastavak za množinu\nNominativ\nOsnovna riječ: بَيِّنَة (korijen ب – ي – ن)",
       "lemma": "بَيِّنَة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْبَيِّنَـٰتُ ۚ",
-      "translation_bh": "",
+      "translation_bh": "jasni dokazi",
       "translation_en": "the clear proofs"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَات = ženski nastavak za množinu\nNominativ, neodređeno (tanvin)\nOsnovna riječ: بَيِّنَة (korijen ب – ي – ن)",
       "lemma": "بَيِّنَة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بَيِّنَـٰتٌۭ",
-      "translation_bh": "",
+      "translation_bh": "jasni (znakovi)",
       "translation_en": "clear"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: بَيان (korijen ب – ي – ن)",
       "lemma": "بَيان",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَيَانٌۭ",
-      "translation_bh": "",
+      "translation_bh": "objašnjenje",
       "translation_en": "(is) a declaration"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\nOsnovna riječ: مُبِين (korijen ب – ي – ن)",
       "lemma": "مُبِين",
       "occurrences": 13,
       "part_of_speech": "N",
       "text": "مُّبِينٍ",
-      "translation_bh": "",
+      "translation_bh": "jasnoj / očitoj",
       "translation_en": "clear"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nOsnovna riječ: بَيَّنُ (korijen ب – ي – ن)\nـُنَّ = pojačajni nun uz mušku množinu.",
       "lemma": "بَيَّنُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَتُبَيِّنُنَّهُۥ",
-      "translation_bh": "",
+      "translation_bh": "sigurno ćete je objasniti",
       "translation_en": "You certainly make it clear"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\nOsnovna riječ: مُبَيِّنَة (korijen ب – ي – ن)",
       "lemma": "مُبَيِّنَة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "مُّبَيِّنَةٍۢ ۚ",
-      "translation_bh": "",
+      "translation_bh": "očito (ružno djelo)",
       "translation_en": "open"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: مُبِين (korijen ب – ي – ن)",
       "lemma": "مُبِين",
       "occurrences": 11,
       "part_of_speech": "N",
       "text": "مُّبِينًۭا",
-      "translation_bh": "",
+      "translation_bh": "očit / jasan",
       "translation_en": "open"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)\nOsnovna riječ: بَيَّنُ (korijen ب – ي – ن)",
       "lemma": "بَيَّنُ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "لِيُبَيِّنَ",
-      "translation_bh": "",
+      "translation_bh": "da bi objasnio",
       "translation_en": "to make clear"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمَا = zamjenica „njih dvoje“, „njihov“\nGenitiv\nOsnovna riječ: بَيْن (korijen ب – ي – ن)",
       "lemma": "بَيْن",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بَيْنِهِمَا",
-      "translation_bh": "",
+      "translation_bh": "među njima dvoma",
       "translation_en": "between (the) two of them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمَا = zamjenica „njih dvoje“, „njihov“\nOsnovna riječ: بَيْن (korijen ب – ي – ن)",
       "lemma": "بَيْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَيْنَهُمَآ ۗ",
-      "translation_bh": "",
+      "translation_bh": "među njima dvoma",
       "translation_en": "between both of them"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: مُبِين (korijen ب – ي – ن)",
       "lemma": "مُبِين",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "مُّبِينًا",
-      "translation_bh": "",
+      "translation_bh": "očit / jasan",
       "translation_en": "manifest"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nOsnovna riječ: بَيْن (korijen ب – ي – ن)",
       "lemma": "بَيْن",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَبَيْنَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "i između njega",
       "translation_en": "and between him"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nOsnovna riječ: بَيْن (korijen ب – ي – ن)",
       "lemma": "بَيْن",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "وَبَيْنَهُم",
-      "translation_bh": "",
+      "translation_bh": "i između njih",
       "translation_en": "and between them"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)\nOsnovna riječ: تَبَيَّنَ (korijen ب – ي – ن)\nOvdje znači „ispitajte, provjerite“, a ne „objasnite“.",
       "lemma": "تَبَيَّنَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَتَبَيَّنُوا۟",
-      "translation_bh": "",
+      "translation_bh": "pa provjerite!",
       "translation_en": "then investigate"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)\nOsnovna riječ: تَبَيَّنَ (korijen ب – ي – ن)\nOvdje znači „ispitajte, provjerite“, a ne „objasnite“.",
       "lemma": "تَبَيَّنَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَتَبَيَّنُوٓا۟ ۚ",
-      "translation_bh": "",
+      "translation_bh": "pa provjerite!",
       "translation_en": "so investigate"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمَا = zamjenica „njih dvoje“, „njihov“\nOsnovna riječ: بَيْن (korijen ب – ي – ن)",
       "lemma": "بَيْن",
       "occurrences": 18,
       "part_of_speech": "N",
       "text": "بَيْنَهُمَا",
-      "translation_bh": "",
+      "translation_bh": "među njima dvoma",
       "translation_en": "between themselves "
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nOsnovna riječ: بَيْن (korijen ب – ي – ن)",
       "lemma": "بَيْن",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بَيْنَهُمُ",
-      "translation_bh": "",
+      "translation_bh": "među njima",
       "translation_en": "between them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمَا = zamjenica „njih dvoje“, „njihov“\nOsnovna riječ: بَيْن (korijen ب – ي – ن)",
       "lemma": "بَيْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَيْنَهُمَا ۚ",
-      "translation_bh": "",
+      "translation_bh": "među njima dvoma",
       "translation_en": "(is) between both of them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمَا = zamjenica „njih dvoje“, „njihov“\nOsnovna riječ: بَيْن (korijen ب – ي – ن)",
       "lemma": "بَيْن",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "بَيْنَهُمَا ۖ",
-      "translation_bh": "",
+      "translation_bh": "među njima dvoma",
       "translation_en": "(is) between them"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nOsnovna riječ: بَيْن (korijen ب – ي – ن)",
       "lemma": "بَيْن",
       "occurrences": 9,
       "part_of_speech": "N",
       "text": "وَبَيْنَ",
-      "translation_bh": "",
+      "translation_bh": "i između",
       "translation_en": "and between"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: بَيَّنُ (korijen ب – ي – ن)",
       "lemma": "بَيَّنُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نُبَيِّنُ",
-      "translation_bh": "",
+      "translation_bh": "objašnjavamo",
       "translation_en": "We make clear"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nOsnovna riječ: بَيْن (korijen ب – ي – ن)",
       "lemma": "بَيْن",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بَيْنَكُمُ",
-      "translation_bh": "",
+      "translation_bh": "među vama",
       "translation_en": "between you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ\nOsnovna riječ: مُبِين (korijen ب – ي – ن)",
       "lemma": "مُبِين",
       "occurrences": 15,
       "part_of_speech": "N",
       "text": "ٱلْمُبِينُ",
-      "translation_bh": "",
+      "translation_bh": "jasni / očiti",
       "translation_en": "clearly"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nGenitiv\nOsnovna riječ: بَيْن (korijen ب – ي – ن)\nذَاتَ بَيْنِكُمْ = „vaši međusobni odnosi“.",
       "lemma": "بَيْن",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بَيْنِكُمْ",
-      "translation_bh": "",
+      "translation_bh": "među vama / vaših međusobnih (odnosa)",
       "translation_en": "among you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِى = zamjenica „moj“\nOsnovna riječ: بَيْن (korijen ب – ي – ن)",
       "lemma": "بَيْن",
       "occurrences": 11,
       "part_of_speech": "N",
       "text": "بَيْنِى",
-      "translation_bh": "",
+      "translation_bh": "između mene",
       "translation_en": "between me"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـكُمْ = zamjenica „vas“, „vaš“\nOsnovna riječ: بَيْن (korijen ب – ي – ن)",
       "lemma": "بَيْن",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَبَيْنَكُمْ ۚ",
-      "translation_bh": "",
+      "translation_bh": "i među vama / i vas",
       "translation_en": "and between you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nGenitiv\nOsnovna riječ: بَيْن (korijen ب – ي – ن)",
       "lemma": "بَيْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَيْنِنَآ ۗ",
-      "translation_bh": "",
+      "translation_bh": "između nas / od svih nas",
       "translation_en": "among us"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nلِ = čestica „da bi“\nتَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nKonjunktiv (mensub)\nOsnovna riječ: تَسْتَبِينَ (korijen ب – ي – ن)",
       "lemma": "تَسْتَبِينَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَلِتَسْتَبِينَ",
-      "translation_bh": "",
+      "translation_bh": "i da bi bio očit (put)",
       "translation_en": "so that becomes manifest"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\nOsnovna riječ: بَيِّنَة (korijen ب – ي – ن)",
       "lemma": "بَيِّنَة",
       "occurrences": 7,
       "part_of_speech": "N",
       "text": "بَيِّنَةٍۢ",
-      "translation_bh": "",
+      "translation_bh": "jasnog (dokaza)",
       "translation_en": "clear proof"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـكُمْ = zamjenica „vas“, „vaš“\nOsnovna riječ: بَيْن (korijen ب – ي – ن)",
       "lemma": "بَيْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَبَيْنَكُمْ ۗ",
-      "translation_bh": "",
+      "translation_bh": "i među vama / i vas",
       "translation_en": "and between you"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\nOsnovna riječ: مُبِين (korijen ب – ي – ن)",
       "lemma": "مُبِين",
       "occurrences": 25,
       "part_of_speech": "N",
       "text": "مُّبِينٍۢ",
-      "translation_bh": "",
+      "translation_bh": "jasnoj / očitoj",
       "translation_en": "Clear"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nلِ = čestica „da bi“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nKonjunktiv (mensub)\nOsnovna riječ: بَيَّنُ (korijen ب – ي – ن)",
       "lemma": "بَيَّنُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَلِنُبَيِّنَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "i da bismo ga objasnili",
       "translation_en": "and that We (may) make it clear"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: بَيِّنَة (korijen ب – ي – ن)",
       "lemma": "بَيِّنَة",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "بَيِّنَةٌۭ",
-      "translation_bh": "",
+      "translation_bh": "jasan dokaz",
       "translation_en": "clear proofs"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv\nOsnovna riječ: بَيْن (korijen ب – ي – ن)\nمِنْ بَيْنِ يَدَيْهِ = „ispred njega“ ili „prije njega“.",
       "lemma": "بَيْن",
       "occurrences": 9,
       "part_of_speech": "N",
       "text": "بَيْنِ",
-      "translation_bh": "",
+      "translation_bh": "između / ispred",
       "translation_en": "before"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُمَا = zamjenica „njih dvoje“, „njihov“\nOsnovna riječ: بَيْن (korijen ب – ي – ن)",
       "lemma": "بَيْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَبَيْنَهُمَا",
-      "translation_bh": "",
+      "translation_bh": "i među njima dvoma",
       "translation_en": "And between them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nOsnovna riječ: بَيْن (korijen ب – ي – ن)",
       "lemma": "بَيْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَيْنَنَا ۚ",
-      "translation_bh": "",
+      "translation_bh": "među nama",
       "translation_en": "between us"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)\nOsnovna riječ: بَيِّنَة (korijen ب – ي – ن)",
       "lemma": "بَيِّنَة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بِبَيِّنَةٍۢ",
-      "translation_bh": "",
+      "translation_bh": "s jasnim dokazom",
       "translation_en": "with a clear Sign"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nGenitiv\nOsnovna riječ: بَيْن (korijen ب – ي – ن)\nذَاتَ بَيْنِكُمْ = „vaši međusobni odnosi“.",
       "lemma": "بَيْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَيْنِكُمْ ۖ",
-      "translation_bh": "",
+      "translation_bh": "među vama / vaših međusobnih (odnosa)",
       "translation_en": "(which is) between you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nOsnovna riječ: بَيْن (korijen ب – ي – ن)",
       "lemma": "بَيْن",
       "occurrences": 10,
       "part_of_speech": "N",
       "text": "بَيْنَهُمْ ۚ",
-      "translation_bh": "",
+      "translation_bh": "među njima",
       "translation_en": "between them"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nـَات = ženski nastavak za množinu\nGenitiv\nOsnovna riječ: بَيِّنَة (korijen ب – ي – ن)",
       "lemma": "بَيِّنَة",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "بِٱلْبَيِّنَـٰتِ ۖ",
-      "translation_bh": "",
+      "translation_bh": "s jasnim dokazima",
       "translation_en": "with clear proofs"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)\nOsnovna riječ: بَيَّنُ (korijen ب – ي – ن)",
       "lemma": "بَيَّنُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُبَيِّنَ",
-      "translation_bh": "",
+      "translation_bh": "(da) objasni",
       "translation_en": "He makes clear"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَات = ženski nastavak za množinu\nNeodređeno (tanvin), genitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)\nOsnovna riječ: بَيِّنَة (korijen ب – ي – ن)",
       "lemma": "بَيِّنَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَيِّنَـٰتٍۢ ۙ",
-      "translation_bh": "",
+      "translation_bh": "jasni (ajeti, dokazi)",
       "translation_en": "(as) clear proofs"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\nOsnovna riječ: مُبِين (korijen ب – ي – ن)",
       "lemma": "مُبِين",
       "occurrences": 7,
       "part_of_speech": "N",
       "text": "ٱلْمُبِينِ",
-      "translation_bh": "",
+      "translation_bh": "jasne / jasnoj",
       "translation_en": "[the] clear"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: تَبَيَّنَ (korijen ب – ي – ن)",
       "lemma": "تَبَيَّنَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَتَبَيَّنَ",
-      "translation_bh": "",
+      "translation_bh": "i postalo je jasno",
       "translation_en": "and it had become clear"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمَا = zamjenica „njih dvoje“, „njihov“\nOsnovna riječ: بَيْن (korijen ب – ي – ن)",
       "lemma": "بَيْن",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "بَيْنَهُمَآ",
-      "translation_bh": "",
+      "translation_bh": "među njima dvoma",
       "translation_en": "(is) between them"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nKonjunktiv (mensub)\nOsnovna riječ: بَيَّنُ (korijen ب – ي – ن)",
       "lemma": "بَيَّنُ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "لِتُبَيِّنَ",
-      "translation_bh": "",
+      "translation_bh": "da bi ti objasnio",
       "translation_en": "that you may make clear"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: تِبْيان (korijen ب – ي – ن)",
       "lemma": "تِبْيان",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "تِبْيَـٰنًۭا",
-      "translation_bh": "",
+      "translation_bh": "kao objašnjenje",
       "translation_en": "(as) a clarification"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nلَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nOsnovna riječ: بَيَّنُ (korijen ب – ي – ن)\nـَنَّ = pojačajni nun („sigurno“).",
       "lemma": "بَيَّنُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَلَيُبَيِّنَنَّ",
-      "translation_bh": "",
+      "translation_bh": "i sigurno će objasniti",
       "translation_en": "And He will make clear"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nOsnovna riječ: بَيْن (korijen ب – ي – ن)",
       "lemma": "بَيْن",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بَيْنَكَ",
-      "translation_bh": "",
+      "translation_bh": "između tebe",
       "translation_en": "between you"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\nOsnovna riječ: بَيِّن (korijen ب – ي – ن)",
       "lemma": "بَيِّن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَيِّنٍۢ ۖ",
-      "translation_bh": "",
+      "translation_bh": "jasan (dokaz)",
       "translation_en": "clear"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـكَ = zamjenica „tebe“, „tvoj“\nGenitiv\nOsnovna riječ: بَيْن (korijen ب – ي – ن)",
       "lemma": "بَيْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَبَيْنِكَ ۚ",
-      "translation_bh": "",
+      "translation_bh": "i tebe / i između tebe",
       "translation_en": "and between you"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nOsnovna riječ: بَيْن (korijen ب – ي – ن)",
       "lemma": "بَيْن",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "وَبَيْنَهُمْ",
-      "translation_bh": "",
+      "translation_bh": "i između njih",
       "translation_en": "and between them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv\nOsnovna riječ: بَيْن (korijen ب – ي – ن)",
       "lemma": "بَيْن",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بَيْنِهِمْ ۖ",
-      "translation_bh": "",
+      "translation_bh": "među njima",
       "translation_en": "from among them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَات = ženski nastavak za množinu\nNeodređeno (tanvin), genitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)\nOsnovna riječ: بَيِّنَة (korijen ب – ي – ن)",
       "lemma": "بَيِّنَة",
       "occurrences": 10,
       "part_of_speech": "N",
       "text": "بَيِّنَـٰتٍۢ",
-      "translation_bh": "",
+      "translation_bh": "jasni (ajeti, dokazi)",
       "translation_en": "clear"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـكَ = zamjenica „tebe“, „tvoj“\nOsnovna riječ: بَيْن (korijen ب – ي – ن)",
       "lemma": "بَيْن",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَبَيْنَكَ",
-      "translation_bh": "",
+      "translation_bh": "i između tebe",
       "translation_en": "and between you"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ\nOsnovna riječ: بَيِّنَة (korijen ب – ي – ن)",
       "lemma": "بَيِّنَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَيِّنَةُ",
-      "translation_bh": "",
+      "translation_bh": "jasan dokaz",
       "translation_en": "evidence"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nKonjunktiv (mensub)\nOsnovna riječ: بَيَّنُ (korijen ب – ي – ن)",
       "lemma": "بَيَّنُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِّنُبَيِّنَ",
-      "translation_bh": "",
+      "translation_bh": "da bismo objasnili",
       "translation_en": "that We may make clear"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَات = ženski nastavak za množinu\nNeodređeno (tanvin), genitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)\nOsnovna riječ: مُبَيِّنَة (korijen ب – ي – ن)",
       "lemma": "مُبَيِّنَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُّبَيِّنَـٰتٍۢ",
-      "translation_bh": "",
+      "translation_bh": "koji jasno objašnjavaju",
       "translation_en": "clear"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nOsnovna riječ: بَيْن (korijen ب – ي – ن)\nU 24:43 odnosi se na oblake: Allah ih sastavlja (spaja njihove dijelove).",
       "lemma": "بَيْن",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بَيْنَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "između njegovih dijelova",
       "translation_en": "between them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَات = ženski nastavak za množinu\nNeodređeno (tanvin), genitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)\nOsnovna riječ: مُبَيِّنَة (korijen ب – ي – ن)",
       "lemma": "مُبَيِّنَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُّبَيِّنَـٰتٍۢ ۚ",
-      "translation_bh": "",
+      "translation_bh": "koji jasno objašnjavaju",
       "translation_en": "clear"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمَا = zamjenica „njih dvoje“, „njihov“\nOsnovna riječ: بَيْن (korijen ب – ي – ن)",
       "lemma": "بَيْن",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "بَيْنَهُمَآ ۖ",
-      "translation_bh": "",
+      "translation_bh": "među njima dvoma",
       "translation_en": "(is) between them"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـكَ = zamjenica „tebe“, „tvoj“\nOsnovna riječ: بَيْن (korijen ب – ي – ن)",
       "lemma": "بَيْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَبَيْنَكَ ۖ",
-      "translation_bh": "",
+      "translation_bh": "i između tebe",
       "translation_en": "and between you"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: بَيِّنَة (korijen ب – ي – ن)",
       "lemma": "بَيِّنَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَيِّنَةًۭ",
-      "translation_bh": "",
+      "translation_bh": "kao jasan znak (dokaz)",
       "translation_en": "(as) evidence"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\nOsnovna riječ: مُبَيِّنَة (korijen ب – ي – ن)",
       "lemma": "مُبَيِّنَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُّبَيِّنَةٍۢ",
-      "translation_bh": "",
+      "translation_bh": "očito (ružno djelo)",
       "translation_en": "clear"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: تَبَيَّنَ (korijen ب – ي – ن)\n34:14 – „džinima je postalo jasno“.",
       "lemma": "تَبَيَّنَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَبَيَّنَتِ",
-      "translation_bh": "",
+      "translation_bh": "postalo je jasno",
       "translation_en": "became clear"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\nOsnovna riječ: بَيِّنَة (korijen ب – ي – ن)",
       "lemma": "بَيِّنَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَيِّنَتٍۢ",
-      "translation_bh": "",
+      "translation_bh": "jasnom dokazu",
       "translation_en": "a clear proof"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: مُبِين (korijen ب – ي – ن)",
       "lemma": "مُبِين",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُبِينٌۭ",
-      "translation_bh": "",
+      "translation_bh": "jasan / očit",
       "translation_en": "clear"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ\nOsnovna riječ: مُسْتَبِين (korijen ب – ي – ن)",
       "lemma": "مُسْتَبِين",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْمُسْتَبِينَ",
-      "translation_bh": "",
+      "translation_bh": "jasnu (Knjigu)",
       "translation_en": "the clear"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nGenitiv\nOsnovna riječ: بَيْن (korijen ب – ي – ن)",
       "lemma": "بَيْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَيْنِنَا ۚ",
-      "translation_bh": "",
+      "translation_bh": "između nas / od svih nas",
       "translation_en": "among us"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nGenitiv\nOsnovna riječ: بَيْن (korijen ب – ي – ن)",
       "lemma": "بَيْن",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بَيْنِنَا",
-      "translation_bh": "",
+      "translation_bh": "između nas / od svih nas",
       "translation_en": "and between us"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـكَ = zamjenica „tebe“, „tvoj“\nGenitiv\nOsnovna riječ: بَيْن (korijen ب – ي – ن)",
       "lemma": "بَيْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَبَيْنِكَ",
-      "translation_bh": "",
+      "translation_bh": "i tebe / i između tebe",
       "translation_en": "and between you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nOsnovna riječ: بَيْن (korijen ب – ي – ن)",
       "lemma": "بَيْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَيْنَكُمُ ۖ",
-      "translation_bh": "",
+      "translation_bh": "među vama",
       "translation_en": "between you"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـكُمْ = zamjenica „vas“, „vaš“\nOsnovna riječ: بَيْن (korijen ب – ي – ن)",
       "lemma": "بَيْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَبَيْنَكُمُ ۖ",
-      "translation_bh": "",
+      "translation_bh": "i između vas",
       "translation_en": "and between you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nOsnovna riječ: بَيْن (korijen ب – ي – ن)",
       "lemma": "بَيْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَيْنَنَا ۖ",
-      "translation_bh": "",
+      "translation_bh": "među nama",
       "translation_en": "[between] us"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\nOsnovna riječ: مُبِين (korijen ب – ي – ن)",
       "lemma": "مُبِين",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُبِينٍۢ",
-      "translation_bh": "",
+      "translation_bh": "jasnoj / očitoj",
       "translation_en": "clear"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: يُبِينُ (korijen ب – ي – ن)",
       "lemma": "يُبِينُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُبِينُ",
-      "translation_bh": "",
+      "translation_bh": "jasno govori / izražava se",
       "translation_en": "clear"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nلِ = čestica „da bi“\nأَ / أُ = prefiks 1. lica jednine („ja“)\nKonjunktiv (mensub)\nOsnovna riječ: بَيَّنُ (korijen ب – ي – ن)",
       "lemma": "بَيَّنُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَلِأُبَيِّنَ",
-      "translation_bh": "",
+      "translation_bh": "i da bih objasnio",
       "translation_en": "and that I make clear"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـكُمْ = zamjenica „vas“, „vaš“\nOsnovna riječ: بَيْن (korijen ب – ي – ن)",
       "lemma": "بَيْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَبَيْنَكُمْ ۖ",
-      "translation_bh": "",
+      "translation_bh": "i među vama / i vas",
       "translation_en": "and between you"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)\nOsnovna riječ: تَبَيَّنَ (korijen ب – ي – ن)\nOvdje znači „ispitajte, provjerite“, a ne „objasnite“.",
       "lemma": "تَبَيَّنَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَتَبَيَّنُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "pa provjerite!",
       "translation_en": "investigate"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ\nOsnovna riječ: بَيان (korijen ب – ي – ن)\nبَيَان može značiti i „objašnjenje“; u 55:4 riječ je o sposobnosti govora.",
       "lemma": "بَيان",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْبَيَانَ",
-      "translation_bh": "",
+      "translation_bh": "govor, jasno izražavanje",
       "translation_en": "[the] speech"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَات = ženski nastavak za množinu\nNeodređeno (tanvin), genitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)\nOsnovna riječ: بَيِّنَة (korijen ب – ي – ن)",
       "lemma": "بَيِّنَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَيِّنَـٰتٍۢ ۚ",
-      "translation_bh": "",
+      "translation_bh": "jasni (ajeti, dokazi)",
       "translation_en": "clear"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـكُمْ = zamjenica „vas“, „vaš“\nOsnovna riječ: بَيْن (korijen ب – ي – ن)",
       "lemma": "بَيْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَبَيْنَكُمُ",
-      "translation_bh": "",
+      "translation_bh": "i između vas",
       "translation_en": "and between you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَات = ženski nastavak za množinu\nNeodređeno (tanvin), genitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)\nOsnovna riječ: مُبَيِّنَة (korijen ب – ي – ن)",
       "lemma": "مُبَيِّنَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُبَيِّنَـٰتٍۢ",
-      "translation_bh": "",
+      "translation_bh": "koji jasno objašnjavaju",
       "translation_en": "clear"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُنَّ = zamjenica „njih“, „njihov“ (ž. r.)\nOsnovna riječ: بَيْن (korijen ب – ي – ن)",
       "lemma": "بَيْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَيْنَهُنَّ",
-      "translation_bh": "",
+      "translation_bh": "između njih (nebesa i zemalja)",
       "translation_en": "between them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nOsnovna riječ: بَيان (korijen ب – ي – ن)",
       "lemma": "بَيان",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَيَانَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "njegovo objašnjenje",
       "translation_en": "(is) its explanation"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ\nOsnovna riječ: بَيِّنَة (korijen ب – ي – ن)",
       "lemma": "بَيِّنَة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْبَيِّنَةُ",
-      "translation_bh": "",
+      "translation_bh": "jasan dokaz",
       "translation_en": "the clear evidence"
     }
   ]
