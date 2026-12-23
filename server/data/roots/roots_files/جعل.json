@@ -1,5 +1,5 @@
 {
-  "description_bh": "ج (ǧīm) – ع (ʿayn) – ل (lām). Glagol širokog značenja: učiniti (nekoga nečim), postaviti, stvoriti, odrediti, pripisati. Značenje zavisi od konteksta.",
+  "description_bh": "Glagol širokog značenja: učiniti (nekoga nečim), postaviti, stvoriti, odrediti, pripisati. Značenje zavisi od konteksta.",
   "id": 20,
   "lemmas": [
     {
@@ -18,7 +18,7 @@
   "translation_en": "",
   "words": [
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)\nZavisno od konteksta: „stavljaju“ (2:19) ili „pripisuju“ (16:57).",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nZavisno od konteksta: „stavljaju“ (2:19) ili „pripisuju“ (16:57).",
       "lemma": "جَعَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -27,7 +27,7 @@
       "translation_en": "They put"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)\nZavisno od konteksta: učinio, postavio, stvorio, odredio.",
+      "description_bh": "Perfekt (prošlo vrijeme)\nZavisno od konteksta: učinio, postavio, stvorio, odredio.",
       "lemma": "جَعَلَ",
       "occurrences": 43,
       "part_of_speech": "V",
@@ -36,7 +36,7 @@
       "translation_en": "made"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)\n2:22 – فَلَا تَجْعَلُوا۟ لِلَّهِ أَندَادًا: „ne pripisujte Allahu sudruge“.",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)\n2:22 – فَلَا تَجْعَلُوا۟ لِلَّهِ أَندَادًا: „ne pripisujte Allahu sudruge“.",
       "lemma": "جَعَلَ",
       "occurrences": 5,
       "part_of_speech": "V",
@@ -45,7 +45,7 @@
       "translation_en": "set up"
     },
     {
-      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: جاعِل (korijen ج – ع – ل)",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "جاعِل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -54,7 +54,7 @@
       "translation_en": "going to place"
     },
     {
-      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "جَعَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -63,7 +63,7 @@
       "translation_en": "Will You place"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = „mi“ (perfekt)\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = „mi“ (perfekt)\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "جَعَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -72,7 +72,7 @@
       "translation_en": "So We made it"
     },
     {
-      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nNominativ\nOsnovna riječ: جاعِل (korijen ج – ع – ل)",
+      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nNominativ",
       "lemma": "جاعِل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -81,7 +81,7 @@
       "translation_en": "(am) the One to make you"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "جَعَلَ",
       "occurrences": 28,
       "part_of_speech": "V",
@@ -90,7 +90,7 @@
       "translation_en": "We made"
     },
     {
-      "description_bh": "Imperativ (zapovijed)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "Imperativ (zapovijed)",
       "lemma": "جَعَلَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -99,7 +99,7 @@
       "translation_en": "make"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = zamjenica „nas“, „naš“\nImperativ (zapovijed)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = zamjenica „nas“, „naš“\nImperativ (zapovijed)",
       "lemma": "جَعَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -108,7 +108,7 @@
       "translation_en": "[and] Make us"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
       "lemma": "جَعَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -117,7 +117,7 @@
       "translation_en": "We made you"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nلِ = čestica „da bi“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـكَ = zamjenica „tebe“, „tvoj“\nKonjunktiv (mensub)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nلِ = čestica „da bi“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـكَ = zamjenica „tebe“, „tvoj“\nKonjunktiv (mensub)",
       "lemma": "جَعَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -126,7 +126,7 @@
       "translation_en": "and We will make you"
     },
     {
-      "description_bh": "Imperativ (zapovijed)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "Imperativ (zapovijed)",
       "lemma": "جَعَلَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -135,7 +135,7 @@
       "translation_en": "make"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nNominativ\nOsnovna riječ: جاعِل (korijen ج – ع – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nNominativ",
       "lemma": "جاعِل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -144,7 +144,7 @@
       "translation_en": "and I will make"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nJusiv (medžzum)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)\n3:61 – „pa zazovimo Allahovo prokletstvo (na one koji lažu)“.",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nJusiv (medžzum)\n3:61 – „pa zazovimo Allahovo prokletstvo (na one koji lažu)“.",
       "lemma": "جَعَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -153,7 +153,7 @@
       "translation_en": "and [we] invoke"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
       "lemma": "جَعَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -162,7 +162,7 @@
       "translation_en": "made it"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)",
       "lemma": "جَعَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -171,7 +171,7 @@
       "translation_en": "So makes"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)",
       "lemma": "جَعَلَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -180,7 +180,7 @@
       "translation_en": "He will set"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)",
       "lemma": "جَعَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -189,7 +189,7 @@
       "translation_en": "and has placed"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)",
       "lemma": "جَعَلَ",
       "occurrences": 5,
       "part_of_speech": "V",
@@ -198,7 +198,7 @@
       "translation_en": "and appoint"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "جَعَلَ",
       "occurrences": 36,
       "part_of_speech": "V",
@@ -207,7 +207,7 @@
       "translation_en": "and We made"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
       "lemma": "جَعَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -216,7 +216,7 @@
       "translation_en": "and made you"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
       "lemma": "جَعَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -225,7 +225,7 @@
       "translation_en": "He (would have) made you"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)",
       "lemma": "جَعَلَ",
       "occurrences": 29,
       "part_of_speech": "V",
@@ -234,7 +234,7 @@
       "translation_en": "and made"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)\nZavisno od konteksta: učinio, postavio, stvorio, odredio.",
+      "description_bh": "Perfekt (prošlo vrijeme)\nZavisno od konteksta: učinio, postavio, stvorio, odredio.",
       "lemma": "جَعَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -243,7 +243,7 @@
       "translation_en": "Has (been) made"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
       "lemma": "جَعَلَ",
       "occurrences": 7,
       "part_of_speech": "V",
@@ -252,7 +252,7 @@
       "translation_en": "We had made him"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـنَا = „mi“ (perfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـنَا = „mi“ (perfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
       "lemma": "جَعَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -261,7 +261,7 @@
       "translation_en": "certainly We (would) have made him"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nJusiv (medžzum)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nJusiv (medžzum)",
       "lemma": "جَعَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -270,7 +270,7 @@
       "translation_en": "He places him"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "جَعَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -279,7 +279,7 @@
       "translation_en": "You make it"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)\nNajčešće: „pripisali su (Allahu sudruge)“; u nekim ajetima „učinili su“.",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nNajčešće: „pripisali su (Allahu sudruge)“; u nekim ajetima „učinili su“.",
       "lemma": "جَعَلَ",
       "occurrences": 7,
       "part_of_speech": "V",
@@ -288,7 +288,7 @@
       "translation_en": "And they make"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nـكَ = zamjenica „tebe“, „tvoj“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nـكَ = zamjenica „tebe“, „tvoj“\nPerfekt (prošlo vrijeme)",
       "lemma": "جَعَلَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -297,7 +297,7 @@
       "translation_en": "We have made you"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "جَعَلَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -306,7 +306,7 @@
       "translation_en": "He places"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)",
       "lemma": "جَعَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -315,7 +315,7 @@
       "translation_en": "He makes"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
       "lemma": "جَعَلَ",
       "occurrences": 5,
       "part_of_speech": "V",
@@ -324,7 +324,7 @@
       "translation_en": "(has) made you"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـنَا = zamjenica „nas“, „naš“\nJusiv (medžzum)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـنَا = zamjenica „nas“, „naš“\nJusiv (medžzum)",
       "lemma": "جَعَلَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -333,7 +333,7 @@
       "translation_en": "place us"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
       "lemma": "جَعَلَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -342,7 +342,7 @@
       "translation_en": "He made it"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـنِى = zamjenica „mene“, „me“\nJusiv (medžzum)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـنِى = zamjenica „mene“, „me“\nJusiv (medžzum)",
       "lemma": "جَعَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -351,7 +351,7 @@
       "translation_en": "place me"
     },
     {
-      "description_bh": "ـَا = nastavak dvojine („njih dvojica“ / „vas dvojica“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "ـَا = nastavak dvojine („njih dvojica“ / „vas dvojica“)\nPerfekt (prošlo vrijeme)",
       "lemma": "جَعَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -360,7 +360,7 @@
       "translation_en": "they make"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)",
       "lemma": "جَعَلَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -369,7 +369,7 @@
       "translation_en": "He will grant"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nKonjunktiv (mensub)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nKonjunktiv (mensub)",
       "lemma": "جَعَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -378,7 +378,7 @@
       "translation_en": "and put them"
     },
     {
-      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)\n9:19 – „Zar smatrate da je (to) ravno...?“",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)\n9:19 – „Zar smatrate da je (to) ravno...?“",
       "lemma": "جَعَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -387,7 +387,7 @@
       "translation_en": "Do you make"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "جَعَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -396,7 +396,7 @@
       "translation_en": "and you have made"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
       "lemma": "جَعَلَ",
       "occurrences": 5,
       "part_of_speech": "V",
@@ -405,7 +405,7 @@
       "translation_en": "and We made them"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "جَعَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -414,7 +414,7 @@
       "translation_en": "and make"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "جَعَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -423,7 +423,7 @@
       "translation_en": "And He will place"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nPerfekt (prošlo vrijeme)",
       "lemma": "جَعَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -432,7 +432,7 @@
       "translation_en": "surely He (could) have made"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nKonjunktiv (mensub)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nKonjunktiv (mensub)",
       "lemma": "جَعَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -441,7 +441,7 @@
       "translation_en": "they put him"
     },
     {
-      "description_bh": "ـنِى = zamjenica „mene“, „me“\nImperativ (zapovijed)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "ـنِى = zamjenica „mene“, „me“\nImperativ (zapovijed)",
       "lemma": "جَعَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -450,7 +450,7 @@
       "translation_en": "Appoint me"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "جَعَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -459,7 +459,7 @@
       "translation_en": "Put"
     },
     {
-      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)\n12:100 – „Gospodar moj ga (san) je ostvario“.",
+      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)\n12:100 – „Gospodar moj ga (san) je ostvario“.",
       "lemma": "جَعَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -468,7 +468,7 @@
       "translation_en": "has made it"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "جَعَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -477,7 +477,7 @@
       "translation_en": "they attribute"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)",
       "lemma": "جَعَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -486,7 +486,7 @@
       "translation_en": "So make"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "جَعَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -495,7 +495,7 @@
       "translation_en": "And We made"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "جَعَلَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -504,7 +504,7 @@
       "translation_en": "And they assign"
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "جَعَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -513,7 +513,7 @@
       "translation_en": "you have made"
     },
     {
-      "description_bh": "Pasiv, perfekt (prošlo vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "Pasiv, perfekt (prošlo vrijeme)",
       "lemma": "جَعَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -522,7 +522,7 @@
       "translation_en": "was appointed"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
       "lemma": "جَعَلَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -531,7 +531,7 @@
       "translation_en": "and made it"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
       "lemma": "جَعَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -540,7 +540,7 @@
       "translation_en": "and made you"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "جَعَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -549,7 +549,7 @@
       "translation_en": "and We made"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nJusiv (medžzum)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nJusiv (medžzum)",
       "lemma": "جَعَلَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -558,7 +558,7 @@
       "translation_en": "make"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـُونَ = nastavak muške množine\nNominativ\nOsnovna riječ: جاعِل (korijen ج – ع – ل)",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـُونَ = nastavak muške množine\nNominativ",
       "lemma": "جاعِل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -567,7 +567,7 @@
       "translation_en": "(will) surely make"
     },
     {
-      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nKonjunktiv (mensub)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nKonjunktiv (mensub)",
       "lemma": "جَعَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -576,7 +576,7 @@
       "translation_en": "We made"
     },
     {
-      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nJusiv (medžzum)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)\nUz أَلَمْ jusiv ima značenje prošlosti: „Zar nismo učinili?“",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nJusiv (medžzum)\nUz أَلَمْ jusiv ima značenje prošlosti: „Zar nismo učinili?“",
       "lemma": "جَعَلَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -585,7 +585,7 @@
       "translation_en": "We made"
     },
     {
-      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "جَعَلَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -594,7 +594,7 @@
       "translation_en": "we make"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nKonjunktiv (mensub)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nKonjunktiv (mensub)",
       "lemma": "جَعَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -603,7 +603,7 @@
       "translation_en": "you make"
     },
     {
-      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nJusiv (medžzum)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nJusiv (medžzum)",
       "lemma": "جَعَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -612,7 +612,7 @@
       "translation_en": "I will make"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperativ (zapovijed)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperativ (zapovijed)",
       "lemma": "جَعَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -621,7 +621,7 @@
       "translation_en": "And make him"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nلِ = čestica „da bi“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nKonjunktiv (mensub)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nلِ = čestica „da bi“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nKonjunktiv (mensub)",
       "lemma": "جَعَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -630,7 +630,7 @@
       "translation_en": "and so that We will make him"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـنِى = zamjenica „mene“, „me“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنِى = zamjenica „mene“, „me“\nPerfekt (prošlo vrijeme)",
       "lemma": "جَعَلَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -639,7 +639,7 @@
       "translation_en": "and made me"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـنِى = zamjenica „mene“, „me“\nJusiv (medžzum)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)\nUz لَمْ: „nije me učinio“.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـنِى = zamjenica „mene“, „me“\nJusiv (medžzum)\nUz لَمْ: „nije me učinio“.",
       "lemma": "جَعَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -648,7 +648,7 @@
       "translation_en": "He (has) made me"
     },
     {
-      "description_bh": "سَ = čestica budućeg vremena („će“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "سَ = čestica budućeg vremena („će“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "جَعَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -657,7 +657,7 @@
       "translation_en": "will bestow"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
       "lemma": "جَعَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -666,7 +666,7 @@
       "translation_en": "We made them"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
       "lemma": "جَعَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -675,7 +675,7 @@
       "translation_en": "So he made them"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = „mi“ (perfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = „mi“ (perfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
       "lemma": "جَعَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -684,7 +684,7 @@
       "translation_en": "but We made them"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "جَعَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -693,7 +693,7 @@
       "translation_en": "and We made her"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "جَعَلَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -702,7 +702,7 @@
       "translation_en": "We have made them"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)",
       "lemma": "جَعَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -711,7 +711,7 @@
       "translation_en": "That He may make"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = „mi“ (perfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = „mi“ (perfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
       "lemma": "جَعَلَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -720,7 +720,7 @@
       "translation_en": "and We made them"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)\nKesra na kraju je zbog spajanja s idućom riječju.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)\nKesra na kraju je zbog spajanja s idućom riječju.",
       "lemma": "جَعَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -729,7 +729,7 @@
       "translation_en": "Allah (has) made"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "جَعَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -738,7 +738,7 @@
       "translation_en": "makes them"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)",
       "lemma": "جَعَلَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -747,7 +747,7 @@
       "translation_en": "and He (could) make"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = „mi“ (perfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)\n25:23 – perfekt ima značenje sigurne budućnosti (djela će postati prah).",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = „mi“ (perfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)\n25:23 – perfekt ima značenje sigurne budućnosti (djela će postati prah).",
       "lemma": "جَعَلَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -756,7 +756,7 @@
       "translation_en": "and We will make them"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
       "lemma": "جَعَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -765,7 +765,7 @@
       "translation_en": "surely He (could) have made it"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
       "lemma": "جَعَلَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -774,7 +774,7 @@
       "translation_en": "and has made (for) him"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nأَ / أُ = prefiks 1. lica jednine („ja“)\nـكَ = zamjenica „tebe“, „tvoj“\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)\nـَنَّ = pojačajni nun („sigurno“).",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nأَ / أُ = prefiks 1. lica jednine („ja“)\nـكَ = zamjenica „tebe“, „tvoj“\nـَنَّ = pojačajni nun („sigurno“).",
       "lemma": "جَعَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -783,7 +783,7 @@
       "translation_en": "I will surely make you"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـنِى = zamjenica „mene“, „me“\nImperativ (zapovijed)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنِى = zamjenica „mene“, „me“\nImperativ (zapovijed)",
       "lemma": "جَعَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -792,7 +792,7 @@
       "translation_en": "And make me"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)\nNajčešće: „pripisali su (Allahu sudruge)“; u nekim ajetima „učinili su“.",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nNajčešće: „pripisali su (Allahu sudruge)“; u nekim ajetima „učinili su“.",
       "lemma": "جَعَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -801,7 +801,7 @@
       "translation_en": "and make"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "جَعَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -810,7 +810,7 @@
       "translation_en": "and makes you"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nKonjunktiv (mensub)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nKonjunktiv (mensub)",
       "lemma": "جَعَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -819,7 +819,7 @@
       "translation_en": "and make them"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nKonjunktiv (mensub)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nKonjunktiv (mensub)",
       "lemma": "جَعَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -828,7 +828,7 @@
       "translation_en": "and make them"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nOsnovna riječ: جاعِل (korijen ج – ع – ل)\nـُو (bez ن) = množina kojoj je ن otpao u genitivnoj vezi.",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nـُو (bez ن) = množina kojoj je ن otpao u genitivnoj vezi.",
       "lemma": "جاعِل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -837,7 +837,7 @@
       "translation_en": "and (will) make him"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "جَعَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -846,7 +846,7 @@
       "translation_en": "and We will make"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)",
       "lemma": "جَعَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -855,7 +855,7 @@
       "translation_en": "and make"
     },
     {
-      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "جَعَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -864,7 +864,7 @@
       "translation_en": "We assign it"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "جَعَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -873,7 +873,7 @@
       "translation_en": "and We made it"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "جَعَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -882,7 +882,7 @@
       "translation_en": "and He makes them"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nKonjunktiv (mensub)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nKonjunktiv (mensub)",
       "lemma": "جَعَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -891,7 +891,7 @@
       "translation_en": "and we set up"
     },
     {
-      "description_bh": "Genitiv\nOsnovna riječ: جاعِل (korijen ج – ع – ل)\n35:1 – „koji meleke čini izaslanicima“.",
+      "description_bh": "Genitiv\n35:1 – „koji meleke čini izaslanicima“.",
       "lemma": "جاعِل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -900,7 +900,7 @@
       "translation_en": "(Who) makes"
     },
     {
-      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nPerfekt (prošlo vrijeme)",
       "lemma": "جَعَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -909,7 +909,7 @@
       "translation_en": "Has he made"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "جَعَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -918,7 +918,7 @@
       "translation_en": "and you set up"
     },
     {
-      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُمَا = zamjenica „njih dvoje“, „njihov“\nJusiv (medžzum)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُمَا = zamjenica „njih dvoje“, „njihov“\nJusiv (medžzum)",
       "lemma": "جَعَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -927,7 +927,7 @@
       "translation_en": "(so) we may put them"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
       "lemma": "جَعَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -936,7 +936,7 @@
       "translation_en": "He could have made them"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "جَعَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -945,7 +945,7 @@
       "translation_en": "And he made it"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "جَعَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -954,7 +954,7 @@
       "translation_en": "We (would have) made"
     },
     {
-      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "جَعَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -963,7 +963,7 @@
       "translation_en": "did We make"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "جَعَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -972,7 +972,7 @@
       "translation_en": "surely We (could have) made"
     },
     {
-      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nKonjunktiv (mensub)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nKonjunktiv (mensub)",
       "lemma": "جَعَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -981,7 +981,7 @@
       "translation_en": "We will make them"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme)",
       "lemma": "جَعَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -990,7 +990,7 @@
       "translation_en": "and He made"
     },
     {
-      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
       "lemma": "جَعَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -999,7 +999,7 @@
       "translation_en": "it made it"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = „mi“ (perfekt)\nـهُنَّ = zamjenica „njih“, „njihov“ (ž. r.)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = „mi“ (perfekt)\nـهُنَّ = zamjenica „njih“, „njihov“ (ž. r.)\nPerfekt (prošlo vrijeme)",
       "lemma": "جَعَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1008,7 +1008,7 @@
       "translation_en": "And We have made them"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـنَا = „mi“ (perfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـنَا = „mi“ (perfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
       "lemma": "جَعَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1017,7 +1017,7 @@
       "translation_en": "We (would) surely, make it"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
       "lemma": "جَعَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1026,7 +1026,7 @@
       "translation_en": "He has made you"
     },
     {
-      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nفَ = veznik „pa“ / „zato“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nفَ = veznik „pa“ / „zato“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "جَعَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1035,7 +1035,7 @@
       "translation_en": "Then will We treat"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nKonjunktiv (mensub)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "لِ = čestica „da bi“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nKonjunktiv (mensub)",
       "lemma": "جَعَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1044,7 +1044,7 @@
       "translation_en": "That We might make it"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "جَعَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1053,7 +1053,7 @@
       "translation_en": "they put"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـتُ = „ja“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـتُ = „ja“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "جَعَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1062,7 +1062,7 @@
       "translation_en": "And I granted"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "جَعَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1071,7 +1071,7 @@
       "translation_en": "We have made"
     },
     {
-      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nJusiv (medžzum)\nOsnovna riječ: جَعَلَ (korijen ج – ع – ل)\nUz أَلَمْ jusiv ima značenje prošlosti: „Zar nismo učinili?“",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nJusiv (medžzum)\nUz أَلَمْ jusiv ima značenje prošlosti: „Zar nismo učinili?“",
       "lemma": "جَعَلَ",
       "occurrences": 2,
       "part_of_speech": "V",

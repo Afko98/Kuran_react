@@ -1,799 +1,799 @@
 {
-  "description_bh": "",
+  "description_bh": "Osnovno značenje: silaziti s višeg na niže.\nOdatle: أَنزَلَ i نَزَّلَ (spustiti, objaviti), تَنزِيل (Objava), مَنزِل (mjesto boravka), نُزُل (doček za gosta).\nZa نَزَّلَ (II vrsta) često se kaže da naglašava postepeno ili ponovljeno spuštanje, ali to nije uvijek tako.",
   "id": 29,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "IV glagolska vrsta.",
       "lemma": "أَنزَلَ",
-      "translation_bh": ""
+      "translation_bh": "spustiti, objaviti"
     },
     {
-      "description_bh": "",
+      "description_bh": "II glagolska vrsta.",
       "lemma": "نَزَّلَ",
-      "translation_bh": ""
+      "translation_bh": "spuštati, objavljivati"
     },
     {
       "description_bh": "",
       "lemma": "مُنزَل",
-      "translation_bh": ""
+      "translation_bh": "spušten; mjesto iskrcavanja"
     },
     {
       "description_bh": "",
       "lemma": "نُزُل",
-      "translation_bh": ""
+      "translation_bh": "doček, gozba za gosta"
     },
     {
       "description_bh": "",
       "lemma": "مُنَزِّل",
-      "translation_bh": ""
+      "translation_bh": "onaj koji spušta"
     },
     {
       "description_bh": "",
       "lemma": "مُنَزَّل",
-      "translation_bh": ""
+      "translation_bh": "spušten, objavljen"
     },
     {
       "description_bh": "",
       "lemma": "مَنازِل",
-      "translation_bh": ""
+      "translation_bh": "postaje, faze"
     },
     {
       "description_bh": "",
       "lemma": "مُنزِل",
-      "translation_bh": ""
+      "translation_bh": "onaj koji spušta; domaćin"
     },
     {
       "description_bh": "",
       "lemma": "نَزَلَ",
-      "translation_bh": ""
+      "translation_bh": "sići, spustiti se"
     },
     {
       "description_bh": "",
       "lemma": "تَنزِيل",
-      "translation_bh": ""
+      "translation_bh": "objavljivanje, Objava"
     },
     {
-      "description_bh": "",
+      "description_bh": "V glagolska vrsta.",
       "lemma": "تَنَزَّلَتْ",
-      "translation_bh": ""
+      "translation_bh": "silaziti"
     },
     {
-      "description_bh": "",
+      "description_bh": "U 53:13 نَزْلَةً أُخْرَىٰ znači „još jedanput“.",
       "lemma": "نَزْلَة",
-      "translation_bh": ""
+      "translation_bh": "silazak"
     }
   ],
   "root": "نزل",
-  "translation_bh": "",
+  "translation_bh": "spuštanje, silazak; objavljivanje",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), pasiv",
       "lemma": "أَنزَلَ",
       "occurrences": 47,
       "part_of_speech": "V",
       "text": "أُنزِلَ",
-      "translation_bh": "",
+      "translation_bh": "objavljeno je",
       "translation_en": "(is) sent down"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)",
       "lemma": "أَنزَلَ",
       "occurrences": 11,
       "part_of_speech": "V",
       "text": "وَأَنزَلَ",
-      "translation_bh": "",
+      "translation_bh": "i spustio je",
       "translation_en": "and sent down"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "نَزَّلَ",
       "occurrences": 5,
       "part_of_speech": "V",
       "text": "نَزَّلْنَا",
-      "translation_bh": "",
+      "translation_bh": "objavili smo",
       "translation_en": "We have revealed"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُ = „ja“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَنزَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَنزَلْتُ",
-      "translation_bh": "",
+      "translation_bh": "objavio sam",
       "translation_en": "I have sent down"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَنزَلَ",
       "occurrences": 9,
       "part_of_speech": "V",
       "text": "وَأَنزَلْنَا",
-      "translation_bh": "",
+      "translation_bh": "i spustili smo",
       "translation_en": "and We sent down"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَنزَلَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "فَأَنزَلْنَا",
-      "translation_bh": "",
+      "translation_bh": "pa smo spustili",
       "translation_en": "so We sent down"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)\nKada se govori o kiši i sl.: „spustio je“.",
       "lemma": "أَنزَلَ",
       "occurrences": 47,
       "part_of_speech": "V",
       "text": "أَنزَلَ",
-      "translation_bh": "",
+      "translation_bh": "objavio je",
       "translation_en": "has revealed"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)\nUz أَن: „da spusti / da objavi“.",
       "lemma": "نَزَّلَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "يُنَزِّلَ",
-      "translation_bh": "",
+      "translation_bh": "spusti",
       "translation_en": "sends down"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
       "lemma": "نَزَّلَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "نَزَّلَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "spustio ga je",
       "translation_en": "brought it down"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَنزَلَ",
       "occurrences": 9,
       "part_of_speech": "V",
       "text": "أَنزَلْنَآ",
-      "translation_bh": "",
+      "translation_bh": "objavili smo",
       "translation_en": "We revealed"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), pasiv, konjunktiv (mensub)",
       "lemma": "نَزَّلَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يُنَزَّلَ",
-      "translation_bh": "",
+      "translation_bh": "bude spušteno",
       "translation_en": "(there should) be sent down"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَنزَلَ",
       "occurrences": 15,
       "part_of_speech": "V",
       "text": "أَنزَلْنَا",
-      "translation_bh": "",
+      "translation_bh": "objavili smo",
       "translation_en": "We revealed"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)",
       "lemma": "نَزَّلَ",
       "occurrences": 11,
       "part_of_speech": "V",
       "text": "نَزَّلَ",
-      "translation_bh": "",
+      "translation_bh": "objavio je",
       "translation_en": "revealed"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتَ = „ti“ (m. r., perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَنزَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "أَنزَلْتَ",
-      "translation_bh": "",
+      "translation_bh": "Ti si objavio",
       "translation_en": "You revealed"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme), pasiv",
       "lemma": "أَنزَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أُنزِلَتِ",
-      "translation_bh": "",
+      "translation_bh": "objavljena je",
       "translation_en": "was revealed"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), pasiv, konjunktiv (mensub)",
       "lemma": "نَزَّلَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "تُنَزَّلَ",
-      "translation_bh": "",
+      "translation_bh": "bude objavljena",
       "translation_en": "(was) revealed"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِينَ = muška množina (akuzativ / genitiv)\nOpisuje meleke koji su poslani s neba (3:124).",
       "lemma": "مُنزَل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُنزَلِينَ",
-      "translation_bh": "",
+      "translation_bh": "spuštenih",
       "translation_en": "[the ones] sent down"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nUz لَمْ: „nije spustio / objavio“.",
       "lemma": "نَزَّلَ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "يُنَزِّلْ",
-      "translation_bh": "",
+      "translation_bh": "spusti",
       "translation_en": "He sent down"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOno što se priprema gostu.",
       "lemma": "نُزُل",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "نُزُلًۭا",
-      "translation_bh": "",
+      "translation_bh": "doček",
       "translation_en": "a hospitality"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
       "lemma": "نَزَّلَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "تُنَزِّلَ",
-      "translation_bh": "",
+      "translation_bh": "spustiš",
       "translation_en": "you bring down"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
       "lemma": "أَنزَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَنزَلَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "objavio ga je",
       "translation_en": "He has sent it down"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَنزَلَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "وَأَنزَلْنَآ",
-      "translation_bh": "",
+      "translation_bh": "i spustili smo",
       "translation_en": "and We (have) sent down"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), pasiv",
       "lemma": "نَزَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُنَزَّلُ",
-      "translation_bh": "",
+      "translation_bh": "objavljuje se",
       "translation_en": "is being revealed"
     },
     {
-      "description_bh": "",
+      "description_bh": "Imperativ (zapovijed)",
       "lemma": "أَنزَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَنزِلْ",
-      "translation_bh": "",
+      "translation_bh": "spusti",
       "translation_en": "send down"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nNominativ\nAktivni particip: „Ja sam Onaj Koji će je spustiti“.",
       "lemma": "مُنَزِّل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُنَزِّلُهَا",
-      "translation_bh": "",
+      "translation_bh": "spustit ću je",
       "translation_en": "(will) send it down"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), pasiv",
       "lemma": "نَزَّلَ",
       "occurrences": 6,
       "part_of_speech": "V",
       "text": "نُزِّلَ",
-      "translation_bh": "",
+      "translation_bh": "objavljeno je",
       "translation_en": "sent down"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
       "lemma": "أَنزَلَ",
       "occurrences": 13,
       "part_of_speech": "V",
       "text": "أَنزَلْنَـٰهُ",
-      "translation_bh": "",
+      "translation_bh": "objavili smo ga",
       "translation_en": "We have revealed it"
     },
     {
-      "description_bh": "",
+      "description_bh": "سَ = čestica budućeg vremena („će“)\nأَ / أُ = prefiks 1. lica jednine („ja“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَنزَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "سَأُنزِلُ",
-      "translation_bh": "",
+      "translation_bh": "objavit ću",
       "translation_en": "I will reveal"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "نَزَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَزَّلْنَآ",
-      "translation_bh": "",
+      "translation_bh": "objavili smo",
       "translation_en": "[We] sent down"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "مُنَزَّل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُنَزَّلٌۭ",
-      "translation_bh": "",
+      "translation_bh": "objavljen",
       "translation_en": "(is) sent down"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "نَزَّلَ",
       "occurrences": 5,
       "part_of_speech": "V",
       "text": "وَيُنَزِّلُ",
-      "translation_bh": "",
+      "translation_bh": "i spušta",
       "translation_en": "and sent down"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme)",
       "lemma": "أَنزَلَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "فَأَنزَلَ",
-      "translation_bh": "",
+      "translation_bh": "pa je spustio",
       "translation_en": "Then Allah sent down"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme), pasiv",
       "lemma": "أَنزَلَ",
       "occurrences": 5,
       "part_of_speech": "V",
       "text": "أُنزِلَتْ",
-      "translation_bh": "",
+      "translation_bh": "objavljena je",
       "translation_en": "was revealed"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ\nMisli se na Mjesečeve mijene (faze).",
       "lemma": "مَنازِل",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "مَنَازِلَ",
-      "translation_bh": "",
+      "translation_bh": "postaje",
       "translation_en": "phases"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv\nU 12:59 „najbolji domaćin“; u 23:29 onaj koji najbolje smješta.",
       "lemma": "مُنزِل",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْمُنزِلِينَ",
-      "translation_bh": "",
+      "translation_bh": "domaćina",
       "translation_en": "(of) the hosts"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "نَزَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نُنَزِّلُ",
-      "translation_bh": "",
+      "translation_bh": "spuštamo",
       "translation_en": "We send down"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "نَزَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نُنَزِّلُهُۥٓ",
-      "translation_bh": "",
+      "translation_bh": "spuštamo ga",
       "translation_en": "We send it down"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "نَزَّلَ",
       "occurrences": 5,
       "part_of_speech": "V",
       "text": "يُنَزِّلُ",
-      "translation_bh": "",
+      "translation_bh": "spušta",
       "translation_en": "He sends down"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "نَزَّلَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "وَنَزَّلْنَا",
-      "translation_bh": "",
+      "translation_bh": "i spustili smo",
       "translation_en": "And We sent down"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "نَزَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَنُنَزِّلُ",
-      "translation_bh": "",
+      "translation_bh": "i objavljujemo",
       "translation_en": "And We reveal"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)\nOdgovor na uslovnu rečenicu sa لَوْ.",
       "lemma": "نَزَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَنَزَّلْنَا",
-      "translation_bh": "",
+      "translation_bh": "sigurno bismo spustili",
       "translation_en": "surely We (would) have sent down"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)",
       "lemma": "نَزَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَزَلَ ۗ",
-      "translation_bh": "",
+      "translation_bh": "sišao je",
       "translation_en": "it descended"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
       "lemma": "نَزَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَنَزَّلْنَـٰهُ",
-      "translation_bh": "",
+      "translation_bh": "i objavili smo ga",
       "translation_en": "And We have revealed it"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nInfinitiv (masdar) koji pojačava glagol.",
       "lemma": "تَنزِيل",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "تَنزِيلًۭا",
-      "translation_bh": "",
+      "translation_bh": "postepenim objavljivanjem",
       "translation_en": "(in) stages"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOno što se priprema gostu.",
       "lemma": "نُزُل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نُزُلًا",
-      "translation_bh": "",
+      "translation_bh": "doček",
       "translation_en": "(as) a lodging"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "تَنَزَّلَتْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَتَنَزَّلُ",
-      "translation_bh": "",
+      "translation_bh": "silazimo",
       "translation_en": "we descend"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
       "lemma": "أَنزَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَنزَلْنَـٰهُ ۚ",
-      "translation_bh": "",
+      "translation_bh": "objavili smo ga",
       "translation_en": "which We (have) revealed"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَنزَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "لَأَنزَلَ",
-      "translation_bh": "",
+      "translation_bh": "sigurno bi spustio",
       "translation_en": "surely He (would have) sent down"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنِى = zamjenica „mene“, „me“\nImperativ (zapovijed)",
       "lemma": "أَنزَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَنزِلْنِى",
-      "translation_bh": "",
+      "translation_bh": "iskrcaj me",
       "translation_en": "cause me to land"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "مُنزَل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُنزَلًۭا",
-      "translation_bh": "",
+      "translation_bh": "na mjesto iskrcavanja",
       "translation_en": "(at) a landing place"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَنزَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَنزَلْنَـٰهَا",
-      "translation_bh": "",
+      "translation_bh": "objavili smo je",
       "translation_en": "We (have) sent it down"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
       "lemma": "أَنزَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَنزَلَهُ",
-      "translation_bh": "",
+      "translation_bh": "objavio ga je",
       "translation_en": "Has sent it down"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme), pasiv\nPerfekt koji opisuje siguran budući događaj (25:25).",
       "lemma": "نَزَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَنُزِّلَ",
-      "translation_bh": "",
+      "translation_bh": "i bit će spušteni",
       "translation_en": "and (will be) sent down"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nInfinitiv (masdar) koji pojačava glagol.",
       "lemma": "تَنزِيل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "تَنزِيلًا",
-      "translation_bh": "",
+      "translation_bh": "postepenim objavljivanjem",
       "translation_en": "descending"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nJusiv zbog uslovne rečenice sa إِن.",
       "lemma": "نَزَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نُنَزِّلْ",
-      "translation_bh": "",
+      "translation_bh": "spustit ćemo",
       "translation_en": "We can send down"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nNominativ",
       "lemma": "تَنزِيل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لَتَنزِيلُ",
-      "translation_bh": "",
+      "translation_bh": "zaista je Objava",
       "translation_en": "surely, is a Revelation"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)",
       "lemma": "نَزَلَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "نَزَلَ",
-      "translation_bh": "",
+      "translation_bh": "sišao je",
       "translation_en": "Has brought it down"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
       "lemma": "نَزَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَزَّلْنَـٰهُ",
-      "translation_bh": "",
+      "translation_bh": "objavili smo ga",
       "translation_en": "We (had) revealed it"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)\nŽenski rod jer je subjekt nepravilna množina (ٱلشَّيَـٰطِينُ); تَنَزَّلَتْ بِهِ = „donijeli su ga“.",
       "lemma": "تَنَزَّلَتْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَنَزَّلَتْ",
-      "translation_bh": "",
+      "translation_bh": "silazili su",
       "translation_en": "have brought it down"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nSkraćeno od تَتَنَزَّلُ.",
       "lemma": "تَنَزَّلَتْ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "تَنَزَّلُ",
-      "translation_bh": "",
+      "translation_bh": "silaze",
       "translation_en": "descend"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُونَ = nastavak muške množine\nNominativ\nAktivni particip u značenju budućeg vremena.",
       "lemma": "مُنزِل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُنزِلُونَ",
-      "translation_bh": "",
+      "translation_bh": "spustit ćemo",
       "translation_en": "(will) bring down"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme), pasiv",
       "lemma": "أَنزَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَأُنزِلَ",
-      "translation_bh": "",
+      "translation_bh": "i objavljeno je",
       "translation_en": "and was revealed"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)",
       "lemma": "نَزَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَّزَّلَ",
-      "translation_bh": "",
+      "translation_bh": "objavio je",
       "translation_en": "sends down"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ",
       "lemma": "تَنزِيل",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "تَنزِيلُ",
-      "translation_bh": "",
+      "translation_bh": "Objava",
       "translation_en": "(The) revelation"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOno što se priprema gostu.",
       "lemma": "نُزُل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نُزُلًۢا",
-      "translation_bh": "",
+      "translation_bh": "doček",
       "translation_en": "(as) hospitality"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "نَزَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يَنزِلُ",
-      "translation_bh": "",
+      "translation_bh": "silazi",
       "translation_en": "descends"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ",
       "lemma": "تَنزِيل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "تَنزِيلَ",
-      "translation_bh": "",
+      "translation_bh": "Objava",
       "translation_en": "A revelation"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِينَ = muška množina (akuzativ / genitiv)\nU 36:28 وَمَا كُنَّا مُنزِلِينَ = „niti smo ih spuštali“.",
       "lemma": "مُنزِل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُنزِلِينَ",
-      "translation_bh": "",
+      "translation_bh": "koji spuštamo",
       "translation_en": "(to) send down"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOno što se priprema gostu.",
       "lemma": "نُزُل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نُّزُلًا",
-      "translation_bh": "",
+      "translation_bh": "doček",
       "translation_en": "(as) hospitality"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nPerfekt (prošlo vrijeme), pasiv",
       "lemma": "أَنزَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَءُنزِلَ",
-      "translation_bh": "",
+      "translation_bh": "zar je objavljeno",
       "translation_en": "Has been revealed"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "تَنزِيل",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "تَنزِيلٌۭ",
-      "translation_bh": "",
+      "translation_bh": "Objava",
       "translation_en": "A revelation"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "تَنَزَّلَتْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَتَنَزَّلُ",
-      "translation_bh": "",
+      "translation_bh": "silaze",
       "translation_en": "will descend"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme), pasiv\nلَوْلَا نُزِّلَتْ = „zašto nije objavljena“.",
       "lemma": "نَزَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نُزِّلَتْ",
-      "translation_bh": "",
+      "translation_bh": "objavljena je",
       "translation_en": "has been revealed"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nU 53:13 نَزْلَةً أُخْرَىٰ = „još jedanput“.",
       "lemma": "نَزْلَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نَزْلَةً",
-      "translation_bh": "",
+      "translation_bh": "silazak",
       "translation_en": "(in) descent"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
       "lemma": "نُزُل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نُزُلُهُمْ",
-      "translation_bh": "",
+      "translation_bh": "njihov doček",
       "translation_en": "(is) their hospitality"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = „vi“ (perfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)\nوْ se dodaje radi spajanja sa zamjenicom; uz أَأَنتُمْ: „da li ga vi spuštate“.",
       "lemma": "أَنزَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَنزَلْتُمُوهُ",
-      "translation_bh": "",
+      "translation_bh": "spustili ste ga",
       "translation_en": "who send it down"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak muške množine\nNominativ",
       "lemma": "مُنزِل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْمُنزِلُونَ",
-      "translation_bh": "",
+      "translation_bh": "koji spuštaju",
       "translation_en": "(are) the Ones to send"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nNominativ, neodređeno (tanvin)\nU 56:93 rečeno s porugom: „doček“ je ključala voda.",
       "lemma": "نُزُل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "فَنُزُلٌۭ",
-      "translation_bh": "",
+      "translation_bh": "pa doček",
       "translation_en": "Then, hospitality"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَنزَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَنزَلْنَا ۚ",
-      "translation_bh": "",
+      "translation_bh": "objavili smo",
       "translation_en": "We have sent down"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
       "lemma": "أَنزَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَنزَلَهُۥٓ",
-      "translation_bh": "",
+      "translation_bh": "objavio ga je",
       "translation_en": "which He has sent down"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "تَنَزَّلَتْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَتَنَزَّلُ",
-      "translation_bh": "",
+      "translation_bh": "silazi",
       "translation_en": "Descends"
     }
   ]

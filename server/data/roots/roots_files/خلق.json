@@ -1,878 +1,878 @@
 {
-  "description_bh": "",
+  "description_bh": "Osnovno značenje: odmjeriti i stvoriti.\nOdatle: خَلْق (stvaranje, stvorenje), خَالِق (Stvoritelj), خُلُق (ćud, moral), خَلَاق (udio).",
   "id": 36,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "Kada je subjekt čovjek (3:49; 29:17), znači „oblikovati“ ili „izmišljati“.",
       "lemma": "خَلَقَ",
-      "translation_bh": ""
+      "translation_bh": "stvoriti"
     },
     {
       "description_bh": "",
       "lemma": "خَلاق",
-      "translation_bh": ""
+      "translation_bh": "udio u dobru"
     },
     {
       "description_bh": "",
       "lemma": "خَلْق",
-      "translation_bh": ""
+      "translation_bh": "stvaranje; stvorenje"
     },
     {
       "description_bh": "",
       "lemma": "خالِق",
-      "translation_bh": ""
+      "translation_bh": "Stvoritelj"
     },
     {
-      "description_bh": "",
+      "description_bh": "Intenzivni oblik.",
       "lemma": "خَلّاق",
-      "translation_bh": ""
+      "translation_bh": "Stvoritelj koji stalno stvara"
     },
     {
       "description_bh": "",
       "lemma": "مُخَلَّقَة",
-      "translation_bh": ""
+      "translation_bh": "oblikovan"
     },
     {
       "description_bh": "",
       "lemma": "خُلُق",
-      "translation_bh": ""
+      "translation_bh": "ćud, narav; moral"
     },
     {
       "description_bh": "",
       "lemma": "اخْتِلاق",
-      "translation_bh": ""
+      "translation_bh": "izmišljotina"
     }
   ],
   "root": "خلق",
-  "translation_bh": "",
+  "translation_bh": "stvaranje",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
       "lemma": "خَلَقَ",
       "occurrences": 8,
       "part_of_speech": "V",
       "text": "خَلَقَكُمْ",
-      "translation_bh": "",
+      "translation_bh": "stvorio vas je",
       "translation_en": "created you"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)",
       "lemma": "خَلَقَ",
       "occurrences": 57,
       "part_of_speech": "V",
       "text": "خَلَقَ",
-      "translation_bh": "",
+      "translation_bh": "stvorio je",
       "translation_en": "created"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "خَلاق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "خَلَـٰقٍۢ ۚ",
-      "translation_bh": "",
+      "translation_bh": "udjela",
       "translation_en": "share"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv",
       "lemma": "خَلْق",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "خَلْقِ",
-      "translation_bh": "",
+      "translation_bh": "stvaranja",
       "translation_en": "(the) creation"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "خَلاق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "خَلَـٰقٍۢ",
-      "translation_bh": "",
+      "translation_bh": "udjela",
       "translation_en": "any share"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "خَلَقَ",
       "occurrences": 10,
       "part_of_speech": "V",
       "text": "يَخْلُقُ",
-      "translation_bh": "",
+      "translation_bh": "stvara",
       "translation_en": "creates"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nImperfekt (sadašnje / buduće vrijeme)\nGovori Isa, a.s.: oblikovat ću od ilovače (3:49).",
       "lemma": "خَلَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَخْلُقُ",
-      "translation_bh": "",
+      "translation_bh": "napravit ću",
       "translation_en": "[I] design"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
       "lemma": "خَلَقَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "خَلَقَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "stvorio ga je",
       "translation_en": "He created him"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ\nلَا خَلَـٰقَ لَهُمْ = „nemaju nikakvog udjela“.",
       "lemma": "خَلاق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "خَلَـٰقَ",
-      "translation_bh": "",
+      "translation_bh": "udjela",
       "translation_en": "share"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتَ = „ti“ (m. r., perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "خَلَقَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "خَلَقْتَ",
-      "translation_bh": "",
+      "translation_bh": "Ti si stvorio",
       "translation_en": "You have created"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
       "lemma": "خَلَقَ",
       "occurrences": 8,
       "part_of_speech": "V",
       "text": "خَلَقَكُم",
-      "translation_bh": "",
+      "translation_bh": "stvorio vas je",
       "translation_en": "created you"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)",
       "lemma": "خَلَقَ",
       "occurrences": 5,
       "part_of_speech": "V",
       "text": "وَخَلَقَ",
-      "translation_bh": "",
+      "translation_bh": "i stvorio je",
       "translation_en": "and created"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme), pasiv",
       "lemma": "خَلَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَخُلِقَ",
-      "translation_bh": "",
+      "translation_bh": "a stvoren je",
       "translation_en": "and was created"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ",
       "lemma": "خَلْق",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "خَلْقَ",
-      "translation_bh": "",
+      "translation_bh": "stvaranje",
       "translation_en": "(the) creation"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)",
       "lemma": "خَلَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "خَلَقَ ۚ",
-      "translation_bh": "",
+      "translation_bh": "stvorio je",
       "translation_en": "He created"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "خَلَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَخْلُقُ",
-      "translation_bh": "",
+      "translation_bh": "praviš",
       "translation_en": "you make"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
       "lemma": "خَلَقَ",
       "occurrences": 6,
       "part_of_speech": "V",
       "text": "خَلَقْنَـٰكُمْ",
-      "translation_bh": "",
+      "translation_bh": "stvorili smo vas",
       "translation_en": "We created you"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik stanja („a“, „dok“)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
       "lemma": "خَلَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَخَلَقَهُمْ ۖ",
-      "translation_bh": "",
+      "translation_bh": "a On ih je stvorio",
       "translation_en": "though He has created them"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ",
       "lemma": "خالِق",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "خَـٰلِقُ",
-      "translation_bh": "",
+      "translation_bh": "Stvoritelj",
       "translation_en": "(the) Creator"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتَ = „ti“ (m. r., perfekt)\nـنِى = zamjenica „mene“, „me“\nPerfekt (prošlo vrijeme)",
       "lemma": "خَلَقَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "خَلَقْتَنِى",
-      "translation_bh": "",
+      "translation_bh": "stvorio si me",
       "translation_en": "You created me"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـتَ = „ti“ (m. r., perfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
       "lemma": "خَلَقَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "وَخَلَقْتَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "a njega si stvorio",
       "translation_en": "and You created him"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "خَلْق",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْخَلْقُ",
-      "translation_bh": "",
+      "translation_bh": "stvaranje",
       "translation_en": "(is) the creation"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\nZavisno od ajeta: „stvaranje“ ili „stvorenja“, a u 7:69 „tjelesna građa“.",
       "lemma": "خَلْق",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "ٱلْخَلْقِ",
-      "translation_bh": "",
+      "translation_bh": "stvaranja",
       "translation_en": "the stature"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "خَلَقَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "خَلَقْنَآ",
-      "translation_bh": "",
+      "translation_bh": "stvorili smo",
       "translation_en": "We have created"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme), pasiv",
       "lemma": "خَلَقَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "يُخْلَقُونَ",
-      "translation_bh": "",
+      "translation_bh": "stvoreni su",
       "translation_en": "are created"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
       "lemma": "خَلاق",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بِخَلَـٰقِهِمْ",
-      "translation_bh": "",
+      "translation_bh": "svojim udjelom",
       "translation_en": "their portion"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـكُمْ = zamjenica „vas“, „vaš“\nGenitiv",
       "lemma": "خَلاق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِخَلَـٰقِكُمْ",
-      "translation_bh": "",
+      "translation_bh": "svojim udjelom",
       "translation_en": "your portion"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "خَلْق",
       "occurrences": 7,
       "part_of_speech": "N",
       "text": "ٱلْخَلْقَ",
-      "translation_bh": "",
+      "translation_bh": "stvaranje",
       "translation_en": "the creation"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
       "lemma": "خَلَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "خَلَقَهُمْ ۗ",
-      "translation_bh": "",
+      "translation_bh": "stvorio ih je",
       "translation_en": "He created them"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\nخَلْقٍ جَدِيدٍ = „novo stvaranje“.",
       "lemma": "خَلْق",
       "occurrences": 6,
       "part_of_speech": "N",
       "text": "خَلْقٍۢ",
-      "translation_bh": "",
+      "translation_bh": "stvaranju",
       "translation_en": "a creation"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "خَلَقَ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "خَلَقُوا۟",
-      "translation_bh": "",
+      "translation_bh": "stvorili su",
       "translation_en": "who created"
     },
     {
-      "description_bh": "",
+      "description_bh": "كَ = prijedlog „kao“, „poput“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "خَلْق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كَخَلْقِهِۦ",
-      "translation_bh": "",
+      "translation_bh": "kao Njegovo stvaranje",
       "translation_en": "like His creation"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)\nUz أَتَى prijedlog بِ znači „dovesti“: „dovest će nova stvorenja“.",
       "lemma": "خَلْق",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بِخَلْقٍۢ",
-      "translation_bh": "",
+      "translation_bh": "stvorenje",
       "translation_en": "a creation"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "خَلَقَ",
       "occurrences": 18,
       "part_of_speech": "V",
       "text": "خَلَقْنَا",
-      "translation_bh": "",
+      "translation_bh": "stvorili smo",
       "translation_en": "We created"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
       "lemma": "خَلَقَ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "خَلَقْنَـٰهُ",
-      "translation_bh": "",
+      "translation_bh": "stvorili smo ga",
       "translation_en": "We created it"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\nAktivni particip u značenju budućeg vremena.",
       "lemma": "خالِق",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "خَـٰلِقٌۢ",
-      "translation_bh": "",
+      "translation_bh": "stvorit ću",
       "translation_en": "(will) create"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتَ = „ti“ (m. r., perfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
       "lemma": "خَلَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "خَلَقْتَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "Ti si ga stvorio",
       "translation_en": "whom You created"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "خَلّاق",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْخَلَّـٰقُ",
-      "translation_bh": "",
+      "translation_bh": "Stvoritelj",
       "translation_en": "(is) the Creator"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "خَلَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "خَلَقَهَا ۗ",
-      "translation_bh": "",
+      "translation_bh": "stvorio ih je",
       "translation_en": "He created them"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "خَلَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيَخْلُقُ",
-      "translation_bh": "",
+      "translation_bh": "i stvara",
       "translation_en": "And He creates"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "خَلَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَخْلُقُ ۗ",
-      "translation_bh": "",
+      "translation_bh": "stvara",
       "translation_en": "create"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "خَلَقَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يَخْلُقُونَ",
-      "translation_bh": "",
+      "translation_bh": "stvaraju",
       "translation_en": "they create"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "خَلْق",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "خَلْقًۭا",
-      "translation_bh": "",
+      "translation_bh": "stvorenje",
       "translation_en": "(as) a creation"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)\nUz أَن: „da stvori“.",
       "lemma": "خَلَقَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يَخْلُقَ",
-      "translation_bh": "",
+      "translation_bh": "stvori",
       "translation_en": "create"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nPerfekt (prošlo vrijeme)",
       "lemma": "خَلَقَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "خَلَقَكَ",
-      "translation_bh": "",
+      "translation_bh": "stvorio te je",
       "translation_en": "created you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُ = „ja“ (perfekt)\nـكَ = zamjenica „tebe“, „tvoj“\nPerfekt (prošlo vrijeme)",
       "lemma": "خَلَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "خَلَقْتُكَ",
-      "translation_bh": "",
+      "translation_bh": "stvorio sam te",
       "translation_en": "I (have) created you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ\nU 36:78 (وَنَسِىَ خَلْقَهُۥ) znači „svoje stvaranje“.",
       "lemma": "خَلْق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "خَلْقَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "njegov lik",
       "translation_en": "its form"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), pasiv",
       "lemma": "خَلَقَ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "خُلِقَ",
-      "translation_bh": "",
+      "translation_bh": "stvoren je",
       "translation_en": "Is created"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
       "lemma": "خَلَقَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "خَلَقْنَـٰكُم",
-      "translation_bh": "",
+      "translation_bh": "stvorili smo vas",
       "translation_en": "We created you"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "مُخَلَّقَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُّخَلَّقَةٍۢ",
-      "translation_bh": "",
+      "translation_bh": "oblikovanog",
       "translation_en": "formed"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "مُخَلَّقَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُخَلَّقَةٍۢ",
-      "translation_bh": "",
+      "translation_bh": "oblikovanog",
       "translation_en": "and unformed"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)\nUz لَن: „neće stvoriti“.",
       "lemma": "خَلَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَخْلُقُوا۟",
-      "translation_bh": "",
+      "translation_bh": "stvore",
       "translation_en": "create"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "خَلَقَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "فَخَلَقْنَا",
-      "translation_bh": "",
+      "translation_bh": "pa smo stvorili",
       "translation_en": "then We created"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "خَلْق",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "خَلْقًا",
-      "translation_bh": "",
+      "translation_bh": "stvorenje",
       "translation_en": "(as) a creation"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv\nأَحْسَنُ ٱلْخَـٰلِقِينَ = „najljepši Stvoritelj“.",
       "lemma": "خالِق",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْخَـٰلِقِينَ",
-      "translation_bh": "",
+      "translation_bh": "stvoritelja",
       "translation_en": "(of) the Creators"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنِى = zamjenica „mene“, „me“\nPerfekt (prošlo vrijeme)",
       "lemma": "خَلَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "خَلَقَنِى",
-      "translation_bh": "",
+      "translation_bh": "stvorio me je",
       "translation_en": "created me"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ\nU 26:137 znači „običaj ranijih naroda“.",
       "lemma": "خُلُق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "خُلُقُ",
-      "translation_bh": "",
+      "translation_bh": "običaj",
       "translation_en": "(the) custom"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "خَلَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَتَخْلُقُونَ",
-      "translation_bh": "",
+      "translation_bh": "i izmišljate",
       "translation_en": "and you create"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "خَلْق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْخَلْقَ ۚ",
-      "translation_bh": "",
+      "translation_bh": "stvaranje",
       "translation_en": "the creation"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ",
       "lemma": "خَلْق",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "خَلْقُ",
-      "translation_bh": "",
+      "translation_bh": "stvaranje",
       "translation_en": "(is the) creation"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nGenitiv",
       "lemma": "خَلْق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لِخَلْقِ",
-      "translation_bh": "",
+      "translation_bh": "stvaranju",
       "translation_en": "(should there be) in the creation"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nNominativ",
       "lemma": "خَلْق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "خَلْقُكُمْ",
-      "translation_bh": "",
+      "translation_bh": "vaše stvaranje",
       "translation_en": "(is) your creation"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
       "lemma": "خَلَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "خَلَقَهُۥ ۖ",
-      "translation_bh": "",
+      "translation_bh": "stvorio ga je",
       "translation_en": "He created"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "خالِق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "خَـٰلِقٍ",
-      "translation_bh": "",
+      "translation_bh": "stvoritelja",
       "translation_en": "creator"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "خَلَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَخَلَقْنَا",
-      "translation_bh": "",
+      "translation_bh": "i stvorili smo",
       "translation_en": "And We created"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\nZavisno od ajeta: „stvaranje“ ili „stvorenja“, a u 7:69 „tjelesna građa“.",
       "lemma": "خَلْق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْخَلْقِ ۖ",
-      "translation_bh": "",
+      "translation_bh": "stvaranja",
       "translation_en": "the creation"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ\nU 36:78 (وَنَسِىَ خَلْقَهُۥ) znači „svoje stvaranje“.",
       "lemma": "خَلْق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "خَلْقَهُۥ ۖ",
-      "translation_bh": "",
+      "translation_bh": "njegov lik",
       "translation_en": "his (own) creation"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\nخَلْقٍ جَدِيدٍ = „novo stvaranje“.",
       "lemma": "خَلْق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "خَلْقٍ",
-      "translation_bh": "",
+      "translation_bh": "stvaranju",
       "translation_en": "creation"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "خَلَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "خَلَقْنَآ ۚ",
-      "translation_bh": "",
+      "translation_bh": "stvorili smo",
       "translation_en": "We have created"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
       "lemma": "خَلَقَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "خَلَقْنَـٰهُم",
-      "translation_bh": "",
+      "translation_bh": "stvorili smo ih",
       "translation_en": "created them"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "اخْتِلاق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱخْتِلَـٰقٌ",
-      "translation_bh": "",
+      "translation_bh": "izmišljotina",
       "translation_en": "a fabrication"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُ = „ja“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "خَلَقَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "خَلَقْتُ",
-      "translation_bh": "",
+      "translation_bh": "stvorio sam",
       "translation_en": "I created"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "خَلَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَخْلُقُكُمْ",
-      "translation_bh": "",
+      "translation_bh": "stvara vas",
       "translation_en": "He creates you"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nNominativ",
       "lemma": "خَلْق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لَخَلْقُ",
-      "translation_bh": "",
+      "translation_bh": "zaista je stvaranje",
       "translation_en": "Surely, (the) creation"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
       "lemma": "خَلَقَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "خَلَقَهُمْ",
-      "translation_bh": "",
+      "translation_bh": "stvorio ih je",
       "translation_en": "created them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُنَّ = zamjenica „njih“, „njihov“ (ž. r.)\nPerfekt (prošlo vrijeme)",
       "lemma": "خَلَقَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "خَلَقَهُنَّ",
-      "translation_bh": "",
+      "translation_bh": "stvorio ih je",
       "translation_en": "created them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ",
       "lemma": "خَلْق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "خَلْقَهُمْ ۚ",
-      "translation_bh": "",
+      "translation_bh": "njihovo stvaranje",
       "translation_en": "their creation"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nـهُمَا = zamjenica „njih dvoje“, „njihov“\nPerfekt (prošlo vrijeme)",
       "lemma": "خَلَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "خَلَقْنَـٰهُمَآ",
-      "translation_bh": "",
+      "translation_bh": "stvorili smo ih",
       "translation_en": "We created both of them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nGenitiv",
       "lemma": "خَلْق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "خَلْقِكُمْ",
-      "translation_bh": "",
+      "translation_bh": "vašem stvaranju",
       "translation_en": "your creation"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُنَّ = zamjenica „njih“, „njihov“ (ž. r.)\nGenitiv",
       "lemma": "خَلْق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِخَلْقِهِنَّ",
-      "translation_bh": "",
+      "translation_bh": "njihovim stvaranjem",
       "translation_en": "by their creation"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nGenitiv",
       "lemma": "خَلْق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِٱلْخَلْقِ",
-      "translation_bh": "",
+      "translation_bh": "stvaranjem",
       "translation_en": "with the creation"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme), pasiv",
       "lemma": "خَلَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "خُلِقُوا۟",
-      "translation_bh": "",
+      "translation_bh": "stvoreni su",
       "translation_en": "they were created"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak muške množine\nNominativ",
       "lemma": "خالِق",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْخَـٰلِقُونَ",
-      "translation_bh": "",
+      "translation_bh": "stvoritelji",
       "translation_en": "the creators"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "خَلَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَخْلُقُونَهُۥٓ",
-      "translation_bh": "",
+      "translation_bh": "vi ga stvarate",
       "translation_en": "who create it"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "خالِق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْخَـٰلِقُ",
-      "translation_bh": "",
+      "translation_bh": "Stvoritelj",
       "translation_en": "the Creator"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\nU 68:4 znači uzvišen moral.",
       "lemma": "خُلُق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "خُلُقٍ",
-      "translation_bh": "",
+      "translation_bh": "ćudi",
       "translation_en": "(of) a moral character"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme)",
       "lemma": "خَلَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَخَلَقَ",
-      "translation_bh": "",
+      "translation_bh": "pa je stvorio",
       "translation_en": "then He created"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
       "lemma": "خَلَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "خَلَقْنَـٰهُمْ",
-      "translation_bh": "",
+      "translation_bh": "stvorili smo ih",
       "translation_en": "created them"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـكُمْ = zamjenica „vas“, „vaš“\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nUz أَلَمْ: „zar vas nismo stvorili“. Glas ق stapa se sa ك.",
       "lemma": "خَلَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَخْلُقكُّم",
-      "translation_bh": "",
+      "translation_bh": "stvorili vas",
       "translation_en": "We create you"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
       "lemma": "خَلَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَخَلَقْنَـٰكُمْ",
-      "translation_bh": "",
+      "translation_bh": "i stvorili smo vas",
       "translation_en": "And We created you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme), pasiv",
       "lemma": "خَلَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "خُلِقَتْ",
-      "translation_bh": "",
+      "translation_bh": "stvorena je",
       "translation_en": "they are created"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), pasiv, jusiv (medžzum)\nUz لَمْ: „nije stvoren“.",
       "lemma": "خَلَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُخْلَقْ",
-      "translation_bh": "",
+      "translation_bh": "bio stvoren",
       "translation_en": "had been created"
     }
   ]

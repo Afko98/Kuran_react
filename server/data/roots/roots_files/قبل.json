@@ -1,741 +1,741 @@
 {
-  "description_bh": "",
+  "description_bh": "Osnovno značenje: biti sprijeda, naspram nečega.\nOdatle: قَبْل (prije), قِبْلَة (Kibla), قَبِلَ (primiti, prihvatiti), أَقْبَلَ (prići), قَبِيلَة (pleme).",
   "id": 28,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "Vremenski prilog; obično dolazi uz imenicu ili zamjenicu.",
       "lemma": "قَبْل",
-      "translation_bh": ""
+      "translation_bh": "prije"
     },
     {
       "description_bh": "",
       "lemma": "يَقْبَلُ",
-      "translation_bh": ""
+      "translation_bh": "prima, prihvata"
     },
     {
-      "description_bh": "",
+      "description_bh": "V glagolska vrsta.",
       "lemma": "تَقَبَّلَ",
-      "translation_bh": ""
+      "translation_bh": "primiti, uslišati"
     },
     {
-      "description_bh": "",
+      "description_bh": "Smjer prema kojem se okreće u namazu.",
       "lemma": "قِبْلَة",
-      "translation_bh": ""
+      "translation_bh": "Kibla"
     },
     {
-      "description_bh": "",
+      "description_bh": "U 27:37 (لَا قِبَلَ لَهُم بِهَا) znači „snaga da se nečemu suprotstavi“.",
       "lemma": "قِبَل",
-      "translation_bh": ""
+      "translation_bh": "strana, smjer; prema"
     },
     {
       "description_bh": "",
       "lemma": "قَبُول",
-      "translation_bh": ""
+      "translation_bh": "prijem, prihvatanje"
     },
     {
-      "description_bh": "",
+      "description_bh": "Ima i značenje „pred očima, naočigled“.",
       "lemma": "قُبُل",
-      "translation_bh": ""
+      "translation_bh": "prednja strana"
     },
     {
       "description_bh": "",
       "lemma": "قَبِيل",
-      "translation_bh": ""
+      "translation_bh": "skupina, rod"
     },
     {
       "description_bh": "",
       "lemma": "أَقْبَلَ",
-      "translation_bh": ""
+      "translation_bh": "okrenuti se prema, prići"
     },
     {
       "description_bh": "",
       "lemma": "مُتَقابِل",
-      "translation_bh": ""
+      "translation_bh": "okrenut jedan prema drugom"
     },
     {
       "description_bh": "",
       "lemma": "قابِل",
-      "translation_bh": ""
+      "translation_bh": "onaj koji prima"
     },
     {
       "description_bh": "",
       "lemma": "مُسْتَقْبِل",
-      "translation_bh": ""
+      "translation_bh": "onaj koji ide prema"
     },
     {
-      "description_bh": "",
+      "description_bh": "Množina od قَبِيلَة (pleme).",
       "lemma": "قَبائِل",
-      "translation_bh": ""
+      "translation_bh": "plemena"
     }
   ],
   "root": "قبل",
-  "translation_bh": "",
+  "translation_bh": "prije; primanje; okrenutost prema nečemu",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nGenitiv",
       "lemma": "قَبْل",
       "occurrences": 24,
       "part_of_speech": "N",
       "text": "قَبْلِكَ",
-      "translation_bh": "",
+      "translation_bh": "prije tebe",
       "translation_en": "before you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nGenitiv",
       "lemma": "قَبْل",
       "occurrences": 14,
       "part_of_speech": "N",
       "text": "قَبْلِكُمْ",
-      "translation_bh": "",
+      "translation_bh": "prije vas",
       "translation_en": "before you"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ\nOvdje je nepromjenjivo (na damu) jer nije spomenuto prije čega; مِن قَبْلُ = „od ranije“.",
       "lemma": "قَبْل",
       "occurrences": 14,
       "part_of_speech": "N",
       "text": "قَبْلُ ۖ",
-      "translation_bh": "",
+      "translation_bh": "prije",
       "translation_en": "before"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), pasiv\nUz لَا: „neće se primiti“.",
       "lemma": "يَقْبَلُ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يُقْبَلُ",
-      "translation_bh": "",
+      "translation_bh": "bit će primljeno",
       "translation_en": "will be accepted"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ\nOvdje je nepromjenjivo (na damu) jer nije spomenuto prije čega; مِن قَبْلُ = „od ranije“.",
       "lemma": "قَبْل",
       "occurrences": 44,
       "part_of_speech": "N",
       "text": "قَبْلُ",
-      "translation_bh": "",
+      "translation_bh": "prije",
       "translation_en": "before"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ\nOvdje je nepromjenjivo (na damu) jer nije spomenuto prije čega; مِن قَبْلُ = „od ranije“.",
       "lemma": "قَبْل",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "قَبْلُ ۗ",
-      "translation_bh": "",
+      "translation_bh": "prije",
       "translation_en": "before"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
       "lemma": "قَبْل",
       "occurrences": 7,
       "part_of_speech": "N",
       "text": "قَبْلِهِم",
-      "translation_bh": "",
+      "translation_bh": "prije njih",
       "translation_en": "before them"
     },
     {
-      "description_bh": "",
+      "description_bh": "Imperativ (zapovijed)",
       "lemma": "تَقَبَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَقَبَّلْ",
-      "translation_bh": "",
+      "translation_bh": "primi",
       "translation_en": "Accept"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
       "lemma": "قِبْلَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قِبْلَتِهِمُ",
-      "translation_bh": "",
+      "translation_bh": "njihove Kible",
       "translation_en": "their direction of prayer"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "قِبْلَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْقِبْلَةَ",
-      "translation_bh": "",
+      "translation_bh": "Kiblu",
       "translation_en": "the direction of prayer"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nU 10:87 (وَٱجْعَلُوا۟ بُيُوتَكُمْ قِبْلَةً) znači da kuće budu mjesta za namaz.",
       "lemma": "قِبْلَة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "قِبْلَةًۭ",
-      "translation_bh": "",
+      "translation_bh": "Kiblu",
       "translation_en": "(to the) direction of prayer"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nAkuzativ",
       "lemma": "قِبْلَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قِبْلَتَكَ ۚ",
-      "translation_bh": "",
+      "translation_bh": "tvoju Kiblu",
       "translation_en": "your direction of prayer"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ",
       "lemma": "قِبْلَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قِبْلَتَهُمْ ۚ",
-      "translation_bh": "",
+      "translation_bh": "njihovu Kiblu",
       "translation_en": "(of) their direction of prayer"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ",
       "lemma": "قِبْلَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قِبْلَةَ",
-      "translation_bh": "",
+      "translation_bh": "Kiblu",
       "translation_en": "(of the) direction of prayer"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ\nNpr. قِبَلَ ٱلْمَشْرِقِ = „prema istoku“. U 27:37 (لَا قِبَلَ لَهُم بِهَا) znači „snaga da se suprotstave“.",
       "lemma": "قِبَل",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "قِبَلَ",
-      "translation_bh": "",
+      "translation_bh": "prema",
       "translation_en": "towards"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "قَبْل",
       "occurrences": 11,
       "part_of_speech": "N",
       "text": "قَبْلِهِۦ",
-      "translation_bh": "",
+      "translation_bh": "prije njega",
       "translation_en": "before [it]"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nGenitiv",
       "lemma": "قَبْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَبْلِكُم ۖ",
-      "translation_bh": "",
+      "translation_bh": "prije vas",
       "translation_en": "before you"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv",
       "lemma": "قَبْل",
       "occurrences": 25,
       "part_of_speech": "N",
       "text": "قَبْلِ",
-      "translation_bh": "",
+      "translation_bh": "prije",
       "translation_en": "before"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nGenitiv",
       "lemma": "قَبْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَبْلِنَا ۚ",
-      "translation_bh": "",
+      "translation_bh": "prije nas",
       "translation_en": "before us"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
       "lemma": "قَبْل",
       "occurrences": 13,
       "part_of_speech": "N",
       "text": "قَبْلِهِمْ ۚ",
-      "translation_bh": "",
+      "translation_bh": "prije njih",
       "translation_en": "before them"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)",
       "lemma": "تَقَبَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَتَقَبَّلْ",
-      "translation_bh": "",
+      "translation_bh": "pa primi",
       "translation_en": "so accept"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "تَقَبَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَتَقَبَّلَهَا",
-      "translation_bh": "",
+      "translation_bh": "pa ju je primio",
       "translation_en": "So accepted her"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)\nU 3:37 بِقَبُولٍ حَسَنٍ: Gospodar ju je lijepo primio.",
       "lemma": "قَبُول",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِقَبُولٍ",
-      "translation_bh": "",
+      "translation_bh": "prijemom",
       "translation_en": "with acceptance"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), pasiv, konjunktiv (mensub)\nUz لَن: „neće biti primljeno“.",
       "lemma": "يَقْبَلُ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يُقْبَلَ",
-      "translation_bh": "",
+      "translation_bh": "bude primljeno",
       "translation_en": "will be accepted"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), pasiv, konjunktiv (mensub)\nUz لَن: „neće biti primljena“.",
       "lemma": "يَقْبَلُ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "تُقْبَلَ",
-      "translation_bh": "",
+      "translation_bh": "bude primljena",
       "translation_en": "will be accepted"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "قَبْل",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "قَبْلِهِ",
-      "translation_bh": "",
+      "translation_bh": "prije njega",
       "translation_en": "before him"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِى = zamjenica „moj“\nGenitiv",
       "lemma": "قَبْل",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "قَبْلِى",
-      "translation_bh": "",
+      "translation_bh": "prije mene",
       "translation_en": "before me"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ\nOvdje je nepromjenjivo (na damu) jer nije spomenuto prije čega; مِن قَبْلُ = „od ranije“.",
       "lemma": "قَبْل",
       "occurrences": 10,
       "part_of_speech": "N",
       "text": "قَبْلُ ۚ",
-      "translation_bh": "",
+      "translation_bh": "prije",
       "translation_en": "before"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ",
       "lemma": "قَبْل",
       "occurrences": 20,
       "part_of_speech": "N",
       "text": "قَبْلَ",
-      "translation_bh": "",
+      "translation_bh": "prije",
       "translation_en": "before"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nGenitiv",
       "lemma": "قَبْل",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "قَبْلِكَ ۚ",
-      "translation_bh": "",
+      "translation_bh": "prije tebe",
       "translation_en": "before you"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme), pasiv",
       "lemma": "تَقَبَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَتُقُبِّلَ",
-      "translation_bh": "",
+      "translation_bh": "pa je primljeno",
       "translation_en": "and it was accepted"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), pasiv, jusiv (medžzum)\nUz لَمْ: „nije primljeno“.",
       "lemma": "تَقَبَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُتَقَبَّلْ",
-      "translation_bh": "",
+      "translation_bh": "bude primljeno",
       "translation_en": "was accepted"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "تَقَبَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَتَقَبَّلُ",
-      "translation_bh": "",
+      "translation_bh": "prima",
       "translation_en": "accepts"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), pasiv\nU 5:36 مَا تُقُبِّلَ مِنْهُمْ = „ne bi im bilo primljeno“.",
       "lemma": "تَقَبَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُقُبِّلَ",
-      "translation_bh": "",
+      "translation_bh": "bude primljeno",
       "translation_en": "will be accepted"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nZnači „licem u lice, naočigled“; neki tumače i „skupina po skupina“.",
       "lemma": "قُبُل",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "قُبُلًۭا",
-      "translation_bh": "",
+      "translation_bh": "pred oči",
       "translation_en": "face to face"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
       "lemma": "قَبْل",
       "occurrences": 13,
       "part_of_speech": "N",
       "text": "قَبْلِهِمْ",
-      "translation_bh": "",
+      "translation_bh": "prije njih",
       "translation_en": "before them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nGenitiv",
       "lemma": "قَبْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَبْلِنَا",
-      "translation_bh": "",
+      "translation_bh": "prije nas",
       "translation_en": "before us"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ",
       "lemma": "قَبِيل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَقَبِيلُهُۥ",
-      "translation_bh": "",
+      "translation_bh": "i vojske njegove",
       "translation_en": "and his tribe"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nGenitiv",
       "lemma": "قَبْل",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "قَبْلِكُم",
-      "translation_bh": "",
+      "translation_bh": "prije vas",
       "translation_en": "before you"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), pasiv, konjunktiv (mensub)\nUz لَن: „neće biti primljeno“.",
       "lemma": "تَقَبَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُتَقَبَّلَ",
-      "translation_bh": "",
+      "translation_bh": "bude primljeno",
       "translation_en": "will be accepted"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يَقْبَلُ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يَقْبَلُ",
-      "translation_bh": "",
+      "translation_bh": "prima",
       "translation_en": "(Who) accepts"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "قَبْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَبْلِهِۦٓ ۚ",
-      "translation_bh": "",
+      "translation_bh": "prije njega",
       "translation_en": "before it"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
       "lemma": "قَبْل",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "قَبْلِهِمْ ۖ",
-      "translation_bh": "",
+      "translation_bh": "prije njih",
       "translation_en": "before them"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\nمِن قُبُلٍ = „sprijeda“.",
       "lemma": "قُبُل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قُبُلٍۢ",
-      "translation_bh": "",
+      "translation_bh": "sprijeda",
       "translation_en": "the front"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nأَقْبَلَ عَلَى = okrenuti se prema nekome, prići mu.",
       "lemma": "أَقْبَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَأَقْبَلُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i okrenuše se",
       "translation_en": "turning towards"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَقْبَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَقْبَلْنَا",
-      "translation_bh": "",
+      "translation_bh": "došli smo",
       "translation_en": "we returned"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
       "lemma": "قَبْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَبْلِهِمْ ۗ",
-      "translation_bh": "",
+      "translation_bh": "prije njih",
       "translation_en": "(were) before them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
       "lemma": "قَبْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَبْلِهِمُ",
-      "translation_bh": "",
+      "translation_bh": "prije njih",
       "translation_en": "before them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nGenitiv",
       "lemma": "قَبْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَبْلِهَآ",
-      "translation_bh": "",
+      "translation_bh": "prije nje",
       "translation_en": "before it"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)",
       "lemma": "تَقَبَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَتَقَبَّلْ",
-      "translation_bh": "",
+      "translation_bh": "i primi",
       "translation_en": "and accept"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِينَ = muška množina (akuzativ / genitiv)\nStanje (hal): sjede okrenuti licem jedni drugima.",
       "lemma": "مُتَقابِل",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "مُّتَقَـٰبِلِينَ",
-      "translation_bh": "",
+      "translation_bh": "jedni prema drugima",
       "translation_en": "facing each other"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nAkuzativ",
       "lemma": "قَبْل",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "قَبْلَكَ",
-      "translation_bh": "",
+      "translation_bh": "prije tebe",
       "translation_en": "before you"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nU 17:92 tumači se i kao „kao svjedoke“ ili „u skupinama“.",
       "lemma": "قَبِيل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَبِيلًا",
-      "translation_bh": "",
+      "translation_bh": "licem u lice",
       "translation_en": "before (us)"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "قَبْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَبْلِهِۦٓ",
-      "translation_bh": "",
+      "translation_bh": "prije njega",
       "translation_en": "before it"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ",
       "lemma": "قَبْل",
       "occurrences": 6,
       "part_of_speech": "N",
       "text": "قَبْلَهُم",
-      "translation_bh": "",
+      "translation_bh": "prije njih",
       "translation_en": "before them"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ",
       "lemma": "قَبْل",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَقَبْلَ",
-      "translation_bh": "",
+      "translation_bh": "i prije",
       "translation_en": "and before"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِى = zamjenica „moj“\nGenitiv",
       "lemma": "قَبْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَبْلِى ۗ",
-      "translation_bh": "",
+      "translation_bh": "prije mene",
       "translation_en": "(were) before me"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ",
       "lemma": "قَبْل",
       "occurrences": 9,
       "part_of_speech": "N",
       "text": "قَبْلَهُمْ",
-      "translation_bh": "",
+      "translation_bh": "prije njih",
       "translation_en": "before them"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nUz لَا (zabrana): „ne primajte“.",
       "lemma": "يَقْبَلُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَقْبَلُوا۟",
-      "translation_bh": "",
+      "translation_bh": "primajte",
       "translation_en": "accept"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nGenitiv",
       "lemma": "قَبْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَبْلِهَا",
-      "translation_bh": "",
+      "translation_bh": "prije nje",
       "translation_en": "before her"
     },
     {
-      "description_bh": "",
+      "description_bh": "Imperativ (zapovijed)",
       "lemma": "أَقْبَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَقْبِلْ",
-      "translation_bh": "",
+      "translation_bh": "priđi",
       "translation_en": "Draw near"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nGenitiv",
       "lemma": "قَبْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَبْلِكُمْ ۖ",
-      "translation_bh": "",
+      "translation_bh": "prije vas",
       "translation_en": "before you"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)\nPerfekt koji opisuje siguran budući događaj.",
       "lemma": "أَقْبَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "وَأَقْبَلَ",
-      "translation_bh": "",
+      "translation_bh": "i okrenut će se",
       "translation_en": "And will approach"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme)\nPerfekt koji opisuje siguran budući događaj.",
       "lemma": "أَقْبَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "فَأَقْبَلَ",
-      "translation_bh": "",
+      "translation_bh": "pa će se okrenuti",
       "translation_en": "And (will) approach"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَقْبَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَأَقْبَلُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "pa priđoše",
       "translation_en": "Then they advanced"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nGenitiv\nAllahovo svojstvo: prima pokajanje (40:3).",
       "lemma": "قابِل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَقَابِلِ",
-      "translation_bh": "",
+      "translation_bh": "i Onaj Koji prima",
       "translation_en": "and (the) Acceptor"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "تَقَبَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَتَقَبَّلُ",
-      "translation_bh": "",
+      "translation_bh": "primamo",
       "translation_en": "We will accept"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ",
       "lemma": "مُسْتَقْبِل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُّسْتَقْبِلَ",
-      "translation_bh": "",
+      "translation_bh": "koji ide prema",
       "translation_en": "approaching"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ",
       "lemma": "قَبائِل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَقَبَآئِلَ",
-      "translation_bh": "",
+      "translation_bh": "i plemena",
       "translation_en": "and tribes"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَقْبَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَأَقْبَلَتِ",
-      "translation_bh": "",
+      "translation_bh": "pa priđe",
       "translation_en": "Then came forward"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِينَ = muška množina (akuzativ / genitiv)\nStanje (hal): sjede okrenuti licem jedni drugima.",
       "lemma": "مُتَقابِل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُتَقَـٰبِلِينَ",
-      "translation_bh": "",
+      "translation_bh": "jedni prema drugima",
       "translation_en": "facing each other"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "قِبَل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قِبَلِهِ",
-      "translation_bh": "",
+      "translation_bh": "s njegove strane",
       "translation_en": "facing towards [it]"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
       "lemma": "قَبْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَبْلَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "prije njega",
       "translation_en": "before him"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nAkuzativ",
       "lemma": "قِبَل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قِبَلَكَ",
-      "translation_bh": "",
+      "translation_bh": "prema tebi",
       "translation_en": "before you"
     }
   ]

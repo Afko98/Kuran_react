@@ -1,5 +1,5 @@
 {
-  "description_bh": "ر (rāʾ) – س (sīn) – ل (lām). Osnovno značenje: slanje, upućivanje.\nOdatle: رَسُول (poslanik), رِسَالَة (poslanica), أَرْسَلَ (poslati).",
+  "description_bh": "Osnovno značenje: slanje, upućivanje.\nOdatle: رَسُول (poslanik), رِسَالَة (poslanica), أَرْسَلَ (poslati).",
   "id": 13,
   "lemmas": [
     {
@@ -43,7 +43,7 @@
   "translation_en": "",
   "words": [
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nGenitiv\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nGenitiv",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -52,7 +52,7 @@
       "translation_en": "with [the] Messengers"
     },
     {
-      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "رَسُول",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -61,7 +61,7 @@
       "translation_en": "a Messenger"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)\nOsnovna riječ: رَسُول (korijen ر – س – ل)\nPadež zavisi od položaja u rečenici: „i Njegovim poslanicima / i Njegove poslanike“.",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)\nPadež zavisi od položaja u rečenici: „i Njegovim poslanicima / i Njegove poslanike“.",
       "lemma": "رَسُول",
       "occurrences": 7,
       "part_of_speech": "N",
@@ -70,7 +70,7 @@
       "translation_en": "and His Messengers"
     },
     {
-      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "رَسُول",
       "occurrences": 12,
       "part_of_speech": "N",
@@ -79,7 +79,7 @@
       "translation_en": "a Messenger"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nAkuzativ\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nAkuzativ",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -88,7 +88,7 @@
       "translation_en": "your Messenger"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nـكَ = zamjenica „tebe“, „tvoj“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: أَرْسَلَ (korijen ر – س – ل)",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nـكَ = zamjenica „tebe“, „tvoj“\nPerfekt (prošlo vrijeme)",
       "lemma": "أَرْسَلَ",
       "occurrences": 12,
       "part_of_speech": "V",
@@ -97,7 +97,7 @@
       "translation_en": "[We] have sent you"
     },
     {
-      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "رَسُول",
       "occurrences": 14,
       "part_of_speech": "N",
@@ -106,7 +106,7 @@
       "translation_en": "a Messenger"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nNominativ\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "رَسُول",
       "occurrences": 13,
       "part_of_speech": "N",
@@ -115,7 +115,7 @@
       "translation_en": "the Messenger"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nAkuzativ\nOsnovna riječ: رَسُول (korijen ر – س – ل)\nZavisno od konteksta: Allahov Poslanik ili (12:50) kraljev izaslanik.",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ\nZavisno od konteksta: Allahov Poslanik ili (12:50) kraljev izaslanik.",
       "lemma": "رَسُول",
       "occurrences": 15,
       "part_of_speech": "N",
@@ -124,7 +124,7 @@
       "translation_en": "the Messenger"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: أَرْسَلَ (korijen ر – س – ل)",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَرْسَلَ",
       "occurrences": 41,
       "part_of_speech": "V",
@@ -133,7 +133,7 @@
       "translation_en": "We sent"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nOsnovna riječ: مُرْسَل (korijen ر – س – ل)",
+      "description_bh": "ٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)",
       "lemma": "مُرْسَل",
       "occurrences": 24,
       "part_of_speech": "N",
@@ -142,7 +142,7 @@
       "translation_en": "the Messengers"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nNominativ\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "رَسُول",
       "occurrences": 6,
       "part_of_speech": "N",
@@ -151,7 +151,7 @@
       "translation_en": "(are) the Messengers"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "رَسُول",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -160,7 +160,7 @@
       "translation_en": "and His Messenger"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -169,7 +169,7 @@
       "translation_en": "His messengers"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nAkuzativ\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nAkuzativ",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -178,7 +178,7 @@
       "translation_en": "and the Messenger"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -187,7 +187,7 @@
       "translation_en": "And (make him) a Messenger"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -196,7 +196,7 @@
       "translation_en": "(is) His Messenger"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nAkuzativ\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nAkuzativ",
       "lemma": "رَسُول",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -205,7 +205,7 @@
       "translation_en": "and the Messenger"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nNominativ\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -214,7 +214,7 @@
       "translation_en": "[the] (other) Messengers"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nNominativ\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nNominativ",
       "lemma": "رَسُول",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -223,7 +223,7 @@
       "translation_en": "while the Messenger"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nGenitiv\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nGenitiv",
       "lemma": "رَسُول",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -232,7 +232,7 @@
       "translation_en": "and the Messenger"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -241,7 +241,7 @@
       "translation_en": "His Messengers"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)\nOsnovna riječ: رَسُول (korijen ر – س – ل)\nPadež zavisi od položaja u rečenici: „i Njegovim poslanicima / i Njegove poslanike“.",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)\nPadež zavisi od položaja u rečenici: „i Njegovim poslanicima / i Njegove poslanike“.",
       "lemma": "رَسُول",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -250,7 +250,7 @@
       "translation_en": "and His Messengers"
     },
     {
-      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nGenitiv, neodređeno (tanvin)\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nGenitiv, neodređeno (tanvin)",
       "lemma": "رَسُول",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -259,7 +259,7 @@
       "translation_en": "in a Messenger"
     },
     {
-      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "رَسُول",
       "occurrences": 7,
       "part_of_speech": "N",
@@ -268,7 +268,7 @@
       "translation_en": "Messengers"
     },
     {
-      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nGenitiv\nOsnovna riječ: رَسُول (korijen ر – س – ل)\nU 3:194: عَلَىٰ رُسُلِكَ = „preko Tvojih poslanika“.",
+      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nGenitiv\nU 3:194: عَلَىٰ رُسُلِكَ = „preko Tvojih poslanika“.",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -277,7 +277,7 @@
       "translation_en": "Your Messengers"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
       "lemma": "رَسُول",
       "occurrences": 19,
       "part_of_speech": "N",
@@ -286,7 +286,7 @@
       "translation_en": "and His Messenger"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nGenitiv\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "رَسُول",
       "occurrences": 14,
       "part_of_speech": "N",
@@ -295,7 +295,7 @@
       "translation_en": "the Messenger"
     },
     {
-      "description_bh": "Genitiv, neodređeno (tanvin)\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "رَسُول",
       "occurrences": 6,
       "part_of_speech": "N",
@@ -304,7 +304,7 @@
       "translation_en": "Messenger"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nـكَ = zamjenica „tebe“, „tvoj“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: أَرْسَلَ (korijen ر – س – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nـكَ = zamjenica „tebe“, „tvoj“\nPerfekt (prošlo vrijeme)",
       "lemma": "أَرْسَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -313,7 +313,7 @@
       "translation_en": "And We have sent you"
     },
     {
-      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "رَسُول",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -322,7 +322,7 @@
       "translation_en": "(as) a Messenger"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "رَسُول",
       "occurrences": 15,
       "part_of_speech": "N",
@@ -331,7 +331,7 @@
       "translation_en": "and His Messenger"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "رَسُول",
       "occurrences": 6,
       "part_of_speech": "N",
@@ -340,7 +340,7 @@
       "translation_en": "His Messenger"
     },
     {
-      "description_bh": "Akuzativ\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "Akuzativ",
       "lemma": "رَسُول",
       "occurrences": 5,
       "part_of_speech": "N",
@@ -349,7 +349,7 @@
       "translation_en": "(the) Messenger"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ, neodređeno (tanvin)\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ, neodređeno (tanvin)",
       "lemma": "رَسُول",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -358,7 +358,7 @@
       "translation_en": "And Messengers"
     },
     {
-      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -367,7 +367,7 @@
       "translation_en": "Messengers"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nGenitiv\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -376,7 +376,7 @@
       "translation_en": "the Messengers"
     },
     {
-      "description_bh": "Nominativ\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "Nominativ",
       "lemma": "رَسُول",
       "occurrences": 9,
       "part_of_speech": "N",
@@ -385,7 +385,7 @@
       "translation_en": "(was) a Messenger"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)\nOsnovna riječ: رَسُول (korijen ر – س – ل)\nPadež zavisi od položaja u rečenici: „i Njegovim poslanicima / i Njegove poslanike“.",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)\nPadež zavisi od položaja u rečenici: „i Njegovim poslanicima / i Njegove poslanike“.",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -394,7 +394,7 @@
       "translation_en": "and His Messengers"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـِى = zamjenica „moj“\nGenitiv\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـِى = zamjenica „moj“\nGenitiv",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -403,7 +403,7 @@
       "translation_en": "in My Messengers"
     },
     {
-      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nNominativ\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nNominativ",
       "lemma": "رَسُول",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -412,7 +412,7 @@
       "translation_en": "Our Messenger"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nGenitiv\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "رَسُول",
       "occurrences": 5,
       "part_of_speech": "N",
@@ -421,7 +421,7 @@
       "translation_en": "the Messengers"
     },
     {
-      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nNominativ\nOsnovna riječ: رَسُول (korijen ر – س – ل)\nZavisno od konteksta: poslanici (ljudi) ili izaslanici (meleki), npr. kod Ibrahima i Luta.",
+      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nNominativ\nZavisno od konteksta: poslanici (ljudi) ili izaslanici (meleki), npr. kod Ibrahima i Luta.",
       "lemma": "رَسُول",
       "occurrences": 5,
       "part_of_speech": "N",
@@ -430,7 +430,7 @@
       "translation_en": "Our Messengers"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ",
       "lemma": "رَسُول",
       "occurrences": 7,
       "part_of_speech": "N",
@@ -439,7 +439,7 @@
       "translation_en": "and His Messenger"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ\nOsnovna riječ: رِسالَة (korijen ر – س – ل)",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
       "lemma": "رِسالَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -448,7 +448,7 @@
       "translation_en": "His Message"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: أَرْسَلَ (korijen ر – س – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَرْسَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -457,7 +457,7 @@
       "translation_en": "and We sent"
     },
     {
-      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -466,7 +466,7 @@
       "translation_en": "Messengers"
     },
     {
-      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nGenitiv\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nGenitiv",
       "lemma": "رَسُول",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -475,7 +475,7 @@
       "translation_en": "Our Messenger"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nAkuzativ\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "رَسُول",
       "occurrences": 4,
       "part_of_speech": "N",
@@ -484,7 +484,7 @@
       "translation_en": "the Messengers"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nبِ = prijedlog „s“, „u“, „pomoću“\nـِى = zamjenica „moj“\nGenitiv\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nبِ = prijedlog „s“, „u“, „pomoću“\nـِى = zamjenica „moj“\nGenitiv",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -493,7 +493,7 @@
       "translation_en": "and in My Messenger"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: أَرْسَلَ (korijen ر – س – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَرْسَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -502,7 +502,7 @@
       "translation_en": "And We sent"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)",
       "lemma": "رَسُول",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -511,7 +511,7 @@
       "translation_en": "Messengers"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: أَرْسَلَ (korijen ر – س – ل)",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَرْسَلَ",
       "occurrences": 7,
       "part_of_speech": "V",
@@ -520,7 +520,7 @@
       "translation_en": "We sent (Messengers)"
     },
     {
-      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: أَرْسَلَ (korijen ر – س – ل)",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَرْسَلَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -529,7 +529,7 @@
       "translation_en": "We send"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: أَرْسَلَ (korijen ر – س – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَرْسَلَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -538,7 +538,7 @@
       "translation_en": "and He sends"
     },
     {
-      "description_bh": "Genitiv\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "Genitiv",
       "lemma": "رَسُول",
       "occurrences": 4,
       "part_of_speech": "N",
@@ -547,7 +547,7 @@
       "translation_en": "(to the) Messengers"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ\nOsnovna riječ: رِسالَة (korijen ر – س – ل)",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
       "lemma": "رِسالَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -556,7 +556,7 @@
       "translation_en": "His Message"
     },
     {
-      "description_bh": "Pasiv, perfekt (prošlo vrijeme)\nOsnovna riječ: أَرْسَلَ (korijen ر – س – ل)",
+      "description_bh": "Pasiv, perfekt (prošlo vrijeme)",
       "lemma": "أَرْسَلَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -565,7 +565,7 @@
       "translation_en": "were sent"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: أَرْسَلَ (korijen ر – س – ل)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَرْسَلَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -574,7 +574,7 @@
       "translation_en": "sends"
     },
     {
-      "description_bh": "ـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)\nOsnovna riječ: رِسالَة (korijen ر – س – ل)",
+      "description_bh": "ـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
       "lemma": "رِسالَة",
       "occurrences": 5,
       "part_of_speech": "N",
@@ -583,7 +583,7 @@
       "translation_en": "the Messages"
     },
     {
-      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: مُرْسَل (korijen ر – س – ل)",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "مُرْسَل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -592,7 +592,7 @@
       "translation_en": "(is the) one sent"
     },
     {
-      "description_bh": "Akuzativ\nOsnovna riječ: رِسالَة (korijen ر – س – ل)",
+      "description_bh": "Akuzativ",
       "lemma": "رِسالَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -601,7 +601,7 @@
       "translation_en": "(the) Message"
     },
     {
-      "description_bh": "ـتُ = „ja“ (perfekt)\nPasiv, perfekt (prošlo vrijeme)\nOsnovna riječ: أَرْسَلَ (korijen ر – س – ل)",
+      "description_bh": "ـتُ = „ja“ (perfekt)\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "أَرْسَلَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -610,7 +610,7 @@
       "translation_en": "I have been sent"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
       "lemma": "رَسُول",
       "occurrences": 9,
       "part_of_speech": "N",
@@ -619,7 +619,7 @@
       "translation_en": "their Messengers"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)\nOsnovna riječ: أَرْسَلَ (korijen ر – س – ل)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)",
       "lemma": "أَرْسَلَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -628,7 +628,7 @@
       "translation_en": "so send"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)\nOsnovna riječ: أَرْسَلَ (korijen ر – س – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)",
       "lemma": "أَرْسَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -637,7 +637,7 @@
       "translation_en": "and send"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: أَرْسَلَ (korijen ر – س – ل)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَرْسَلَ",
       "occurrences": 6,
       "part_of_speech": "V",
@@ -646,7 +646,7 @@
       "translation_en": "So We sent"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nلَ = čestica potvrde („zaista“, „sigurno“)\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nOsnovna riječ: أَرْسَلَ (korijen ر – س – ل)\nـَنَّ = pojačajni nun („sigurno“).",
+      "description_bh": "وَ = veznik „i“ / „a“\nلَ = čestica potvrde („zaista“, „sigurno“)\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـَنَّ = pojačajni nun („sigurno“).",
       "lemma": "أَرْسَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -655,7 +655,7 @@
       "translation_en": "and surely, we will send"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـَات = ženski nastavak za množinu\nـِى = zamjenica „moj“\nGenitiv\nOsnovna riječ: رِسالَة (korijen ر – س – ل)",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـَات = ženski nastavak za množinu\nـِى = zamjenica „moj“\nGenitiv",
       "lemma": "رِسالَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -664,7 +664,7 @@
       "translation_en": "with My Messages"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -673,7 +673,7 @@
       "translation_en": "and His Messenger"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nGenitiv\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nGenitiv",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -682,7 +682,7 @@
       "translation_en": "and the Messenger"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
       "lemma": "رَسُول",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -691,7 +691,7 @@
       "translation_en": "and His Messenger"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
       "lemma": "رَسُول",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -700,7 +700,7 @@
       "translation_en": "and His Messenger"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nلِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nGenitiv\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nلِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nGenitiv",
       "lemma": "رَسُول",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -709,7 +709,7 @@
       "translation_en": "and His Messenger"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "رَسُول",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -718,7 +718,7 @@
       "translation_en": "and His Messenger"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ",
       "lemma": "رَسُول",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -727,7 +727,7 @@
       "translation_en": "and (so is) His Messenger"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -736,7 +736,7 @@
       "translation_en": "His Messenger"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)\nOsnovna riječ: أَرْسَلَ (korijen ر – س – ل)",
+      "description_bh": "Perfekt (prošlo vrijeme)",
       "lemma": "أَرْسَلَ",
       "occurrences": 5,
       "part_of_speech": "V",
@@ -745,7 +745,7 @@
       "translation_en": "has sent"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
       "lemma": "رَسُول",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -754,7 +754,7 @@
       "translation_en": "His Messenger"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nبِ = prijedlog „s“, „u“, „pomoću“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nبِ = prijedlog „s“, „u“, „pomoću“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -763,7 +763,7 @@
       "translation_en": "and in His Messenger"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ",
       "lemma": "رَسُول",
       "occurrences": 4,
       "part_of_speech": "N",
@@ -772,7 +772,7 @@
       "translation_en": "and His Messenger"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
       "lemma": "رَسُول",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -781,7 +781,7 @@
       "translation_en": "and His Messenger"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -790,7 +790,7 @@
       "translation_en": "and His Messenger"
     },
     {
-      "description_bh": "Genitiv\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "Genitiv",
       "lemma": "رَسُول",
       "occurrences": 4,
       "part_of_speech": "N",
@@ -799,7 +799,7 @@
       "translation_en": "(the) Messenger"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -808,7 +808,7 @@
       "translation_en": "His Messenger"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "رَسُول",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -817,7 +817,7 @@
       "translation_en": "and His Messenger"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -826,7 +826,7 @@
       "translation_en": "His Messenger"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nGenitiv\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -835,7 +835,7 @@
       "translation_en": "(of) the Messenger"
     },
     {
-      "description_bh": "Genitiv\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "Genitiv",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -844,7 +844,7 @@
       "translation_en": "the Messenger"
     },
     {
-      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nAkuzativ\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nAkuzativ",
       "lemma": "رَسُول",
       "occurrences": 5,
       "part_of_speech": "N",
@@ -853,7 +853,7 @@
       "translation_en": "Our Messengers"
     },
     {
-      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -862,7 +862,7 @@
       "translation_en": "(is) a Messenger"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -871,7 +871,7 @@
       "translation_en": "their Messenger"
     },
     {
-      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "رَسُول",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -880,7 +880,7 @@
       "translation_en": "Messengers"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)\nOsnovna riječ: أَرْسَلَ (korijen ر – س – ل)\nKesra na kraju je zbog spajanja s idućom riječju.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)\nKesra na kraju je zbog spajanja s idućom riječju.",
       "lemma": "أَرْسَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -889,7 +889,7 @@
       "translation_en": "He will send"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
       "lemma": "رَسُول",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -898,7 +898,7 @@
       "translation_en": "His Messengers"
     },
     {
-      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nNominativ\nOsnovna riječ: رَسُول (korijen ر – س – ل)\nZavisno od konteksta: poslanici (ljudi) ili izaslanici (meleki), npr. kod Ibrahima i Luta.",
+      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nNominativ\nZavisno od konteksta: poslanici (ljudi) ili izaslanici (meleki), npr. kod Ibrahima i Luta.",
       "lemma": "رَسُول",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -907,7 +907,7 @@
       "translation_en": "Our messengers"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nPasiv, perfekt (prošlo vrijeme)\nOsnovna riječ: أَرْسَلَ (korijen ر – س – ل)",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "أَرْسَلَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -916,7 +916,7 @@
       "translation_en": "[we] have been sent"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperativ (zapovijed)\nOsnovna riječ: أَرْسَلَ (korijen ر – س – ل)",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperativ (zapovijed)",
       "lemma": "أَرْسَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -925,7 +925,7 @@
       "translation_en": "Send him"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: أَرْسَلَ (korijen ر – س – ل)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَرْسَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -934,7 +934,7 @@
       "translation_en": "and they sent"
     },
     {
-      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: أَرْسَلَ (korijen ر – س – ل)",
+      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَرْسَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -943,7 +943,7 @@
       "translation_en": "she sent"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)\nOsnovna riječ: أَرْسَلَ (korijen ر – س – ل)\nـنِ je skraćeno ـنِى („mene“).",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)\nـنِ je skraćeno ـنِى („mene“).",
       "lemma": "أَرْسَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -952,7 +952,7 @@
       "translation_en": "so send me forth"
     },
     {
-      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nKonjunktiv (mensub)\nOsnovna riječ: أَرْسَلَ (korijen ر – س – ل)",
+      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nKonjunktiv (mensub)",
       "lemma": "أَرْسَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -961,7 +961,7 @@
       "translation_en": "will I send him"
     },
     {
-      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "رَسُول",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -970,7 +970,7 @@
       "translation_en": "Messengers"
     },
     {
-      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: مُرْسَل (korijen ر – س – ل)",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "مُرْسَل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -979,7 +979,7 @@
       "translation_en": "a Messenger"
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPasiv, perfekt (prošlo vrijeme)\nOsnovna riječ: أَرْسَلَ (korijen ر – س – ل)",
+      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "أَرْسَلَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -988,7 +988,7 @@
       "translation_en": "you have been sent"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
       "lemma": "رَسُول",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -997,7 +997,7 @@
       "translation_en": "their Messengers"
     },
     {
-      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1006,7 +1006,7 @@
       "translation_en": "to their Messengers"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nAkuzativ\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1015,7 +1015,7 @@
       "translation_en": "the Messengers"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1024,7 +1024,7 @@
       "translation_en": "(to) His Messengers"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak muške množine\nNominativ\nOsnovna riječ: مُرْسَل (korijen ر – س – ل)\n„O izaslanici“ kada je dozivanje (أَيُّهَا ٱلْمُرْسَلُونَ).",
+      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak muške množine\nNominativ\n„O izaslanici“ kada je dozivanje (أَيُّهَا ٱلْمُرْسَلُونَ).",
       "lemma": "مُرْسَل",
       "occurrences": 7,
       "part_of_speech": "N",
@@ -1033,7 +1033,7 @@
       "translation_en": "O messengers"
     },
     {
-      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1042,7 +1042,7 @@
       "translation_en": "a Messenger"
     },
     {
-      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nKonjunktiv (mensub)\nOsnovna riječ: أَرْسَلَ (korijen ر – س – ل)",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nKonjunktiv (mensub)",
       "lemma": "أَرْسَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1051,7 +1051,7 @@
       "translation_en": "We send"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)\nOsnovna riječ: أَرْسَلَ (korijen ر – س – ل)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)",
       "lemma": "أَرْسَلَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -1060,7 +1060,7 @@
       "translation_en": "send"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)\nOsnovna riječ: أَرْسَلَ (korijen ر – س – ل)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)",
       "lemma": "أَرْسَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1069,7 +1069,7 @@
       "translation_en": "and send"
     },
     {
-      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nGenitiv\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nGenitiv",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1078,7 +1078,7 @@
       "translation_en": "Our Messengers"
     },
     {
-      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "رَسُول",
       "occurrences": 4,
       "part_of_speech": "N",
@@ -1087,7 +1087,7 @@
       "translation_en": "a Messenger"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)\nOsnovna riječ: أَرْسَلَ (korijen ر – س – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)",
       "lemma": "أَرْسَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1096,7 +1096,7 @@
       "translation_en": "and will send"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـِى = zamjenica „moj“\nNominativ\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـِى = zamjenica „moj“\nNominativ",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1105,7 +1105,7 @@
       "translation_en": "and My Messengers"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: أَرْسَلَ (korijen ر – س – ل)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَرْسَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1114,7 +1114,7 @@
       "translation_en": "Then We sent"
     },
     {
-      "description_bh": "ـَا = nastavak dvojine („njih dvojica“ / „vas dvojica“)\nOsnovna riječ: رَسُول (korijen ر – س – ل)\nـَا je dvojina „dva poslanika“ kojoj je otpao ن u genitivnoj vezi.",
+      "description_bh": "ـَا = nastavak dvojine („njih dvojica“ / „vas dvojica“)\nـَا je dvojina „dva poslanika“ kojoj je otpao ن u genitivnoj vezi.",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1123,7 +1123,7 @@
       "translation_en": "both (are) Messengers"
     },
     {
-      "description_bh": "ـتَ = „ti“ (m. r., perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: أَرْسَلَ (korijen ر – س – ل)",
+      "description_bh": "ـتَ = „ti“ (m. r., perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَرْسَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -1132,7 +1132,7 @@
       "translation_en": "You sent"
     },
     {
-      "description_bh": "Genitiv, neodređeno (tanvin)\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "رَسُول",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -1141,7 +1141,7 @@
       "translation_en": "Messenger"
     },
     {
-      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nNominativ\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nNominativ",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1150,7 +1150,7 @@
       "translation_en": "its Messenger"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1159,7 +1159,7 @@
       "translation_en": "their Messenger"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nبِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nGenitiv\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nبِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nGenitiv",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1168,7 +1168,7 @@
       "translation_en": "and in the Messenger"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nAkuzativ\nOsnovna riječ: رَسُول (korijen ر – س – ل)\nZavisno od konteksta: Allahov Poslanik ili (12:50) kraljev izaslanik.",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ\nZavisno od konteksta: Allahov Poslanik ili (12:50) kraljev izaslanik.",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1177,7 +1177,7 @@
       "translation_en": "the Messenger"
     },
     {
-      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1186,7 +1186,7 @@
       "translation_en": "(as) a Messenger"
     },
     {
-      "description_bh": "Imperativ (zapovijed)\nOsnovna riječ: أَرْسَلَ (korijen ر – س – ل)",
+      "description_bh": "Imperativ (zapovijed)",
       "lemma": "أَرْسَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1195,7 +1195,7 @@
       "translation_en": "send"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nNominativ\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nNominativ",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1204,7 +1204,7 @@
       "translation_en": "your Messenger"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: أَرْسَلَ (korijen ر – س – ل)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme)",
       "lemma": "أَرْسَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1213,7 +1213,7 @@
       "translation_en": "Then sent"
     },
     {
-      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "رَسُول",
       "occurrences": 6,
       "part_of_speech": "N",
@@ -1222,7 +1222,7 @@
       "translation_en": "a Messenger"
     },
     {
-      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: مُرْسِلَة (korijen ر – س – ل)",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "مُرْسِلَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1231,7 +1231,7 @@
       "translation_en": "going to send"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperativ (zapovijed)\nOsnovna riječ: أَرْسَلَ (korijen ر – س – ل)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperativ (zapovijed)",
       "lemma": "أَرْسَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1240,7 +1240,7 @@
       "translation_en": "so send him"
     },
     {
-      "description_bh": "ـِينَ = muška množina (akuzativ / genitiv)\nOsnovna riječ: مُرْسِل (korijen ر – س – ل)",
+      "description_bh": "ـِينَ = muška množina (akuzativ / genitiv)",
       "lemma": "مُرْسِل",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -1249,7 +1249,7 @@
       "translation_en": "the Senders"
     },
     {
-      "description_bh": "Akuzativ\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "Akuzativ",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1258,7 +1258,7 @@
       "translation_en": "(he is the) Messenger"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nAkuzativ\nOsnovna riječ: رَسُول (korijen ر – س – ل)\nDodatni elif (ا۠) je zbog rime na kraju ajeta (33:66).",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ\nDodatni elif (ا۠) je zbog rime na kraju ajeta (33:66).",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1267,7 +1267,7 @@
       "translation_en": "the Messenger"
     },
     {
-      "description_bh": "ـِى = zamjenica „moj“\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "ـِى = zamjenica „moj“",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1276,7 +1276,7 @@
       "translation_en": "My Messengers"
     },
     {
-      "description_bh": "Akuzativ\nOsnovna riječ: مُرْسِل (korijen ر – س – ل)\nU 35:2: „niko ga (milost) ne može poslati“.",
+      "description_bh": "Akuzativ\nU 35:2: „niko ga (milost) ne može poslati“.",
       "lemma": "مُرْسِل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1285,7 +1285,7 @@
       "translation_en": "(can) release"
     },
     {
-      "description_bh": "ـُونَ = nastavak muške množine\nNominativ\nOsnovna riječ: مُرْسَل (korijen ر – س – ل)",
+      "description_bh": "ـُونَ = nastavak muške množine\nNominativ",
       "lemma": "مُرْسَل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1294,7 +1294,7 @@
       "translation_en": "(are) Messengers"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـُونَ = nastavak muške množine\nNominativ\nOsnovna riječ: مُرْسَل (korijen ر – س – ل)",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـُونَ = nastavak muške množine\nNominativ",
       "lemma": "مُرْسَل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1303,7 +1303,7 @@
       "translation_en": "(are) surely Messengers"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: أَرْسَلَ (korijen ر – س – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
       "lemma": "أَرْسَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1312,7 +1312,7 @@
       "translation_en": "And We sent him"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1321,7 +1321,7 @@
       "translation_en": "against their Messenger"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nNominativ\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nNominativ",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1330,7 +1330,7 @@
       "translation_en": "your Messengers"
     },
     {
-      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nAkuzativ\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nAkuzativ",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1339,7 +1339,7 @@
       "translation_en": "Our Messengers"
     },
     {
-      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nGenitiv\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nGenitiv",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1348,7 +1348,7 @@
       "translation_en": "to the Messengers"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nNominativ, neodređeno (tanvin)\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nNominativ, neodređeno (tanvin)",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1357,7 +1357,7 @@
       "translation_en": "and a Messenger"
     },
     {
-      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nGenitiv\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nGenitiv",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1366,7 +1366,7 @@
       "translation_en": "Our Messengers"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = zamjenica „nas“, „naš“\nNominativ\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = zamjenica „nas“, „naš“\nNominativ",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1375,7 +1375,7 @@
       "translation_en": "and Our Messengers"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1384,7 +1384,7 @@
       "translation_en": "His Messenger's"
     },
     {
-      "description_bh": "Nominativ\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "Nominativ",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1393,7 +1393,7 @@
       "translation_en": "(is the) Messenger"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nKonjunktiv (mensub)\nOsnovna riječ: أَرْسَلَ (korijen ر – س – ل)",
+      "description_bh": "لِ = čestica „da bi“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nKonjunktiv (mensub)",
       "lemma": "أَرْسَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1402,7 +1402,7 @@
       "translation_en": "That we may send down"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: أَرْسَلَ (korijen ر – س – ل)",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
       "lemma": "أَرْسَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1411,7 +1411,7 @@
       "translation_en": "We sent him"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nOsnovna riječ: مُرْسِل (korijen ر – س – ل)\nـُوا (bez ن) = množina ـُونَ kojoj je ن otpao u genitivnoj vezi.",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nـُوا (bez ن) = množina ـُونَ kojoj je ن otpao u genitivnoj vezi.",
       "lemma": "مُرْسِل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1420,7 +1420,7 @@
       "translation_en": "(are) sending"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nPasiv, imperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: أَرْسَلَ (korijen ر – س – ل)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَرْسَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1429,7 +1429,7 @@
       "translation_en": "Will be sent"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)\nOsnovna riječ: رَسُول (korijen ر – س – ل)\nPadež zavisi od položaja u rečenici: „i Njegovim poslanicima / i Njegove poslanike“.",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)\nPadež zavisi od položaja u rečenici: „i Njegovim poslanicima / i Njegove poslanike“.",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1438,7 +1438,7 @@
       "translation_en": "and His Messengers"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1447,7 +1447,7 @@
       "translation_en": "and His Messengers"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـنَا = zamjenica „nas“, „naš“\nGenitiv\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـنَا = zamjenica „nas“, „naš“\nGenitiv",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1456,7 +1456,7 @@
       "translation_en": "Our Messengers"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1465,7 +1465,7 @@
       "translation_en": "in His Messenger"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـِى = zamjenica „moj“\nNominativ\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـِى = zamjenica „moj“\nNominativ",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1474,7 +1474,7 @@
       "translation_en": "and My Messengers"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1483,7 +1483,7 @@
       "translation_en": "and His Messenger"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1492,7 +1492,7 @@
       "translation_en": "(of) a Messenger"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nNominativ\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nNominativ",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1501,7 +1501,7 @@
       "translation_en": "(are) surely (the) Messenger"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1510,7 +1510,7 @@
       "translation_en": "(are) surely His Messenger"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nلِ = prijedlog „za“, „radi“, „pripada“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nلِ = prijedlog „za“, „radi“, „pripada“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1519,7 +1519,7 @@
       "translation_en": "and for His Messenger"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nAkuzativ\nOsnovna riječ: رَسُول (korijen ر – س – ل)\nZavisno od konteksta: Allahov Poslanik ili (12:50) kraljev izaslanik.",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ\nZavisno od konteksta: Allahov Poslanik ili (12:50) kraljev izaslanik.",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1528,7 +1528,7 @@
       "translation_en": "the Messenger"
     },
     {
-      "description_bh": "Genitiv, neodređeno (tanvin)\nOsnovna riječ: رَسُول (korijen ر – س – ل)",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "رَسُول",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -1537,7 +1537,7 @@
       "translation_en": "(of) a Messenger"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـَات = ženski nastavak za množinu\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)\nOsnovna riječ: رِسالَة (korijen ر – س – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـَات = ženski nastavak za množinu\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
       "lemma": "رِسالَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1546,7 +1546,7 @@
       "translation_en": "and His Messages"
     },
     {
-      "description_bh": "وَ = čestica zakletve („tako mi“)\nٱلْ = određeni član\nـَات = ženski nastavak za množinu\nGenitiv\nOsnovna riječ: مُرْسَلَة (korijen ر – س – ل)\n77:1 – mufessiri tumače: vjetrovi ili meleki koji se šalju.",
+      "description_bh": "وَ = čestica zakletve („tako mi“)\nٱلْ = određeni član\nـَات = ženski nastavak za množinu\nGenitiv\n77:1 – mufessiri tumače: vjetrovi ili meleki koji se šalju.",
       "lemma": "مُرْسَلَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1555,7 +1555,7 @@
       "translation_en": "By the ones sent forth"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPasiv, perfekt (prošlo vrijeme)\nOsnovna riječ: أَرْسَلَ (korijen ر – س – ل)",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "أَرْسَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1564,7 +1564,7 @@
       "translation_en": "they had been sent"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: أَرْسَلَ (korijen ر – س – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)",
       "lemma": "أَرْسَلَ",
       "occurrences": 1,
       "part_of_speech": "V",

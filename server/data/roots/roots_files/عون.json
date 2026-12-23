@@ -1,5 +1,5 @@
 {
-  "description_bh": "ع (ʿayn) – و (wāw) – ن (nūn). Osnovno značenje: pomoć i potpora.",
+  "description_bh": "Osnovno značenje: pomoć i potpora.",
   "id": 509,
   "lemmas": [
     {
@@ -38,7 +38,7 @@
   "translation_en": "",
   "words": [
     {
-      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: اسْتَعِينُ (korijen ع – و – ن)\nـسْتَـ je dodatak X vrste sa značenjem „tražiti“.",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)\nـسْتَـ je dodatak X vrste sa značenjem „tražiti“.",
       "lemma": "اسْتَعِينُ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -47,7 +47,7 @@
       "translation_en": "we ask for help"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)\nOsnovna riječ: اسْتَعِينُ (korijen ع – و – ن)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "اسْتَعِينُ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -56,7 +56,7 @@
       "translation_en": "And seek help"
     },
     {
-      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: عَوان (korijen ع – و – ن)",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "عَوان",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -65,7 +65,7 @@
       "translation_en": "middle aged"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)\nOsnovna riječ: اسْتَعِينُ (korijen ع – و – ن)",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "اسْتَعِينُ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -74,7 +74,7 @@
       "translation_en": "Seek help"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)\nOsnovna riječ: تَعاوَنُ (korijen ع – و – ن)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "تَعاوَنُ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -83,7 +83,7 @@
       "translation_en": "And help one another"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)\nOsnovna riječ: تَعاوَنُ (korijen ع – و – ن)",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "تَعاوَنُ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -92,7 +92,7 @@
       "translation_en": "help one another"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nNominativ\nOsnovna riječ: مُسْتَعان (korijen ع – و – ن)",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "مُسْتَعان",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -101,7 +101,7 @@
       "translation_en": "(is) the One sought for help"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nـنِى = zamjenica „mene“, „me“\nImperativ (zapovijed)\nOsnovna riječ: أَعانَ (korijen ع – و – ن)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nـنِى = zamjenica „mene“, „me“\nImperativ (zapovijed)",
       "lemma": "أَعانَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -110,7 +110,7 @@
       "translation_en": "but assist me"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: أَعانَ (korijen ع – و – ن)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
       "lemma": "أَعانَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -119,7 +119,7 @@
       "translation_en": "and helped him"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nAkuzativ\nOsnovna riječ: ماعُون (korijen ع – و – ن)",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "ماعُون",
       "occurrences": 1,
       "part_of_speech": "N",

@@ -1,730 +1,730 @@
 {
-  "description_bh": "",
+  "description_bh": "Osnovno značenje: govoriti neistinu.\nOdatle: كَذِب (laž), كَاذِب (lažac), كَذَّبَ (smatrati lažljivim, poricati), تَكْذِيب (poricanje).",
   "id": 32,
   "lemmas": [
     {
       "description_bh": "",
       "lemma": "كَذَبَ",
-      "translation_bh": ""
+      "translation_bh": "lagati"
     },
     {
-      "description_bh": "",
+      "description_bh": "II glagolska vrsta. S osobom: „smatrati nekoga lašcem“; uz بِ: „poricati nešto“.",
       "lemma": "كَذَّبَ",
-      "translation_bh": ""
+      "translation_bh": "poricati, smatrati lašcem"
     },
     {
       "description_bh": "",
       "lemma": "كاذِب",
-      "translation_bh": ""
+      "translation_bh": "lažac"
     },
     {
       "description_bh": "",
       "lemma": "كَذِب",
-      "translation_bh": ""
+      "translation_bh": "laž"
     },
     {
       "description_bh": "",
       "lemma": "مُكَذِّب",
-      "translation_bh": ""
+      "translation_bh": "onaj koji poriče"
     },
     {
       "description_bh": "",
       "lemma": "مَكْذُوب",
-      "translation_bh": ""
+      "translation_bh": "izlagan, lažan"
     },
     {
       "description_bh": "",
       "lemma": "كَذّاب",
-      "translation_bh": ""
+      "translation_bh": "veliki lažac"
     },
     {
       "description_bh": "",
       "lemma": "كِذّاب",
-      "translation_bh": ""
+      "translation_bh": "poricanje; laganje"
     },
     {
       "description_bh": "",
       "lemma": "تَكْذِيب",
-      "translation_bh": ""
+      "translation_bh": "poricanje"
     }
   ],
   "root": "كذب",
-  "translation_bh": "",
+  "translation_bh": "laž; poricanje",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "كَذَبَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يَكْذِبُونَ",
-      "translation_bh": "",
+      "translation_bh": "lažu",
       "translation_en": "[they] lie"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "كَذَّبَ",
       "occurrences": 10,
       "part_of_speech": "V",
       "text": "وَكَذَّبُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i porekoše",
       "translation_en": "and deny"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "كَذَّبَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "كَذَّبْتُمْ",
-      "translation_bh": "",
+      "translation_bh": "porekli ste",
       "translation_en": "you denied"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "كَذَّبَ",
       "occurrences": 37,
       "part_of_speech": "V",
       "text": "كَذَّبُوا۟",
-      "translation_bh": "",
+      "translation_bh": "porekli su",
       "translation_en": "They denied"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)",
       "lemma": "كاذِب",
       "occurrences": 10,
       "part_of_speech": "N",
       "text": "ٱلْكَـٰذِبِينَ",
-      "translation_bh": "",
+      "translation_bh": "lažljivce",
       "translation_en": "the liars"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "كَذِب",
       "occurrences": 10,
       "part_of_speech": "N",
       "text": "ٱلْكَذِبَ",
-      "translation_bh": "",
+      "translation_bh": "laž",
       "translation_en": "the lie"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)",
       "lemma": "مُكَذِّب",
       "occurrences": 6,
       "part_of_speech": "N",
       "text": "ٱلْمُكَذِّبِينَ",
-      "translation_bh": "",
+      "translation_bh": "onih koji poriču",
       "translation_en": "(of) the deniers"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nـكَ = zamjenica „tebe“, „tvoj“\nPerfekt (prošlo vrijeme)\nPerfekt se u uslovnoj rečenici prevodi prezentom.",
       "lemma": "كَذَّبَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "كَذَّبُوكَ",
-      "translation_bh": "",
+      "translation_bh": "smatraju te lašcem",
       "translation_en": "they reject you"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), pasiv\nGlagol je u jednini jer stoji ispred subjekta.",
       "lemma": "كَذَّبَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "كُذِّبَ",
-      "translation_bh": "",
+      "translation_bh": "smatrani su lašcima",
       "translation_en": "were rejected"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "كَذِب",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْكَذِبَ ۖ",
-      "translation_bh": "",
+      "translation_bh": "laž",
       "translation_en": "[the] lie"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nGenitiv\nسَمَّـٰعُونَ لِلْكَذِبِ = „oni koji rado slušaju laži“.",
       "lemma": "كَذِب",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "لِلْكَذِبِ",
-      "translation_bh": "",
+      "translation_bh": "za laž",
       "translation_en": "to falsehood"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "كَذِب",
       "occurrences": 7,
       "part_of_speech": "N",
       "text": "كَذِبًا",
-      "translation_bh": "",
+      "translation_bh": "laž",
       "translation_en": "a lie"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)",
       "lemma": "كَذَّبَ",
       "occurrences": 21,
       "part_of_speech": "V",
       "text": "كَذَّبَ",
-      "translation_bh": "",
+      "translation_bh": "porekao je",
       "translation_en": "rejects"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "كَذَبَ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "كَذَبُوا۟",
-      "translation_bh": "",
+      "translation_bh": "slagali su",
       "translation_en": "they lied"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
       "lemma": "كَذَّبَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نُكَذِّبَ",
-      "translation_bh": "",
+      "translation_bh": "da poričemo",
       "translation_en": "we would deny"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـُونَ = nastavak muške množine",
       "lemma": "كاذِب",
       "occurrences": 9,
       "part_of_speech": "N",
       "text": "لَكَـٰذِبُونَ",
-      "translation_bh": "",
+      "translation_bh": "zaista su lažljivci",
       "translation_en": "certainly are liars"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nـكَ = zamjenica „tebe“, „tvoj“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "كَذَّبَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُكَذِّبُونَكَ",
-      "translation_bh": "",
+      "translation_bh": "smatraju te lašcem",
       "translation_en": "deny you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme), pasiv\nŽenski rod jer je subjekt nepravilna množina.",
       "lemma": "كَذَّبَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "كُذِّبَتْ",
-      "translation_bh": "",
+      "translation_bh": "smatrani su lašcima",
       "translation_en": "were rejected"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme), pasiv",
       "lemma": "كَذَّبَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "كُذِّبُوا۟",
-      "translation_bh": "",
+      "translation_bh": "smatrani su lašcima",
       "translation_en": "they were rejected"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik stanja („a“, „dok“)\nـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "كَذَّبَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَكَذَّبْتُم",
-      "translation_bh": "",
+      "translation_bh": "a vi ste porekli",
       "translation_en": "while you deny"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)",
       "lemma": "كَذَّبَ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "وَكَذَّبَ",
-      "translation_bh": "",
+      "translation_bh": "i porekao je",
       "translation_en": "But denied"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "كَذِب",
       "occurrences": 6,
       "part_of_speech": "N",
       "text": "كَذِبًۭا",
-      "translation_bh": "",
+      "translation_bh": "laž",
       "translation_en": "a lie"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
       "lemma": "كَذَّبَ",
       "occurrences": 8,
       "part_of_speech": "V",
       "text": "فَكَذَّبُوهُ",
-      "translation_bh": "",
+      "translation_bh": "pa su ga smatrali lašcem",
       "translation_en": "But they denied him"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "كَذِب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كَذِبًا ۚ",
-      "translation_bh": "",
+      "translation_bh": "laž",
       "translation_en": "a lie"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِينَ = muška množina (akuzativ / genitiv)\nNeodređeno (tanvin)",
       "lemma": "كاذِب",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "كَـٰذِبِينَ",
-      "translation_bh": "",
+      "translation_bh": "lažljivci",
       "translation_en": "(are) liars"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\nوَعْدٌ غَيْرُ مَكْذُوبٍ = „obećanje koje neće biti iznevjereno“.",
       "lemma": "مَكْذُوب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَكْذُوبٍۢ",
-      "translation_bh": "",
+      "translation_bh": "iznevjereno",
       "translation_en": "(to) be belied"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "كاذِب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كَـٰذِبٌۭ ۖ",
-      "translation_bh": "",
+      "translation_bh": "lažac",
       "translation_en": "(is) a liar"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\nImenica upotrijebljena kao pridjev: بِدَمٍ كَذِبٍ = „s lažnom krvlju“.",
       "lemma": "كَذِب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كَذِبٍۢ ۚ",
-      "translation_bh": "",
+      "translation_bh": "lažnom",
       "translation_en": "with false blood"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "كَذَبَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَكَذَبَتْ",
-      "translation_bh": "",
+      "translation_bh": "onda je ona slagala",
       "translation_en": "then she has lied"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme), pasiv\nU 12:110 postoji i kiraet كُذِّبُوا („smatrani su lašcima“).",
       "lemma": "كَذَبَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "كُذِبُوا۟",
-      "translation_bh": "",
+      "translation_bh": "iznevjereni su",
       "translation_en": "were denied"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak muške množine\nNominativ",
       "lemma": "كاذِب",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "ٱلْكَـٰذِبُونَ",
-      "translation_bh": "",
+      "translation_bh": "lažljivci",
       "translation_en": "(are) the liars"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "كَذِب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْكَذِبَ ۚ",
-      "translation_bh": "",
+      "translation_bh": "laž",
       "translation_en": "the lie"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme)",
       "lemma": "كَذَّبَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "فَكَذَّبَ",
-      "translation_bh": "",
+      "translation_bh": "pa je porekao",
       "translation_en": "but he denied"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nـكَ = zamjenica „tebe“, „tvoj“\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nJusiv zbog uslovne čestice إِن.",
       "lemma": "كَذَّبَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "يُكَذِّبُوكَ",
-      "translation_bh": "",
+      "translation_bh": "te smatraju lašcem",
       "translation_en": "they deny you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)\nŽenski rod jer je subjekt narod ili pleme.",
       "lemma": "كَذَّبَ",
       "occurrences": 13,
       "part_of_speech": "V",
       "text": "كَذَّبَتْ",
-      "translation_bh": "",
+      "translation_bh": "porekli su",
       "translation_en": "denied"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme), pasiv",
       "lemma": "كَذَّبَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَكُذِّبَ",
-      "translation_bh": "",
+      "translation_bh": "i smatran je lašcem",
       "translation_en": "And Musa was denied"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nZamjenica „me“ skraćena je na نِ.",
       "lemma": "كَذَّبَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "كَذَّبُونِ",
-      "translation_bh": "",
+      "translation_bh": "smatraju me lašcem",
       "translation_en": "they deny me"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
       "lemma": "كَذَّبَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "كَذَّبُوهُ ۚ",
-      "translation_bh": "",
+      "translation_bh": "smatrali su ga lašcem",
       "translation_en": "they denied him"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nـهُمَا = zamjenica „njih dvoje“, „njihov“\nPerfekt (prošlo vrijeme)",
       "lemma": "كَذَّبَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "فَكَذَّبُوهُمَا",
-      "translation_bh": "",
+      "translation_bh": "pa su ih obojicu smatrali lašcima",
       "translation_en": "So they denied them"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "كَذَّبَ",
       "occurrences": 9,
       "part_of_speech": "V",
       "text": "تُكَذِّبُونَ",
-      "translation_bh": "",
+      "translation_bh": "poričete",
       "translation_en": "deny them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
       "lemma": "كَذَّبَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "كَذَّبُوكُم",
-      "translation_bh": "",
+      "translation_bh": "utjerali su vas u laž",
       "translation_en": "they deny you"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)\nZamjenica „me“ skraćena je na نِ.",
       "lemma": "كَذَّبَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يُكَذِّبُونِ",
-      "translation_bh": "",
+      "translation_bh": "da me smatraju lašcem",
       "translation_en": "they will deny me"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُونَ = nastavak muške množine\nNeodređeno (tanvin)",
       "lemma": "كاذِب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كَـٰذِبُونَ",
-      "translation_bh": "",
+      "translation_bh": "lažljivci",
       "translation_en": "(are) liars"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "كَذَّبَ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "يُكَذِّبُ",
-      "translation_bh": "",
+      "translation_bh": "poriče",
       "translation_en": "deny"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "كَذَّبَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَكَذَّبْتُم",
-      "translation_bh": "",
+      "translation_bh": "zar ste porekli",
       "translation_en": "Did you deny"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nJusiv zbog uslovne čestice إِن.",
       "lemma": "كَذَّبَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُكَذِّبُوا۟",
-      "translation_bh": "",
+      "translation_bh": "poričete",
       "translation_en": "you deny"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "كَذَّبَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "فَكَذَّبُوا۟",
-      "translation_bh": "",
+      "translation_bh": "pa su porekli",
       "translation_en": "But they denied"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "كَذَبَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَكْذِبُونَ",
-      "translation_bh": "",
+      "translation_bh": "lažete",
       "translation_en": "lying"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "كَذّاب",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "كَذَّابٌ",
-      "translation_bh": "",
+      "translation_bh": "veliki lažac",
       "translation_en": "a liar"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "كاذِب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كَـٰذِبٌۭ",
-      "translation_bh": "",
+      "translation_bh": "lažac",
       "translation_en": "(is) a liar"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)",
       "lemma": "كَذَبَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "كَذَبَ",
-      "translation_bh": "",
+      "translation_bh": "slagao je",
       "translation_en": "lies"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـتَ = „ti“ (m. r., perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "كَذَّبَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَكَذَّبْتَ",
-      "translation_bh": "",
+      "translation_bh": "a ti si porekao",
       "translation_en": "but you denied"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "كَذّاب",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "كَذَّابٌۭ",
-      "translation_bh": "",
+      "translation_bh": "veliki lažac",
       "translation_en": "a liar"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "كاذِب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كَـٰذِبًۭا",
-      "translation_bh": "",
+      "translation_bh": "lažac",
       "translation_en": "a liar"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ",
       "lemma": "كَذِب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كَذِبُهُۥ ۖ",
-      "translation_bh": "",
+      "translation_bh": "njegova laž",
       "translation_en": "(is) his lie"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "كاذِب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كَـٰذِبًۭا ۚ",
-      "translation_bh": "",
+      "translation_bh": "lažac",
       "translation_en": "(to be) a liar"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "كَذِب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كَذِبًۭا ۖ",
-      "translation_bh": "",
+      "translation_bh": "laž",
       "translation_en": "a lie"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv",
       "lemma": "مُكَذِّب",
       "occurrences": 12,
       "part_of_speech": "N",
       "text": "لِّلْمُكَذِّبِينَ",
-      "translation_bh": "",
+      "translation_bh": "onima koji poriču",
       "translation_en": "to the deniers"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)\nŽenski rod jer je subjekt narod ili pleme.",
       "lemma": "كَذَّبَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "۞ كَذَّبَتْ",
-      "translation_bh": "",
+      "translation_bh": "porekli su",
       "translation_en": "Denied"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "كَذّاب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْكَذَّابُ",
-      "translation_bh": "",
+      "translation_bh": "veliki lažac",
       "translation_en": "(is) the liar"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـَانِ = dvojina (nominativ)\nImperfekt (sadašnje / buduće vrijeme)\nObraćanje ljudima i džinima (55:13).",
       "lemma": "كَذَّبَ",
       "occurrences": 31,
       "part_of_speech": "V",
       "text": "تُكَذِّبَانِ",
-      "translation_bh": "",
+      "translation_bh": "vas dvoje poričete",
       "translation_en": "will you both deny"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\nU 56:2: kada se dogodi, niko to neće moći poreći.",
       "lemma": "كاذِب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كَاذِبَةٌ",
-      "translation_bh": "",
+      "translation_bh": "poricanje",
       "translation_en": "a denial"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak muške množine\nNominativ",
       "lemma": "مُكَذِّب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْمُكَذِّبُونَ",
-      "translation_bh": "",
+      "translation_bh": "oni koji poriču",
       "translation_en": "the deniers"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "كَذِب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْكَذِبِ",
-      "translation_bh": "",
+      "translation_bh": "laži",
       "translation_en": "the lie"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "كَذَّبَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَكَذَّبْنَا",
-      "translation_bh": "",
+      "translation_bh": "pa smo porekli",
       "translation_en": "but we denied"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِينَ = muška množina (akuzativ / genitiv)\nNeodređeno (tanvin)",
       "lemma": "مُكَذِّب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُّكَذِّبِينَ",
-      "translation_bh": "",
+      "translation_bh": "oni koji poriču",
       "translation_en": "(are) deniers"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)",
       "lemma": "مُكَذِّب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلْمُكَذِّبِينَ",
-      "translation_bh": "",
+      "translation_bh": "i one koji poriču",
       "translation_en": "and the deniers"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)\nUz كُنَّا: „poricali smo“.",
       "lemma": "كَذَّبَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نُكَذِّبُ",
-      "translation_bh": "",
+      "translation_bh": "poričemo",
       "translation_en": "deny"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nInfinitiv (masdar) koji pojačava glagol.",
       "lemma": "كِذّاب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كِذَّابًۭا",
-      "translation_bh": "",
+      "translation_bh": "potpunim poricanjem",
       "translation_en": "(with) denial"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "كِذّاب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كِذَّٰبًۭا",
-      "translation_bh": "",
+      "translation_bh": "laganje",
       "translation_en": "any falsehood"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "كَذَّبَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يُكَذِّبُونَ",
-      "translation_bh": "",
+      "translation_bh": "poriču",
       "translation_en": "deny"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "تَكْذِيب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "تَكْذِيبٍۢ",
-      "translation_bh": "",
+      "translation_bh": "poricanju",
       "translation_en": "denial"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـكَ = zamjenica „tebe“, „tvoj“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "كَذَّبَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُكَذِّبُكَ",
-      "translation_bh": "",
+      "translation_bh": "te navodi da poričeš",
       "translation_en": "causes you to deny"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\nU 96:16 opisuje čelo (نَاصِيَة).",
       "lemma": "كاذِب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كَـٰذِبَةٍ",
-      "translation_bh": "",
+      "translation_bh": "lažljivog",
       "translation_en": "lying"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "كَذَّبَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُكَذِّبُ",
-      "translation_bh": "",
+      "translation_bh": "poriče",
       "translation_en": "denies"
     }
   ]

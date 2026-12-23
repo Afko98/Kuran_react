@@ -1,5 +1,5 @@
 {
-  "description_bh": "ظ (ẓāʾ) – ل (lām) – م (mīm). Dva osnovna značenja: tama (ظُلْمَة) i nepravda (ظُلْم), tj. stavljanje nečega na pogrešno mjesto.",
+  "description_bh": "Dva osnovna značenja: tama (ظُلْمَة) i nepravda (ظُلْم), tj. stavljanje nečega na pogrešno mjesto.",
   "id": 26,
   "lemmas": [
     {
@@ -68,7 +68,7 @@
   "translation_en": "",
   "words": [
     {
-      "description_bh": "ـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru), neodređeno (tanvin)\nOsnovna riječ: ظُلُمَة (korijen ظ – ل – م)",
+      "description_bh": "ـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru), neodređeno (tanvin)",
       "lemma": "ظُلُمَة",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -77,7 +77,7 @@
       "translation_en": "darkness[es]"
     },
     {
-      "description_bh": "ـَات = ženski nastavak za množinu\nNominativ, neodređeno (tanvin)\nOsnovna riječ: ظُلُمَة (korijen ظ – ل – م)",
+      "description_bh": "ـَات = ženski nastavak za množinu\nNominativ, neodređeno (tanvin)",
       "lemma": "ظُلُمَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -86,7 +86,7 @@
       "translation_en": "darkness[es]"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)\nOsnovna riječ: أَظْلَمَ (korijen ظ – ل – م)",
+      "description_bh": "Perfekt (prošlo vrijeme)",
       "lemma": "أَظْلَمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -95,7 +95,7 @@
       "translation_en": "it darkens"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nOsnovna riječ: ظالِم (korijen ظ – ل – م)",
+      "description_bh": "ٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)",
       "lemma": "ظالِم",
       "occurrences": 63,
       "part_of_speech": "N",
@@ -104,7 +104,7 @@
       "translation_en": "the wrongdoers"
     },
     {
-      "description_bh": "ـُونَ = nastavak muške množine\nNominativ\nOsnovna riječ: ظالِم (korijen ظ – ل – م)",
+      "description_bh": "ـُونَ = nastavak muške množine\nNominativ",
       "lemma": "ظالِم",
       "occurrences": 7,
       "part_of_speech": "N",
@@ -113,7 +113,7 @@
       "translation_en": "(were) wrongdoers"
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: ظَلَمَ (korijen ظ – ل – م)",
+      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "ظَلَمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -122,7 +122,7 @@
       "translation_en": "[you] have wronged"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nـنَا = zamjenica „nas“, „naš“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: ظَلَمَ (korijen ظ – ل – م)\nU ajetu je ispred negacija مَا: وَمَا ظَلَمُونَا = „a nisu Nama naudili“.",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nـنَا = zamjenica „nas“, „naš“\nPerfekt (prošlo vrijeme)\nU ajetu je ispred negacija مَا: وَمَا ظَلَمُونَا = „a nisu Nama naudili“.",
       "lemma": "ظَلَمَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -131,7 +131,7 @@
       "translation_en": "they wronged Us"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: ظَلَمَ (korijen ظ – ل – م)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "ظَلَمَ",
       "occurrences": 13,
       "part_of_speech": "V",
@@ -140,7 +140,7 @@
       "translation_en": "doing wrong"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: ظَلَمَ (korijen ظ – ل – م)",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "ظَلَمَ",
       "occurrences": 26,
       "part_of_speech": "V",
@@ -149,7 +149,7 @@
       "translation_en": "wronged"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nOsnovna riječ: ظالِم (korijen ظ – ل – م)",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)",
       "lemma": "ظالِم",
       "occurrences": 5,
       "part_of_speech": "N",
@@ -158,7 +158,7 @@
       "translation_en": "of the wrongdoers"
     },
     {
-      "description_bh": "Nominativ\nOsnovna riječ: أَظْلَم (korijen ظ – ل – م)\nU izrazu وَمَنْ أَظْلَمُ: „A ko je nepravedniji...“",
+      "description_bh": "Nominativ\nU izrazu وَمَنْ أَظْلَمُ: „A ko je nepravedniji...“",
       "lemma": "أَظْلَم",
       "occurrences": 15,
       "part_of_speech": "N",
@@ -167,7 +167,7 @@
       "translation_en": "(is) more unjust"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: ظَلَمَ (korijen ظ – ل – م)",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "ظَلَمَ",
       "occurrences": 7,
       "part_of_speech": "V",
@@ -176,7 +176,7 @@
       "translation_en": "wronged"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak muške množine\nNominativ\nOsnovna riječ: ظالِم (korijen ظ – ل – م)",
+      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak muške množine\nNominativ",
       "lemma": "ظالِم",
       "occurrences": 23,
       "part_of_speech": "N",
@@ -185,7 +185,7 @@
       "translation_en": "(are) the wrongdoers"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)\nOsnovna riječ: ظَلَمَ (korijen ظ – ل – م)",
+      "description_bh": "Perfekt (prošlo vrijeme)",
       "lemma": "ظَلَمَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -194,7 +194,7 @@
       "translation_en": "he wronged"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)\nOsnovna riječ: ظُلُمَة (korijen ظ – ل – م)",
+      "description_bh": "ٱلْ = određeni član\nـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
       "lemma": "ظُلُمَة",
       "occurrences": 10,
       "part_of_speech": "N",
@@ -203,7 +203,7 @@
       "translation_en": "[the] darkness"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)\nOsnovna riječ: ظُلُمَة (korijen ظ – ل – م)",
+      "description_bh": "ٱلْ = određeni član\nـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
       "lemma": "ظُلُمَة",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -212,7 +212,7 @@
       "translation_en": "[the] darkness"
     },
     {
-      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nOsnovna riječ: ظالِم (korijen ظ – ل – م)",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)",
       "lemma": "ظالِم",
       "occurrences": 10,
       "part_of_speech": "N",
@@ -221,7 +221,7 @@
       "translation_en": "for the wrongdoers"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nPasiv\nOsnovna riječ: ظَلَمَ (korijen ظ – ل – م)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nPasiv",
       "lemma": "ظَلَمَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -230,7 +230,7 @@
       "translation_en": "be wronged"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: ظَلَمَ (korijen ظ – ل – م)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "ظَلَمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -239,7 +239,7 @@
       "translation_en": "wrong"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nPasiv\nOsnovna riječ: ظَلَمَ (korijen ظ – ل – م)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nPasiv",
       "lemma": "ظَلَمَ",
       "occurrences": 15,
       "part_of_speech": "V",
@@ -248,7 +248,7 @@
       "translation_en": "will be wronged"
     },
     {
-      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: ظُلْم (korijen ظ – ل – م)",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "ظُلْم",
       "occurrences": 6,
       "part_of_speech": "N",
@@ -257,7 +257,7 @@
       "translation_en": "injustice"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: ظَلَمَ (korijen ظ – ل – م)",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
       "lemma": "ظَلَمَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -266,7 +266,7 @@
       "translation_en": "(has) wronged them"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)\nOsnovna riječ: ظَلّام (korijen ظ – ل – م)\nبِـ uz negaciju pojačava značenje i ne prevodi se.",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)\nبِـ uz negaciju pojačava značenje i ne prevodi se.",
       "lemma": "ظَلّام",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -275,7 +275,7 @@
       "translation_en": "unjust"
     },
     {
-      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: ظُلْم (korijen ظ – ل – م)",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "ظُلْم",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -284,7 +284,7 @@
       "translation_en": "wrongfully"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ, neodređeno (tanvin)\nOsnovna riječ: ظُلْم (korijen ظ – ل – م)",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ, neodređeno (tanvin)",
       "lemma": "ظُلْم",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -293,7 +293,7 @@
       "translation_en": "and injustice"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: ظَلَمَ (korijen ظ – ل – م)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "ظَلَمَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -302,7 +302,7 @@
       "translation_en": "wrong"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: ظَلَمَ (korijen ظ – ل – م)",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "ظَلَمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -311,7 +311,7 @@
       "translation_en": "they wronged"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nGenitiv\nOsnovna riječ: ظالِم (korijen ظ – ل – م)",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "ظالِم",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -320,7 +320,7 @@
       "translation_en": "[the] oppressor(s)"
     },
     {
-      "description_bh": "ـِى = zamjenica „moj“\nOsnovna riječ: ظالِمِي (korijen ظ – ل – م)\nـِى = množina ـِينَ kojoj je ن otpao u genitivnoj vezi.",
+      "description_bh": "ـِى = zamjenica „moj“\nـِى = množina ـِينَ kojoj je ن otpao u genitivnoj vezi.",
       "lemma": "ظالِمِي",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -329,7 +329,7 @@
       "translation_en": "(while) they (were) wronging"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)\nOsnovna riječ: ظَلَمَ (korijen ظ – ل – م)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)",
       "lemma": "ظَلَمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -338,7 +338,7 @@
       "translation_en": "wrongs"
     },
     {
-      "description_bh": "Pasiv, perfekt (prošlo vrijeme)\nOsnovna riječ: ظَلَمَ (korijen ظ – ل – م)",
+      "description_bh": "Pasiv, perfekt (prošlo vrijeme)",
       "lemma": "ظَلَمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -347,7 +347,7 @@
       "translation_en": "has been wronged"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv\nOsnovna riječ: ظُلْم (korijen ظ – ل – م)",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
       "lemma": "ظُلْم",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -356,7 +356,7 @@
       "translation_en": "for their wrongdoing"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nبِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)\nOsnovna riječ: ظُلْم (korijen ظ – ل – م)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nبِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)",
       "lemma": "ظُلْم",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -365,7 +365,7 @@
       "translation_en": "Then for (the) wrongdoing"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: ظَلَمَ (korijen ظ – ل – م)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "ظَلَمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -374,7 +374,7 @@
       "translation_en": "and did wrong"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\nOsnovna riječ: ظُلْم (korijen ظ – ل – م)",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "ظُلْم",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -383,7 +383,7 @@
       "translation_en": "his wrongdoing"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: ظَلَمَ (korijen ظ – ل – م)",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "ظَلَمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -392,7 +392,7 @@
       "translation_en": "did wrong"
     },
     {
-      "description_bh": "ـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)\nOsnovna riječ: ظُلُمَة (korijen ظ – ل – م)",
+      "description_bh": "ـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
       "lemma": "ظُلُمَة",
       "occurrences": 4,
       "part_of_speech": "N",
@@ -401,7 +401,7 @@
       "translation_en": "the darkness[es]"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)\nOsnovna riječ: ظُلْم (korijen ظ – ل – م)\n6:82 – ovdje mufessiri tumače: širkom.",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)\n6:82 – ovdje mufessiri tumače: širkom.",
       "lemma": "ظُلْم",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -410,7 +410,7 @@
       "translation_en": "with wrong"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)\nOsnovna riječ: ظُلْم (korijen ظ – ل – م)\n6:82 – ovdje mufessiri tumače: širkom.",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)\n6:82 – ovdje mufessiri tumače: širkom.",
       "lemma": "ظُلْم",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -419,7 +419,7 @@
       "translation_en": "for (their) wrongdoing"
     },
     {
-      "description_bh": "ـِينَ = muška množina (akuzativ / genitiv)\nNeodređeno (tanvin)\nOsnovna riječ: ظالِم (korijen ظ – ل – م)",
+      "description_bh": "ـِينَ = muška množina (akuzativ / genitiv)\nNeodređeno (tanvin)",
       "lemma": "ظالِم",
       "occurrences": 9,
       "part_of_speech": "N",
@@ -428,7 +428,7 @@
       "translation_en": "wrongdoers"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: ظَلَمَ (korijen ظ – ل – م)",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "ظَلَمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -437,7 +437,7 @@
       "translation_en": "we have wronged"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: ظَلَمَ (korijen ظ – ل – م)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "ظَلَمَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -446,7 +446,7 @@
       "translation_en": "But they were unjust"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)\nOsnovna riječ: ظَلّام (korijen ظ – ل – م)\nبِـ uz negaciju pojačava značenje i ne prevodi se.",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)\nبِـ uz negaciju pojačava značenje i ne prevodi se.",
       "lemma": "ظَلّام",
       "occurrences": 4,
       "part_of_speech": "N",
@@ -455,7 +455,7 @@
       "translation_en": "unjust"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)\nOsnovna riječ: ظَلَمَ (korijen ظ – ل – م)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)",
       "lemma": "ظَلَمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -464,7 +464,7 @@
       "translation_en": "wrong"
     },
     {
-      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nKonjunktiv (mensub)\nOsnovna riječ: ظَلَمَ (korijen ظ – ل – م)",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nKonjunktiv (mensub)",
       "lemma": "ظَلَمَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -473,7 +473,7 @@
       "translation_en": "to wrong them"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: ظَلَمَ (korijen ظ – ل – م)",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "ظَلَمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -482,7 +482,7 @@
       "translation_en": "they wronged"
     },
     {
-      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: مُظْلِم (korijen ظ – ل – م)",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "مُظْلِم",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -491,7 +491,7 @@
       "translation_en": "the darkness (of) night"
     },
     {
-      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: ظَلَمَ (korijen ظ – ل – م)",
+      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "ظَلَمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -500,7 +500,7 @@
       "translation_en": "(that) wronged"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: ظَلَمَ (korijen ظ – ل – م)",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "ظَلَمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -509,7 +509,7 @@
       "translation_en": "wronged"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: ظَلَمَ (korijen ظ – ل – م)",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
       "lemma": "ظَلَمَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -518,7 +518,7 @@
       "translation_en": "We wronged them"
     },
     {
-      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: ظالِمَة (korijen ظ – ل – م)",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "ظالِمَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -527,7 +527,7 @@
       "translation_en": "(are) doing wrong"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـُونَ = nastavak muške množine\nNominativ\nOsnovna riječ: ظالِم (korijen ظ – ل – م)",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـُونَ = nastavak muške množine\nNominativ",
       "lemma": "ظالِم",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -536,7 +536,7 @@
       "translation_en": "surely (would be) wrongdoers"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv\nOsnovna riječ: ظُلْم (korijen ظ – ل – م)",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
       "lemma": "ظُلْم",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -545,7 +545,7 @@
       "translation_en": "their wrongdoing"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـَات = ženski nastavak za množinu\nNominativ\nOsnovna riječ: ظُلُمَة (korijen ظ – ل – م)",
+      "description_bh": "ٱلْ = određeni član\nـَات = ženski nastavak za množinu\nNominativ",
       "lemma": "ظُلُمَة",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -554,7 +554,7 @@
       "translation_en": "the darkness[es]"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nOsnovna riječ: ظالِم (korijen ظ – ل – م)",
+      "description_bh": "ٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)",
       "lemma": "ظالِم",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -563,7 +563,7 @@
       "translation_en": "the wrongdoers"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nNominativ, neodređeno (tanvin)\nOsnovna riječ: ظَلُوم (korijen ظ – ل – م)",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nNominativ, neodređeno (tanvin)",
       "lemma": "ظَلُوم",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -572,7 +572,7 @@
       "translation_en": "(is) surely unjust"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak muške množine\nNominativ\nOsnovna riječ: ظالِم (korijen ظ – ل – م)",
+      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak muške množine\nNominativ",
       "lemma": "ظالِم",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -581,7 +581,7 @@
       "translation_en": "the wrongdoers"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـِينَ = muška množina (akuzativ / genitiv)\nOsnovna riječ: ظالِم (korijen ظ – ل – م)",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـِينَ = muška množina (akuzativ / genitiv)",
       "lemma": "ظالِم",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -590,7 +590,7 @@
       "translation_en": "surely wrongdoers"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPasiv, perfekt (prošlo vrijeme)\nOsnovna riječ: ظَلَمَ (korijen ظ – ل – م)",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "ظَلَمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -599,7 +599,7 @@
       "translation_en": "they were wronged"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv\nOsnovna riječ: ظُلْم (korijen ظ – ل – م)",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
       "lemma": "ظُلْم",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -608,7 +608,7 @@
       "translation_en": "for their wrongdoing"
     },
     {
-      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: مَظْلُوم (korijen ظ – ل – م)",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "مَظْلُوم",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -617,7 +617,7 @@
       "translation_en": "wrongfully"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nJusiv (medžzum)\nOsnovna riječ: ظَلَمَ (korijen ظ – ل – م)",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nJusiv (medžzum)",
       "lemma": "ظَلَمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -626,7 +626,7 @@
       "translation_en": "did wrong"
     },
     {
-      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: ظالِم (korijen ظ – ل – م)",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "ظالِم",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -635,7 +635,7 @@
       "translation_en": "(was) unjust"
     },
     {
-      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: ظالِمَة (korijen ظ – ل – م)",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "ظالِمَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -644,7 +644,7 @@
       "translation_en": "unjust"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nPasiv, imperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: ظَلَمَ (korijen ظ – ل – م)",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "ظَلَمَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -653,7 +653,7 @@
       "translation_en": "will be wronged"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPasiv, perfekt (prošlo vrijeme)\nOsnovna riječ: ظَلَمَ (korijen ظ – ل – م)",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "ظَلَمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -662,7 +662,7 @@
       "translation_en": "were wronged"
     },
     {
-      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: ظالِمَة (korijen ظ – ل – م)",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "ظالِمَة",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -671,7 +671,7 @@
       "translation_en": "was doing wrong"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: ظَلَمَ (korijen ظ – ل – م)",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "ظَلَمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -680,7 +680,7 @@
       "translation_en": "wronged"
     },
     {
-      "description_bh": "كَ = prijedlog „kao“, „poput“\nـَات = ženski nastavak za množinu\nGenitiv, neodređeno (tanvin)\nOsnovna riječ: ظُلُمَة (korijen ظ – ل – م)",
+      "description_bh": "كَ = prijedlog „kao“, „poput“\nـَات = ženski nastavak za množinu\nGenitiv, neodređeno (tanvin)",
       "lemma": "ظُلُمَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -689,7 +689,7 @@
       "translation_en": "(is) like (the) darkness[es]"
     },
     {
-      "description_bh": "ـَات = ženski nastavak za množinu\nNominativ, neodređeno (tanvin)\nOsnovna riječ: ظُلُمَة (korijen ظ – ل – م)",
+      "description_bh": "ـَات = ženski nastavak za množinu\nNominativ, neodređeno (tanvin)",
       "lemma": "ظُلُمَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -698,7 +698,7 @@
       "translation_en": "darkness[es]"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)\nOsnovna riječ: ظَلَمَ (korijen ظ – ل – م)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)",
       "lemma": "ظَلَمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -707,7 +707,7 @@
       "translation_en": "does wrong"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nNominativ\nOsnovna riječ: ظالِم (korijen ظ – ل – م)",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "ظالِم",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -716,7 +716,7 @@
       "translation_en": "the wrongdoer"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPasiv, perfekt (prošlo vrijeme)\nOsnovna riječ: ظَلَمَ (korijen ظ – ل – م)",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "ظَلَمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -725,7 +725,7 @@
       "translation_en": "they were wronged"
     },
     {
-      "description_bh": "ـتُ = „ja“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: ظَلَمَ (korijen ظ – ل – م)",
+      "description_bh": "ـتُ = „ja“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "ظَلَمَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -734,7 +734,7 @@
       "translation_en": "[I] have wronged"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: ظَلَمَ (korijen ظ – ل – م)",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "ظَلَمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -743,7 +743,7 @@
       "translation_en": "they wronged"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nNominativ, neodređeno (tanvin)\nOsnovna riječ: ظُلْم (korijen ظ – ل – م)\n31:13 – „širk je doista velika nepravda“.",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nNominativ, neodređeno (tanvin)\n31:13 – „širk je doista velika nepravda“.",
       "lemma": "ظُلْم",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -752,7 +752,7 @@
       "translation_en": "(is) surely an injustice"
     },
     {
-      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: ظَلُوم (korijen ظ – ل – م)",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "ظَلُوم",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -761,7 +761,7 @@
       "translation_en": "unjust"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: ظَلَمَ (korijen ظ – ل – م)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "ظَلَمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -770,7 +770,7 @@
       "translation_en": "And they wronged"
     },
     {
-      "description_bh": "ـُونَ = nastavak muške množine\nNominativ\nOsnovna riječ: مُظْلِم (korijen ظ – ل – م)",
+      "description_bh": "ـُونَ = nastavak muške množine\nNominativ",
       "lemma": "مُظْلِم",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -779,7 +779,7 @@
       "translation_en": "(are) those in darkness"
     },
     {
-      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nOsnovna riječ: ظالِم (korijen ظ – ل – م)",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)",
       "lemma": "ظالِم",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -788,7 +788,7 @@
       "translation_en": "for the wrongdoers"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nNominativ, neodređeno (tanvin)\nOsnovna riječ: ظالِم (korijen ظ – ل – م)",
+      "description_bh": "وَ = veznik „i“ / „a“\nNominativ, neodređeno (tanvin)",
       "lemma": "ظالِم",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -797,7 +797,7 @@
       "translation_en": "and unjust"
     },
     {
-      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: ظَلَمَ (korijen ظ – ل – م)",
+      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nPerfekt (prošlo vrijeme)",
       "lemma": "ظَلَمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -806,7 +806,7 @@
       "translation_en": "he has wronged you"
     },
     {
-      "description_bh": "Akuzativ\nOsnovna riječ: ظُلْم (korijen ظ – ل – م)",
+      "description_bh": "Akuzativ",
       "lemma": "ظُلْم",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -815,7 +815,7 @@
       "translation_en": "injustice"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـُونَ = nastavak muške množine\nNominativ\nOsnovna riječ: ظالِم (korijen ظ – ل – م)",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـُونَ = nastavak muške množine\nNominativ",
       "lemma": "ظالِم",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -824,7 +824,7 @@
       "translation_en": "And the wrongdoers"
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: ظَلَمَ (korijen ظ – ل – م)",
+      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "ظَلَمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -833,7 +833,7 @@
       "translation_en": "you have wronged"
     },
     {
-      "description_bh": "Akuzativ\nOsnovna riječ: أَظْلَم (korijen ظ – ل – م)",
+      "description_bh": "Akuzativ",
       "lemma": "أَظْلَم",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -842,7 +842,7 @@
       "translation_en": "more unjust"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nOsnovna riječ: ظالِم (korijen ظ – ل – م)",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)",
       "lemma": "ظالِم",
       "occurrences": 1,
       "part_of_speech": "N",

@@ -1,5 +1,5 @@
 {
-  "description_bh": "ك (kāf) – و (wāw) – ن (nūn). Osnovno značenje: biti, nastati, postojati.\nكَانَ uz imperfekt drugog glagola označava trajnu radnju u prošlosti: كَانُوا يَعْمَلُونَ = „radili su“.",
+  "description_bh": "Osnovno značenje: biti, nastati, postojati.\nكَانَ uz imperfekt drugog glagola označava trajnu radnju u prošlosti: كَانُوا يَعْمَلُونَ = „radili su“.",
   "id": 3,
   "lemmas": [
     {
@@ -23,7 +23,7 @@
   "translation_en": "",
   "words": [
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "كانَ",
       "occurrences": 209,
       "part_of_speech": "V",
@@ -32,7 +32,7 @@
       "translation_en": "they used to"
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "كانَ",
       "occurrences": 150,
       "part_of_speech": "V",
@@ -41,7 +41,7 @@
       "translation_en": "you are"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "كانَ",
       "occurrences": 7,
       "part_of_speech": "V",
@@ -50,7 +50,7 @@
       "translation_en": "While you were"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)",
       "lemma": "كانَ",
       "occurrences": 84,
       "part_of_speech": "V",
@@ -59,7 +59,7 @@
       "translation_en": "and became"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـَا = nastavak dvojine („njih dvojica“ / „vas dvojica“)\nKonjunktiv (mensub)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـَا = nastavak dvojine („njih dvojica“ / „vas dvojica“)\nKonjunktiv (mensub)",
       "lemma": "كانَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -68,7 +68,7 @@
       "translation_en": "lest you [both] be"
     },
     {
-      "description_bh": "ـَا = nastavak dvojine („njih dvojica“ / „vas dvojica“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "ـَا = nastavak dvojine („njih dvojica“ / „vas dvojica“)\nPerfekt (prošlo vrijeme)",
       "lemma": "كانَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -77,7 +77,7 @@
       "translation_en": "they [both] were"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)",
       "lemma": "كانَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -86,7 +86,7 @@
       "translation_en": "be"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "كانَ",
       "occurrences": 19,
       "part_of_speech": "V",
@@ -95,7 +95,7 @@
       "translation_en": "they were"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "كانَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -104,7 +104,7 @@
       "translation_en": "and they were"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "كانَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -113,7 +113,7 @@
       "translation_en": "surely you would have been"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "كانَ",
       "occurrences": 8,
       "part_of_speech": "V",
@@ -122,7 +122,7 @@
       "translation_en": "Be"
     },
     {
-      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nKonjunktiv (mensub)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nKonjunktiv (mensub)",
       "lemma": "كانَ",
       "occurrences": 9,
       "part_of_speech": "V",
@@ -131,7 +131,7 @@
       "translation_en": "I be"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "Perfekt (prošlo vrijeme)",
       "lemma": "كانَ",
       "occurrences": 323,
       "part_of_speech": "V",
@@ -140,7 +140,7 @@
       "translation_en": "(there) has been"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "كانَ",
       "occurrences": 30,
       "part_of_speech": "V",
@@ -149,7 +149,7 @@
       "translation_en": "though they used to"
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "كانَ",
       "occurrences": 36,
       "part_of_speech": "V",
@@ -158,7 +158,7 @@
       "translation_en": "you were"
     },
     {
-      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "كانَ",
       "occurrences": 23,
       "part_of_speech": "V",
@@ -167,7 +167,7 @@
       "translation_en": "is"
     },
     {
-      "description_bh": "Imperativ (zapovijed)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "Imperativ (zapovijed)",
       "lemma": "كانَ",
       "occurrences": 8,
       "part_of_speech": "V",
@@ -176,7 +176,7 @@
       "translation_en": "Be"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "كانَ",
       "occurrences": 8,
       "part_of_speech": "V",
@@ -185,7 +185,7 @@
       "translation_en": "and it becomes"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "لِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)",
       "lemma": "كانَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -194,7 +194,7 @@
       "translation_en": "so that you will be"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)",
       "lemma": "كانَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -203,7 +203,7 @@
       "translation_en": "and will be"
     },
     {
-      "description_bh": "ـتَ = „ti“ (m. r., perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "ـتَ = „ti“ (m. r., perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "كانَ",
       "occurrences": 35,
       "part_of_speech": "V",
@@ -212,7 +212,7 @@
       "translation_en": "you were used to"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nOsnovna riječ: كانَ (korijen ك – و – ن)\nUz لَا: ـَنَّ pojačava zabranu.",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nUz لَا: ـَنَّ pojačava zabranu.",
       "lemma": "كانَ",
       "occurrences": 9,
       "part_of_speech": "V",
@@ -221,7 +221,7 @@
       "translation_en": "be"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)",
       "lemma": "كانَ",
       "occurrences": 19,
       "part_of_speech": "V",
@@ -230,7 +230,7 @@
       "translation_en": "you will be"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)",
       "lemma": "كانَ",
       "occurrences": 17,
       "part_of_speech": "V",
@@ -239,7 +239,7 @@
       "translation_en": "will be"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nKonjunktiv (mensub)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nKonjunktiv (mensub)",
       "lemma": "كانَ",
       "occurrences": 14,
       "part_of_speech": "V",
@@ -248,7 +248,7 @@
       "translation_en": "(there) is"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)",
       "lemma": "كانَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -257,7 +257,7 @@
       "translation_en": "is"
     },
     {
-      "description_bh": "ـنَ = nastavak ženske množine\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "ـنَ = nastavak ženske množine\nPerfekt (prošlo vrijeme)",
       "lemma": "كانَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -266,7 +266,7 @@
       "translation_en": "they"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "كانَ",
       "occurrences": 18,
       "part_of_speech": "V",
@@ -275,7 +275,7 @@
       "translation_en": "can be"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـَا = nastavak dvojine („njih dvojica“ / „vas dvojica“)\nKonjunktiv (mensub)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـَا = nastavak dvojine („njih dvojica“ / „vas dvojica“)\nKonjunktiv (mensub)",
       "lemma": "كانَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -284,7 +284,7 @@
       "translation_en": "there are"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nJusiv (medžzum)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nJusiv (medžzum)",
       "lemma": "كانَ",
       "occurrences": 14,
       "part_of_speech": "V",
@@ -293,7 +293,7 @@
       "translation_en": "be"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nلْ / لِ = lam zapovijedi („neka“)\nتَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nJusiv (medžzum)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "وَ = veznik „i“ / „a“\nلْ / لِ = lam zapovijedi („neka“)\nتَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nJusiv (medžzum)",
       "lemma": "كانَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -302,7 +302,7 @@
       "translation_en": "And let there be"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nPerfekt (prošlo vrijeme)",
       "lemma": "كانَ",
       "occurrences": 6,
       "part_of_speech": "V",
@@ -311,7 +311,7 @@
       "translation_en": "surely would have been"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)",
       "lemma": "كانَ",
       "occurrences": 24,
       "part_of_speech": "V",
@@ -320,7 +320,7 @@
       "translation_en": "is"
     },
     {
-      "description_bh": "Akuzativ\nOsnovna riječ: مَكان (korijen ك – و – ن)",
+      "description_bh": "Akuzativ",
       "lemma": "مَكان",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -329,7 +329,7 @@
       "translation_en": "(in) place"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)\nOsnovna riječ: كانَ (korijen ك – و – ن)\nKesra na kraju je zbog spajanja s idućom riječju.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)\nKesra na kraju je zbog spajanja s idućom riječju.",
       "lemma": "كانَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -338,7 +338,7 @@
       "translation_en": "has"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nJusiv (medžzum)\nOsnovna riječ: كانَ (korijen ك – و – ن)\nن je ispušten radi kratkoće (تَكُنْ → تَكُ).",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nJusiv (medžzum)\nن je ispušten radi kratkoće (تَكُنْ → تَكُ).",
       "lemma": "كانَ",
       "occurrences": 7,
       "part_of_speech": "V",
@@ -347,7 +347,7 @@
       "translation_en": "there is"
     },
     {
-      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nJusiv (medžzum)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nJusiv (medžzum)",
       "lemma": "كانَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -356,7 +356,7 @@
       "translation_en": "I was"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nJusiv (medžzum)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nJusiv (medžzum)",
       "lemma": "كانَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -365,7 +365,7 @@
       "translation_en": "there been"
     },
     {
-      "description_bh": "ـتُ = „ja“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "ـتُ = „ja“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "كانَ",
       "occurrences": 15,
       "part_of_speech": "V",
@@ -374,7 +374,7 @@
       "translation_en": "I had been"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "كانَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -383,7 +383,7 @@
       "translation_en": "and you would be"
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "كانَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -392,7 +392,7 @@
       "translation_en": "were you"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "كانَ",
       "occurrences": 62,
       "part_of_speech": "V",
@@ -401,7 +401,7 @@
       "translation_en": "We were"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nJusiv (medžzum)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nJusiv (medžzum)",
       "lemma": "كانَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -410,7 +410,7 @@
       "translation_en": "was"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)",
       "lemma": "كانَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -419,7 +419,7 @@
       "translation_en": "then let them be"
     },
     {
-      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nJusiv (medžzum)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nJusiv (medžzum)",
       "lemma": "كانَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -428,7 +428,7 @@
       "translation_en": "we"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)\nOsnovna riječ: كانَ (korijen ك – و – ن)\nـَتَا = dvojina ženskog roda.",
+      "description_bh": "Perfekt (prošlo vrijeme)\nـَتَا = dvojina ženskog roda.",
       "lemma": "كانَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -437,7 +437,7 @@
       "translation_en": "there were"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nKonjunktiv (mensub)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nKonjunktiv (mensub)",
       "lemma": "كانَ",
       "occurrences": 6,
       "part_of_speech": "V",
@@ -446,7 +446,7 @@
       "translation_en": "so you will be"
     },
     {
-      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: مَكان (korijen ك – و – ن)",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "مَكان",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -455,7 +455,7 @@
       "translation_en": "(in) position"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nتَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nتَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "كانَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -464,7 +464,7 @@
       "translation_en": "and it becomes"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nKonjunktiv (mensub)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "وَ = veznik „i“ / „a“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nKonjunktiv (mensub)",
       "lemma": "كانَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -473,7 +473,7 @@
       "translation_en": "and we be"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "كانَ",
       "occurrences": 11,
       "part_of_speech": "V",
@@ -482,7 +482,7 @@
       "translation_en": "to be"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـتُ = „ja“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـتُ = „ja“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "كانَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -491,7 +491,7 @@
       "translation_en": "And I was"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nOsnovna riječ: كانَ (korijen ك – و – ن)\nـَنَّ = pojačajni nun („sigurno“).",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـَنَّ = pojačajni nun („sigurno“).",
       "lemma": "كانَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -500,7 +500,7 @@
       "translation_en": "surely we will be"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "كانَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -509,7 +509,7 @@
       "translation_en": "and it is"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nلِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "وَ = veznik „i“ / „a“\nلِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)",
       "lemma": "كانَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -518,7 +518,7 @@
       "translation_en": "so that he would be"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nأَ / أُ = prefiks 1. lica jednine („ja“)\nOsnovna riječ: كانَ (korijen ك – و – ن)\nـَنَّ = pojačajni nun („sigurno“).",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nأَ / أُ = prefiks 1. lica jednine („ja“)\nـَنَّ = pojačajni nun („sigurno“).",
       "lemma": "كانَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -527,7 +527,7 @@
       "translation_en": "I will surely be"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nGenitiv\nOsnovna riječ: مَكانَت (korijen ك – و – ن)",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nGenitiv",
       "lemma": "مَكانَت",
       "occurrences": 4,
       "part_of_speech": "N",
@@ -536,7 +536,7 @@
       "translation_en": "your position"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "كانَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -545,7 +545,7 @@
       "translation_en": "surely we (would) have been"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـَا = nastavak dvojine („njih dvojica“ / „vas dvojica“)\nKonjunktiv (mensub)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـَا = nastavak dvojine („njih dvojica“ / „vas dvojica“)\nKonjunktiv (mensub)",
       "lemma": "كانَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -554,7 +554,7 @@
       "translation_en": "you two become"
     },
     {
-      "description_bh": "Akuzativ\nOsnovna riječ: مَكان (korijen ك – و – ن)",
+      "description_bh": "Akuzativ",
       "lemma": "مَكان",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -563,7 +563,7 @@
       "translation_en": "(in) place"
     },
     {
-      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nKonjunktiv (mensub)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nKonjunktiv (mensub)",
       "lemma": "كانَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -572,7 +572,7 @@
       "translation_en": "we will be"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ\nOsnovna riječ: مَكان (korijen ك – و – ن)",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
       "lemma": "مَكان",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -581,7 +581,7 @@
       "translation_en": "in its place"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)",
       "lemma": "كانَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -590,7 +590,7 @@
       "translation_en": "and be"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "كانَ",
       "occurrences": 16,
       "part_of_speech": "V",
@@ -599,7 +599,7 @@
       "translation_en": "and we are"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme)",
       "lemma": "كانَ",
       "occurrences": 8,
       "part_of_speech": "V",
@@ -608,7 +608,7 @@
       "translation_en": "and he became"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nOsnovna riječ: كانَ (korijen ك – و – ن)\nـَنَّ = pojačajni nun („sigurno“).",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـَنَّ = pojačajni nun („sigurno“).",
       "lemma": "كانَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -617,7 +617,7 @@
       "translation_en": "surely we will be"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)\nOsnovna riječ: كانَ (korijen ك – و – ن)\nن je ispušten radi kratkoće (يَكُنْ → يَكُ).",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)\nن je ispušten radi kratkoće (يَكُنْ → يَكُ).",
       "lemma": "كانَ",
       "occurrences": 8,
       "part_of_speech": "V",
@@ -626,7 +626,7 @@
       "translation_en": "is"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)",
       "lemma": "كانَ",
       "occurrences": 12,
       "part_of_speech": "V",
@@ -635,7 +635,7 @@
       "translation_en": "they are"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nلَ = čestica potvrde („zaista“, „sigurno“)\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nOsnovna riječ: كانَ (korijen ك – و – ن)\nـَنَّ = pojačajni nun („sigurno“).",
+      "description_bh": "وَ = veznik „i“ / „a“\nلَ = čestica potvrde („zaista“, „sigurno“)\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـَنَّ = pojačajni nun („sigurno“).",
       "lemma": "كانَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -644,7 +644,7 @@
       "translation_en": "and surely we will be"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "كانَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -653,7 +653,7 @@
       "translation_en": "and be"
     },
     {
-      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nPerfekt (prošlo vrijeme)",
       "lemma": "كانَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -662,7 +662,7 @@
       "translation_en": "Is it"
     },
     {
-      "description_bh": "Genitiv, neodređeno (tanvin)\nOsnovna riječ: مَكان (korijen ك – و – ن)",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "مَكان",
       "occurrences": 4,
       "part_of_speech": "N",
@@ -671,7 +671,7 @@
       "translation_en": "place"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nAkuzativ\nOsnovna riječ: مَكان (korijen ك – و – ن)",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nAkuzativ",
       "lemma": "مَكان",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -680,7 +680,7 @@
       "translation_en": "(Remain in) your place"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nKonjunktiv (mensub)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nKonjunktiv (mensub)",
       "lemma": "كانَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -689,7 +689,7 @@
       "translation_en": "and you two (may) have"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـتَ = „ti“ (m. r., perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـتَ = „ti“ (m. r., perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "كانَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -698,7 +698,7 @@
       "translation_en": "and you were"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nKonjunktiv (mensub)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "لِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nKonjunktiv (mensub)",
       "lemma": "كانَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -707,7 +707,7 @@
       "translation_en": "that you may be"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)",
       "lemma": "كانَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -716,7 +716,7 @@
       "translation_en": "and you will be"
     },
     {
-      "description_bh": "ـتِ = „ti“ (ž. r., perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "ـتِ = „ti“ (ž. r., perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "كانَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -725,7 +725,7 @@
       "translation_en": "are"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nلَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nOsnovna riječ: كانَ (korijen ك – و – ن)\nـًا ovdje predstavlja laki pojačajni nun (نْ).",
+      "description_bh": "وَ = veznik „i“ / „a“\nلَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـًا ovdje predstavlja laki pojačajni nun (نْ).",
       "lemma": "كانَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -734,7 +734,7 @@
       "translation_en": "and certainly will be"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nأَ / أُ = prefiks 1. lica jednine („ja“)\nKonjunktiv (mensub)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "وَ = veznik „i“ / „a“\nأَ / أُ = prefiks 1. lica jednine („ja“)\nKonjunktiv (mensub)",
       "lemma": "كانَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -743,7 +743,7 @@
       "translation_en": "and [I] be"
     },
     {
-      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: مَكان (korijen ك – و – ن)",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "مَكان",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -752,7 +752,7 @@
       "translation_en": "(in) position"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ\nOsnovna riječ: مَكان (korijen ك – و – ن)",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
       "lemma": "مَكان",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -761,7 +761,7 @@
       "translation_en": "(in) his place"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "كانَ",
       "occurrences": 5,
       "part_of_speech": "V",
@@ -770,7 +770,7 @@
       "translation_en": "but they were"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "كانَ",
       "occurrences": 5,
       "part_of_speech": "V",
@@ -779,7 +779,7 @@
       "translation_en": "it was"
     },
     {
-      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nJusiv (medžzum)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nJusiv (medžzum)",
       "lemma": "كانَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -788,7 +788,7 @@
       "translation_en": "I have been"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "كانَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -797,7 +797,7 @@
       "translation_en": "and is"
     },
     {
-      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: مَكان (korijen ك – و – ن)",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "مَكان",
       "occurrences": 4,
       "part_of_speech": "N",
@@ -806,7 +806,7 @@
       "translation_en": "(to) a place"
     },
     {
-      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nJusiv (medžzum)\nOsnovna riječ: كانَ (korijen ك – و – ن)\nن je ispušten radi kratkoće (أَكُنْ → أَكُ).",
+      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nJusiv (medžzum)\nن je ispušten radi kratkoće (أَكُنْ → أَكُ).",
       "lemma": "كانَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -815,7 +815,7 @@
       "translation_en": "I am"
     },
     {
-      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: مَكان (korijen ك – و – ن)",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "مَكان",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -824,7 +824,7 @@
       "translation_en": "(to) a position"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)",
       "lemma": "كانَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -833,7 +833,7 @@
       "translation_en": "that they may be"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "كانَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -842,7 +842,7 @@
       "translation_en": "and they will be"
     },
     {
-      "description_bh": "Imperativ (zapovijed)\nOsnovna riječ: كانَ (korijen ك – و – ن)\nـِى = nastavak za ženski rod.",
+      "description_bh": "Imperativ (zapovijed)\nـِى = nastavak za ženski rod.",
       "lemma": "كانَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -851,7 +851,7 @@
       "translation_en": "Be"
     },
     {
-      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "كانَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -860,7 +860,7 @@
       "translation_en": "was"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)",
       "lemma": "كانَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -869,7 +869,7 @@
       "translation_en": "that may be"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "كانَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -878,7 +878,7 @@
       "translation_en": "but you used"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "كانَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -887,7 +887,7 @@
       "translation_en": "and you used (to)"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "كانَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -896,7 +896,7 @@
       "translation_en": "and you used (to)"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)",
       "lemma": "كانَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -905,7 +905,7 @@
       "translation_en": "then he be"
     },
     {
-      "description_bh": "Genitiv, neodređeno (tanvin)\nOsnovna riječ: مَكان (korijen ك – و – ن)",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "مَكان",
       "occurrences": 4,
       "part_of_speech": "N",
@@ -914,7 +914,7 @@
       "translation_en": "a place"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "كانَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -923,7 +923,7 @@
       "translation_en": "we are"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nKonjunktiv (mensub)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nKonjunktiv (mensub)",
       "lemma": "كانَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -932,7 +932,7 @@
       "translation_en": "then we could be"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nOsnovna riječ: كانَ (korijen ك – و – ن)\nـَنَّ = pojačajni nun („sigurno“).",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـَنَّ = pojačajni nun („sigurno“).",
       "lemma": "كانَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -941,7 +941,7 @@
       "translation_en": "Surely you will be"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nJusiv (medžzum)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nJusiv (medžzum)",
       "lemma": "كانَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -950,7 +950,7 @@
       "translation_en": "and it be"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)\nOsnovna riječ: كانَ (korijen ك – و – ن)\nـتُنَّ = „vi“ (ženski rod, množina).",
+      "description_bh": "Perfekt (prošlo vrijeme)\nـتُنَّ = „vi“ (ženski rod, množina).",
       "lemma": "كانَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -959,7 +959,7 @@
       "translation_en": "you"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "كانَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -968,7 +968,7 @@
       "translation_en": "certainly we (would) have been"
     },
     {
-      "description_bh": "Genitiv, neodređeno (tanvin)\nOsnovna riječ: مَكان (korijen ك – و – ن)",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "مَكان",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -977,7 +977,7 @@
       "translation_en": "a place"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)",
       "lemma": "كانَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -986,7 +986,7 @@
       "translation_en": "that they may be"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nOsnovna riječ: كانَ (korijen ك – و – ن)\nـُنَّ = pojačajni nun uz mušku množinu.",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُنَّ = pojačajni nun uz mušku množinu.",
       "lemma": "كانَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -995,7 +995,7 @@
       "translation_en": "surely, they would be"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "كانَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -1004,7 +1004,7 @@
       "translation_en": "And they were"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv\nOsnovna riječ: مَكانَت (korijen ك – و – ن)",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
       "lemma": "مَكانَت",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1013,7 +1013,7 @@
       "translation_en": "their places"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـتُ = „ja“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـتُ = „ja“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "كانَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -1022,7 +1022,7 @@
       "translation_en": "certainly, I (would) have been"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nأَ / أُ = prefiks 1. lica jednine („ja“)\nKonjunktiv (mensub)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nأَ / أُ = prefiks 1. lica jednine („ja“)\nKonjunktiv (mensub)",
       "lemma": "كانَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1031,7 +1031,7 @@
       "translation_en": "then I could be"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nلَ = čestica potvrde („zaista“, „sigurno“)\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nOsnovna riječ: كانَ (korijen ك – و – ن)\nـَنَّ = pojačajni nun („sigurno“).",
+      "description_bh": "وَ = veznik „i“ / „a“\nلَ = čestica potvrde („zaista“, „sigurno“)\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـَنَّ = pojačajni nun („sigurno“).",
       "lemma": "كانَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1040,7 +1040,7 @@
       "translation_en": "and you will surely be"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "لِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)",
       "lemma": "كانَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1049,7 +1049,7 @@
       "translation_en": "lets you become"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـَا = nastavak dvojine („njih dvojica“ / „vas dvojica“)\nKonjunktiv (mensub)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـَا = nastavak dvojine („njih dvojica“ / „vas dvojica“)\nKonjunktiv (mensub)",
       "lemma": "كانَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1058,7 +1058,7 @@
       "translation_en": "that they be"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)",
       "lemma": "كانَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1067,7 +1067,7 @@
       "translation_en": "they will be"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nلِ = čestica „da bi“\nتَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nKonjunktiv (mensub)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "وَ = veznik „i“ / „a“\nلِ = čestica „da bi“\nتَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nKonjunktiv (mensub)",
       "lemma": "كانَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1076,7 +1076,7 @@
       "translation_en": "that it may be"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـنَ = nastavak ženske množine\nKonjunktiv (mensub)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـنَ = nastavak ženske množine\nKonjunktiv (mensub)",
       "lemma": "كانَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1085,7 +1085,7 @@
       "translation_en": "they may be"
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "كانَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1094,7 +1094,7 @@
       "translation_en": "you are"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "كانَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1103,7 +1103,7 @@
       "translation_en": "they are"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "كانَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1112,7 +1112,7 @@
       "translation_en": "Be"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "كانَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1121,7 +1121,7 @@
       "translation_en": "and she was"
     },
     {
-      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "كانَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1130,7 +1130,7 @@
       "translation_en": "had been"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "كانَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -1139,7 +1139,7 @@
       "translation_en": "And will be"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "كانَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1148,7 +1148,7 @@
       "translation_en": "became"
     },
     {
-      "description_bh": "سَ = čestica budućeg vremena („će“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: كانَ (korijen ك – و – ن)",
+      "description_bh": "سَ = čestica budućeg vremena („će“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "كانَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1157,7 +1157,7 @@
       "translation_en": "there will be"
     },
     {
-      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nJusiv (medžzum)\nOsnovna riječ: كانَ (korijen ك – و – ن)\nن je ispušten radi kratkoće (نَكُنْ → نَكُ).",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nJusiv (medžzum)\nن je ispušten radi kratkoće (نَكُنْ → نَكُ).",
       "lemma": "كانَ",
       "occurrences": 2,
       "part_of_speech": "V",

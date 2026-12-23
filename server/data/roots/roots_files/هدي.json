@@ -1,5 +1,5 @@
 {
-  "description_bh": "هـ (hāʾ) – د (dāl) – ي (yāʾ). Osnovno značenje: blago i dobronamjerno upućivanje.\nOdatle: هُدًى (uputa), هَادٍ (upućivač), هَدِيَّة (poklon), هَدْي (kurban koji se vodi ka Kabi).",
+  "description_bh": "Osnovno značenje: blago i dobronamjerno upućivanje.\nOdatle: هُدًى (uputa), هَادٍ (upućivač), هَدِيَّة (poklon), هَدْي (kurban koji se vodi ka Kabi).",
   "id": 25,
   "lemmas": [
     {
@@ -63,7 +63,7 @@
   "translation_en": "",
   "words": [
     {
-      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nImperativ (zapovijed)\nOsnovna riječ: هَدَى (korijen ه – د – ي)",
+      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nImperativ (zapovijed)",
       "lemma": "هَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -72,7 +72,7 @@
       "translation_en": "Guide us"
     },
     {
-      "description_bh": "Neodređeno (tanvin)\nOsnovna riječ: هُدًى (korijen ه – د – ي)",
+      "description_bh": "Neodređeno (tanvin)",
       "lemma": "هُدًى",
       "occurrences": 24,
       "part_of_speech": "N",
@@ -81,7 +81,7 @@
       "translation_en": "a Guidance"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nGenitiv\nOsnovna riječ: هُدًى (korijen ه – د – ي)",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nGenitiv",
       "lemma": "هُدًى",
       "occurrences": 7,
       "part_of_speech": "N",
@@ -90,7 +90,7 @@
       "translation_en": "for [the] guidance"
     },
     {
-      "description_bh": "ـِينَ = muška množina (akuzativ / genitiv)\nOsnovna riječ: مُهْتَدي (korijen ه – د – ي)",
+      "description_bh": "ـِينَ = muška množina (akuzativ / genitiv)",
       "lemma": "مُهْتَدي",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -99,7 +99,7 @@
       "translation_en": "guided-ones"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: هَدَى (korijen ه – د – ي)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "هَدَى",
       "occurrences": 6,
       "part_of_speech": "V",
@@ -108,7 +108,7 @@
       "translation_en": "and He guides"
     },
     {
-      "description_bh": "ـِى = zamjenica „moj“\nOsnovna riječ: هُدًى (korijen ه – د – ي)",
+      "description_bh": "ـِى = zamjenica „moj“",
       "lemma": "هُدًى",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -117,7 +117,7 @@
       "translation_en": "My Guidance"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: اهْتَدَى (korijen ه – د – ي)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "اهْتَدَى",
       "occurrences": 6,
       "part_of_speech": "V",
@@ -126,7 +126,7 @@
       "translation_en": "(would be) guided"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـُونَ = nastavak muške množine\nNominativ\nOsnovna riječ: مُهْتَدي (korijen ه – د – ي)",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـُونَ = nastavak muške množine\nNominativ",
       "lemma": "مُهْتَدي",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -135,7 +135,7 @@
       "translation_en": "(will) surely be those who are guided"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nNeodređeno (tanvin)\nOsnovna riječ: هُدًى (korijen ه – د – ي)",
+      "description_bh": "وَ = veznik „i“ / „a“\nNeodređeno (tanvin)",
       "lemma": "هُدًى",
       "occurrences": 15,
       "part_of_speech": "N",
@@ -153,7 +153,7 @@
       "translation_en": "(the) Guidance"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nOsnovna riječ: هُدًى (korijen ه – د – ي)",
+      "description_bh": "ٱلْ = određeni član",
       "lemma": "هُدًى",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -162,7 +162,7 @@
       "translation_en": "(is) the Guidance"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)\nOsnovna riječ: اهْتَدَى (korijen ه – د – ي)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)",
       "lemma": "اهْتَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -171,7 +171,7 @@
       "translation_en": "(then) you will be guided"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: اهْتَدَى (korijen ه – د – ي)",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "اهْتَدَى",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -180,7 +180,7 @@
       "translation_en": "they are (rightly) guided"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: هَدَى (korijen ه – د – ي)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "هَدَى",
       "occurrences": 38,
       "part_of_speech": "V",
@@ -189,7 +189,7 @@
       "translation_en": "He guides"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)\nOsnovna riječ: هَدَى (korijen ه – د – ي)",
+      "description_bh": "Perfekt (prošlo vrijeme)",
       "lemma": "هَدَى",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -198,7 +198,7 @@
       "translation_en": "guided"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak muške množine\nNominativ\nOsnovna riječ: مُهْتَدي (korijen ه – د – ي)",
+      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak muške množine\nNominativ",
       "lemma": "مُهْتَدي",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -207,7 +207,7 @@
       "translation_en": "(are) the guided ones"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nOsnovna riječ: هُدًى (korijen ه – د – ي)",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član",
       "lemma": "هُدًى",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -216,7 +216,7 @@
       "translation_en": "and the Guidance"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: اهْتَدَى (korijen ه – د – ي)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "اهْتَدَى",
       "occurrences": 10,
       "part_of_speech": "V",
@@ -225,7 +225,7 @@
       "translation_en": "were they guided"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nOsnovna riječ: هُدًى (korijen ه – د – ي)",
+      "description_bh": "ٱلْ = određeni član",
       "lemma": "هُدًى",
       "occurrences": 12,
       "part_of_speech": "N",
@@ -234,7 +234,7 @@
       "translation_en": "[the] Guidance"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: هَدَى (korijen ه – د – ي)",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
       "lemma": "هَدَى",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -243,7 +243,7 @@
       "translation_en": "He guided you"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nGenitiv\nOsnovna riječ: هَدْي (korijen ه – د – ي)",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "هَدْي",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -252,7 +252,7 @@
       "translation_en": "the sacrificial animal"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nNominativ\nOsnovna riječ: هَدْي (korijen ه – د – ي)",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "هَدْي",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -261,7 +261,7 @@
       "translation_en": "the sacrificial animal"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nGenitiv\nOsnovna riječ: هَدْي (korijen ه – د – ي)",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "هَدْي",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -270,7 +270,7 @@
       "translation_en": "the sacrificial animal"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: هَدَى (korijen ه – د – ي)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme)",
       "lemma": "هَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -279,7 +279,7 @@
       "translation_en": "And guided"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nOsnovna riječ: هُدًى (korijen ه – د – ي)",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“",
       "lemma": "هُدًى",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -288,7 +288,7 @@
       "translation_en": "(is) their guidance"
     },
     {
-      "description_bh": "ـتَ = „ti“ (m. r., perfekt)\nـنَا = zamjenica „nas“, „naš“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: هَدَى (korijen ه – د – ي)",
+      "description_bh": "ـتَ = „ti“ (m. r., perfekt)\nـنَا = zamjenica „nas“, „naš“\nPerfekt (prošlo vrijeme)",
       "lemma": "هَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -297,7 +297,7 @@
       "translation_en": "You (have) guided us"
     },
     {
-      "description_bh": "Pasiv, perfekt (prošlo vrijeme)\nOsnovna riječ: هَدَى (korijen ه – د – ي)",
+      "description_bh": "Pasiv, perfekt (prošlo vrijeme)",
       "lemma": "هَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -306,7 +306,7 @@
       "translation_en": "he is guided"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nKonjunktiv (mensub)\nOsnovna riječ: هَدَى (korijen ه – د – ي)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nKonjunktiv (mensub)",
       "lemma": "هَدَى",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -324,7 +324,7 @@
       "translation_en": "(are) better guided"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nلَ = čestica potvrde („zaista“, „sigurno“)\nـنَا = „mi“ (perfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: هَدَى (korijen ه – د – ي)",
+      "description_bh": "وَ = veznik „i“ / „a“\nلَ = čestica potvrde („zaista“, „sigurno“)\nـنَا = „mi“ (perfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
       "lemma": "هَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -333,7 +333,7 @@
       "translation_en": "And We would have guided them"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)\nOsnovna riječ: هَدَى (korijen ه – د – ي)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)",
       "lemma": "هَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -342,7 +342,7 @@
       "translation_en": "you guide"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nKonjunktiv (mensub)\nOsnovna riječ: هَدَى (korijen ه – د – ي)",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nKonjunktiv (mensub)",
       "lemma": "هَدَى",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -351,7 +351,7 @@
       "translation_en": "will guide them"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: هَدَى (korijen ه – د – ي)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "هَدَى",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -360,7 +360,7 @@
       "translation_en": "and will guide them"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nAkuzativ\nOsnovna riječ: هَدْي (korijen ه – د – ي)",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "هَدْي",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -369,7 +369,7 @@
       "translation_en": "the sacrificial animals"
     },
     {
-      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: هَدْي (korijen ه – د – ي)",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "هَدْي",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -378,7 +378,7 @@
       "translation_en": "(as) an offering"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nAkuzativ\nOsnovna riječ: هَدْي (korijen ه – د – ي)",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nAkuzativ",
       "lemma": "هَدْي",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -387,7 +387,7 @@
       "translation_en": "and the (animals) for offering"
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: اهْتَدَى (korijen ه – د – ي)",
+      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "اهْتَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -396,7 +396,7 @@
       "translation_en": "you have been guided"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nOsnovna riječ: هُدًى (korijen ه – د – ي)",
+      "description_bh": "ٱلْ = određeni član",
       "lemma": "هُدًى",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -405,7 +405,7 @@
       "translation_en": "the guidance"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nOsnovna riječ: مُهْتَدي (korijen ه – د – ي)",
+      "description_bh": "ٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)",
       "lemma": "مُهْتَدي",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -414,7 +414,7 @@
       "translation_en": "the guided-ones"
     },
     {
-      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: هَدَى (korijen ه – د – ي)",
+      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nPerfekt (prošlo vrijeme)",
       "lemma": "هَدَى",
       "occurrences": 5,
       "part_of_speech": "V",
@@ -423,7 +423,7 @@
       "translation_en": "(has) guided us"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nOsnovna riječ: هُدًى (korijen ه – د – ي)",
+      "description_bh": "ٱلْ = određeni član",
       "lemma": "هُدًى",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -432,7 +432,7 @@
       "translation_en": "the guidance"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nOsnovna riječ: هُدًى (korijen ه – د – ي)",
+      "description_bh": "ٱلْ = određeni član",
       "lemma": "هُدًى",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -441,7 +441,7 @@
       "translation_en": "(is) the Guidance"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـنِى = zamjenica „mene“, „me“\nOsnovna riječ: هَدَى (korijen ه – د – ي)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـنِى = zamjenica „mene“, „me“",
       "lemma": "هَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -450,7 +450,7 @@
       "translation_en": "guide me"
     },
     {
-      "description_bh": "ـنِى = zamjenica „mene“, „me“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: هَدَى (korijen ه – د – ي)\nـنِ je skraćeno ـنِى („me“).",
+      "description_bh": "ـنِى = zamjenica „mene“, „me“\nPerfekt (prošlo vrijeme)\nـنِ je skraćeno ـنِى („me“).",
       "lemma": "هَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -459,7 +459,7 @@
       "translation_en": "He has guided me"
     },
     {
-      "description_bh": "ـُونَ = nastavak muške množine\nNominativ\nOsnovna riječ: مُهْتَدي (korijen ه – د – ي)",
+      "description_bh": "ـُونَ = nastavak muške množine\nNominativ",
       "lemma": "مُهْتَدي",
       "occurrences": 5,
       "part_of_speech": "N",
@@ -468,7 +468,7 @@
       "translation_en": "(are) rightly guided"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: هَدَى (korijen ه – د – ي)",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "هَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -477,7 +477,7 @@
       "translation_en": "We guided"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: هَدَى (korijen ه – د – ي)",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "هَدَى",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -486,7 +486,7 @@
       "translation_en": "We guided"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: هَدَى (korijen ه – د – ي)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
       "lemma": "هَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -495,7 +495,7 @@
       "translation_en": "and We guided them"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nبِ = prijedlog „s“, „u“, „pomoću“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nOsnovna riječ: هُدًى (korijen ه – د – ي)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nبِ = prijedlog „s“, „u“, „pomoću“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“",
       "lemma": "هُدًى",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -504,7 +504,7 @@
       "translation_en": "so of their guidance"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)\nOsnovna riječ: اهْتَدَى (korijen ه – د – ي)",
+      "description_bh": "لِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)",
       "lemma": "اهْتَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -513,7 +513,7 @@
       "translation_en": "that you may guide yourselves"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nOsnovna riječ: مُهْتَدي (korijen ه – د – ي)",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)",
       "lemma": "مُهْتَدي",
       "occurrences": 4,
       "part_of_speech": "N",
@@ -522,7 +522,7 @@
       "translation_en": "of the guided-ones"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nKonjunktiv (mensub)\nOsnovna riječ: هَدَى (korijen ه – د – ي)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nKonjunktiv (mensub)",
       "lemma": "هَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -531,7 +531,7 @@
       "translation_en": "He guides him "
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: هَدَى (korijen ه – د – ي)",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
       "lemma": "هَدَى",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -540,7 +540,7 @@
       "translation_en": "surely He (would) have guided you"
     },
     {
-      "description_bh": "ـنِى = zamjenica „mene“, „me“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: هَدَى (korijen ه – د – ي)",
+      "description_bh": "ـنِى = zamjenica „mene“, „me“\nPerfekt (prošlo vrijeme)",
       "lemma": "هَدَى",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -549,7 +549,7 @@
       "translation_en": "has guided me"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)\nOsnovna riječ: هَدَى (korijen ه – د – ي)",
+      "description_bh": "Perfekt (prošlo vrijeme)",
       "lemma": "هَدَى",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -558,7 +558,7 @@
       "translation_en": "He guided"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nKonjunktiv (mensub)\nOsnovna riječ: اهْتَدَى (korijen ه – د – ي)",
+      "description_bh": "لِ = čestica „da bi“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nKonjunktiv (mensub)",
       "lemma": "اهْتَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -567,7 +567,7 @@
       "translation_en": "to receive guidance"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)\nOsnovna riječ: هَدَى (korijen ه – د – ي)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)",
       "lemma": "هَدَى",
       "occurrences": 8,
       "part_of_speech": "V",
@@ -576,7 +576,7 @@
       "translation_en": "guide"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: هَدَى (korijen ه – د – ي)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "هَدَى",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -585,7 +585,7 @@
       "translation_en": "guide them"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: هَدَى (korijen ه – د – ي)",
+      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "هَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -594,7 +594,7 @@
       "translation_en": "and You guide"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: هَدَى (korijen ه – د – ي)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "هَدَى",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -603,7 +603,7 @@
       "translation_en": "(which) guides"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nOsnovna riječ: مُهْتَدِي (korijen ه – د – ي)",
+      "description_bh": "ٱلْ = određeni član",
       "lemma": "مُهْتَدِي",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -612,7 +612,7 @@
       "translation_en": "(is) the guided one"
     },
     {
-      "description_bh": "Akuzativ\nOsnovna riječ: هادِي (korijen ه – د – ي)",
+      "description_bh": "Akuzativ",
       "lemma": "هادِي",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -621,7 +621,7 @@
       "translation_en": "guide"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: هَدَى (korijen ه – د – ي)",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
       "lemma": "هَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -630,7 +630,7 @@
       "translation_en": "He has guided them"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: هَدَى (korijen ه – د – ي)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "هَدَى",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -639,7 +639,7 @@
       "translation_en": "guides"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: اهْتَدَى (korijen ه – د – ي)\nيَهِدِّى nastaje od يَهْتَدِى (ت se stapa sa د).",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nيَهِدِّى nastaje od يَهْتَدِى (ت se stapa sa د).",
       "lemma": "اهْتَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -648,7 +648,7 @@
       "translation_en": "guide"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nPasiv\nOsnovna riječ: هَدَى (korijen ه – د – ي)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nPasiv",
       "lemma": "هَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -657,7 +657,7 @@
       "translation_en": "he is guided"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: هَدَى (korijen ه – د – ي)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "هَدَى",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -666,7 +666,7 @@
       "translation_en": "guide"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)\nOsnovna riječ: اهْتَدَى (korijen ه – د – ي)",
+      "description_bh": "Perfekt (prošlo vrijeme)",
       "lemma": "اهْتَدَى",
       "occurrences": 7,
       "part_of_speech": "V",
@@ -675,7 +675,7 @@
       "translation_en": "(is) guided"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: اهْتَدَى (korijen ه – د – ي)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "اهْتَدَى",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -684,7 +684,7 @@
       "translation_en": "(he is) guided"
     },
     {
-      "description_bh": "Neodređeno (tanvin)\nOsnovna riječ: هاد (korijen ه – د – ي)",
+      "description_bh": "Neodređeno (tanvin)",
       "lemma": "هاد",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -693,7 +693,7 @@
       "translation_en": "(is) a guide"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: هَدَى (korijen ه – د – ي)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "هَدَى",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -702,7 +702,7 @@
       "translation_en": "and guides"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: هَدَى (korijen ه – د – ي)",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nPerfekt (prošlo vrijeme)",
       "lemma": "هَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -711,7 +711,7 @@
       "translation_en": "surely, He would have guided"
     },
     {
-      "description_bh": "Neodređeno (tanvin)\nOsnovna riječ: هاد (korijen ه – د – ي)",
+      "description_bh": "Neodređeno (tanvin)",
       "lemma": "هاد",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -720,7 +720,7 @@
       "translation_en": "guide"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـنَا = „mi“ (perfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: هَدَى (korijen ه – د – ي)",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـنَا = „mi“ (perfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
       "lemma": "هَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -729,7 +729,7 @@
       "translation_en": "surely we would have guided you"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: هَدَى (korijen ه – د – ي)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "هَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -738,7 +738,7 @@
       "translation_en": "Allah will guide them"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: هَدَى (korijen ه – د – ي)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
       "lemma": "هَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -747,7 +747,7 @@
       "translation_en": "and guided him"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nOsnovna riječ: هُدًى (korijen ه – د – ي)",
+      "description_bh": "ٱلْ = određeni član",
       "lemma": "هُدًى",
       "occurrences": 5,
       "part_of_speech": "N",
@@ -756,7 +756,7 @@
       "translation_en": "the guidance"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nOsnovna riječ: مُهْتَد (korijen ه – د – ي)",
+      "description_bh": "ٱلْ = određeni član",
       "lemma": "مُهْتَد",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -765,7 +765,7 @@
       "translation_en": "the guided one"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـنِى = zamjenica „mene“, „me“\nOsnovna riječ: هَدَى (korijen ه – د – ي)\nـنِ je skraćeno ـنِى („me“).",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـنِى = zamjenica „mene“, „me“\nـنِ je skraćeno ـنِى („me“).",
       "lemma": "هَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -774,7 +774,7 @@
       "translation_en": "will guide me"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)\nOsnovna riječ: اهْتَدَى (korijen ه – د – ي)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)",
       "lemma": "اهْتَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -783,7 +783,7 @@
       "translation_en": "they will be guided"
     },
     {
-      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nـكَ = zamjenica „tebe“, „tvoj“\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: هَدَى (korijen ه – د – ي)",
+      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nـكَ = zamjenica „tebe“, „tvoj“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "هَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -792,7 +792,7 @@
       "translation_en": "I will guide you"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: اهْتَدَى (korijen ه – د – ي)",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "اهْتَدَى",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -801,7 +801,7 @@
       "translation_en": "accept guidance"
     },
     {
-      "description_bh": "Neodređeno (tanvin)\nOsnovna riječ: هُدًى (korijen ه – د – ي)",
+      "description_bh": "Neodređeno (tanvin)",
       "lemma": "هُدًى",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -810,7 +810,7 @@
       "translation_en": "(in) guidance"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: هَدَى (korijen ه – د – ي)",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)",
       "lemma": "هَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -819,7 +819,7 @@
       "translation_en": "and guided (him)"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: هَدَى (korijen ه – د – ي)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "هَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -828,7 +828,7 @@
       "translation_en": "and will guide him"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPasiv, perfekt (prošlo vrijeme)\nOsnovna riječ: هَدَى (korijen ه – د – ي)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "هَدَى",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -837,7 +837,7 @@
       "translation_en": "And they were guided"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: هَدَى (korijen ه – د – ي)",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
       "lemma": "هَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -846,7 +846,7 @@
       "translation_en": "He has guided you"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nOsnovna riječ: هاد (korijen ه – د – ي)",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)",
       "lemma": "هاد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -855,7 +855,7 @@
       "translation_en": "(is) surely (the) Guide"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)\nOsnovna riječ: اهْتَدَى (korijen ه – د – ي)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)",
       "lemma": "اهْتَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -864,7 +864,7 @@
       "translation_en": "you will be guided"
     },
     {
-      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: هادِي (korijen ه – د – ي)",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "هادِي",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -873,7 +873,7 @@
       "translation_en": "(as) a Guide"
     },
     {
-      "description_bh": "سَ = čestica budućeg vremena („će“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـنِى = zamjenica „mene“, „me“\nOsnovna riječ: هَدَى (korijen ه – د – ي)\nـنِ je skraćeno ـنِى („me“).",
+      "description_bh": "سَ = čestica budućeg vremena („će“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـنِى = zamjenica „mene“, „me“\nـنِ je skraćeno ـنِى („me“).",
       "lemma": "هَدَى",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -882,7 +882,7 @@
       "translation_en": "He will guide me"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـنِى = zamjenica „mene“, „me“\nOsnovna riječ: هَدَى (korijen ه – د – ي)\nـنِ je skraćeno ـنِى („me“).",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـنِى = zamjenica „mene“, „me“\nـنِ je skraćeno ـنِى („me“).",
       "lemma": "هَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -891,7 +891,7 @@
       "translation_en": "guides me"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)\nOsnovna riječ: هَدِيَّة (korijen ه – د – ي)",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)",
       "lemma": "هَدِيَّة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -900,7 +900,7 @@
       "translation_en": "a gift"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـكُمْ = zamjenica „vas“, „vaš“\nGenitiv\nOsnovna riječ: هَدِيَّة (korijen ه – د – ي)",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـكُمْ = zamjenica „vas“, „vaš“\nGenitiv",
       "lemma": "هَدِيَّة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -909,7 +909,7 @@
       "translation_en": "in your gift"
     },
     {
-      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nتَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: اهْتَدَى (korijen ه – د – ي)",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nتَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "اهْتَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -918,7 +918,7 @@
       "translation_en": "whether she will be guided"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: هَدَى (korijen ه – د – ي)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "هَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -927,7 +927,7 @@
       "translation_en": "guides you"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nNeodređeno (tanvin)\nOsnovna riječ: هُدًى (korijen ه – د – ي)",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nNeodređeno (tanvin)",
       "lemma": "هُدًى",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -936,7 +936,7 @@
       "translation_en": "(is) surely a guidance"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv\nOsnovna riječ: هادِي (korijen ه – د – ي)\nبِـ uz negaciju pojačava značenje i ne prevodi se.",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv\nبِـ uz negaciju pojačava značenje i ne prevodi se.",
       "lemma": "هادِي",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -945,7 +945,7 @@
       "translation_en": "guide"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـنِى = zamjenica „mene“, „me“\nOsnovna riječ: هَدَى (korijen ه – د – ي)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـنِى = zamjenica „mene“, „me“",
       "lemma": "هَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -954,7 +954,7 @@
       "translation_en": "will guide me"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: هَدَى (korijen ه – د – ي)\nـَنَّ je pojačajni nun („sigurno“).",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperfekt (sadašnje / buduće vrijeme)\nـَنَّ je pojačajni nun („sigurno“).",
       "lemma": "هَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -963,7 +963,7 @@
       "translation_en": "We will surely, guide them"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv\nOsnovna riječ: هاد (korijen ه – د – ي)\nبِـ uz negaciju pojačava značenje i ne prevodi se.",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv\nبِـ uz negaciju pojačava značenje i ne prevodi se.",
       "lemma": "هاد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -972,7 +972,7 @@
       "translation_en": "can guide"
     },
     {
-      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nAkuzativ\nOsnovna riječ: هُدًى (korijen ه – د – ي)",
+      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nAkuzativ",
       "lemma": "هُدًى",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -981,7 +981,7 @@
       "translation_en": "its guidance"
     },
     {
-      "description_bh": "Neodređeno (tanvin)\nOsnovna riječ: هُدًى (korijen ه – د – ي)",
+      "description_bh": "Neodređeno (tanvin)",
       "lemma": "هُدًى",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -990,7 +990,7 @@
       "translation_en": "guidance"
     },
     {
-      "description_bh": "ـتُ = „ja“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: اهْتَدَى (korijen ه – د – ي)",
+      "description_bh": "ـتُ = „ja“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "اهْتَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -999,7 +999,7 @@
       "translation_en": "I am guided"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperativ (zapovijed)\nOsnovna riječ: هَدَى (korijen ه – د – ي)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperativ (zapovijed)",
       "lemma": "هَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1008,7 +1008,7 @@
       "translation_en": "then lead them"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nـهُمَا = zamjenica „njih dvoje“, „njihov“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: هَدَى (korijen ه – د – ي)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nـهُمَا = zamjenica „njih dvoje“, „njihov“\nPerfekt (prošlo vrijeme)",
       "lemma": "هَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1017,7 +1017,7 @@
       "translation_en": "And We guided both of them"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = zamjenica „nas“, „naš“\nImperativ (zapovijed)\nOsnovna riječ: هَدَى (korijen ه – د – ي)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = zamjenica „nas“, „naš“\nImperativ (zapovijed)",
       "lemma": "هَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1026,7 +1026,7 @@
       "translation_en": "and guide us"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: هَدَى (korijen ه – د – ي)",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
       "lemma": "هَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1035,7 +1035,7 @@
       "translation_en": "Allah has guided them"
     },
     {
-      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nـكُمْ = zamjenica „vas“, „vaš“\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: هَدَى (korijen ه – د – ي)",
+      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nـكُمْ = zamjenica „vas“, „vaš“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "هَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1044,7 +1044,7 @@
       "translation_en": "I guide you"
     },
     {
-      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nـكُمْ = zamjenica „vas“, „vaš“\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: هَدَى (korijen ه – د – ي)",
+      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nـكُمْ = zamjenica „vas“, „vaš“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "هَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1053,7 +1053,7 @@
       "translation_en": "I will guide you"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = „mi“ (perfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: هَدَى (korijen ه – د – ي)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = „mi“ (perfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
       "lemma": "هَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1062,7 +1062,7 @@
       "translation_en": "We guided them"
     },
     {
-      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: هَدَى (korijen ه – د – ي)",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "هَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1071,7 +1071,7 @@
       "translation_en": "We guide"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: هَدَى (korijen ه – د – ي)",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "هَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1080,7 +1080,7 @@
       "translation_en": "surely guide"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nOsnovna riječ: أَهْدَى (korijen ه – د – ي)",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“",
       "lemma": "أَهْدَى",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1089,7 +1089,7 @@
       "translation_en": "better guidance"
     },
     {
-      "description_bh": "Neodređeno (tanvin)\nOsnovna riječ: هُدًى (korijen ه – د – ي)",
+      "description_bh": "Neodređeno (tanvin)",
       "lemma": "هُدًى",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1098,7 +1098,7 @@
       "translation_en": "(is) guidance"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: هَدَى (korijen ه – د – ي)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "هَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1107,7 +1107,7 @@
       "translation_en": "will guide him"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)\nOsnovna riječ: اهْتَدَى (korijen ه – د – ي)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)",
       "lemma": "اهْتَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1116,7 +1116,7 @@
       "translation_en": "they (are) guided"
     },
     {
-      "description_bh": "سَ = čestica budućeg vremena („će“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nOsnovna riječ: هَدَى (korijen ه – د – ي)",
+      "description_bh": "سَ = čestica budućeg vremena („će“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“",
       "lemma": "هَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1125,7 +1125,7 @@
       "translation_en": "He will guide them"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nOsnovna riječ: هُدًى (korijen ه – د – ي)",
+      "description_bh": "ٱلْ = određeni član",
       "lemma": "هُدًى",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1134,7 +1134,7 @@
       "translation_en": "(of) the guidance"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـكَ = zamjenica „tebe“, „tvoj“\nKonjunktiv (mensub)\nOsnovna riječ: هَدَى (korijen ه – د – ي)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـكَ = zamjenica „tebe“, „tvoj“\nKonjunktiv (mensub)",
       "lemma": "هَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1143,7 +1143,7 @@
       "translation_en": "and guide you"
     },
     {
-      "description_bh": "Neodređeno (tanvin)\nOsnovna riječ: مُهْتَد (korijen ه – د – ي)",
+      "description_bh": "Neodređeno (tanvin)",
       "lemma": "مُهْتَد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1152,7 +1152,7 @@
       "translation_en": "(is) a guided one"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nـنَا = zamjenica „nas“, „naš“\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: هَدَى (korijen ه – د – ي)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nـنَا = zamjenica „nas“, „naš“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "هَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1170,7 +1170,7 @@
       "translation_en": "better guided"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: هَدَى (korijen ه – د – ي)",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
       "lemma": "هَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1179,7 +1179,7 @@
       "translation_en": "guided him"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nأَ / أُ = prefiks 1. lica jednine („ja“)\nـكَ = zamjenica „tebe“, „tvoj“\nKonjunktiv (mensub)\nOsnovna riječ: هَدَى (korijen ه – د – ي)",
+      "description_bh": "وَ = veznik „i“ / „a“\nأَ / أُ = prefiks 1. lica jednine („ja“)\nـكَ = zamjenica „tebe“, „tvoj“\nKonjunktiv (mensub)",
       "lemma": "هَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1188,7 +1188,7 @@
       "translation_en": "And I will guide you"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: هَدَى (korijen ه – د – ي)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme)",
       "lemma": "هَدَى",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -1197,7 +1197,7 @@
       "translation_en": "then guided"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: هَدَى (korijen ه – د – ي)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
       "lemma": "هَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1206,7 +1206,7 @@
       "translation_en": "And shown him"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nٱلْ = određeni član\nOsnovna riječ: هُدًى (korijen ه – د – ي)",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nٱلْ = određeni član",
       "lemma": "هُدًى",
       "occurrences": 1,
       "part_of_speech": "N",

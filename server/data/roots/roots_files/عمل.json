@@ -1,5 +1,5 @@
 {
-  "description_bh": "ع (ʿayn) – م (mīm) – ل (lām). Osnovno značenje: svjestan rad, činjenje.",
+  "description_bh": "Osnovno značenje: svjestan rad, činjenje.",
   "id": 19,
   "lemmas": [
     {
@@ -28,7 +28,7 @@
   "translation_en": "",
   "words": [
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: عَمِلَ (korijen ع – م – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "عَمِلَ",
       "occurrences": 53,
       "part_of_speech": "V",
@@ -37,7 +37,7 @@
       "translation_en": "and do"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: عَمِلَ (korijen ع – م – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)",
       "lemma": "عَمِلَ",
       "occurrences": 11,
       "part_of_speech": "V",
@@ -46,7 +46,7 @@
       "translation_en": "and did"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: عَمِلَ (korijen ع – م – ل)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَمِلَ",
       "occurrences": 82,
       "part_of_speech": "V",
@@ -55,7 +55,7 @@
       "translation_en": "you do"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: عَمِلَ (korijen ع – م – ل)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَمِلَ",
       "occurrences": 56,
       "part_of_speech": "V",
@@ -64,7 +64,7 @@
       "translation_en": "they do"
     },
     {
-      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nNominativ\nOsnovna riječ: عَمَل (korijen ع – م – ل)",
+      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nNominativ",
       "lemma": "عَمَل",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -73,7 +73,7 @@
       "translation_en": "(are) our deeds"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nNominativ\nOsnovna riječ: عَمَل (korijen ع – م – ل)",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nNominativ",
       "lemma": "عَمَل",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -82,7 +82,7 @@
       "translation_en": "(are) your deeds"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ\nOsnovna riječ: عَمَل (korijen ع – م – ل)",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ",
       "lemma": "عَمَل",
       "occurrences": 15,
       "part_of_speech": "N",
@@ -91,7 +91,7 @@
       "translation_en": "their deeds"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ\nOsnovna riječ: عَمَل (korijen ع – م – ل)",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
       "lemma": "عَمَل",
       "occurrences": 8,
       "part_of_speech": "N",
@@ -100,7 +100,7 @@
       "translation_en": "their deeds"
     },
     {
-      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: عَمِلَ (korijen ع – م – ل)",
+      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "عَمِلَ",
       "occurrences": 5,
       "part_of_speech": "V",
@@ -109,7 +109,7 @@
       "translation_en": "it did"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nOsnovna riječ: عامِل (korijen ع – م – ل)",
+      "description_bh": "ٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)",
       "lemma": "عامِل",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -118,7 +118,7 @@
       "translation_en": "(for) the (righteous) workers"
     },
     {
-      "description_bh": "Akuzativ\nOsnovna riječ: عَمَل (korijen ع – م – ل)",
+      "description_bh": "Akuzativ",
       "lemma": "عَمَل",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -127,7 +127,7 @@
       "translation_en": "deeds"
     },
     {
-      "description_bh": "Genitiv, neodređeno (tanvin)\nOsnovna riječ: عامِل (korijen ع – م – ل)",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "عامِل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -136,7 +136,7 @@
       "translation_en": "(of the) doer"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)\nOsnovna riječ: عَمِلَ (korijen ع – م – ل)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)",
       "lemma": "عَمِلَ",
       "occurrences": 7,
       "part_of_speech": "V",
@@ -145,7 +145,7 @@
       "translation_en": "does"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ\nOsnovna riječ: عَمَل (korijen ع – م – ل)",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ",
       "lemma": "عَمَل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -154,7 +154,7 @@
       "translation_en": "his deeds"
     },
     {
-      "description_bh": "Genitiv\nOsnovna riječ: عَمَل (korijen ع – م – ل)",
+      "description_bh": "Genitiv",
       "lemma": "عَمَل",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -163,7 +163,7 @@
       "translation_en": "(the) work"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)\nOsnovna riječ: عَمِلَ (korijen ع – م – ل)",
+      "description_bh": "Perfekt (prošlo vrijeme)",
       "lemma": "عَمِلَ",
       "occurrences": 8,
       "part_of_speech": "V",
@@ -172,7 +172,7 @@
       "translation_en": "does"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ\nOsnovna riječ: عَمَل (korijen ع – م – ل)",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ",
       "lemma": "عَمَل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -181,7 +181,7 @@
       "translation_en": "their deed"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: عَمِلَ (korijen ع – م – ل)",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "عَمِلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -190,7 +190,7 @@
       "translation_en": "they did"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)\nOsnovna riječ: عَمِلَ (korijen ع – م – ل)",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "عَمِلَ",
       "occurrences": 6,
       "part_of_speech": "V",
@@ -199,7 +199,7 @@
       "translation_en": "Work"
     },
     {
-      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: عامِل (korijen ع – م – ل)",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "عامِل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -208,7 +208,7 @@
       "translation_en": "a worker"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nKonjunktiv (mensub)\nOsnovna riječ: عَمِلَ (korijen ع – م – ل)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nKonjunktiv (mensub)",
       "lemma": "عَمِلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -217,7 +217,7 @@
       "translation_en": "so (that) we do (deeds)"
     },
     {
-      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: عَمِلَ (korijen ع – م – ل)",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَمِلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -226,7 +226,7 @@
       "translation_en": "do"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ\nOsnovna riječ: عَمَل (korijen ع – م – ل)",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
       "lemma": "عَمَل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -235,7 +235,7 @@
       "translation_en": "(are) their deeds"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: عَمِلَ (korijen ع – م – ل)",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "عَمِلَ",
       "occurrences": 15,
       "part_of_speech": "V",
@@ -244,7 +244,7 @@
       "translation_en": "do"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv\nOsnovna riječ: عَمَل (korijen ع – م – ل)",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
       "lemma": "عَمَل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -253,7 +253,7 @@
       "translation_en": "(of) their deeds"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nOsnovna riječ: عامِل (korijen ع – م – ل)\n9:60 – وَٱلْعَـٰمِلِينَ عَلَيْهَا su službenici koji sakupljaju zekat.",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\n9:60 – وَٱلْعَـٰمِلِينَ عَلَيْهَا su službenici koji sakupljaju zekat.",
       "lemma": "عامِل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -262,7 +262,7 @@
       "translation_en": "and those who collect"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nAkuzativ\nOsnovna riječ: عَمَل (korijen ع – م – ل)",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nAkuzativ",
       "lemma": "عَمَل",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -271,7 +271,7 @@
       "translation_en": "your deeds"
     },
     {
-      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: عَمَل (korijen ع – م – ل)",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "عَمَل",
       "occurrences": 5,
       "part_of_speech": "N",
@@ -280,7 +280,7 @@
       "translation_en": "a deed"
     },
     {
-      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: عَمَل (korijen ع – م – ل)",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "عَمَل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -289,7 +289,7 @@
       "translation_en": "(as) a deed"
     },
     {
-      "description_bh": "ـِى = zamjenica „moj“\nOsnovna riječ: عَمَل (korijen ع – م – ل)",
+      "description_bh": "ـِى = zamjenica „moj“",
       "lemma": "عَمَل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -298,7 +298,7 @@
       "translation_en": "(are) my deeds"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nNominativ\nOsnovna riječ: عَمَل (korijen ع – م – ل)",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nNominativ",
       "lemma": "عَمَل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -307,7 +307,7 @@
       "translation_en": "(are) your deeds"
     },
     {
-      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: عَمِلَ (korijen ع – م – ل)",
+      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَمِلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -316,7 +316,7 @@
       "translation_en": "I do"
     },
     {
-      "description_bh": "Genitiv, neodređeno (tanvin)\nOsnovna riječ: عَمَل (korijen ع – م – ل)",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "عَمَل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -325,7 +325,7 @@
       "translation_en": "deed"
     },
     {
-      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: عَمَل (korijen ع – م – ل)",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "عَمَل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -334,7 +334,7 @@
       "translation_en": "(in) deed"
     },
     {
-      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: عَمَل (korijen ع – م – ل)",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "عَمَل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -343,7 +343,7 @@
       "translation_en": "(his) deed"
     },
     {
-      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: عامِل (korijen ع – م – ل)",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "عامِل",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -352,7 +352,7 @@
       "translation_en": "working"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ\nOsnovna riječ: عَمَل (korijen ع – م – ل)",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ",
       "lemma": "عَمَل",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -361,7 +361,7 @@
       "translation_en": "their deeds"
     },
     {
-      "description_bh": "ـُونَ = nastavak muške množine\nNominativ\nOsnovna riječ: عامِل (korijen ع – م – ل)",
+      "description_bh": "ـُونَ = nastavak muške množine\nNominativ",
       "lemma": "عامِل",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -370,7 +370,7 @@
       "translation_en": "(are also) working"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: عَمِلَ (korijen ع – م – ل)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَمِلَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -379,7 +379,7 @@
       "translation_en": "do"
     },
     {
-      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: عَمِلَ (korijen ع – م – ل)",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَمِلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -388,7 +388,7 @@
       "translation_en": "doing"
     },
     {
-      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: عَمَل (korijen ع – م – ل)",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "عَمَل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -397,7 +397,7 @@
       "translation_en": "deeds"
     },
     {
-      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: عَمَل (korijen ع – م – ل)",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "عَمَل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -406,7 +406,7 @@
       "translation_en": "(as to their) deeds"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)\nOsnovna riječ: عَمِلَ (korijen ع – م – ل)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)",
       "lemma": "عَمِلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -415,7 +415,7 @@
       "translation_en": "let him do"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: عَمِلَ (korijen ع – م – ل)",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَمِلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -424,7 +424,7 @@
       "translation_en": "doing"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: عَمِلَ (korijen ع – م – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَمِلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -433,7 +433,7 @@
       "translation_en": "and would do"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)\nOsnovna riječ: عَمِلَ (korijen ع – م – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "عَمِلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -442,7 +442,7 @@
       "translation_en": "and do"
     },
     {
-      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: عَمَل (korijen ع – م – ل)",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "عَمَل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -451,7 +451,7 @@
       "translation_en": "(are) deeds"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: عَمِلَ (korijen ع – م – ل)",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "عَمِلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -460,7 +460,7 @@
       "translation_en": "they did"
     },
     {
-      "description_bh": "Genitiv, neodređeno (tanvin)\nOsnovna riječ: عَمَل (korijen ع – م – ل)",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "عَمَل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -469,7 +469,7 @@
       "translation_en": "(the) deed(s)"
     },
     {
-      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـكُمْ = zamjenica „vas“, „vaš“\nGenitiv\nOsnovna riječ: عَمَل (korijen ع – م – ل)",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـكُمْ = zamjenica „vas“, „vaš“\nGenitiv",
       "lemma": "عَمَل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -478,7 +478,7 @@
       "translation_en": "(of) your deed"
     },
     {
-      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nKonjunktiv (mensub)\nOsnovna riječ: عَمِلَ (korijen ع – م – ل)",
+      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nKonjunktiv (mensub)",
       "lemma": "عَمِلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -487,7 +487,7 @@
       "translation_en": "I may do"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: عَمِلَ (korijen ع – م – ل)",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "عَمِلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -496,7 +496,7 @@
       "translation_en": "they did"
     },
     {
-      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nJusiv (medžzum)\nOsnovna riječ: عَمِلَ (korijen ع – م – ل)",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nJusiv (medžzum)",
       "lemma": "عَمِلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -505,7 +505,7 @@
       "translation_en": "we will do"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nJusiv (medžzum)\nOsnovna riječ: عَمِلَ (korijen ع – م – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nJusiv (medžzum)",
       "lemma": "عَمِلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -514,7 +514,7 @@
       "translation_en": "and does"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nAkuzativ\nOsnovna riječ: عَمَل (korijen ع – م – ل)",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nAkuzativ",
       "lemma": "عَمَل",
       "occurrences": 4,
       "part_of_speech": "N",
@@ -523,7 +523,7 @@
       "translation_en": "your deeds"
     },
     {
-      "description_bh": "Imperativ (zapovijed)\nOsnovna riječ: عَمِلَ (korijen ع – م – ل)\nU 34:11 naredba Davudu da izrađuje pancire.",
+      "description_bh": "Imperativ (zapovijed)\nU 34:11 naredba Davudu da izrađuje pancire.",
       "lemma": "عَمِلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -532,7 +532,7 @@
       "translation_en": "make"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)\nOsnovna riječ: عَمِلَ (korijen ع – م – ل)",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "عَمِلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -541,7 +541,7 @@
       "translation_en": "Work"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\nOsnovna riječ: عَمَل (korijen ع – م – ل)",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "عَمَل",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -550,7 +550,7 @@
       "translation_en": "(of) his deed "
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nNominativ\nOsnovna riječ: عَمَل (korijen ع – م – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nNominativ",
       "lemma": "عَمَل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -559,7 +559,7 @@
       "translation_en": "and the deed"
     },
     {
-      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: عَمِلَ (korijen ع – م – ل)",
+      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
       "lemma": "عَمِلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -568,7 +568,7 @@
       "translation_en": "made it"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)\nOsnovna riječ: عَمِلَ (korijen ع – م – ل)\nKesra na kraju je zbog spajanja s idućom riječju.",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)\nKesra na kraju je zbog spajanja s idućom riječju.",
       "lemma": "عَمِلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -577,7 +577,7 @@
       "translation_en": "let work"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak muške množine\nNominativ\nOsnovna riječ: عامِل (korijen ع – م – ل)",
+      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak muške množine\nNominativ",
       "lemma": "عامِل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -586,7 +586,7 @@
       "translation_en": "the workers"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: عَمِلَ (korijen ع – م – ل)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَمِلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -595,7 +595,7 @@
       "translation_en": "do"
     },
     {
-      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nNominativ\nOsnovna riječ: عَمَل (korijen ع – م – ل)",
+      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nNominativ",
       "lemma": "عَمَل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -604,7 +604,7 @@
       "translation_en": "your deeds"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)\nOsnovna riječ: عَمِلَ (korijen ع – م – ل)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)",
       "lemma": "عَمِلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -613,7 +613,7 @@
       "translation_en": "So work"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nNominativ\nOsnovna riječ: عَمَل (korijen ع – م – ل)",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nNominativ",
       "lemma": "عَمَل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -622,7 +622,7 @@
       "translation_en": "your deeds"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: عَمِلَ (korijen ع – م – ل)",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "عَمِلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -631,7 +631,7 @@
       "translation_en": "they did"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nGenitiv\nOsnovna riječ: عَمَل (korijen ع – م – ل)",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nGenitiv",
       "lemma": "عَمَل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -640,7 +640,7 @@
       "translation_en": "your deeds"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv\nOsnovna riječ: عَمَل (korijen ع – م – ل)",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
       "lemma": "عَمَل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -649,7 +649,7 @@
       "translation_en": "their deeds"
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: عَمِلَ (korijen ع – م – ل)",
+      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "عَمِلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -658,7 +658,7 @@
       "translation_en": "you did"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)\nOsnovna riječ: عَمِلَ (korijen ع – م – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)",
       "lemma": "عَمِلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -667,7 +667,7 @@
       "translation_en": "and does"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\nOsnovna riječ: عَمَل (korijen ع – م – ل)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "عَمَل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -676,7 +676,7 @@
       "translation_en": "and his deeds"
     },
     {
-      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: عَمَل (korijen ع – م – ل)",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "عَمَل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -685,7 +685,7 @@
       "translation_en": "(in) deed"
     },
     {
-      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: عامِلَة (korijen ع – م – ل)",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "عامِلَة",
       "occurrences": 1,
       "part_of_speech": "N",

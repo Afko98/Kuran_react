@@ -1,5 +1,5 @@
 {
-  "description_bh": "ك (kāf) – ت (tāʾ) – ب (bāʾ). Osnovno značenje: spajati, sakupljati, a otuda pisanje.\nOdatle: كِتَاب (knjiga, pismo, propis), كَتَبَ (napisati; propisati), كَاتِب (pisar).",
+  "description_bh": "Osnovno značenje: spajati, sakupljati, a otuda pisanje.\nOdatle: كِتَاب (knjiga, pismo, propis), كَتَبَ (napisati; propisati), كَاتِب (pisar).",
   "id": 24,
   "lemmas": [
     {
@@ -43,7 +43,7 @@
   "translation_en": "",
   "words": [
     {
-      "description_bh": "ٱلْ = određeni član\nNominativ\nOsnovna riječ: كِتاب (korijen ك – ت – ب)",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "كِتاب",
       "occurrences": 8,
       "part_of_speech": "N",
@@ -52,7 +52,7 @@
       "translation_en": "(is) the book"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nAkuzativ\nOsnovna riječ: كِتاب (korijen ك – ت – ب)\nZavisno od ajeta: Kur'an, Tevrat / Indžil ili općenito objava.",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ\nZavisno od ajeta: Kur'an, Tevrat / Indžil ili općenito objava.",
       "lemma": "كِتاب",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -61,7 +61,7 @@
       "translation_en": "the Book"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nAkuzativ\nOsnovna riječ: كِتاب (korijen ك – ت – ب)\nZavisno od ajeta: Kur'an, Tevrat / Indžil ili općenito objava.",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ\nZavisno od ajeta: Kur'an, Tevrat / Indžil ili općenito objava.",
       "lemma": "كِتاب",
       "occurrences": 74,
       "part_of_speech": "N",
@@ -70,7 +70,7 @@
       "translation_en": "the Book"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: كَتَبَ (korijen ك – ت – ب)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "كَتَبَ",
       "occurrences": 5,
       "part_of_speech": "V",
@@ -79,7 +79,7 @@
       "translation_en": "write"
     },
     {
-      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كَتَبَ (korijen ك – ت – ب)",
+      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "كَتَبَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -88,7 +88,7 @@
       "translation_en": "have written"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nGenitiv\nOsnovna riječ: كِتاب (korijen ك – ت – ب)",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "كِتاب",
       "occurrences": 73,
       "part_of_speech": "N",
@@ -97,7 +97,7 @@
       "translation_en": "the Book"
     },
     {
-      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: كِتاب (korijen ك – ت – ب)",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "كِتاب",
       "occurrences": 9,
       "part_of_speech": "N",
@@ -106,7 +106,7 @@
       "translation_en": "a Book"
     },
     {
-      "description_bh": "Akuzativ\nOsnovna riječ: كِتاب (korijen ك – ت – ب)",
+      "description_bh": "Akuzativ",
       "lemma": "كِتاب",
       "occurrences": 5,
       "part_of_speech": "N",
@@ -115,7 +115,7 @@
       "translation_en": "(the) Book"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nAkuzativ\nOsnovna riječ: كِتاب (korijen ك – ت – ب)\nZavisno od ajeta: Kur'an, Tevrat / Indžil ili općenito objava.",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ\nZavisno od ajeta: Kur'an, Tevrat / Indžil ili općenito objava.",
       "lemma": "كِتاب",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -124,7 +124,7 @@
       "translation_en": "the Book"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nGenitiv\nOsnovna riječ: كِتاب (korijen ك – ت – ب)",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "كِتاب",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -133,7 +133,7 @@
       "translation_en": "the Book "
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nGenitiv\nOsnovna riječ: كِتاب (korijen ك – ت – ب)",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nGenitiv",
       "lemma": "كِتاب",
       "occurrences": 6,
       "part_of_speech": "N",
@@ -142,7 +142,7 @@
       "translation_en": "and the Book"
     },
     {
-      "description_bh": "Pasiv, perfekt (prošlo vrijeme)\nOsnovna riječ: كَتَبَ (korijen ك – ت – ب)",
+      "description_bh": "Pasiv, perfekt (prošlo vrijeme)",
       "lemma": "كَتَبَ",
       "occurrences": 13,
       "part_of_speech": "V",
@@ -151,7 +151,7 @@
       "translation_en": "Prescribed"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)\nOsnovna riječ: كَتَبَ (korijen ك – ت – ب)",
+      "description_bh": "Perfekt (prošlo vrijeme)",
       "lemma": "كَتَبَ",
       "occurrences": 8,
       "part_of_speech": "V",
@@ -160,7 +160,7 @@
       "translation_en": "has ordained"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperativ (zapovijed)\nOsnovna riječ: كَتَبَ (korijen ك – ت – ب)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperativ (zapovijed)",
       "lemma": "كَتَبَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -169,7 +169,7 @@
       "translation_en": "then write it"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)\nOsnovna riječ: كَتَبَ (korijen ك – ت – ب)",
+      "description_bh": "وَ = veznik „i“ / „a“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)",
       "lemma": "كَتَبَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -178,7 +178,7 @@
       "translation_en": "And let write"
     },
     {
-      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: كاتِب (korijen ك – ت – ب)",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "كاتِب",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -187,7 +187,7 @@
       "translation_en": "a scribe"
     },
     {
-      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: كاتِب (korijen ك – ت – ب)",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "كاتِب",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -196,7 +196,7 @@
       "translation_en": "a scribe"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)\nOsnovna riječ: كَتَبَ (korijen ك – ت – ب)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)",
       "lemma": "كَتَبَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -205,7 +205,7 @@
       "translation_en": "he writes"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)\nOsnovna riječ: كَتَبَ (korijen ك – ت – ب)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)",
       "lemma": "كَتَبَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -214,7 +214,7 @@
       "translation_en": "So let him write"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nKonjunktiv (mensub)\nOsnovna riječ: كَتَبَ (korijen ك – ت – ب)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nKonjunktiv (mensub)",
       "lemma": "كَتَبَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -223,7 +223,7 @@
       "translation_en": "you write it "
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nOsnovna riječ: كَتَبَ (korijen ك – ت – ب)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)",
       "lemma": "كَتَبَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -232,7 +232,7 @@
       "translation_en": "you write it"
     },
     {
-      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: كاتِب (korijen ك – ت – ب)",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "كاتِب",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -241,7 +241,7 @@
       "translation_en": "(the) scribe"
     },
     {
-      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: كاتِب (korijen ك – ت – ب)",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "كاتِب",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -250,7 +250,7 @@
       "translation_en": "a scribe"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\nOsnovna riječ: كِتاب (korijen ك – ت – ب)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "كِتاب",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -259,7 +259,7 @@
       "translation_en": "and His Books"
     },
     {
-      "description_bh": "Genitiv\nOsnovna riječ: كِتاب (korijen ك – ت – ب)",
+      "description_bh": "Genitiv",
       "lemma": "كِتاب",
       "occurrences": 6,
       "part_of_speech": "N",
@@ -268,7 +268,7 @@
       "translation_en": "(the) Book"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = zamjenica „nas“, „naš“\nImperativ (zapovijed)\nOsnovna riječ: كَتَبَ (korijen ك – ت – ب)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = zamjenica „nas“, „naš“\nImperativ (zapovijed)",
       "lemma": "كَتَبَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -277,7 +277,7 @@
       "translation_en": "then write us"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nGenitiv\nOsnovna riječ: كِتاب (korijen ك – ت – ب)",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nGenitiv",
       "lemma": "كِتاب",
       "occurrences": 4,
       "part_of_speech": "N",
@@ -286,7 +286,7 @@
       "translation_en": "in (reciting) the Book"
     },
     {
-      "description_bh": "Genitiv, neodređeno (tanvin)\nOsnovna riječ: كِتاب (korijen ك – ت – ب)",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "كِتاب",
       "occurrences": 11,
       "part_of_speech": "N",
@@ -295,7 +295,7 @@
       "translation_en": "(the) Book"
     },
     {
-      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: كِتاب (korijen ك – ت – ب)\n4:103 – كِتَـٰبًا مَّوْقُوتًا: „obaveza u tačno određeno vrijeme“.",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n4:103 – كِتَـٰبًا مَّوْقُوتًا: „obaveza u tačno određeno vrijeme“.",
       "lemma": "كِتاب",
       "occurrences": 11,
       "part_of_speech": "N",
@@ -304,7 +304,7 @@
       "translation_en": "(at a) decree"
     },
     {
-      "description_bh": "سَ = čestica budućeg vremena („će“)\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: كَتَبَ (korijen ك – ت – ب)",
+      "description_bh": "سَ = čestica budućeg vremena („će“)\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "كَتَبَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -313,7 +313,7 @@
       "translation_en": "We will record"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كَتَبَ (korijen ك – ت – ب)",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "كَتَبَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -322,7 +322,7 @@
       "translation_en": "(had) decreed"
     },
     {
-      "description_bh": "ـتَ = „ti“ (m. r., perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كَتَبَ (korijen ك – ت – ب)",
+      "description_bh": "ـتَ = „ti“ (m. r., perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "كَتَبَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -331,7 +331,7 @@
       "translation_en": "have You ordained"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: كَتَبَ (korijen ك – ت – ب)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "كَتَبَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -340,7 +340,7 @@
       "translation_en": "records"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nGenitiv\nOsnovna riječ: كِتاب (korijen ك – ت – ب)",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "كِتاب",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -349,7 +349,7 @@
       "translation_en": "(of) the Book"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nNominativ, neodređeno (tanvin)\nOsnovna riječ: كِتاب (korijen ك – ت – ب)",
+      "description_bh": "وَ = veznik „i“ / „a“\nNominativ, neodređeno (tanvin)",
       "lemma": "كِتاب",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -358,7 +358,7 @@
       "translation_en": "and a Book"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كَتَبَ (korijen ك – ت – ب)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "كَتَبَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -367,7 +367,7 @@
       "translation_en": "And We ordained"
     },
     {
-      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: كِتاب (korijen ك – ت – ب)",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "كِتاب",
       "occurrences": 7,
       "part_of_speech": "N",
@@ -376,7 +376,7 @@
       "translation_en": "(is) a Book"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nGenitiv\nOsnovna riječ: كِتاب (korijen ك – ت – ب)",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "كِتاب",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -385,7 +385,7 @@
       "translation_en": "the Book"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)\nOsnovna riječ: كِتاب (korijen ك – ت – ب)",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)",
       "lemma": "كِتاب",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -394,7 +394,7 @@
       "translation_en": "a Book"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)\nOsnovna riječ: كَتَبَ (korijen ك – ت – ب)",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)",
       "lemma": "كَتَبَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -403,7 +403,7 @@
       "translation_en": "And ordain"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nسَ = čestica budućeg vremena („će“)\nأَ / أُ = prefiks 1. lica jednine („ja“)\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: كَتَبَ (korijen ك – ت – ب)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nسَ = čestica budućeg vremena („će“)\nأَ / أُ = prefiks 1. lica jednine („ja“)\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "كَتَبَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -412,7 +412,7 @@
       "translation_en": "So I will ordain it"
     },
     {
-      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: مَكْتُوب (korijen ك – ت – ب)",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "مَكْتُوب",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -421,7 +421,7 @@
       "translation_en": "written"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nAkuzativ\nOsnovna riječ: كِتاب (korijen ك – ت – ب)\nZavisno od ajeta: Kur'an, Tevrat / Indžil ili općenito objava.",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ\nZavisno od ajeta: Kur'an, Tevrat / Indžil ili općenito objava.",
       "lemma": "كِتاب",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -430,7 +430,7 @@
       "translation_en": "the Book"
     },
     {
-      "description_bh": "Nominativ\nOsnovna riječ: كِتاب (korijen ك – ت – ب)",
+      "description_bh": "Nominativ",
       "lemma": "كِتاب",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -439,7 +439,7 @@
       "translation_en": "(was) a Book"
     },
     {
-      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: كِتاب (korijen ك – ت – ب)",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "كِتاب",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -448,7 +448,7 @@
       "translation_en": "prescribed"
     },
     {
-      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nAkuzativ\nOsnovna riječ: كِتاب (korijen ك – ت – ب)",
+      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nAkuzativ",
       "lemma": "كِتاب",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -457,7 +457,7 @@
       "translation_en": "your record"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ\nOsnovna riječ: كِتاب (korijen ك – ت – ب)",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
       "lemma": "كِتاب",
       "occurrences": 5,
       "part_of_speech": "N",
@@ -466,7 +466,7 @@
       "translation_en": "his record"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ\nOsnovna riječ: كِتاب (korijen ك – ت – ب)",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ",
       "lemma": "كِتاب",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -475,7 +475,7 @@
       "translation_en": "their records"
     },
     {
-      "description_bh": "Genitiv\nOsnovna riječ: كِتاب (korijen ك – ت – ب)",
+      "description_bh": "Genitiv",
       "lemma": "كِتاب",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -484,7 +484,7 @@
       "translation_en": "the Book"
     },
     {
-      "description_bh": "Genitiv, neodređeno (tanvin)\nOsnovna riječ: كِتاب (korijen ك – ت – ب)",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "كِتاب",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -493,7 +493,7 @@
       "translation_en": "a Record"
     },
     {
-      "description_bh": "ـُونَ = nastavak muške množine\nNominativ\nOsnovna riječ: كاتِب (korijen ك – ت – ب)",
+      "description_bh": "ـُونَ = nastavak muške množine\nNominativ",
       "lemma": "كاتِب",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -502,7 +502,7 @@
       "translation_en": "(are) Recorders"
     },
     {
-      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nGenitiv\nOsnovna riječ: كِتاب (korijen ك – ت – ب)",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nGenitiv",
       "lemma": "كِتاب",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -511,7 +511,7 @@
       "translation_en": "for records"
     },
     {
-      "description_bh": "Genitiv, neodređeno (tanvin)\nOsnovna riječ: كِتاب (korijen ك – ت – ب)",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "كِتاب",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -520,7 +520,7 @@
       "translation_en": "a Record"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperativ (zapovijed)\nOsnovna riječ: كاتِبُ (korijen ك – ت – ب)\n24:33 – ugovor kojim se rob otkupljuje iz ropstva (mukatebe).",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperativ (zapovijed)\n24:33 – ugovor kojim se rob otkupljuje iz ropstva (mukatebe).",
       "lemma": "كاتِبُ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -529,7 +529,7 @@
       "translation_en": "then give them (the) writing"
     },
     {
-      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: اكْتَتَبَ (korijen ك – ت – ب)",
+      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "اكْتَتَبَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -538,7 +538,7 @@
       "translation_en": "which he has had written"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nGenitiv, neodređeno (tanvin)\nOsnovna riječ: كِتاب (korijen ك – ت – ب)",
+      "description_bh": "وَ = veznik „i“ / „a“\nGenitiv, neodređeno (tanvin)",
       "lemma": "كِتاب",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -547,7 +547,7 @@
       "translation_en": "and a Book"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـِى = zamjenica „moj“\nGenitiv\nOsnovna riječ: كِتابِي (korijen ك – ت – ب)\nSulejmanovo pismo (27:28).",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـِى = zamjenica „moj“\nGenitiv\nSulejmanovo pismo (27:28).",
       "lemma": "كِتابِي",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -556,7 +556,7 @@
       "translation_en": "with my letter"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nAkuzativ\nOsnovna riječ: كِتاب (korijen ك – ت – ب)",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nAkuzativ",
       "lemma": "كِتاب",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -565,7 +565,7 @@
       "translation_en": "and the Book"
     },
     {
-      "description_bh": "Genitiv, neodređeno (tanvin)\nOsnovna riječ: كِتاب (korijen ك – ت – ب)",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "كِتاب",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -574,7 +574,7 @@
       "translation_en": "Scriptures"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nبِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nGenitiv\nOsnovna riječ: كِتاب (korijen ك – ت – ب)",
+      "description_bh": "وَ = veznik „i“ / „a“\nبِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nGenitiv",
       "lemma": "كِتاب",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -583,7 +583,7 @@
       "translation_en": "and with the Book"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: كَتَبَ (korijen ك – ت – ب)",
+      "description_bh": "وَ = veznik „i“ / „a“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "كَتَبَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -592,7 +592,7 @@
       "translation_en": "and We record"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـكُمْ = zamjenica „vas“, „vaš“\nGenitiv\nOsnovna riječ: كِتاب (korijen ك – ت – ب)",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـكُمْ = zamjenica „vas“, „vaš“\nGenitiv",
       "lemma": "كِتاب",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -601,7 +601,7 @@
       "translation_en": "your book"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nNominativ, neodređeno (tanvin)\nOsnovna riječ: كِتاب (korijen ك – ت – ب)",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nNominativ, neodređeno (tanvin)",
       "lemma": "كِتاب",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -610,7 +610,7 @@
       "translation_en": "(is) surely a Book"
     },
     {
-      "description_bh": "سَ = čestica budućeg vremena („će“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nPasiv, imperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: كَتَبَ (korijen ك – ت – ب)",
+      "description_bh": "سَ = čestica budućeg vremena („će“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "كَتَبَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -619,7 +619,7 @@
       "translation_en": "Will be recorded"
     },
     {
-      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nGenitiv\nOsnovna riječ: كِتاب (korijen ك – ت – ب)",
+      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nGenitiv",
       "lemma": "كِتاب",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -628,7 +628,7 @@
       "translation_en": "its record"
     },
     {
-      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nNominativ\nOsnovna riječ: كِتاب (korijen ك – ت – ب)",
+      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nNominativ",
       "lemma": "كِتاب",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -637,7 +637,7 @@
       "translation_en": "Our Record"
     },
     {
-      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: كِتاب (korijen ك – ت – ب)\n4:103 – كِتَـٰبًا مَّوْقُوتًا: „obaveza u tačno određeno vrijeme“.",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n4:103 – كِتَـٰبًا مَّوْقُوتًا: „obaveza u tačno određeno vrijeme“.",
       "lemma": "كِتاب",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -646,7 +646,7 @@
       "translation_en": "a Book"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nGenitiv, neodređeno (tanvin)\nOsnovna riječ: كِتاب (korijen ك – ت – ب)",
+      "description_bh": "وَ = veznik „i“ / „a“\nGenitiv, neodređeno (tanvin)",
       "lemma": "كِتاب",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -655,7 +655,7 @@
       "translation_en": "And by (the) Book"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nAkuzativ\nOsnovna riječ: كِتاب (korijen ك – ت – ب)",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nAkuzativ",
       "lemma": "كِتاب",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -664,7 +664,7 @@
       "translation_en": "and the Scripture"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: كَتَبَ (korijen ك – ت – ب)",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "كَتَبَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -673,7 +673,7 @@
       "translation_en": "We prescribed it"
     },
     {
-      "description_bh": "ـِى = zamjenica „moj“\nOsnovna riječ: كِتاب (korijen ك – ت – ب)\nهْ na kraju (ـِيَهْ) dodaje se radi zastanka u učenju.",
+      "description_bh": "ـِى = zamjenica „moj“\nهْ na kraju (ـِيَهْ) dodaje se radi zastanka u učenju.",
       "lemma": "كِتاب",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -682,7 +682,7 @@
       "translation_en": "my record"
     },
     {
-      "description_bh": "ـِينَ = muška množina (akuzativ / genitiv)\nNeodređeno (tanvin)\nOsnovna riječ: كاتِب (korijen ك – ت – ب)",
+      "description_bh": "ـِينَ = muška množina (akuzativ / genitiv)\nNeodređeno (tanvin)",
       "lemma": "كاتِب",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -691,7 +691,7 @@
       "translation_en": "recording"
     },
     {
-      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: كِتاب (korijen ك – ت – ب)",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "كِتاب",
       "occurrences": 1,
       "part_of_speech": "N",

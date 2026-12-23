@@ -1,5 +1,5 @@
 {
-  "description_bh": "ع (ʿayn) – ب (bāʾ) – د (dāl). Osnovno značenje: potpuna pokornost i poniznost.\nOdatle: عَبْد (rob, sluga), عِبَادَة (ibadet, obožavanje), عَابِد (onaj koji obožava).",
+  "description_bh": "Osnovno značenje: potpuna pokornost i poniznost.\nOdatle: عَبْد (rob, sluga), عِبَادَة (ibadet, obožavanje), عَابِد (onaj koji obožava).",
   "id": 34,
   "lemmas": [
     {
@@ -38,7 +38,7 @@
   "translation_en": "",
   "words": [
     {
-      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: عَبَدَ (korijen ع – ب – د)",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَبَدَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -47,7 +47,7 @@
       "translation_en": "we worship"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)\nOsnovna riječ: عَبَدَ (korijen ع – ب – د)",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "عَبَدَ",
       "occurrences": 17,
       "part_of_speech": "V",
@@ -56,7 +56,7 @@
       "translation_en": "worship"
     },
     {
-      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nGenitiv\nOsnovna riječ: عَبْد (korijen ع – ب – د)",
+      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nGenitiv",
       "lemma": "عَبْد",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -65,7 +65,7 @@
       "translation_en": "Our slave"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: عَبَدَ (korijen ع – ب – د)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَبَدَ",
       "occurrences": 20,
       "part_of_speech": "V",
@@ -74,7 +74,7 @@
       "translation_en": "you will worship"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\nOsnovna riječ: عَبْد (korijen ع – ب – د)",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "عَبْد",
       "occurrences": 5,
       "part_of_speech": "N",
@@ -83,7 +83,7 @@
       "translation_en": "His servants"
     },
     {
-      "description_bh": "ـُونَ = nastavak muške množine\nNominativ\nOsnovna riječ: عابِد (korijen ع – ب – د)",
+      "description_bh": "ـُونَ = nastavak muške množine\nNominativ",
       "lemma": "عابِد",
       "occurrences": 4,
       "part_of_speech": "N",
@@ -92,7 +92,7 @@
       "translation_en": "(are) worshippers"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nNominativ\nOsnovna riječ: عَبْد (korijen ع – ب – د)",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nNominativ",
       "lemma": "عَبْد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -101,7 +101,7 @@
       "translation_en": "and the slave"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nGenitiv\nOsnovna riječ: عَبْد (korijen ع – ب – د)",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nGenitiv",
       "lemma": "عَبْد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -110,7 +110,7 @@
       "translation_en": "for the slave"
     },
     {
-      "description_bh": "ـِى = zamjenica „moj“\nOsnovna riječ: عَبْد (korijen ع – ب – د)",
+      "description_bh": "ـِى = zamjenica „moj“",
       "lemma": "عَبْد",
       "occurrences": 6,
       "part_of_speech": "N",
@@ -119,7 +119,7 @@
       "translation_en": "My servants"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nGenitiv\nOsnovna riječ: عَبْد (korijen ع – ب – د)",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nGenitiv",
       "lemma": "عَبْد",
       "occurrences": 5,
       "part_of_speech": "N",
@@ -128,7 +128,7 @@
       "translation_en": "to His servants"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nلَ = čestica potvrde („zaista“, „sigurno“)\nNominativ, neodređeno (tanvin)\nOsnovna riječ: عَبْد (korijen ع – ب – د)",
+      "description_bh": "وَ = veznik „i“ / „a“\nلَ = čestica potvrde („zaista“, „sigurno“)\nNominativ, neodređeno (tanvin)",
       "lemma": "عَبْد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -137,7 +137,7 @@
       "translation_en": "and a bondman"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperativ (zapovijed)\nOsnovna riječ: عَبَدَ (korijen ع – ب – د)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperativ (zapovijed)",
       "lemma": "عَبَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -146,7 +146,7 @@
       "translation_en": "so worship Him"
     },
     {
-      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nKonjunktiv (mensub)\nOsnovna riječ: عَبَدَ (korijen ع – ب – د)",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nKonjunktiv (mensub)",
       "lemma": "عَبَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -155,7 +155,7 @@
       "translation_en": "we worship"
     },
     {
-      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: عَبْد (korijen ع – ب – د)",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "عَبْد",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -164,7 +164,7 @@
       "translation_en": "worshippers"
     },
     {
-      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nGenitiv\nOsnovna riječ: عَبْد (korijen ع – ب – د)",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nGenitiv",
       "lemma": "عَبْد",
       "occurrences": 5,
       "part_of_speech": "N",
@@ -173,7 +173,7 @@
       "translation_en": "to (His) slaves"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)\nOsnovna riječ: عَبَدَ (korijen ع – ب – د)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "عَبَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -182,7 +182,7 @@
       "translation_en": "And worship"
     },
     {
-      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nGenitiv\nOsnovna riječ: عَبْد (korijen ع – ب – د)",
+      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nGenitiv",
       "lemma": "عَبْد",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -191,7 +191,7 @@
       "translation_en": "your slaves"
     },
     {
-      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: عَبْد (korijen ع – ب – د)",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "عَبْد",
       "occurrences": 5,
       "part_of_speech": "N",
@@ -200,7 +200,7 @@
       "translation_en": "a slave"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\nOsnovna riječ: عِبادَت (korijen ع – ب – د)",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "عِبادَت",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -209,7 +209,7 @@
       "translation_en": "His worship"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: عَبَدَ (korijen ع – ب – د)",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)",
       "lemma": "عَبَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -218,7 +218,7 @@
       "translation_en": "and (who) worshipped"
     },
     {
-      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: عَبَدَ (korijen ع – ب – د)",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَبَدَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -227,7 +227,7 @@
       "translation_en": "Do you worship"
     },
     {
-      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nNominativ\nOsnovna riječ: عَبْد (korijen ع – ب – د)",
+      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nNominativ",
       "lemma": "عَبْد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -236,7 +236,7 @@
       "translation_en": "(are) Your slaves"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\nOsnovna riječ: عَبْد (korijen ع – ب – د)",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "عَبْد",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -245,7 +245,7 @@
       "translation_en": "His slaves"
     },
     {
-      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nKonjunktiv (mensub)\nOsnovna riječ: عَبَدَ (korijen ع – ب – د)",
+      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nKonjunktiv (mensub)",
       "lemma": "عَبَدَ",
       "occurrences": 5,
       "part_of_speech": "V",
@@ -254,7 +254,7 @@
       "translation_en": "I worship"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperativ (zapovijed)\nOsnovna riječ: عَبَدَ (korijen ع – ب – د)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperativ (zapovijed)",
       "lemma": "عَبَدَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -263,7 +263,7 @@
       "translation_en": "so worship Him"
     },
     {
-      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\nOsnovna riječ: عَبْد (korijen ع – ب – د)",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "عَبْد",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -272,7 +272,7 @@
       "translation_en": "for His slaves"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nKonjunktiv (mensub)\nOsnovna riječ: عَبَدَ (korijen ع – ب – د)",
+      "description_bh": "لِ = čestica „da bi“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nKonjunktiv (mensub)",
       "lemma": "عَبَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -281,7 +281,7 @@
       "translation_en": "that we (should) worship"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: عَبَدَ (korijen ع – ب – د)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَبَدَ",
       "occurrences": 8,
       "part_of_speech": "V",
@@ -290,7 +290,7 @@
       "translation_en": "worship"
     },
     {
-      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: عَبْد (korijen ع – ب – د)",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "عَبْد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -299,7 +299,7 @@
       "translation_en": "(are) slaves"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)\nOsnovna riječ: عَبَدَ (korijen ع – ب – د)",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)",
       "lemma": "عَبَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -308,7 +308,7 @@
       "translation_en": "that they worship"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\nOsnovna riječ: عَبْد (korijen ع – ب – د)",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "عَبْد",
       "occurrences": 9,
       "part_of_speech": "N",
@@ -317,7 +317,7 @@
       "translation_en": "His slaves"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak muške množine\nNominativ\nOsnovna riječ: عابِد (korijen ع – ب – د)",
+      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak muške množine\nNominativ",
       "lemma": "عابِد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -326,7 +326,7 @@
       "translation_en": "those who worship"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: عَبَدَ (korijen ع – ب – د)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَبَدَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -335,7 +335,7 @@
       "translation_en": "And they worship"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nGenitiv\nOsnovna riječ: عِبادَت (korijen ع – ب – د)",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nGenitiv",
       "lemma": "عِبادَت",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -344,7 +344,7 @@
       "translation_en": "your worship"
     },
     {
-      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: عَبَدَ (korijen ع – ب – د)",
+      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَبَدَ",
       "occurrences": 8,
       "part_of_speech": "V",
@@ -353,7 +353,7 @@
       "translation_en": "I worship"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)\nOsnovna riječ: عَبَدَ (korijen ع – ب – د)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)",
       "lemma": "عَبَدَ",
       "occurrences": 6,
       "part_of_speech": "V",
@@ -362,7 +362,7 @@
       "translation_en": "you worship"
     },
     {
-      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nKonjunktiv (mensub)\nOsnovna riječ: عَبَدَ (korijen ع – ب – د)",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nKonjunktiv (mensub)",
       "lemma": "عَبَدَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -371,7 +371,7 @@
       "translation_en": "we worship"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: عَبَدَ (korijen ع – ب – د)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَبَدَ",
       "occurrences": 8,
       "part_of_speech": "V",
@@ -380,7 +380,7 @@
       "translation_en": "they worship"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperativ (zapovijed)\nOsnovna riječ: عَبَدَ (korijen ع – ب – د)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperativ (zapovijed)",
       "lemma": "عَبَدَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -389,7 +389,7 @@
       "translation_en": "so worship Him"
     },
     {
-      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nGenitiv\nOsnovna riječ: عَبْد (korijen ع – ب – د)",
+      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nGenitiv",
       "lemma": "عَبْد",
       "occurrences": 7,
       "part_of_speech": "N",
@@ -398,7 +398,7 @@
       "translation_en": "Our slaves"
     },
     {
-      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـِى = zamjenica „moj“\nGenitiv\nOsnovna riječ: عَبْد (korijen ع – ب – د)",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـِى = zamjenica „moj“\nGenitiv",
       "lemma": "عَبْد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -407,7 +407,7 @@
       "translation_en": "to My slaves"
     },
     {
-      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nAkuzativ\nOsnovna riječ: عَبْد (korijen ع – ب – د)",
+      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nAkuzativ",
       "lemma": "عَبْد",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -416,7 +416,7 @@
       "translation_en": "Your slaves"
     },
     {
-      "description_bh": "ـِى = zamjenica „moj“\nOsnovna riječ: عَبْد (korijen ع – ب – د)",
+      "description_bh": "ـِى = zamjenica „moj“",
       "lemma": "عَبْد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -425,7 +425,7 @@
       "translation_en": "My slaves"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)\nOsnovna riječ: عَبَدَ (korijen ع – ب – د)",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)",
       "lemma": "عَبَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -434,7 +434,7 @@
       "translation_en": "And worship"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\nOsnovna riječ: عَبْد (korijen ع – ب – د)",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "عَبْد",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -443,7 +443,7 @@
       "translation_en": "His slaves"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: عَبَدَ (korijen ع – ب – د)",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "عَبَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -452,7 +452,7 @@
       "translation_en": "we (would) have worshipped"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\nOsnovna riječ: عَبْد (korijen ع – ب – د)",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "عَبْد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -461,7 +461,7 @@
       "translation_en": "His servant"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\nOsnovna riječ: عَبْد (korijen ع – ب – د)",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "عَبْد",
       "occurrences": 6,
       "part_of_speech": "N",
@@ -470,7 +470,7 @@
       "translation_en": "of His slaves"
     },
     {
-      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـِى = zamjenica „moj“\nGenitiv\nOsnovna riječ: عَبْد (korijen ع – ب – د)",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـِى = zamjenica „moj“\nGenitiv",
       "lemma": "عَبْد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -479,7 +479,7 @@
       "translation_en": "to My slaves"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\nOsnovna riječ: عَبْد (korijen ع – ب – د)",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "عَبْد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -488,7 +488,7 @@
       "translation_en": "His slave"
     },
     {
-      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nGenitiv\nOsnovna riječ: عَبْد (korijen ع – ب – د)",
+      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nGenitiv",
       "lemma": "عَبْد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -497,7 +497,7 @@
       "translation_en": "Our servants"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv\nOsnovna riječ: عِبادَت (korijen ع – ب – د)",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv",
       "lemma": "عِبادَت",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -506,7 +506,7 @@
       "translation_en": "in (the) worship"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ\nOsnovna riječ: عَبْد (korijen ع – ب – د)",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
       "lemma": "عَبْد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -515,7 +515,7 @@
       "translation_en": "(to) His servant"
     },
     {
-      "description_bh": "Nominativ\nOsnovna riječ: عَبْد (korijen ع – ب – د)",
+      "description_bh": "Nominativ",
       "lemma": "عَبْد",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -524,7 +524,7 @@
       "translation_en": "a slave"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: عَبَدَ (korijen ع – ب – د)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَبَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -533,7 +533,7 @@
       "translation_en": "(do) you worship"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nJusiv (medžzum)\nOsnovna riječ: عَبَدَ (korijen ع – ب – د)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nJusiv (medžzum)",
       "lemma": "عَبَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -542,7 +542,7 @@
       "translation_en": "worship"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ\nOsnovna riječ: عَبْد (korijen ع – ب – د)",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
       "lemma": "عَبْد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -551,7 +551,7 @@
       "translation_en": "(to) His slaves"
     },
     {
-      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\nOsnovna riječ: عِبادَت (korijen ع – ب – د)",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "عِبادَت",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -560,7 +560,7 @@
       "translation_en": "in His worship"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv\nOsnovna riječ: عِبادَت (korijen ع – ب – د)",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
       "lemma": "عِبادَت",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -569,7 +569,7 @@
       "translation_en": "their worship (of them)"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـنِى = zamjenica „mene“, „me“\nImperativ (zapovijed)\nOsnovna riječ: عَبَدَ (korijen ع – ب – د)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـنِى = zamjenica „mene“, „me“\nImperativ (zapovijed)",
       "lemma": "عَبَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -578,7 +578,7 @@
       "translation_en": "so worship Me"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـِى = zamjenica „moj“\nGenitiv\nOsnovna riječ: عَبْد (korijen ع – ب – د)",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـِى = zamjenica „moj“\nGenitiv",
       "lemma": "عَبْد",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -587,7 +587,7 @@
       "translation_en": "with My slaves"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)\nOsnovna riječ: عَبَدَ (korijen ع – ب – د)\nـنِ je skraćeno ـنِى („Mene“).",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)\nـنِ je skraćeno ـنِى („Mene“).",
       "lemma": "عَبَدَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -596,7 +596,7 @@
       "translation_en": "so worship Me"
     },
     {
-      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: عَبْد (korijen ع – ب – د)",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "عَبْد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -605,7 +605,7 @@
       "translation_en": "(they are) slaves"
     },
     {
-      "description_bh": "ـِينَ = muška množina (akuzativ / genitiv)\nNeodređeno (tanvin)\nOsnovna riječ: عابِد (korijen ع – ب – د)",
+      "description_bh": "ـِينَ = muška množina (akuzativ / genitiv)\nNeodređeno (tanvin)",
       "lemma": "عابِد",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -614,7 +614,7 @@
       "translation_en": "worshippers"
     },
     {
-      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nفَ = veznik „pa“ / „zato“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: عَبَدَ (korijen ع – ب – د)",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nفَ = veznik „pa“ / „zato“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَبَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -623,7 +623,7 @@
       "translation_en": "Then do you worship"
     },
     {
-      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nOsnovna riječ: عابِد (korijen ع – ب – د)",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)",
       "lemma": "عابِد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -632,7 +632,7 @@
       "translation_en": "for the worshippers"
     },
     {
-      "description_bh": "ـِى = zamjenica „moj“\nOsnovna riječ: عَبْد (korijen ع – ب – د)",
+      "description_bh": "ـِى = zamjenica „moj“",
       "lemma": "عَبْد",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -641,7 +641,7 @@
       "translation_en": "My slaves"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)\nOsnovna riječ: عَبَدَ (korijen ع – ب – د)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "عَبَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -650,7 +650,7 @@
       "translation_en": "and worship"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nGenitiv\nOsnovna riječ: عَبْد (korijen ع – ب – د)",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nGenitiv",
       "lemma": "عَبْد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -659,7 +659,7 @@
       "translation_en": "your male slaves"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nـنِى = zamjenica „mene“, „me“\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: عَبَدَ (korijen ع – ب – د)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nـنِى = zamjenica „mene“, „me“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَبَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -668,7 +668,7 @@
       "translation_en": "(for) they worship Me"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\nOsnovna riječ: عَبْد (korijen ع – ب – د)",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "عَبْد",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -677,7 +677,7 @@
       "translation_en": "His slave"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nNominativ\nOsnovna riječ: عَبْد (korijen ع – ب – د)",
+      "description_bh": "وَ = veznik „i“ / „a“\nNominativ",
       "lemma": "عَبْد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -686,7 +686,7 @@
       "translation_en": "And (the) slaves"
     },
     {
-      "description_bh": "ـتَ = „ti“ (m. r., perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: عَبَّد (korijen ع – ب – د)\nGlas د se u izgovoru stapa sa ت.",
+      "description_bh": "ـتَ = „ti“ (m. r., perfekt)\nPerfekt (prošlo vrijeme)\nGlas د se u izgovoru stapa sa ت.",
       "lemma": "عَبَّد",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -695,7 +695,7 @@
       "translation_en": "you have enslaved"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـِى = zamjenica „moj“\nGenitiv\nOsnovna riječ: عَبْد (korijen ع – ب – د)",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـِى = zamjenica „moj“\nGenitiv",
       "lemma": "عَبْد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -704,7 +704,7 @@
       "translation_en": "with My slaves"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\nOsnovna riječ: عَبْد (korijen ع – ب – د)",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "عَبْد",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -713,7 +713,7 @@
       "translation_en": "His servants"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: عَبَدَ (korijen ع – ب – د)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَبَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -722,7 +722,7 @@
       "translation_en": "worship"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperativ (zapovijed)\nOsnovna riječ: عَبَدَ (korijen ع – ب – د)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperativ (zapovijed)",
       "lemma": "عَبَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -731,7 +731,7 @@
       "translation_en": "and worship Him"
     },
     {
-      "description_bh": "يَا = čestica dozivanja („o“)\nـِى = zamjenica „moj“\nOsnovna riječ: عَبْد (korijen ع – ب – د)",
+      "description_bh": "يَا = čestica dozivanja („o“)\nـِى = zamjenica „moj“",
       "lemma": "عَبْد",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -740,7 +740,7 @@
       "translation_en": "O My servants"
     },
     {
-      "description_bh": "Genitiv, neodređeno (tanvin)\nOsnovna riječ: عَبْد (korijen ع – ب – د)",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "عَبْد",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -749,7 +749,7 @@
       "translation_en": "slave"
     },
     {
-      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nGenitiv\nOsnovna riječ: عَبْد (korijen ع – ب – د)",
+      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nGenitiv",
       "lemma": "عَبْد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -758,7 +758,7 @@
       "translation_en": "Our slaves"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nGenitiv\nOsnovna riječ: عَبْد (korijen ع – ب – د)",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "عَبْد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -767,7 +767,7 @@
       "translation_en": "the servants"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)\nOsnovna riječ: عَبَدَ (korijen ع – ب – د)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)",
       "lemma": "عَبَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -776,7 +776,7 @@
       "translation_en": "worship"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nـنِى = zamjenica „mene“, „me“\nImperativ (zapovijed)\nOsnovna riječ: عَبَدَ (korijen ع – ب – د)",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nـنِى = zamjenica „mene“, „me“\nImperativ (zapovijed)",
       "lemma": "عَبَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -785,7 +785,7 @@
       "translation_en": "you worship Me"
     },
     {
-      "description_bh": "Akuzativ\nOsnovna riječ: عَبْد (korijen ع – ب – د)\nNpr. عِبَادَ ٱللَّهِ = „Allahovi robovi“.",
+      "description_bh": "Akuzativ\nNpr. عِبَادَ ٱللَّهِ = „Allahovi robovi“.",
       "lemma": "عَبْد",
       "occurrences": 6,
       "part_of_speech": "N",
@@ -794,7 +794,7 @@
       "translation_en": "(the) slaves"
     },
     {
-      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـنَا = zamjenica „nas“, „naš“\nGenitiv\nOsnovna riječ: عَبْد (korijen ع – ب – د)",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـنَا = zamjenica „nas“, „naš“\nGenitiv",
       "lemma": "عَبْد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -803,7 +803,7 @@
       "translation_en": "for Our slaves"
     },
     {
-      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nAkuzativ\nOsnovna riječ: عَبْد (korijen ع – ب – د)",
+      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nAkuzativ",
       "lemma": "عَبْد",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -812,7 +812,7 @@
       "translation_en": "Our slave"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nNominativ\nOsnovna riječ: عَبْد (korijen ع – ب – د)",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "عَبْد",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -821,7 +821,7 @@
       "translation_en": "slave"
     },
     {
-      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nAkuzativ\nOsnovna riječ: عَبْد (korijen ع – ب – د)",
+      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nAkuzativ",
       "lemma": "عَبْد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -830,7 +830,7 @@
       "translation_en": "Our slave"
     },
     {
-      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nAkuzativ\nOsnovna riječ: عَبْد (korijen ع – ب – د)",
+      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nAkuzativ",
       "lemma": "عَبْد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -839,7 +839,7 @@
       "translation_en": "Our slaves"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)\nOsnovna riječ: عَبَدَ (korijen ع – ب – د)\nKesra na kraju je zbog spajanja s idućom riječju (nije ženski rod).",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)\nKesra na kraju je zbog spajanja s idućom riječju (nije ženski rod).",
       "lemma": "عَبَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -848,7 +848,7 @@
       "translation_en": "so worship"
     },
     {
-      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperfekt (sadašnje / buduće vrijeme)\nOsnovna riječ: عَبَدَ (korijen ع – ب – د)",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَبَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -857,7 +857,7 @@
       "translation_en": "we worship them"
     },
     {
-      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\nOsnovna riječ: عَبْد (korijen ع – ب – د)",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "عَبْد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -866,7 +866,7 @@
       "translation_en": "in His slaves"
     },
     {
-      "description_bh": "يَا = čestica dozivanja („o“)\nOsnovna riječ: عَبْد (korijen ع – ب – د)\nKesra na kraju zamjenjuje ispušteno ـِى („moji“).",
+      "description_bh": "يَا = čestica dozivanja („o“)\nKesra na kraju zamjenjuje ispušteno ـِى („moji“).",
       "lemma": "عَبْد",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -875,7 +875,7 @@
       "translation_en": "O My slaves"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)\nOsnovna riječ: عَبَدَ (korijen ع – ب – د)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "عَبَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -884,7 +884,7 @@
       "translation_en": "So worship"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ\nOsnovna riječ: عَبْد (korijen ع – ب – د)",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
       "lemma": "عَبْد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -893,7 +893,7 @@
       "translation_en": "His slaves"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nKonjunktiv (mensub)\nOsnovna riječ: عَبَدَ (korijen ع – ب – د)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nKonjunktiv (mensub)",
       "lemma": "عَبَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -911,7 +911,7 @@
       "translation_en": "(to) My slaves"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ\nOsnovna riječ: عَبْد (korijen ع – ب – د)",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
       "lemma": "عَبْد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -920,7 +920,7 @@
       "translation_en": "(for) His slave"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)\nOsnovna riječ: عَبَدَ (korijen ع – ب – د)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)",
       "lemma": "عَبَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -929,7 +929,7 @@
       "translation_en": "But worship Allah"
     },
     {
-      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nGenitiv\nOsnovna riječ: عَبْد (korijen ع – ب – د)",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nGenitiv",
       "lemma": "عَبْد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -938,7 +938,7 @@
       "translation_en": "for (His) slaves"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nGenitiv\nOsnovna riječ: عَبْد (korijen ع – ب – د)",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "عَبْد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -947,7 +947,7 @@
       "translation_en": "(His) slaves"
     },
     {
-      "description_bh": "ـِى = zamjenica „moj“\nGenitiv\nOsnovna riječ: عِبادَت (korijen ع – ب – د)",
+      "description_bh": "ـِى = zamjenica „moj“\nGenitiv",
       "lemma": "عِبادَت",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -956,7 +956,7 @@
       "translation_en": "worship Me"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ\nOsnovna riječ: عَبْد (korijen ع – ب – د)",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
       "lemma": "عَبْد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -965,7 +965,7 @@
       "translation_en": "(to) His slaves "
     },
     {
-      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nGenitiv\nOsnovna riječ: عَبْد (korijen ع – ب – د)",
+      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nGenitiv",
       "lemma": "عَبْد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -974,7 +974,7 @@
       "translation_en": "Our slaves"
     },
     {
-      "description_bh": "Nominativ\nOsnovna riječ: عَبْد (korijen ع – ب – د)",
+      "description_bh": "Nominativ",
       "lemma": "عَبْد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -983,7 +983,7 @@
       "translation_en": "(are) slaves"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)\nOsnovna riječ: عَبَدَ (korijen ع – ب – د)",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
       "lemma": "عَبَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -992,7 +992,7 @@
       "translation_en": "we would not have worshipped them"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nPasiv\nOsnovna riječ: عَبَدَ (korijen ع – ب – د)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nPasiv",
       "lemma": "عَبَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1001,7 +1001,7 @@
       "translation_en": "to be worshipped"
     },
     {
-      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: عَبْد (korijen ع – ب – د)",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "عَبْد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1010,7 +1010,7 @@
       "translation_en": "a slave"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv\nOsnovna riječ: عابِد (korijen ع – ب – د)",
+      "description_bh": "ٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv",
       "lemma": "عابِد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1019,7 +1019,7 @@
       "translation_en": "(of) the worshippers"
     },
     {
-      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nGenitiv\nOsnovna riječ: عَبْد (korijen ع – ب – د)",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nGenitiv",
       "lemma": "عَبْد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1028,7 +1028,7 @@
       "translation_en": "for the slaves"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)\nOsnovna riječ: عَبَدَ (korijen ع – ب – د)\nـنِ je skraćeno ـنِى („Mene“).",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)\nـنِ je skraćeno ـنِى („Mene“).",
       "lemma": "عَبَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1037,7 +1037,7 @@
       "translation_en": "that they worship Me"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)\nOsnovna riječ: عَبَدَ (korijen ع – ب – د)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "عَبَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1046,7 +1046,7 @@
       "translation_en": "and worship (Him)"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\nOsnovna riječ: عَبْد (korijen ع – ب – د)",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "عَبْد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1055,7 +1055,7 @@
       "translation_en": "His slave"
     },
     {
-      "description_bh": "ـَات = ženski nastavak za množinu\nNeodređeno (tanvin), genitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)\nOsnovna riječ: عابِدَة (korijen ع – ب – د)",
+      "description_bh": "ـَات = ženski nastavak za množinu\nNeodređeno (tanvin), genitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
       "lemma": "عابِدَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1064,7 +1064,7 @@
       "translation_en": "who worship"
     },
     {
-      "description_bh": "ـَيْنِ = dvojina (akuzativ / genitiv)\nOsnovna riječ: عَبْد (korijen ع – ب – د)",
+      "description_bh": "ـَيْنِ = dvojina (akuzativ / genitiv)",
       "lemma": "عَبْد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1073,7 +1073,7 @@
       "translation_en": "two [slaves]"
     },
     {
-      "description_bh": "Nominativ\nOsnovna riječ: عَبْد (korijen ع – ب – د)",
+      "description_bh": "Nominativ",
       "lemma": "عَبْد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1082,7 +1082,7 @@
       "translation_en": "(the) slaves"
     },
     {
-      "description_bh": "ـِى = zamjenica „moj“\nOsnovna riječ: عَبْد (korijen ع – ب – د)",
+      "description_bh": "ـِى = zamjenica „moj“",
       "lemma": "عَبْد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1091,7 +1091,7 @@
       "translation_en": "My slaves"
     },
     {
-      "description_bh": "Akuzativ, neodređeno (tanvin)\nOsnovna riječ: عَبْد (korijen ع – ب – د)",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "عَبْد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1100,7 +1100,7 @@
       "translation_en": "A slave"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)\nOsnovna riječ: عَبَدَ (korijen ع – ب – د)",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)",
       "lemma": "عَبَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1109,7 +1109,7 @@
       "translation_en": "to worship"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)\nOsnovna riječ: عَبَدَ (korijen ع – ب – د)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)",
       "lemma": "عَبَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1118,7 +1118,7 @@
       "translation_en": "So let them worship"
     },
     {
-      "description_bh": "Nominativ, neodređeno (tanvin)\nOsnovna riječ: عابِد (korijen ع – ب – د)",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "عابِد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1127,7 +1127,7 @@
       "translation_en": "a worshipper"
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)\nOsnovna riječ: عَبَدَ (korijen ع – ب – د)",
+      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "عَبَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
