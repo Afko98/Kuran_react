@@ -1,610 +1,610 @@
 {
-  "description_bh": "",
+  "description_bh": "Osnovno značenje: spriječiti nered i postaviti nešto kako treba.\nOdatle: حَكَمَ (suditi), حُكْم (sud, propis), حِكْمَة (mudrost), حَكِيم (mudar), مُحْكَم (jasan, čvrsto uređen).",
   "id": 44,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "Kao Allahovo ime; za Kur'an i stvari: „pun mudrosti“.",
       "lemma": "حَكِيم",
-      "translation_bh": ""
+      "translation_bh": "Mudri"
     },
     {
       "description_bh": "",
       "lemma": "حَكَمَ",
-      "translation_bh": ""
+      "translation_bh": "suditi, presuditi"
     },
     {
       "description_bh": "",
       "lemma": "حِكْمَة",
-      "translation_bh": ""
+      "translation_bh": "mudrost"
     },
     {
       "description_bh": "",
       "lemma": "حُكّام",
-      "translation_bh": ""
+      "translation_bh": "sudije, vlasti"
     },
     {
       "description_bh": "",
       "lemma": "مُحْكَمَة",
-      "translation_bh": ""
+      "translation_bh": "jasna, nedvosmislena"
     },
     {
-      "description_bh": "",
+      "description_bh": "Zavisi od konteksta: „presuda“, „vlast“, „propis“ ili „mudrost“.",
       "lemma": "حُكْم",
-      "translation_bh": ""
+      "translation_bh": "sud, presuda, propis"
     },
     {
       "description_bh": "",
       "lemma": "حَكَم",
-      "translation_bh": ""
+      "translation_bh": "sudija, posrednik"
     },
     {
-      "description_bh": "",
+      "description_bh": "VI glagolska vrsta.",
       "lemma": "يَتَحاكَمُ",
-      "translation_bh": ""
+      "translation_bh": "tražiti presudu"
     },
     {
-      "description_bh": "",
+      "description_bh": "II glagolska vrsta.",
       "lemma": "يُحَكِّمُ",
-      "translation_bh": ""
+      "translation_bh": "uzeti za sudiju"
     },
     {
       "description_bh": "",
       "lemma": "حاكِم",
-      "translation_bh": ""
+      "translation_bh": "sudija"
     },
     {
-      "description_bh": "",
+      "description_bh": "IV glagolska vrsta (أَحْكَمَ).",
       "lemma": "أُحْكِمَتْ",
-      "translation_bh": ""
+      "translation_bh": "učvrstiti, savršeno urediti"
     },
     {
       "description_bh": "",
       "lemma": "أَحْكَم",
-      "translation_bh": ""
+      "translation_bh": "najpravedniji sudija"
     }
   ],
   "root": "حكم",
-  "translation_bh": "",
+  "translation_bh": "presuđivanje; mudrost",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "حَكِيم",
       "occurrences": 33,
       "part_of_speech": "N",
       "text": "ٱلْحَكِيمُ",
-      "translation_bh": "",
+      "translation_bh": "Mudri",
       "translation_en": "the All-Wise"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "حَكَمَ",
       "occurrences": 10,
       "part_of_speech": "V",
       "text": "يَحْكُمُ",
-      "translation_bh": "",
+      "translation_bh": "sudit će",
       "translation_en": "will judge"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nAkuzativ",
       "lemma": "حِكْمَة",
       "occurrences": 9,
       "part_of_speech": "N",
       "text": "وَٱلْحِكْمَةَ",
-      "translation_bh": "",
+      "translation_bh": "i mudrost",
       "translation_en": "and the wisdom"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "حُكّام",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْحُكَّامِ",
-      "translation_bh": "",
+      "translation_bh": "sudijama",
       "translation_en": "the authorities"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "حَكِيم",
       "occurrences": 14,
       "part_of_speech": "N",
       "text": "حَكِيمٌ",
-      "translation_bh": "",
+      "translation_bh": "Mudar",
       "translation_en": "All-Wise"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
       "lemma": "حَكَمَ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "لِيَحْكُمَ",
-      "translation_bh": "",
+      "translation_bh": "da sudi",
       "translation_en": "to judge"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "حَكِيم",
       "occurrences": 21,
       "part_of_speech": "N",
       "text": "حَكِيمٌۭ",
-      "translation_bh": "",
+      "translation_bh": "Mudar",
       "translation_en": "All-Wise"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nGenitiv",
       "lemma": "حِكْمَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلْحِكْمَةِ",
-      "translation_bh": "",
+      "translation_bh": "i mudrosti",
       "translation_en": "and [the] wisdom"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "حِكْمَة",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "ٱلْحِكْمَةَ",
-      "translation_bh": "",
+      "translation_bh": "mudrost",
       "translation_en": "[the] wisdom"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\nMisli se na ajete čije je značenje nedvosmisleno (3:7).",
       "lemma": "مُحْكَمَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُّحْكَمَـٰتٌ",
-      "translation_bh": "",
+      "translation_bh": "jasni",
       "translation_en": "absolutely clear "
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nأَ / أُ = prefiks 1. lica jednine („ja“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "حَكَمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَأَحْكُمُ",
-      "translation_bh": "",
+      "translation_bh": "pa ću presuditi",
       "translation_en": "and I will judge"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "حَكِيم",
       "occurrences": 9,
       "part_of_speech": "N",
       "text": "ٱلْحَكِيمِ",
-      "translation_bh": "",
+      "translation_bh": "Mudrog",
       "translation_en": "[the] Wise"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nAkuzativ\nTumači se i kao „vlast“ ili „sposobnost suđenja“.",
       "lemma": "حُكْم",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "وَٱلْحُكْمَ",
-      "translation_bh": "",
+      "translation_bh": "i mudrost",
       "translation_en": "and the wisdom"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nGenitiv, neodređeno (tanvin)",
       "lemma": "حِكْمَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَحِكْمَةٍۢ",
-      "translation_bh": "",
+      "translation_bh": "i mudrosti",
       "translation_en": "and wisdom"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "حَكِيم",
       "occurrences": 14,
       "part_of_speech": "N",
       "text": "حَكِيمًۭا",
-      "translation_bh": "",
+      "translation_bh": "Mudar",
       "translation_en": "All-Wise"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "حَكَم",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "حَكَمًۭا",
-      "translation_bh": "",
+      "translation_bh": "sudiju",
       "translation_en": "an arbitrator"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ, neodređeno (tanvin)",
       "lemma": "حَكَم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَحَكَمًۭا",
-      "translation_bh": "",
+      "translation_bh": "i sudiju",
       "translation_en": "and an arbitrator"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)\nPerfekt se uz إِذَا prevodi prezentom.",
       "lemma": "حَكَمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "حَكَمْتُم",
-      "translation_bh": "",
+      "translation_bh": "sudite",
       "translation_en": "you judge"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
       "lemma": "حَكَمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَحْكُمُوا۟",
-      "translation_bh": "",
+      "translation_bh": "sudite",
       "translation_en": "judge"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
       "lemma": "يَتَحاكَمُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَتَحَاكَمُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "da traže presudu",
       "translation_en": "go for judgment"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nـكَ = zamjenica „tebe“, „tvoj“\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
       "lemma": "يُحَكِّمُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُحَكِّمُوكَ",
-      "translation_bh": "",
+      "translation_bh": "uzmu te za sudiju",
       "translation_en": "they make you judge"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "حَكِيم",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "حَكِيمًا",
-      "translation_bh": "",
+      "translation_bh": "Mudar",
       "translation_en": "All-Wise"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
       "lemma": "حَكَمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِتَحْكُمَ",
-      "translation_bh": "",
+      "translation_bh": "da sudiš",
       "translation_en": "so that you may judge"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)",
       "lemma": "حَكَمَ",
       "occurrences": 5,
       "part_of_speech": "V",
       "text": "فَٱحْكُم",
-      "translation_bh": "",
+      "translation_bh": "pa sudi",
       "translation_en": "then judge"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتَ = „ti“ (m. r., perfekt)\nPerfekt (prošlo vrijeme)\nPerfekt se u uslovnoj rečenici prevodi prezentom.",
       "lemma": "حَكَمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "حَكَمْتَ",
-      "translation_bh": "",
+      "translation_bh": "sudiš",
       "translation_en": "you judge"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nـكَ = zamjenica „tebe“, „tvoj“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يُحَكِّمُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُحَكِّمُونَكَ",
-      "translation_bh": "",
+      "translation_bh": "uzimaju te za sudiju",
       "translation_en": "they appoint you a judge"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ",
       "lemma": "حُكْم",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "حُكْمُ",
-      "translation_bh": "",
+      "translation_bh": "propis",
       "translation_en": "(is the) Command"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nUz لَمْ: „ne sudi“.",
       "lemma": "حَكَمَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "يَحْكُم",
-      "translation_bh": "",
+      "translation_bh": "sudi",
       "translation_en": "judge"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nGlagol je u jednini jer stoji ispred subjekta.",
       "lemma": "حَكَمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَلْيَحْكُمْ",
-      "translation_bh": "",
+      "translation_bh": "i neka sude",
       "translation_en": "And let judge"
     },
     {
-      "description_bh": "",
+      "description_bh": "Imperativ (zapovijed)",
       "lemma": "حَكَمَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "ٱحْكُم",
-      "translation_bh": "",
+      "translation_bh": "sudi",
       "translation_en": "you judge"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nفَ = veznik „pa“ / „zato“\nAkuzativ",
       "lemma": "حُكْم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَفَحُكْمَ",
-      "translation_bh": "",
+      "translation_bh": "zar sud",
       "translation_en": "Is it then the judgment"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nمَنْ أَحْسَنُ مِنَ ٱللَّهِ حُكْمًا = „ko sudi bolje od Allaha“.",
       "lemma": "حُكْم",
       "occurrences": 7,
       "part_of_speech": "N",
       "text": "حُكْمًۭا",
-      "translation_bh": "",
+      "translation_bh": "u suđenju",
       "translation_en": "(in) judgment"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ\nإِنِ ٱلْحُكْمُ إِلَّا لِلَّهِ = „sud pripada samo Allahu“.",
       "lemma": "حُكْم",
       "occurrences": 6,
       "part_of_speech": "N",
       "text": "ٱلْحُكْمُ",
-      "translation_bh": "",
+      "translation_bh": "sud",
       "translation_en": "(is) the decision"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "حَكَمَ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "يَحْكُمُونَ",
-      "translation_bh": "",
+      "translation_bh": "sude",
       "translation_en": "they judge"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
       "lemma": "حَكَمَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "يَحْكُمَ",
-      "translation_bh": "",
+      "translation_bh": "presudi",
       "translation_en": "judges"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv\nخَيْرُ ٱلْحَـٰكِمِينَ = „najbolji sudija“.",
       "lemma": "حاكِم",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "ٱلْحَـٰكِمِينَ",
-      "translation_bh": "",
+      "translation_bh": "sudija",
       "translation_en": "(of) [the] Judges"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "حَكَمَ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "تَحْكُمُونَ",
-      "translation_bh": "",
+      "translation_bh": "sudite",
       "translation_en": "you judge"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme), pasiv\nŽenski rod jer se odnosi na ajete (11:1).",
       "lemma": "أُحْكِمَتْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أُحْكِمَتْ",
-      "translation_bh": "",
+      "translation_bh": "savršeno su uređeni",
       "translation_en": "are perfected"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "حَكِيم",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "حَكِيمٍ",
-      "translation_bh": "",
+      "translation_bh": "Mudrog",
       "translation_en": "(is) All-Wise"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ",
       "lemma": "أَحْكَم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَحْكَمُ",
-      "translation_bh": "",
+      "translation_bh": "najpravedniji sudija",
       "translation_en": "(are) the Most Just"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nمَنْ أَحْسَنُ مِنَ ٱللَّهِ حُكْمًا = „ko sudi bolje od Allaha“.\nU 13:37 Kur'an je objavljen kao propis, zakon.",
       "lemma": "حُكْم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "حُكْمًا",
-      "translation_bh": "",
+      "translation_bh": "kao propis",
       "translation_en": "(to be) a judgment of authority"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "حُكْم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لِحُكْمِهِۦ ۚ",
-      "translation_bh": "",
+      "translation_bh": "Njegovu sudu",
       "translation_en": "(of) His Judgment"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "حَكَمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَيَحْكُمُ",
-      "translation_bh": "",
+      "translation_bh": "sigurno će presuditi",
       "translation_en": "will surely judge"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nGenitiv",
       "lemma": "حِكْمَة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بِٱلْحِكْمَةِ",
-      "translation_bh": "",
+      "translation_bh": "s mudrošću",
       "translation_en": "with the wisdom"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "حِكْمَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْحِكْمَةِ ۗ",
-      "translation_bh": "",
+      "translation_bh": "mudrosti",
       "translation_en": "the wisdom"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\nU 18:26; drugdje i „Njegovom sudu, odredbi“.",
       "lemma": "حُكْم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "حُكْمِهِۦٓ",
-      "translation_bh": "",
+      "translation_bh": "Njegovoj vlasti",
       "translation_en": "His Commands"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ\nZavisno od ajeta: „mudrost“ ili „vlast“.",
       "lemma": "حُكْم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْحُكْمَ",
-      "translation_bh": "",
+      "translation_bh": "mudrost",
       "translation_en": "[the] wisdom"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـَانِ = dvojina (nominativ)\nImperfekt (sadašnje / buduće vrijeme)\nImperfekt uz إِذْ opisuje prošlost.",
       "lemma": "حَكَمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَحْكُمَانِ",
-      "translation_bh": "",
+      "translation_bh": "njih dvojica su sudili",
       "translation_en": "they judged"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
       "lemma": "حُكْم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لِحُكْمِهِمْ",
-      "translation_bh": "",
+      "translation_bh": "njihovom suđenju",
       "translation_en": "to their judgment"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أُحْكِمَتْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُحْكِمُ",
-      "translation_bh": "",
+      "translation_bh": "učvrsti",
       "translation_en": "Allah will establish"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "حُكْم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِحُكْمِهِۦ ۚ",
-      "translation_bh": "",
+      "translation_bh": "svojim sudom",
       "translation_en": "by His Judgment"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nGenitiv",
       "lemma": "حِكْمَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلْحِكْمَةِ ۚ",
-      "translation_bh": "",
+      "translation_bh": "i mudrosti",
       "translation_en": "and the wisdom"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "حَكَمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَحْكُمُ",
-      "translation_bh": "",
+      "translation_bh": "ćeš suditi",
       "translation_en": "will judge"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nٱلْ = određeni član\nNominativ",
       "lemma": "حُكْم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "فَٱلْحُكْمُ",
-      "translation_bh": "",
+      "translation_bh": "pa sud",
       "translation_en": "So the judgment"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)",
       "lemma": "حَكَمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "حَكَمَ",
-      "translation_bh": "",
+      "translation_bh": "presudio",
       "translation_en": "has judged"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ",
       "lemma": "حُكْم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "فَحُكْمُهُۥٓ",
-      "translation_bh": "",
+      "translation_bh": "presuda o tome",
       "translation_en": "then its ruling"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "مُحْكَمَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُّحْكَمَةٌۭ",
-      "translation_bh": "",
+      "translation_bh": "jasna",
       "translation_en": "precise"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nGenitiv\nUz ٱصْبِرْ: „strpi se do presude Gospodara svoga“.",
       "lemma": "حُكْم",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "لِحُكْمِ",
-      "translation_bh": "",
+      "translation_bh": "na odredbu",
       "translation_en": "for (the) Command"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "حِكْمَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "حِكْمَةٌۢ",
-      "translation_bh": "",
+      "translation_bh": "mudrost",
       "translation_en": "Wisdom"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv\nبِ pojačava potvrdu: أَلَيْسَ … = „zar nije“.",
       "lemma": "أَحْكَم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِأَحْكَمِ",
-      "translation_bh": "",
+      "translation_bh": "najpravedniji",
       "translation_en": "(the) Most Just"
     }
   ]

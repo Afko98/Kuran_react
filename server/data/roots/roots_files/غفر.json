@@ -1,748 +1,748 @@
 {
-  "description_bh": "",
+  "description_bh": "Osnovno značenje: pokriti i zaštititi.\nOdatle: غَفَرَ (oprostiti), مَغْفِرَة (oprost), ٱسْتَغْفَرَ (tražiti oprost), غَفُور i غَفَّار (Onaj Koji mnogo prašta).",
   "id": 41,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "Uz لِ: „oprostiti nekome“.",
       "lemma": "غَفَرَ",
-      "translation_bh": ""
+      "translation_bh": "oprostiti"
     },
     {
       "description_bh": "",
       "lemma": "غَفُور",
-      "translation_bh": ""
+      "translation_bh": "Onaj Koji mnogo prašta"
     },
     {
       "description_bh": "",
       "lemma": "مَغْفِرَة",
-      "translation_bh": ""
+      "translation_bh": "oprost"
     },
     {
-      "description_bh": "",
+      "description_bh": "X glagolska vrsta.",
       "lemma": "اسْتَغْفَرَ",
-      "translation_bh": ""
+      "translation_bh": "tražiti oprost"
     },
     {
       "description_bh": "",
       "lemma": "غُفْران",
-      "translation_bh": ""
+      "translation_bh": "oprost"
     },
     {
       "description_bh": "",
       "lemma": "مُسْتَغْفِر",
-      "translation_bh": ""
+      "translation_bh": "onaj koji traži oprost"
     },
     {
       "description_bh": "",
       "lemma": "غافِر",
-      "translation_bh": ""
+      "translation_bh": "Onaj Koji prašta"
     },
     {
       "description_bh": "",
       "lemma": "اسْتِغْفار",
-      "translation_bh": ""
+      "translation_bh": "traženje oprosta"
     },
     {
-      "description_bh": "",
+      "description_bh": "Intenzivni oblik.",
       "lemma": "غَفّار",
-      "translation_bh": ""
+      "translation_bh": "Onaj Koji uvijek prašta"
     }
   ],
   "root": "غفر",
-  "translation_bh": "",
+  "translation_bh": "oprost, praštanje",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nJusiv jer je odgovor na zapovijed.",
       "lemma": "غَفَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "نَّغْفِرْ",
-      "translation_bh": "",
+      "translation_bh": "oprostit ćemo",
       "translation_en": "We will forgive"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "غَفُور",
       "occurrences": 46,
       "part_of_speech": "N",
       "text": "غَفُورٌۭ",
-      "translation_bh": "",
+      "translation_bh": "Onaj Koji mnogo prašta",
       "translation_en": "(is) Oft-Forgiving"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nGenitiv\nUz ٱشْتَرَىٰ prijedlog بِ označava ono što se daje u zamjenu (2:175).",
       "lemma": "مَغْفِرَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِٱلْمَغْفِرَةِ ۚ",
-      "translation_bh": "",
+      "translation_bh": "za oprost",
       "translation_en": "for [the] forgiveness"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "اسْتَغْفَرَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "وَٱسْتَغْفِرُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i tražite oprost",
       "translation_en": "and ask forgiveness"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nGenitiv",
       "lemma": "مَغْفِرَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلْمَغْفِرَةِ",
-      "translation_bh": "",
+      "translation_bh": "i oprostu",
       "translation_en": "and [the] forgiveness"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "غَفُور",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "غَفُورٌ",
-      "translation_bh": "",
+      "translation_bh": "Onaj Koji mnogo prašta",
       "translation_en": "(is) Oft-Forgiving"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nNominativ, neodređeno (tanvin)",
       "lemma": "مَغْفِرَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَمَغْفِرَةٌ",
-      "translation_bh": "",
+      "translation_bh": "i oprost",
       "translation_en": "and (seeking) forgiveness"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "مَغْفِرَة",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "مَّغْفِرَةًۭ",
-      "translation_bh": "",
+      "translation_bh": "oprost",
       "translation_en": "forgiveness"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "غَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَيَغْفِرُ",
-      "translation_bh": "",
+      "translation_bh": "pa će oprostiti",
       "translation_en": "Then, He will forgive"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nAkuzativ\nغُفْرَانَكَ = „molimo Te za oprost“.",
       "lemma": "غُفْران",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "غُفْرَانَكَ",
-      "translation_bh": "",
+      "translation_bh": "oprost Tvoj",
       "translation_en": "(Grant) us Your forgiveness"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)",
       "lemma": "غَفَرَ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "وَٱغْفِرْ",
-      "translation_bh": "",
+      "translation_bh": "i oprosti",
       "translation_en": "and forgive"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)",
       "lemma": "غَفَرَ",
       "occurrences": 6,
       "part_of_speech": "V",
       "text": "فَٱغْفِرْ",
-      "translation_bh": "",
+      "translation_bh": "pa oprosti",
       "translation_en": "so forgive"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)",
       "lemma": "مُسْتَغْفِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلْمُسْتَغْفِرِينَ",
-      "translation_bh": "",
+      "translation_bh": "i one koji traže oprost",
       "translation_en": "and those who seek forgiveness"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
       "lemma": "غَفَرَ",
       "occurrences": 7,
       "part_of_speech": "V",
       "text": "وَيَغْفِرْ",
-      "translation_bh": "",
+      "translation_bh": "i oprostit će",
       "translation_en": "and He will forgive"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "غَفَرَ",
       "occurrences": 8,
       "part_of_speech": "V",
       "text": "يَغْفِرُ",
-      "translation_bh": "",
+      "translation_bh": "oprašta",
       "translation_en": "He forgives"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "مَغْفِرَة",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "مَغْفِرَةٍۢ",
-      "translation_bh": "",
+      "translation_bh": "oprosta",
       "translation_en": "forgiveness"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "اسْتَغْفَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "فَٱسْتَغْفَرُوا۟",
-      "translation_bh": "",
+      "translation_bh": "pa zamole za oprost",
       "translation_en": "then ask forgiveness"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "مَغْفِرَة",
       "occurrences": 10,
       "part_of_speech": "N",
       "text": "مَّغْفِرَةٌۭ",
-      "translation_bh": "",
+      "translation_bh": "oprost",
       "translation_en": "(is) forgiveness"
     },
     {
-      "description_bh": "",
+      "description_bh": "Imperativ (zapovijed)",
       "lemma": "غَفَرَ",
       "occurrences": 7,
       "part_of_speech": "V",
       "text": "ٱغْفِرْ",
-      "translation_bh": "",
+      "translation_bh": "oprosti",
       "translation_en": "forgive"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nNominativ, neodređeno (tanvin)",
       "lemma": "مَغْفِرَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لَمَغْفِرَةٌۭ",
-      "translation_bh": "",
+      "translation_bh": "zaista oprost",
       "translation_en": "certainly forgiveness"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)",
       "lemma": "اسْتَغْفَرَ",
       "occurrences": 5,
       "part_of_speech": "V",
       "text": "وَٱسْتَغْفِرْ",
-      "translation_bh": "",
+      "translation_bh": "i traži oprost",
       "translation_en": "and ask forgiveness"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "غَفُور",
       "occurrences": 19,
       "part_of_speech": "N",
       "text": "غَفُورًۭا",
-      "translation_bh": "",
+      "translation_bh": "Onaj Koji mnogo prašta",
       "translation_en": "Oft-Forgiving"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "غَفُور",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "غَفُورًا",
-      "translation_bh": "",
+      "translation_bh": "Onaj Koji mnogo prašta",
       "translation_en": "Oft-Forgiving"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "غَفَرَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "وَيَغْفِرُ",
-      "translation_bh": "",
+      "translation_bh": "a oprašta",
       "translation_en": "but He forgives"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)",
       "lemma": "اسْتَغْفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَٱسْتَغْفَرَ",
-      "translation_bh": "",
+      "translation_bh": "i zamolio za oprost",
       "translation_en": "and asked forgiveness"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ, neodređeno (tanvin)",
       "lemma": "مَغْفِرَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَمَغْفِرَةًۭ",
-      "translation_bh": "",
+      "translation_bh": "i oprost",
       "translation_en": "and forgiveness"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)",
       "lemma": "اسْتَغْفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَٱسْتَغْفِرِ",
-      "translation_bh": "",
+      "translation_bh": "i traži oprost",
       "translation_en": "And seek forgiveness"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
       "lemma": "اسْتَغْفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَسْتَغْفِرِ",
-      "translation_bh": "",
+      "translation_bh": "zatraži oprost",
       "translation_en": "seeks forgiveness"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
       "lemma": "غَفَرَ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "لِيَغْفِرَ",
-      "translation_bh": "",
+      "translation_bh": "da oprosti",
       "translation_en": "forgive"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "اسْتَغْفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيَسْتَغْفِرُونَهُۥ ۚ",
-      "translation_bh": "",
+      "translation_bh": "i traže od Njega oprost",
       "translation_en": "and seek His forgiveness"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
       "lemma": "غَفَرَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "تَغْفِرْ",
-      "translation_bh": "",
+      "translation_bh": "oprostiš",
       "translation_en": "You forgive"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nNominativ, neodređeno (tanvin)",
       "lemma": "غَفُور",
       "occurrences": 8,
       "part_of_speech": "N",
       "text": "لَغَفُورٌۭ",
-      "translation_bh": "",
+      "translation_bh": "zaista Onaj Koji prašta",
       "translation_en": "[certainly], Oft-Forgiving"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv\nخَيْرُ ٱلْغَـٰفِرِينَ = „Onaj Koji najbolje prašta“.",
       "lemma": "غافِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْغَـٰفِرِينَ",
-      "translation_bh": "",
+      "translation_bh": "onih koji praštaju",
       "translation_en": "(of) Forgivers"
     },
     {
-      "description_bh": "",
+      "description_bh": "سَ = čestica budućeg vremena („će“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), pasiv",
       "lemma": "غَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "سَيُغْفَرُ",
-      "translation_bh": "",
+      "translation_bh": "bit će oprošteno",
       "translation_en": "It will be forgiven"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nNominativ, neodređeno (tanvin)",
       "lemma": "مَغْفِرَة",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "وَمَغْفِرَةٌۭ",
-      "translation_bh": "",
+      "translation_bh": "i oprost",
       "translation_en": "and forgiveness"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "اسْتَغْفَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يَسْتَغْفِرُونَ",
-      "translation_bh": "",
+      "translation_bh": "traže oprost",
       "translation_en": "seek forgiveness"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), pasiv, jusiv (medžzum)",
       "lemma": "غَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُغْفَرْ",
-      "translation_bh": "",
+      "translation_bh": "bit će oprošteno",
       "translation_en": "will be forgiven"
     },
     {
-      "description_bh": "",
+      "description_bh": "Imperativ (zapovijed)",
       "lemma": "اسْتَغْفَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "ٱسْتَغْفِرْ",
-      "translation_bh": "",
+      "translation_bh": "traži oprost",
       "translation_en": "Ask forgiveness"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
       "lemma": "اسْتَغْفَرَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "تَسْتَغْفِرْ",
-      "translation_bh": "",
+      "translation_bh": "tražiš oprost",
       "translation_en": "ask forgiveness"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)\nUz أَن / لَن: „da oprosti“, „neće oprostiti“.",
       "lemma": "غَفَرَ",
       "occurrences": 6,
       "part_of_speech": "V",
       "text": "يَغْفِرَ",
-      "translation_bh": "",
+      "translation_bh": "oprosti",
       "translation_en": "will Allah forgive"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
       "lemma": "اسْتَغْفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَسْتَغْفِرُوا۟",
-      "translation_bh": "",
+      "translation_bh": "traže oprost",
       "translation_en": "they ask forgiveness"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ",
       "lemma": "اسْتِغْفار",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱسْتِغْفَارُ",
-      "translation_bh": "",
+      "translation_bh": "traženje oprosta",
       "translation_en": "(the) asking of forgiveness"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "غَفُور",
       "occurrences": 11,
       "part_of_speech": "N",
       "text": "ٱلْغَفُورُ",
-      "translation_bh": "",
+      "translation_bh": "Onaj Koji mnogo prašta",
       "translation_en": "(is) the Oft-Forgiving"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "اسْتَغْفَرَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "ٱسْتَغْفِرُوا۟",
-      "translation_bh": "",
+      "translation_bh": "tražite oprost",
       "translation_en": "Seek forgiveness"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperativ (zapovijed)",
       "lemma": "اسْتَغْفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَٱسْتَغْفِرُوهُ",
-      "translation_bh": "",
+      "translation_bh": "pa od Njega oprost tražite",
       "translation_en": "So ask forgiveness of Him"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)\nObraćanje ženi (12:29).",
       "lemma": "اسْتَغْفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَٱسْتَغْفِرِى",
-      "translation_bh": "",
+      "translation_bh": "a ti traži oprost",
       "translation_en": "And ask forgiveness"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "اسْتَغْفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَسْتَغْفِرُ",
-      "translation_bh": "",
+      "translation_bh": "tražit ću oprost",
       "translation_en": "I will ask forgiveness"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
       "lemma": "اسْتَغْفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيَسْتَغْفِرُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i da zatraže oprost",
       "translation_en": "and they ask forgiveness"
     },
     {
-      "description_bh": "",
+      "description_bh": "سَ = čestica budućeg vremena („će“)\nأَ / أُ = prefiks 1. lica jednine („ja“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "اسْتَغْفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "سَأَسْتَغْفِرُ",
-      "translation_bh": "",
+      "translation_bh": "molit ću za oprost",
       "translation_en": "I will ask forgiveness"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nNominativ, neodređeno (tanvin)",
       "lemma": "غَفّار",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لَغَفَّارٌۭ",
-      "translation_bh": "",
+      "translation_bh": "zaista Onaj Koji mnogo prašta",
       "translation_en": "the Perpetual Forgiver"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "اسْتَغْفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَسْتَغْفِرُونَ",
-      "translation_bh": "",
+      "translation_bh": "tražite oprost",
       "translation_en": "you ask forgiveness"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme)",
       "lemma": "غَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَغَفَرَ",
-      "translation_bh": "",
+      "translation_bh": "pa je oprostio",
       "translation_en": "Then He forgave"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)",
       "lemma": "مَغْفِرَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِمَغْفِرَةٍۢ",
-      "translation_bh": "",
+      "translation_bh": "s oprostom",
       "translation_en": "of forgiveness"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)",
       "lemma": "غَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "غَفَرَ",
-      "translation_bh": "",
+      "translation_bh": "oprostio je",
       "translation_en": "has forgiven"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme)",
       "lemma": "اسْتَغْفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَٱسْتَغْفَرَ",
-      "translation_bh": "",
+      "translation_bh": "pa je zatražio oprost",
       "translation_en": "and he asked forgiveness"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "غَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَغَفَرْنَا",
-      "translation_bh": "",
+      "translation_bh": "pa smo oprostili",
       "translation_en": "So We forgave"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "غَفّار",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْغَفَّـٰرُ",
-      "translation_bh": "",
+      "translation_bh": "Onaj Koji mnogo prašta",
       "translation_en": "the Oft-Forgiving"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv",
       "lemma": "غافِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "غَافِرِ",
-      "translation_bh": "",
+      "translation_bh": "Onoga Koji prašta",
       "translation_en": "(The) Forgiver"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "اسْتَغْفَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "وَيَسْتَغْفِرُونَ",
-      "translation_bh": "",
+      "translation_bh": "i traže oprost",
       "translation_en": "and ask forgiveness"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "غَفّار",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْغَفَّـٰرِ",
-      "translation_bh": "",
+      "translation_bh": "Onome Koji mnogo prašta",
       "translation_en": "the Oft-Forgiving"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperativ (zapovijed)",
       "lemma": "اسْتَغْفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَٱسْتَغْفِرُوهُ ۗ",
-      "translation_bh": "",
+      "translation_bh": "i od Njega oprost tražite",
       "translation_en": "and ask His forgiveness"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "غَفُور",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "غَفُورٍۢ",
-      "translation_bh": "",
+      "translation_bh": "Onoga Koji prašta",
       "translation_en": "(the) Oft-Forgiving"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "غَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَغْفِرُونَ",
-      "translation_bh": "",
+      "translation_bh": "praštaju",
       "translation_en": "forgive"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)\nPerfekt se u uslovnoj rečenici prevodi prezentom.",
       "lemma": "غَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَغَفَرَ",
-      "translation_bh": "",
+      "translation_bh": "i oprosti",
       "translation_en": "and forgives"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
       "lemma": "غَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَغْفِرُوا۟",
-      "translation_bh": "",
+      "translation_bh": "da oproste",
       "translation_en": "(to) forgive"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
       "lemma": "غَفَرَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "يَغْفِرْ",
-      "translation_bh": "",
+      "translation_bh": "oprostit će",
       "translation_en": "He will forgive"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
       "lemma": "غَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِّيَغْفِرَ",
-      "translation_bh": "",
+      "translation_bh": "da oprosti",
       "translation_en": "That may forgive"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)",
       "lemma": "اسْتَغْفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَٱسْتَغْفِرْ",
-      "translation_bh": "",
+      "translation_bh": "pa traži oprost",
       "translation_en": "so ask forgiveness"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\nوَٰسِعُ ٱلْمَغْفِرَةِ = „Onaj Koji obilno prašta“.",
       "lemma": "مَغْفِرَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْمَغْفِرَةِ ۚ",
-      "translation_bh": "",
+      "translation_bh": "oprosta",
       "translation_en": "(in) forgiveness"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nأَ / أُ = prefiks 1. lica jednine („ja“)\nImperfekt (sadašnje / buduće vrijeme)\nNastavak نَّ pojačava tvrdnju.",
       "lemma": "اسْتَغْفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَأَسْتَغْفِرَنَّ",
-      "translation_bh": "",
+      "translation_bh": "sigurno ću tražiti oprost",
       "translation_en": "Surely I ask forgiveness"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nJusiv jer je odgovor na zapovijed.",
       "lemma": "اسْتَغْفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَسْتَغْفِرْ",
-      "translation_bh": "",
+      "translation_bh": "zatraži oprost",
       "translation_en": "will ask forgiveness"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nـتَ = „ti“ (m. r., perfekt)\nPerfekt (prošlo vrijeme)\nUz سَوَآءٌ: „tražio ti oprost ili ne“.",
       "lemma": "اسْتَغْفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَسْتَغْفَرْتَ",
-      "translation_bh": "",
+      "translation_bh": "tražio ti oprost",
       "translation_en": "whether you ask forgiveness"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
       "lemma": "غَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَتَغْفِرُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i oprostite",
       "translation_en": "and forgive"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
       "lemma": "غَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِتَغْفِرَ",
-      "translation_bh": "",
+      "translation_bh": "da bi oprostio",
       "translation_en": "that You may forgive"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "غَفّار",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "غَفَّارًۭا",
-      "translation_bh": "",
+      "translation_bh": "Onaj Koji mnogo prašta",
       "translation_en": "Oft-Forgiving"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\nوَٰسِعُ ٱلْمَغْفِرَةِ = „Onaj Koji obilno prašta“.",
       "lemma": "مَغْفِرَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْمَغْفِرَةِ",
-      "translation_bh": "",
+      "translation_bh": "oprosta",
       "translation_en": "to forgive"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperativ (zapovijed)",
       "lemma": "اسْتَغْفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَٱسْتَغْفِرْهُ ۚ",
-      "translation_bh": "",
+      "translation_bh": "i od Njega oprost traži",
       "translation_en": "and ask His forgiveness"
     }
   ]

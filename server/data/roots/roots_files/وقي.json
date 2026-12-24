@@ -1,680 +1,680 @@
 {
-  "description_bh": "",
+  "description_bh": "Osnovno značenje: čuvati i štititi se od nečega.\nOdatle: وَقَىٰ (sačuvati), ٱتَّقَىٰ (čuvati se, bojati se Allaha), تَقْوَىٰ (bogobojaznost), تَقِىّ (bogobojazan).",
   "id": 37,
   "lemmas": [
     {
       "description_bh": "",
       "lemma": "مُتَّقي",
-      "translation_bh": ""
+      "translation_bh": "bogobojazan"
     },
     {
-      "description_bh": "",
+      "description_bh": "VIII glagolska vrsta. Doslovno „čuvati se“; uz Allaha znači bojati Ga se i čuvati se Njegove kazne.",
       "lemma": "اتَّقَى",
-      "translation_bh": ""
+      "translation_bh": "bojati se Allaha, čuvati se"
     },
     {
       "description_bh": "",
       "lemma": "تَقْوَى",
-      "translation_bh": ""
+      "translation_bh": "bogobojaznost"
     },
     {
       "description_bh": "",
       "lemma": "وَقَى",
-      "translation_bh": ""
+      "translation_bh": "sačuvati, zaštititi"
     },
     {
       "description_bh": "",
       "lemma": "تُقاة",
-      "translation_bh": ""
+      "translation_bh": "čuvanje, opreznost"
     },
     {
       "description_bh": "",
       "lemma": "تَقِيّ",
-      "translation_bh": ""
+      "translation_bh": "bogobojazan"
     },
     {
       "description_bh": "",
       "lemma": "واق",
-      "translation_bh": ""
+      "translation_bh": "zaštitnik"
     },
     {
       "description_bh": "",
       "lemma": "أَتْقَى",
-      "translation_bh": ""
+      "translation_bh": "najbogobojazniji"
     }
   ],
   "root": "وقي",
-  "translation_bh": "",
+  "translation_bh": "čuvanje, zaštita; bogobojaznost",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv",
       "lemma": "مُتَّقي",
       "occurrences": 7,
       "part_of_speech": "N",
       "text": "لِّلْمُتَّقِينَ",
-      "translation_bh": "",
+      "translation_bh": "bogobojaznima",
       "translation_en": "for the God-conscious"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nUz لَعَلَّ: „da biste bili bogobojazni“; أَفَلَا تَتَّقُونَ = „zar se nećete bojati“.",
       "lemma": "اتَّقَى",
       "occurrences": 19,
       "part_of_speech": "V",
       "text": "تَتَّقُونَ",
-      "translation_bh": "",
+      "translation_bh": "bojite se Allaha",
       "translation_en": "become righteous"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)\nUz Allaha: „pa se bojte Allaha“.",
       "lemma": "اتَّقَى",
       "occurrences": 17,
       "part_of_speech": "V",
       "text": "فَٱتَّقُوا۟",
-      "translation_bh": "",
+      "translation_bh": "pa se čuvajte",
       "translation_en": "then fear"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)\nZamjenica „Mene“ skraćena je na نِ.",
       "lemma": "اتَّقَى",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "فَٱتَّقُونِ",
-      "translation_bh": "",
+      "translation_bh": "i Mene se bojte",
       "translation_en": "fear [Me]"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "اتَّقَى",
       "occurrences": 38,
       "part_of_speech": "V",
       "text": "وَٱتَّقُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i bojte se",
       "translation_en": "And fear"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "اتَّقَى",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "وَٱتَّقَوْا۟",
-      "translation_bh": "",
+      "translation_bh": "i budu bogobojazni",
       "translation_en": "and feared (Allah)"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak muške množine\nNominativ",
       "lemma": "مُتَّقي",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "ٱلْمُتَّقُونَ",
-      "translation_bh": "",
+      "translation_bh": "bogobojazni",
       "translation_en": "(are) the righteous"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)",
       "lemma": "مُتَّقي",
       "occurrences": 23,
       "part_of_speech": "N",
       "text": "ٱلْمُتَّقِينَ",
-      "translation_bh": "",
+      "translation_bh": "bogobojazne",
       "translation_en": "the righteous ones"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nUz لَعَلَّ: „da bi bili bogobojazni“.",
       "lemma": "اتَّقَى",
       "occurrences": 15,
       "part_of_speech": "V",
       "text": "يَتَّقُونَ",
-      "translation_bh": "",
+      "translation_bh": "boje se Allaha",
       "translation_en": "(become) righteous"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)\nPerfekt se u uslovnoj rečenici prevodi prezentom.",
       "lemma": "اتَّقَى",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "ٱتَّقَىٰ ۗ",
-      "translation_bh": "",
+      "translation_bh": "bude bogobojazan",
       "translation_en": "fears (Allah)"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nOblik se ne mijenja po padežima.",
       "lemma": "تَقْوَى",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلتَّقْوَىٰ ۚ",
-      "translation_bh": "",
+      "translation_bh": "bogobojaznost",
       "translation_en": "(is) righteousness"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)\nZamjenica „Mene“ skraćena je na نِ.",
       "lemma": "اتَّقَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَٱتَّقُونِ",
-      "translation_bh": "",
+      "translation_bh": "i Mene se bojte",
       "translation_en": "And fear Me"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = zamjenica „nas“, „naš“\nImperativ (zapovijed)",
       "lemma": "وَقَى",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "وَقِنَا",
-      "translation_bh": "",
+      "translation_bh": "i sačuvaj nas",
       "translation_en": "and save us"
     },
     {
-      "description_bh": "",
+      "description_bh": "Imperativ (zapovijed)",
       "lemma": "اتَّقَى",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "ٱتَّقِ",
-      "translation_bh": "",
+      "translation_bh": "boj se",
       "translation_en": "Fear"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nU uslovnoj rečenici: „budu bogobojazni“.",
       "lemma": "اتَّقَى",
       "occurrences": 8,
       "part_of_speech": "V",
       "text": "ٱتَّقَوْا۟",
-      "translation_bh": "",
+      "translation_bh": "bojali su se Allaha",
       "translation_en": "fear (Allah)"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "اتَّقَى",
       "occurrences": 8,
       "part_of_speech": "V",
       "text": "وَتَتَّقُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i budete bogobojazni",
       "translation_en": "and be righteous"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nأَقْرَبُ لِلتَّقْوَىٰ = „bliže bogobojaznosti“.",
       "lemma": "تَقْوَى",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "لِلتَّقْوَىٰ ۚ",
-      "translation_bh": "",
+      "translation_bh": "bogobojaznosti",
       "translation_en": "to [the] righteousness"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "اتَّقَى",
       "occurrences": 14,
       "part_of_speech": "V",
       "text": "ٱتَّقُوا۟",
-      "translation_bh": "",
+      "translation_bh": "bojte se",
       "translation_en": "Fear"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
       "lemma": "اتَّقَى",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "وَلْيَتَّقِ",
-      "translation_bh": "",
+      "translation_bh": "i neka se boji",
       "translation_en": "and let him fear"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nUz مِنْهُمْ (3:28): „da se od njih čuvate“.",
       "lemma": "اتَّقَى",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "تَتَّقُوا۟",
-      "translation_bh": "",
+      "translation_bh": "budete bogobojazni",
       "translation_en": "you fear"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nInfinitiv koji pojačava glagol (3:28).",
       "lemma": "تُقاة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "تُقَىٰةًۭ ۗ",
-      "translation_bh": "",
+      "translation_bh": "iz opreza",
       "translation_en": "(as) a precaution"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)",
       "lemma": "اتَّقَى",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "وَٱتَّقَىٰ",
-      "translation_bh": "",
+      "translation_bh": "i bude bogobojazan",
       "translation_en": "and fears (Allah)"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\nحَقَّ تُقَاتِهِۦ = „istinski, kako Ga se treba bojati“ (3:102).",
       "lemma": "تَقِيّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "تُقَاتِهِۦ",
-      "translation_bh": "",
+      "translation_bh": "bojazni od Njega",
       "translation_en": "(that) He (should) be feared"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv\nPrijedlog بِ dolazi uz عَلِيم (onaj koji dobro zna).",
       "lemma": "مُتَّقي",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بِٱلْمُتَّقِينَ",
-      "translation_bh": "",
+      "translation_bh": "bogobojazne",
       "translation_en": "of the God-fearing"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv",
       "lemma": "مُتَّقي",
       "occurrences": 11,
       "part_of_speech": "N",
       "text": "لِلْمُتَّقِينَ",
-      "translation_bh": "",
+      "translation_bh": "bogobojaznima",
       "translation_en": "for the pious"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = zamjenica „nas“, „naš“\nImperativ (zapovijed)",
       "lemma": "وَقَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَقِنَا",
-      "translation_bh": "",
+      "translation_bh": "pa nas sačuvaj",
       "translation_en": "so save us"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
       "lemma": "اتَّقَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَلْيَتَّقُوا۟",
-      "translation_bh": "",
+      "translation_bh": "pa neka se boje",
       "translation_en": "So let them fear"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)\nPerfekt se u uslovnoj rečenici prevodi prezentom.",
       "lemma": "اتَّقَى",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "ٱتَّقَىٰ",
-      "translation_bh": "",
+      "translation_bh": "bude bogobojazan",
       "translation_en": "fears (Allah)"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član",
       "lemma": "تَقْوَى",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَٱلتَّقْوَىٰ ۖ",
-      "translation_bh": "",
+      "translation_bh": "i bogobojaznost",
       "translation_en": "and [the] piety"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nأَقْرَبُ لِلتَّقْوَىٰ = „bliže bogobojaznosti“.",
       "lemma": "تَقْوَى",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لِلتَّقْوَىٰ ۖ",
-      "translation_bh": "",
+      "translation_bh": "bogobojaznosti",
       "translation_en": "to [the] piety"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nU uslovnoj rečenici: „budu bogobojazni“.",
       "lemma": "اتَّقَى",
       "occurrences": 5,
       "part_of_speech": "V",
       "text": "ٱتَّقَوا۟",
-      "translation_bh": "",
+      "translation_bh": "bojali su se Allaha",
       "translation_en": "they fear (Allah)"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nUz لَعَلَّ: „da bi bili bogobojazni“.",
       "lemma": "اتَّقَى",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يَتَّقُونَ ۗ",
-      "translation_bh": "",
+      "translation_bh": "boje se Allaha",
       "translation_en": "(are) God conscious"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperativ (zapovijed)",
       "lemma": "اتَّقَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَٱتَّقُوهُ ۚ",
-      "translation_bh": "",
+      "translation_bh": "i bojte Ga se",
       "translation_en": "and fear Him"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nOblik se ne mijenja po padežima.",
       "lemma": "تَقْوَى",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "ٱلتَّقْوَىٰ",
-      "translation_bh": "",
+      "translation_bh": "bogobojaznost",
       "translation_en": "(of) [the] righteousness "
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nلِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
       "lemma": "اتَّقَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَلِتَتَّقُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i da biste bili bogobojazni",
       "translation_en": "and that you may fear"
     },
     {
-      "description_bh": "",
+      "description_bh": "Neodređeno (tanvin)",
       "lemma": "تَقْوَى",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "تَقْوَىٰ",
-      "translation_bh": "",
+      "translation_bh": "bogobojaznost",
       "translation_en": "righteousness"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nUz لَعَلَّ: „da bi bili bogobojazni“.",
       "lemma": "اتَّقَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَتَّقُونَ ۚ",
-      "translation_bh": "",
+      "translation_bh": "boje se Allaha",
       "translation_en": "they should fear"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nJusiv u uslovnoj rečenici.",
       "lemma": "اتَّقَى",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "يَتَّقِ",
-      "translation_bh": "",
+      "translation_bh": "boji se",
       "translation_en": "fears Allah"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nU uslovnoj rečenici: „budu bogobojazni“.",
       "lemma": "اتَّقَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱتَّقَوْا۟ ۗ",
-      "translation_bh": "",
+      "translation_bh": "bojali su se Allaha",
       "translation_en": "fear Allah"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "واق",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "وَاقٍۢ",
-      "translation_bh": "",
+      "translation_bh": "zaštitnika",
       "translation_en": "defender"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak muške množine\nNominativ",
       "lemma": "مُتَّقي",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْمُتَّقُونَ ۖ",
-      "translation_bh": "",
+      "translation_bh": "bogobojazni",
       "translation_en": "(to) the righteous"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nU uslovnoj rečenici: „budu bogobojazni“.",
       "lemma": "اتَّقَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱتَّقَوا۟ ۖ",
-      "translation_bh": "",
+      "translation_bh": "bojali su se Allaha",
       "translation_en": "(are) righteous"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "وَقَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَقِيكُمُ",
-      "translation_bh": "",
+      "translation_bh": "čuva vas",
       "translation_en": "to protect you"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "وَقَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَقِيكُم",
-      "translation_bh": "",
+      "translation_bh": "čuvaju vas",
       "translation_en": "to protect you"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "تَقِيّ",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "تَقِيًّۭا",
-      "translation_bh": "",
+      "translation_bh": "bogobojazan",
       "translation_en": "righteous"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nأَقْرَبُ لِلتَّقْوَىٰ = „bliže bogobojaznosti“.",
       "lemma": "تَقْوَى",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لِلتَّقْوَىٰ",
-      "translation_bh": "",
+      "translation_bh": "bogobojaznosti",
       "translation_en": "(is) for the righteous[ness]"
     },
     {
-      "description_bh": "",
+      "description_bh": "Neodređeno (tanvin)",
       "lemma": "تَقْوَى",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "تَقْوَى",
-      "translation_bh": "",
+      "translation_bh": "bogobojaznost",
       "translation_en": "(the) piety"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
       "lemma": "اتَّقَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيَتَّقْهِ",
-      "translation_bh": "",
+      "translation_bh": "i boji Ga se",
       "translation_en": "and (is) conscious of Him"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak muške množine\nNominativ",
       "lemma": "مُتَّقي",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْمُتَّقُونَ ۚ",
-      "translation_bh": "",
+      "translation_bh": "bogobojazni",
       "translation_en": "(to) the righteous"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperativ (zapovijed)",
       "lemma": "اتَّقَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَٱتَّقُوهُ ۖ",
-      "translation_bh": "",
+      "translation_bh": "i bojte Ga se",
       "translation_en": "and fear Him"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperativ (zapovijed)",
       "lemma": "اتَّقَى",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "وَٱتَّقُوهُ",
-      "translation_bh": "",
+      "translation_bh": "i bojte Ga se",
       "translation_en": "and fear Him"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)\nـتُنَّ = „vi“ (ž. r.); obraćanje Poslanikovim ženama (33:32).",
       "lemma": "اتَّقَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱتَّقَيْتُنَّ",
-      "translation_bh": "",
+      "translation_bh": "bojite se Allaha",
       "translation_en": "you fear (Allah)"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)",
       "lemma": "اتَّقَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَٱتَّقِ",
-      "translation_bh": "",
+      "translation_bh": "i boj se",
       "translation_en": "and fear"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَ = nastavak ženske množine\nImperativ (zapovijed)\nObraćanje ženama.",
       "lemma": "اتَّقَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَٱتَّقِينَ",
-      "translation_bh": "",
+      "translation_bh": "i bojte se",
       "translation_en": "And fear"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nU 39:24 znači da se licem brani od patnje.",
       "lemma": "اتَّقَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَتَّقِى",
-      "translation_bh": "",
+      "translation_bh": "zaklanja se",
       "translation_en": "will shield"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperativ (zapovijed)",
       "lemma": "وَقَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَقِهِمْ",
-      "translation_bh": "",
+      "translation_bh": "i sačuvaj ih",
       "translation_en": "and save them (from)"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperativ (zapovijed)",
       "lemma": "وَقَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَقِهِمُ",
-      "translation_bh": "",
+      "translation_bh": "i sačuvaj ih",
       "translation_en": "And protect them"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nJusiv u uslovnoj rečenici.",
       "lemma": "وَقَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَقِ",
-      "translation_bh": "",
+      "translation_bh": "sačuvaš",
       "translation_en": "you protect"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
       "lemma": "وَقَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَوَقَىٰهُ",
-      "translation_bh": "",
+      "translation_bh": "pa ga je sačuvao",
       "translation_en": "So Allah protected him"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
       "lemma": "وَقَى",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "وَوَقَىٰهُمْ",
-      "translation_bh": "",
+      "translation_bh": "i sačuvao ih je",
       "translation_en": "And He will protect them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ",
       "lemma": "تَقْوَى",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "تَقْوَىٰهُمْ",
-      "translation_bh": "",
+      "translation_bh": "njihovu bogobojaznost",
       "translation_en": "their righteousness"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nNominativ",
       "lemma": "أَتْقَى",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَتْقَىٰكُمْ ۚ",
-      "translation_bh": "",
+      "translation_bh": "najbogobojazniji među vama",
       "translation_en": "(is the) most righteous of you"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = zamjenica „nas“, „naš“\nPerfekt (prošlo vrijeme)",
       "lemma": "وَقَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَوَقَىٰنَا",
-      "translation_bh": "",
+      "translation_bh": "i sačuvao nas je",
       "translation_en": "and protected us"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)\nPerfekt se u uslovnoj rečenici prevodi prezentom.",
       "lemma": "اتَّقَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱتَّقَىٰٓ",
-      "translation_bh": "",
+      "translation_bh": "bude bogobojazan",
       "translation_en": "fears"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), pasiv, jusiv (medžzum)",
       "lemma": "وَقَى",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يُوقَ",
-      "translation_bh": "",
+      "translation_bh": "bude sačuvan",
       "translation_en": "is saved"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "وَقَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "قُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "sačuvajte",
       "translation_en": "Protect"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
       "lemma": "وَقَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَوَقَىٰهُمُ",
-      "translation_bh": "",
+      "translation_bh": "pa ih je sačuvao",
       "translation_en": "But will protect them"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nAkuzativ\nZamjenica se odnosi na dušu (نَفْس).",
       "lemma": "تَقْوَى",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَتَقْوَىٰهَا",
-      "translation_bh": "",
+      "translation_bh": "i njenu bogobojaznost",
       "translation_en": "and its righteousness"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član",
       "lemma": "أَتْقَى",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْأَتْقَى",
-      "translation_bh": "",
+      "translation_bh": "najbogobojazniji",
       "translation_en": "the righteous"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nPrijedlog بِ dolazi uz أَمَرَ (narediti).",
       "lemma": "تَقْوَى",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِٱلتَّقْوَىٰٓ",
-      "translation_bh": "",
+      "translation_bh": "bogobojaznost",
       "translation_en": "[of the] righteousness"
     }
   ]

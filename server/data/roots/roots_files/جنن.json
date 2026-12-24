@@ -1,572 +1,572 @@
 {
-  "description_bh": "",
+  "description_bh": "Osnovno značenje: sakriti, prekriti.\nOdatle: جَنَّة (bašča, Džennet – prekrivena drvećem), جِنّ (džini – skriveni od pogleda), أَجِنَّة (zameci u utrobi), مَجْنُون (lud – prekrivenog razuma), جُنَّة (štit).",
   "id": 46,
   "lemmas": [
     {
       "description_bh": "",
       "lemma": "جَنَّة",
-      "translation_bh": ""
+      "translation_bh": "bašča; Džennet"
     },
     {
       "description_bh": "",
       "lemma": "جَنَّ",
-      "translation_bh": ""
+      "translation_bh": "prekriti (o noći)"
     },
     {
       "description_bh": "",
       "lemma": "جِنّ",
-      "translation_bh": ""
+      "translation_bh": "džini"
     },
     {
-      "description_bh": "",
+      "description_bh": "Zavisi od ajeta.",
       "lemma": "جِنَّة",
-      "translation_bh": ""
+      "translation_bh": "džini; ludilo"
     },
     {
       "description_bh": "",
       "lemma": "مَجْنُون",
-      "translation_bh": ""
+      "translation_bh": "lud, opsjednut"
     },
     {
-      "description_bh": "",
+      "description_bh": "U 27:10 i 28:31 znači vrstu brze zmije.",
       "lemma": "جانّ",
-      "translation_bh": ""
+      "translation_bh": "džin; zmija"
     },
     {
-      "description_bh": "",
+      "description_bh": "Množina od جَنِين.",
       "lemma": "أَجِنَّة",
-      "translation_bh": ""
+      "translation_bh": "zameci"
     },
     {
       "description_bh": "",
       "lemma": "جُنَّة",
-      "translation_bh": ""
+      "translation_bh": "štit, zaklon"
     }
   ],
   "root": "جنن",
-  "translation_bh": "",
+  "translation_bh": "skrivenost, prekrivenost",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "Genitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru), neodređeno (tanvin)",
       "lemma": "جَنَّة",
       "occurrences": 37,
       "part_of_speech": "N",
       "text": "جَنَّـٰتٍۢ",
-      "translation_bh": "",
+      "translation_bh": "bašče",
       "translation_en": "(will be) Gardens"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "جَنَّة",
       "occurrences": 16,
       "part_of_speech": "N",
       "text": "ٱلْجَنَّةَ",
-      "translation_bh": "",
+      "translation_bh": "Džennet",
       "translation_en": "(in) Paradise"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "جَنَّة",
       "occurrences": 6,
       "part_of_speech": "N",
       "text": "ٱلْجَنَّةِ ۖ",
-      "translation_bh": "",
+      "translation_bh": "Dženneta",
       "translation_en": "(of) Paradise"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "جَنَّة",
       "occurrences": 19,
       "part_of_speech": "N",
       "text": "ٱلْجَنَّةِ",
-      "translation_bh": "",
+      "translation_bh": "Dženneta",
       "translation_en": "Paradise"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "جَنَّة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "جَنَّةٍۭ",
-      "translation_bh": "",
+      "translation_bh": "bašče",
       "translation_en": "a garden"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "جَنَّة",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "جَنَّةٌۭ",
-      "translation_bh": "",
+      "translation_bh": "bašča",
       "translation_en": "a garden"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "جَنَّة",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "جَنَّـٰتٌۭ",
-      "translation_bh": "",
+      "translation_bh": "bašče",
       "translation_en": "(are) Gardens"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nGenitiv, neodređeno (tanvin)",
       "lemma": "جَنَّة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَجَنَّةٍ",
-      "translation_bh": "",
+      "translation_bh": "i Džennetu",
       "translation_en": "and a Garden "
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nNominativ, neodređeno (tanvin)",
       "lemma": "جَنَّة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَجَنَّـٰتٌۭ",
-      "translation_bh": "",
+      "translation_bh": "i bašče",
       "translation_en": "and Gardens"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)\nZnači i „džennetske bašče“.",
       "lemma": "جَنَّة",
       "occurrences": 11,
       "part_of_speech": "N",
       "text": "جَنَّـٰتِ",
-      "translation_bh": "",
+      "translation_bh": "bašče",
       "translation_en": "(to) Gardens"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)\nSubjekt je noć (6:76).",
       "lemma": "جَنَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "جَنَّ",
-      "translation_bh": "",
+      "translation_bh": "prekri",
       "translation_en": "covered"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru), neodređeno (tanvin)",
       "lemma": "جَنَّة",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "وَجَنَّـٰتٍۢ",
-      "translation_bh": "",
+      "translation_bh": "i bašče",
       "translation_en": "And gardens"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "جِنّ",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْجِنَّ",
-      "translation_bh": "",
+      "translation_bh": "džine",
       "translation_en": "jinn"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nGenitiv",
       "lemma": "جِنّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلْجِنِّ",
-      "translation_bh": "",
+      "translation_bh": "i džina",
       "translation_en": "and the jinn"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "جِنّ",
       "occurrences": 15,
       "part_of_speech": "N",
       "text": "ٱلْجِنِّ",
-      "translation_bh": "",
+      "translation_bh": "džina",
       "translation_en": "(of) [the] jinn"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "جَنَّة",
       "occurrences": 6,
       "part_of_speech": "N",
       "text": "ٱلْجَنَّةُ",
-      "translation_bh": "",
+      "translation_bh": "Džennet",
       "translation_en": "(is) Paradise"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "جِنَّة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "جِنَّةٍ ۚ",
-      "translation_bh": "",
+      "translation_bh": "ludila",
       "translation_en": "(is) any madness"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "جَنَّة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْجَنَّةَ ۚ",
-      "translation_bh": "",
+      "translation_bh": "Džennet",
       "translation_en": "(is) Paradise"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "جِنَّة",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "ٱلْجِنَّةِ",
-      "translation_bh": "",
+      "translation_bh": "džina",
       "translation_en": "the Jinn"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ",
       "lemma": "جَنَّة",
       "occurrences": 9,
       "part_of_speech": "N",
       "text": "جَنَّـٰتُ",
-      "translation_bh": "",
+      "translation_bh": "bašče",
       "translation_en": "Gardens"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nNominativ, neodređeno (tanvin)",
       "lemma": "مَجْنُون",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "لَمَجْنُونٌۭ",
-      "translation_bh": "",
+      "translation_bh": "zaista lud",
       "translation_en": "(are) surely mad"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nAkuzativ",
       "lemma": "جانّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلْجَآنَّ",
-      "translation_bh": "",
+      "translation_bh": "a džina",
       "translation_en": "And the jinn"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nNominativ",
       "lemma": "جِنّ",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَٱلْجِنُّ",
-      "translation_bh": "",
+      "translation_bh": "i džini",
       "translation_en": "and the jinn"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَيْنِ = dvojina (akuzativ / genitiv)",
       "lemma": "جَنَّة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "جَنَّتَيْنِ",
-      "translation_bh": "",
+      "translation_bh": "dvije bašče",
       "translation_en": "two gardens"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـَيْنِ = dvojina (akuzativ / genitiv)",
       "lemma": "جَنَّة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْجَنَّتَيْنِ",
-      "translation_bh": "",
+      "translation_bh": "obje bašče",
       "translation_en": "(of) the two gardens"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
       "lemma": "جَنَّة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "جَنَّتَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "svoju bašču",
       "translation_en": "his garden"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nAkuzativ",
       "lemma": "جَنَّة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "جَنَّتَكَ",
-      "translation_bh": "",
+      "translation_bh": "svoju bašču",
       "translation_en": "your garden"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nGenitiv",
       "lemma": "جَنَّة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "جَنَّتِكَ",
-      "translation_bh": "",
+      "translation_bh": "tvoje bašče",
       "translation_en": "your garden"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "جَنَّة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْجَنَّةِ ۚ",
-      "translation_bh": "",
+      "translation_bh": "Dženneta",
       "translation_en": "(of) Paradise"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "جِنَّة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "جِنَّةٌۭ",
-      "translation_bh": "",
+      "translation_bh": "ludilo",
       "translation_en": "(is) madness"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "جِنَّة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "جِنَّةٌۢ ۚ",
-      "translation_bh": "",
+      "translation_bh": "ludilo",
       "translation_en": "(is) madness"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ",
       "lemma": "جَنَّة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "جَنَّةُ",
-      "translation_bh": "",
+      "translation_bh": "Džennet",
       "translation_en": "Garden"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv",
       "lemma": "جَنَّة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "جَنَّةِ",
-      "translation_bh": "",
+      "translation_bh": "Dženneta",
       "translation_en": "(of) Garden(s)"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\nBrza, hitra zmija (27:10; 28:31).",
       "lemma": "جانّ",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "جَآنٌّۭ",
-      "translation_bh": "",
+      "translation_bh": "zmija",
       "translation_en": "(were) a snake"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "جِنَّة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "جِنَّةٌۢ ۗ",
-      "translation_bh": "",
+      "translation_bh": "ludilo",
       "translation_en": "(is) madness"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "جِنّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْجِنُّ",
-      "translation_bh": "",
+      "translation_bh": "džini",
       "translation_en": "(to) the jinn"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَانِ = dvojina (nominativ)",
       "lemma": "جَنَّة",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "جَنَّتَانِ",
-      "translation_bh": "",
+      "translation_bh": "dvije bašče",
       "translation_en": "Two gardens"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـَيْنِ = dvojina (akuzativ / genitiv)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv\nبِ označava ono što je zamijenjeno (34:16).",
       "lemma": "جَنَّة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِجَنَّتَيْهِمْ",
-      "translation_bh": "",
+      "translation_bh": "njihove dvije bašče",
       "translation_en": "their two gardens"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "جِنّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْجِنَّ ۖ",
-      "translation_bh": "",
+      "translation_bh": "džine",
       "translation_en": "the jinn"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "جَنَّة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْجَنَّةَ ۖ",
-      "translation_bh": "",
+      "translation_bh": "Džennet",
       "translation_en": "Paradise"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "مَجْنُون",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَّجْنُونٍۭ",
-      "translation_bh": "",
+      "translation_bh": "ludog",
       "translation_en": "mad"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "جِنَّة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْجِنَّةُ",
-      "translation_bh": "",
+      "translation_bh": "džini",
       "translation_en": "the jinn"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nGenitiv",
       "lemma": "جَنَّة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِٱلْجَنَّةِ",
-      "translation_bh": "",
+      "translation_bh": "Džennetom",
       "translation_en": "of Paradise"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "جَنَّة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْجَنَّاتِ ۖ",
-      "translation_bh": "",
+      "translation_bh": "bašča",
       "translation_en": "(of) the Gardens"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "مَجْنُون",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَّجْنُونٌ",
-      "translation_bh": "",
+      "translation_bh": "lud čovjek",
       "translation_en": "a mad man"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "مَجْنُون",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "مَجْنُونٌۭ",
-      "translation_bh": "",
+      "translation_bh": "lud čovjek",
       "translation_en": "a madman"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "مَجْنُون",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَجْنُونٌ",
-      "translation_bh": "",
+      "translation_bh": "lud čovjek",
       "translation_en": "a madman"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "مَجْنُون",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَجْنُونٍ",
-      "translation_bh": "",
+      "translation_bh": "ludog",
       "translation_en": "a madman"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "أَجِنَّة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَجِنَّةٌۭ",
-      "translation_bh": "",
+      "translation_bh": "zameci",
       "translation_en": "fetuses"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "جانّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْجَآنَّ",
-      "translation_bh": "",
+      "translation_bh": "džina",
       "translation_en": "the jinn"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nNominativ\nOvdje je u mushafu napisano sa ت umjesto ة.",
       "lemma": "جَنَّة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَجَنَّتُ",
-      "translation_bh": "",
+      "translation_bh": "i Džennet",
       "translation_en": "and a Garden"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "جُنَّة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "جُنَّةًۭ",
-      "translation_bh": "",
+      "translation_bh": "štitom",
       "translation_en": "(as) a cover"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)\nبِ pojačava negaciju: „nisi lud“.",
       "lemma": "مَجْنُون",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بِمَجْنُونٍۢ",
-      "translation_bh": "",
+      "translation_bh": "lud",
       "translation_en": "a madman"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "جَنَّة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "جَنَّةٍ",
-      "translation_bh": "",
+      "translation_bh": "bašče",
       "translation_en": "a Garden"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ",
       "lemma": "جَنَّة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "جَنَّةَ",
-      "translation_bh": "",
+      "translation_bh": "Džennet",
       "translation_en": "a Garden"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nZavisno od ajeta: „bašču“ ili „Džennet“.",
       "lemma": "جَنَّة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "جَنَّةًۭ",
-      "translation_bh": "",
+      "translation_bh": "bašču",
       "translation_en": "(with) a Garden"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru), neodređeno (tanvin)",
       "lemma": "جَنَّة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَجَنَّـٰتٍ",
-      "translation_bh": "",
+      "translation_bh": "i bašče",
       "translation_en": "And gardens"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِى = zamjenica „moj“",
       "lemma": "جَنَّة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "جَنَّتِى",
-      "translation_bh": "",
+      "translation_bh": "Džennet Moj",
       "translation_en": "My Paradise"
     }
   ]

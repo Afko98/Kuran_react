@@ -1,983 +1,983 @@
 {
-  "description_bh": "",
+  "description_bh": "Osnovno značenje: biti blizu, odmah uz nekoga.\nOdatle: وَلِىّ (zaštitnik, prijatelj), مَوْلَىٰ (gospodar, zaštitnik), وَلَّىٰ (okrenuti), تَوَلَّىٰ (okrenuti se; uzeti za zaštitnika).",
   "id": 42,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "V glagolska vrsta. Zavisi od konteksta: „okrenuti leđa“, „uzeti za prijatelja“ ili „preuzeti vlast“.",
       "lemma": "تَوَلَّى",
-      "translation_bh": ""
+      "translation_bh": "okrenuti se; uzeti za zaštitnika"
     },
     {
-      "description_bh": "",
+      "description_bh": "Množina أَوْلِيَآء.",
       "lemma": "وَلِيّ",
-      "translation_bh": ""
+      "translation_bh": "zaštitnik, prijatelj"
     },
     {
-      "description_bh": "",
+      "description_bh": "II glagolska vrsta.",
       "lemma": "وَلَّى",
-      "translation_bh": ""
+      "translation_bh": "okrenuti"
     },
     {
       "description_bh": "",
       "lemma": "مُوَلِّي",
-      "translation_bh": ""
+      "translation_bh": "onaj koji se okreće"
     },
     {
-      "description_bh": "",
+      "description_bh": "Ima i značenje „rođak“ ili „štićenik“.",
       "lemma": "مَوْلَى",
-      "translation_bh": ""
+      "translation_bh": "zaštitnik, gospodar"
     },
     {
       "description_bh": "",
       "lemma": "أَوْلَى",
-      "translation_bh": ""
+      "translation_bh": "preči, bliži"
     },
     {
       "description_bh": "",
       "lemma": "مَوالِي",
-      "translation_bh": ""
+      "translation_bh": "nasljednici, rođaci"
     },
     {
       "description_bh": "",
       "lemma": "أَوْلَيان",
-      "translation_bh": ""
+      "translation_bh": "dvojica najbližih"
     },
     {
       "description_bh": "",
       "lemma": "وَلايَت",
-      "translation_bh": ""
+      "translation_bh": "zaštita"
     },
     {
       "description_bh": "",
       "lemma": "يَلُ",
-      "translation_bh": ""
+      "translation_bh": "biti blizu"
     },
     {
       "description_bh": "",
       "lemma": "وال",
-      "translation_bh": ""
+      "translation_bh": "zaštitnik"
     }
   ],
   "root": "ولي",
-  "translation_bh": "",
+  "translation_bh": "blizina, zaštita; okretanje",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "تَوَلَّى",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "تَوَلَّيْتُم",
-      "translation_bh": "",
+      "translation_bh": "okrenuli ste se",
       "translation_en": "you turned away"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "تَوَلَّى",
       "occurrences": 6,
       "part_of_speech": "V",
       "text": "تَوَلَّيْتُمْ",
-      "translation_bh": "",
+      "translation_bh": "okrenuli ste se",
       "translation_en": "you turned away"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "وَلِيّ",
       "occurrences": 11,
       "part_of_speech": "N",
       "text": "وَلِىٍّۢ",
-      "translation_bh": "",
+      "translation_bh": "zaštitnika",
       "translation_en": "protector"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
       "lemma": "وَلَّى",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "تُوَلُّوا۟",
-      "translation_bh": "",
+      "translation_bh": "okrenete se",
       "translation_en": "you turn"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nPerfekt se u uslovnoj rečenici prevodi prezentom.",
       "lemma": "تَوَلَّى",
       "occurrences": 19,
       "part_of_speech": "V",
       "text": "تَوَلَّوْا۟",
-      "translation_bh": "",
+      "translation_bh": "okrenu se",
       "translation_en": "they turn away"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)\nمَا وَلَّىٰهُمْ = „šta ih je odvratilo“.",
       "lemma": "وَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَلَّىٰهُمْ",
-      "translation_bh": "",
+      "translation_bh": "odvratilo ih",
       "translation_en": "(has) turned them"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nلَ = čestica potvrde („zaista“, „sigurno“)\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـكَ = zamjenica „tebe“, „tvoj“\nImperfekt (sadašnje / buduće vrijeme)\nNastavak نَّ pojačava tvrdnju.",
       "lemma": "وَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَلَنُوَلِّيَنَّكَ",
-      "translation_bh": "",
+      "translation_bh": "i sigurno ćemo te okrenuti",
       "translation_en": "So We will surely turn you"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)",
       "lemma": "وَلَّى",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "فَوَلِّ",
-      "translation_bh": "",
+      "translation_bh": "pa okreni",
       "translation_en": "So turn"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "وَلَّى",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "فَوَلُّوا۟",
-      "translation_bh": "",
+      "translation_bh": "pa okrenite",
       "translation_en": "[so] turn"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nNominativ\nZamjenica se odnosi na stranu (وِجْهَة), koja je u arapskom ženskog roda.",
       "lemma": "مُوَلِّي",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُوَلِّيهَا ۖ",
-      "translation_bh": "",
+      "translation_bh": "okreće se njemu",
       "translation_en": "turns towards it"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)\nU uslovnoj rečenici; inače „okrenuo se“.",
       "lemma": "تَوَلَّى",
       "occurrences": 8,
       "part_of_speech": "V",
       "text": "تَوَلَّىٰ",
-      "translation_bh": "",
+      "translation_bh": "okrene se",
       "translation_en": "he turns away"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ",
       "lemma": "وَلِيّ",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "وَلِىُّ",
-      "translation_bh": "",
+      "translation_bh": "Zaštitnik",
       "translation_en": "(is the) Protecting Guardian"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
       "lemma": "وَلِيّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَوْلِيَآؤُهُمُ",
-      "translation_bh": "",
+      "translation_bh": "zaštitnici njihovi",
       "translation_en": "their guardians"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ",
       "lemma": "وَلِيّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَلِيُّهُۥ",
-      "translation_bh": "",
+      "translation_bh": "njegov staratelj",
       "translation_en": "his guardian"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nNominativ",
       "lemma": "مَوْلَى",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَوْلَىٰنَا",
-      "translation_bh": "",
+      "translation_bh": "Zaštitnik naš",
       "translation_en": "our Protector"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "تَوَلَّى",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يَتَوَلَّىٰ",
-      "translation_bh": "",
+      "translation_bh": "okreće se",
       "translation_en": "turns away"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ\nZnači i „prijatelji, saveznici“.",
       "lemma": "وَلِيّ",
       "occurrences": 20,
       "part_of_speech": "N",
       "text": "أَوْلِيَآءَ",
-      "translation_bh": "",
+      "translation_bh": "zaštitnike",
       "translation_en": "(as) allies"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ",
       "lemma": "أَوْلَى",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَوْلَى",
-      "translation_bh": "",
+      "translation_bh": "najpreči",
       "translation_en": "the best to claim relationship"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nـكُمْ = zamjenica „vas“, „vaš“\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nMisli se: okrenut će leđa i pobjeći.",
       "lemma": "وَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُوَلُّوكُمُ",
-      "translation_bh": "",
+      "translation_bh": "okrenut će vam",
       "translation_en": "they will turn (towards) you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمَا = zamjenica „njih dvoje“, „njihov“\nNominativ",
       "lemma": "وَلِيّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَلِيُّهُمَا ۗ",
-      "translation_bh": "",
+      "translation_bh": "Zaštitnik njih dvojice",
       "translation_en": "(was) their protector"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nNominativ",
       "lemma": "مَوْلَى",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "مَوْلَىٰكُمْ ۖ",
-      "translation_bh": "",
+      "translation_bh": "vaš Zaštitnik",
       "translation_en": "(is) your Protector"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ\nU 3:175 šejtan plaši svojim pristalicama.",
       "lemma": "وَلِيّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَوْلِيَآءَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "svoje pristalice",
       "translation_en": "(of) his allies"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ",
       "lemma": "مَوالِي",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَوَٰلِىَ",
-      "translation_bh": "",
+      "translation_bh": "nasljednike",
       "translation_en": "heirs"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "وَلِيّ",
       "occurrences": 13,
       "part_of_speech": "N",
       "text": "وَلِيًّۭا",
-      "translation_bh": "",
+      "translation_bh": "zaštitnika",
       "translation_en": "(as) a Protector"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
       "lemma": "وَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نُوَلِّهِۦ",
-      "translation_bh": "",
+      "translation_bh": "prepustit ćemo ga",
       "translation_en": "We will turn him"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ",
       "lemma": "أَوْلَى",
       "occurrences": 7,
       "part_of_speech": "N",
       "text": "أَوْلَىٰ",
-      "translation_bh": "",
+      "translation_bh": "preči",
       "translation_en": "(is) nearer"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "تَوَلَّى",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يَتَوَلَّوْنَ",
-      "translation_bh": "",
+      "translation_bh": "okreću se",
       "translation_en": "they turn away"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ\nZnači i „prijatelji, saveznici“.",
       "lemma": "وَلِيّ",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "أَوْلِيَآءَ ۘ",
-      "translation_bh": "",
+      "translation_bh": "zaštitnike",
       "translation_en": "(as) allies"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ\nZnači i „prijatelji, saveznici“.",
       "lemma": "وَلِيّ",
       "occurrences": 6,
       "part_of_speech": "N",
       "text": "أَوْلِيَآءُ",
-      "translation_bh": "",
+      "translation_bh": "zaštitnici",
       "translation_en": "(are) allies"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
       "lemma": "تَوَلَّى",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يَتَوَلَّهُم",
-      "translation_bh": "",
+      "translation_bh": "uzme ih za zaštitnike",
       "translation_en": "takes them as allies"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nNominativ",
       "lemma": "وَلِيّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَلِيُّكُمُ",
-      "translation_bh": "",
+      "translation_bh": "vaš zaštitnik",
       "translation_en": "your ally"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
       "lemma": "تَوَلَّى",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "يَتَوَلَّ",
-      "translation_bh": "",
+      "translation_bh": "uzme za zaštitnika",
       "translation_en": "takes as an ally"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ\nZnači i „prijatelji, saveznici“.",
       "lemma": "وَلِيّ",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "أَوْلِيَآءَ ۚ",
-      "translation_bh": "",
+      "translation_bh": "zaštitnike",
       "translation_en": "(as) allies"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـَانِ = dvojina (nominativ)\nNominativ",
       "lemma": "أَوْلَيان",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْأَوْلَيَـٰنِ",
-      "translation_bh": "",
+      "translation_bh": "dvojica najbližih",
       "translation_en": "the former two "
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "وَلِيّ",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "وَلِىٌّۭ",
-      "translation_bh": "",
+      "translation_bh": "zaštitnik",
       "translation_en": "any protector"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
       "lemma": "مَوْلَى",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "مَوْلَىٰهُمُ",
-      "translation_bh": "",
+      "translation_bh": "njihov Gospodar",
       "translation_en": "their Protector "
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
       "lemma": "وَلِيّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَوْلِيَآئِهِمْ",
-      "translation_bh": "",
+      "translation_bh": "svojim prijateljima",
       "translation_en": "their friends"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
       "lemma": "وَلِيّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَلِيُّهُم",
-      "translation_bh": "",
+      "translation_bh": "njihov zaštitnik",
       "translation_en": "(will be) their protecting friend"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
       "lemma": "وَلِيّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَوْلِيَآؤُهُم",
-      "translation_bh": "",
+      "translation_bh": "njihovi prijatelji",
       "translation_en": "their friends"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)\nU 6:129 tumači se i kao „dajemo jednima vlast nad drugima“.",
       "lemma": "وَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نُوَلِّى",
-      "translation_bh": "",
+      "translation_bh": "prepuštamo",
       "translation_en": "We make friends"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ\nZnači i „prijatelji, saveznici“.",
       "lemma": "وَلِيّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَوْلِيَآءَ ۗ",
-      "translation_bh": "",
+      "translation_bh": "zaštitnike",
       "translation_en": "any allies"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme)",
       "lemma": "تَوَلَّى",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "فَتَوَلَّىٰ",
-      "translation_bh": "",
+      "translation_bh": "pa se okrenuo",
       "translation_en": "So he turned away"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nNominativ",
       "lemma": "وَلِيّ",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَلِيُّنَا",
-      "translation_bh": "",
+      "translation_bh": "naš Zaštitnik",
       "translation_en": "(are) our Protector"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِى = zamjenica „moj“\nNominativ",
       "lemma": "وَلِيّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَلِـِّۧىَ",
-      "translation_bh": "",
+      "translation_bh": "moj Zaštitnik",
       "translation_en": "my protector"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "تَوَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَتَوَلَّى",
-      "translation_bh": "",
+      "translation_bh": "štiti",
       "translation_en": "protects"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nUz لَا: „ne okrećite im leđa“.",
       "lemma": "وَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُوَلُّوهُمُ",
-      "translation_bh": "",
+      "translation_bh": "okrećete im",
       "translation_en": "turn to them"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
       "lemma": "وَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُوَلِّهِمْ",
-      "translation_bh": "",
+      "translation_bh": "okrene im",
       "translation_en": "turns to them"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "تَوَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَتَوَلَّوا۟",
-      "translation_bh": "",
+      "translation_bh": "sigurno bi se okrenuli",
       "translation_en": "surely they would have turned away"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ\nMisli se na čuvare Časne džamije (8:34).",
       "lemma": "وَلِيّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَوْلِيَآءَهُۥٓ ۚ",
-      "translation_bh": "",
+      "translation_bh": "njene čuvare",
       "translation_en": "its guardians"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ\nMisli se na čuvare Časne džamije (8:34).",
       "lemma": "وَلِيّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَوْلِيَآؤُهُۥٓ",
-      "translation_bh": "",
+      "translation_bh": "njegovi čuvari",
       "translation_en": "its guardians"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nNominativ",
       "lemma": "مَوْلَى",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَوْلَىٰكُمْ ۚ",
-      "translation_bh": "",
+      "translation_bh": "vaš Zaštitnik",
       "translation_en": "(is) your Protector"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član",
       "lemma": "مَوْلَى",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "ٱلْمَوْلَىٰ",
-      "translation_bh": "",
+      "translation_bh": "Zaštitnik",
       "translation_en": "(is) the Protector"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
       "lemma": "وَلايَت",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَلَـٰيَتِهِم",
-      "translation_bh": "",
+      "translation_bh": "njihova zaštita",
       "translation_en": "their protection"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "وَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَلَّيْتُم",
-      "translation_bh": "",
+      "translation_bh": "okrenuli ste se",
       "translation_en": "you turned back"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
       "lemma": "تَوَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيَتَوَلَّوا۟",
-      "translation_bh": "",
+      "translation_bh": "i okrenu se",
       "translation_en": "And they turn away"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nNominativ",
       "lemma": "مَوْلَى",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَوْلَىٰنَا ۚ",
-      "translation_bh": "",
+      "translation_bh": "Zaštitnik naš",
       "translation_en": "(is) our Protector"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "وَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَّوَلَّوْا۟",
-      "translation_bh": "",
+      "translation_bh": "sigurno bi se okrenuli",
       "translation_en": "surely, they would turn"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
       "lemma": "تَوَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَتَوَلَّوْا۟",
-      "translation_bh": "",
+      "translation_bh": "okrenu se",
       "translation_en": "they turn away"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "تَوَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَتَوَلَّوا۟",
-      "translation_bh": "",
+      "translation_bh": "i okrenuše se",
       "translation_en": "and turned away"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "تَوَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَوَلَّوا۟",
-      "translation_bh": "",
+      "translation_bh": "okrenuše se",
       "translation_en": "They turned back"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nـكُمْ = zamjenica „vas“, „vaš“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يَلُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَلُونَكُم",
-      "translation_bh": "",
+      "translation_bh": "koji su vam blizu",
       "translation_en": "(are) close to you"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
       "lemma": "تَوَلَّى",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "تَتَوَلَّوْا۟",
-      "translation_bh": "",
+      "translation_bh": "okrenete se",
       "translation_en": "turn away"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)",
       "lemma": "تَوَلَّى",
       "occurrences": 5,
       "part_of_speech": "V",
       "text": "وَتَوَلَّىٰ",
-      "translation_bh": "",
+      "translation_bh": "i okrenuo se",
       "translation_en": "And he turned away"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِى = zamjenica „moj“\nNominativ",
       "lemma": "وَلِيّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَلِىِّۦ",
-      "translation_bh": "",
+      "translation_bh": "Zaštitnik moj",
       "translation_en": "(are) my Protector"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "وال",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَالٍ",
-      "translation_bh": "",
+      "translation_bh": "zaštitnika",
       "translation_en": "protector"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
       "lemma": "وَلِيّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَلِيُّهُمُ",
-      "translation_bh": "",
+      "translation_bh": "njihov zaštitnik",
       "translation_en": "(is) their ally"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "مَوْلَى",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "مَوْلَىٰهُ",
-      "translation_bh": "",
+      "translation_bh": "svoga gospodara",
       "translation_en": "his master"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "تَوَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَتَوَلَّوْنَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "uzimaju ga za zaštitnika",
       "translation_en": "take him as an ally"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\nOnaj koji ima pravo tražiti odmazdu (17:33).",
       "lemma": "وَلِيّ",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "لِوَلِيِّهِۦ",
-      "translation_bh": "",
+      "translation_bh": "njegovom bližnjem",
       "translation_en": "for his heir"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "وَلَّى",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "وَلَّوْا۟",
-      "translation_bh": "",
+      "translation_bh": "okrenu se",
       "translation_en": "they turn"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـتَ = „ti“ (m. r., perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "وَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَوَلَّيْتَ",
-      "translation_bh": "",
+      "translation_bh": "sigurno bi se okrenuo",
       "translation_en": "you (would) have surely turned back"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ\nU 18:44 tumači se i kao „vlast“.",
       "lemma": "وَلايَت",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْوَلَـٰيَةُ",
-      "translation_bh": "",
+      "translation_bh": "zaštita",
       "translation_en": "the protection"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ\nObjekat uz خِفْتُ („bojim se“).",
       "lemma": "مَوالِي",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْمَوَٰلِىَ",
-      "translation_bh": "",
+      "translation_bh": "rođaka",
       "translation_en": "the successors"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
       "lemma": "تَوَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَوَلَّاهُ",
-      "translation_bh": "",
+      "translation_bh": "uzme ga za zaštitnika",
       "translation_en": "befriends him"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)",
       "lemma": "وَلَّى",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "وَلَّىٰ",
-      "translation_bh": "",
+      "translation_bh": "okrenuo se",
       "translation_en": "he turned back"
     },
     {
-      "description_bh": "",
+      "description_bh": "Imperativ (zapovijed)",
       "lemma": "تَوَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَوَلَّ",
-      "translation_bh": "",
+      "translation_bh": "okreni se",
       "translation_en": "turn away"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)\nU uslovnoj rečenici; inače „okrenuo se“.",
       "lemma": "تَوَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَوَلَّىٰٓ",
-      "translation_bh": "",
+      "translation_bh": "okrene se",
       "translation_en": "he turned back"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـكُمْ = zamjenica „vas“, „vaš“\nNominativ",
       "lemma": "مَوالِي",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَمَوَٰلِيكُمْ ۚ",
-      "translation_bh": "",
+      "translation_bh": "i štićenici vaši",
       "translation_en": "and your friends"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nGenitiv",
       "lemma": "وَلِيّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَوْلِيَآئِكُم",
-      "translation_bh": "",
+      "translation_bh": "prijateljima vašim",
       "translation_en": "your friends"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nUz لَا: „neće okretati leđa“.",
       "lemma": "وَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُوَلُّونَ",
-      "translation_bh": "",
+      "translation_bh": "okrenut će",
       "translation_en": "they would turn"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "تَوَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَتَوَلَّوْا۟",
-      "translation_bh": "",
+      "translation_bh": "pa se okrenuše",
       "translation_en": "So they turned away"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)",
       "lemma": "تَوَلَّى",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "فَتَوَلَّ",
-      "translation_bh": "",
+      "translation_bh": "pa se okreni",
       "translation_en": "So turn away"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)",
       "lemma": "تَوَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَتَوَلَّ",
-      "translation_bh": "",
+      "translation_bh": "i okreni se",
       "translation_en": "So turn away"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "وَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُوَلُّونَ",
-      "translation_bh": "",
+      "translation_bh": "okrenete se",
       "translation_en": "you will turn back"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nNominativ",
       "lemma": "وَلِيّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَوْلِيَآؤُكُمْ",
-      "translation_bh": "",
+      "translation_bh": "zaštitnici vaši",
       "translation_en": "(are) your protectors"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "وَلِيّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَلِىٌّ",
-      "translation_bh": "",
+      "translation_bh": "zaštitnik",
       "translation_en": "(was) a friend"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ\nZnači i „prijatelji, saveznici“.",
       "lemma": "وَلِيّ",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "أَوْلِيَآءَ ۖ",
-      "translation_bh": "",
+      "translation_bh": "zaštitnike",
       "translation_en": "protectors"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "وَلِيّ",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْوَلِىُّ",
-      "translation_bh": "",
+      "translation_bh": "Zaštitnik",
       "translation_en": "(is) the Protector"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "مَوْلَى",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَوْلًى",
-      "translation_bh": "",
+      "translation_bh": "prijatelj, rođak",
       "translation_en": "a relation"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "مَوْلَى",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَّوْلًۭى",
-      "translation_bh": "",
+      "translation_bh": "prijatelj, rođak",
       "translation_en": "a relation"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ\nZnači i „prijatelji, saveznici“.",
       "lemma": "وَلِيّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَوْلِيَآءُ ۚ",
-      "translation_bh": "",
+      "translation_bh": "zaštitnici",
       "translation_en": "protectors"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ",
       "lemma": "مَوْلَى",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَوْلَى",
-      "translation_bh": "",
+      "translation_bh": "Zaštitnik",
       "translation_en": "(is the) Protector"
     },
     {
-      "description_bh": "",
+      "description_bh": "Neodređeno (tanvin)",
       "lemma": "مَوْلَى",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَوْلَىٰ",
-      "translation_bh": "",
+      "translation_bh": "zaštitnika",
       "translation_en": "protector"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nفَأَوْلَىٰ لَهُمْ je prijetnja: „teško njima!“; neki tumače „bolje bi im bilo“.",
       "lemma": "أَوْلَى",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "فَأَوْلَىٰ",
-      "translation_bh": "",
+      "translation_bh": "pa teško",
       "translation_en": "But more appropriate"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "وَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَوَلَّوُا۟",
-      "translation_bh": "",
+      "translation_bh": "sigurno bi okrenuli",
       "translation_en": "surely they would turn"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "وَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيُوَلُّونَ",
-      "translation_bh": "",
+      "translation_bh": "i okrenut će",
       "translation_en": "and they will turn"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nNastavak نَّ pojačava tvrdnju.",
       "lemma": "وَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَيُوَلُّنَّ",
-      "translation_bh": "",
+      "translation_bh": "sigurno će okrenuti",
       "translation_en": "certainly they will turn"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)\nSkraćeno od تَتَوَلَّوْهُمْ.",
       "lemma": "تَوَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَوَلَّوْهُمْ ۚ",
-      "translation_bh": "",
+      "translation_bh": "uzmete ih za prijatelje",
       "translation_en": "you make them allies"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
       "lemma": "تَوَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَتَوَلَّهُمْ",
-      "translation_bh": "",
+      "translation_bh": "uzme ih za prijatelje",
       "translation_en": "makes them allies"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "تَوَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَتَوَلَّوا۟ ۚ",
-      "translation_bh": "",
+      "translation_bh": "i okrenuše se",
       "translation_en": "and turned away"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nفَأَوْلَىٰ لَهُمْ je prijetnja: „teško njima!“; neki tumače „bolje bi im bilo“.",
       "lemma": "أَوْلَى",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "فَأَوْلَىٰٓ",
-      "translation_bh": "",
+      "translation_bh": "pa teško",
       "translation_en": "and woe"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)",
       "lemma": "تَوَلَّى",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "وَتَوَلَّىٰٓ",
-      "translation_bh": "",
+      "translation_bh": "i okrenuo se",
       "translation_en": "and turned away"
     }
   ]

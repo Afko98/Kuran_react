@@ -8,7 +8,7 @@
       "translation_bh": "rekao je"
     },
     {
-      "description_bh": "dolazi od istog korijena kao قَالَ (qāla)\nوَكَانَ قَوْلُهُمْ لَا يَتَفَرَّقُ\n„A njihova riječ se ne razlikuje / ne mijenja“",
+      "description_bh": "povezano s glagolom قَالَ (qāla)\nوَكَانَ قَوْلُهُمْ لَا يَتَفَرَّقُ\n„A njihova riječ se ne razlikuje / ne mijenja“",
       "lemma": "قَوْل",
       "translation_bh": "riječ / govor / izjava"
     },
@@ -164,7 +164,7 @@
       "translation_en": "[so] We said"
     },
     {
-      "description_bh": "يَ = prefiks 3. lice\nقُولُ = korijen glagola\nونَ = sufiks 3. lice množine muškog roda",
+      "description_bh": "يَ = prefiks 3. lice\nقُولُ = glagol\nونَ = sufiks 3. lice množine muškog roda",
       "lemma": "قالَ",
       "occurrences": 48,
       "part_of_speech": "V",
@@ -191,7 +191,7 @@
       "translation_en": "Say"
     },
     {
-      "description_bh": "imperfekt\nتَ = prefiks 2. lice\nقُولُ = korijen glagola\nونَ = sufiks množine muškog roda",
+      "description_bh": "imperfekt\nتَ = prefiks 2. lice\nقُولُ = glagol\nونَ = sufiks množine muškog roda",
       "lemma": "قالَ",
       "occurrences": 6,
       "part_of_speech": "V",
@@ -200,7 +200,7 @@
       "translation_en": "(do) you say"
     },
     {
-      "description_bh": "misli se na dvoje ljudi (muškaraca)\nيَ = prefiks 3. lice\nقُول = korijen glagola / osnova imperfekta\nآ = sufiks dvojine",
+      "description_bh": "misli se na dvoje ljudi (muškaraca)\nيَ = prefiks 3. lice\nقُول = osnova imperfekta\nآ = sufiks dvojine",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -218,7 +218,7 @@
       "translation_en": "say"
     },
     {
-      "description_bh": "وَ = veznik „i“\nقَالَ = korijen glagola u perfektu\nتِ = sufiks 3. lice jednina ženskog roda",
+      "description_bh": "وَ = veznik „i“\nقَالَ = glagol u perfektu\nتِ = sufiks 3. lice jednina ženskog roda",
       "lemma": "قالَ",
       "occurrences": 8,
       "part_of_speech": "V",
@@ -389,7 +389,7 @@
       "translation_en": "And said"
     },
     {
-      "description_bh": "وَ = „i“ (veznik)\nيَ = prefiks 3. lice muškog roda (imperfekt)\nقُول = korijen glagola\nونَ = sufiks množina muškog roda",
+      "description_bh": "وَ = „i“ (veznik)\nيَ = prefiks 3. lice muškog roda (imperfekt)\nقُول = glagol\nونَ = sufiks množina muškog roda",
       "lemma": "قالَ",
       "occurrences": 28,
       "part_of_speech": "V",
@@ -641,7 +641,7 @@
       "translation_en": "And they said"
     },
     {
-      "description_bh": "يَ = prefiks 3. lice\nقُولُ = korijen glagola\nونَ = sufiks 3. lice množine muškog roda",
+      "description_bh": "يَ = prefiks 3. lice\nقُولُ = glagol\nونَ = sufiks 3. lice množine muškog roda",
       "lemma": "قالَ",
       "occurrences": 3,
       "part_of_speech": "V",

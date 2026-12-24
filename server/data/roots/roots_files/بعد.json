@@ -1,391 +1,391 @@
 {
-  "description_bh": "",
+  "description_bh": "Osnovno značenje: biti udaljen, daleko.\nOdatle: بَعْد (poslije), بَعِيد (dalek), بُعْد (udaljenost; propast).",
   "id": 40,
   "lemmas": [
     {
       "description_bh": "",
       "lemma": "بَعْد",
-      "translation_bh": ""
+      "translation_bh": "poslije"
     },
     {
       "description_bh": "",
       "lemma": "بَعِيد",
-      "translation_bh": ""
+      "translation_bh": "dalek"
     },
     {
-      "description_bh": "",
+      "description_bh": "بَعُدَ = biti dalek; بَعِدَ = propasti.",
       "lemma": "بَعُدَتْ",
-      "translation_bh": ""
+      "translation_bh": "biti dalek; propasti"
     },
     {
       "description_bh": "",
       "lemma": "بُعْد",
-      "translation_bh": ""
+      "translation_bh": "udaljenost; propast"
     },
     {
       "description_bh": "",
       "lemma": "مُبْعَد",
-      "translation_bh": ""
+      "translation_bh": "udaljen"
     },
     {
-      "description_bh": "",
+      "description_bh": "III glagolska vrsta.",
       "lemma": "باعِدْ",
-      "translation_bh": ""
+      "translation_bh": "udaljiti"
     }
   ],
   "root": "بعد",
-  "translation_bh": "",
+  "translation_bh": "poslije; udaljenost",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "Genitiv\nمِنۢ بَعْدِ = „poslije, nakon“.",
       "lemma": "بَعْد",
       "occurrences": 82,
       "part_of_speech": "N",
       "text": "بَعْدِ",
-      "translation_bh": "",
+      "translation_bh": "poslije",
       "translation_en": "after"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "بَعْد",
       "occurrences": 12,
       "part_of_speech": "N",
       "text": "بَعْدِهِۦ",
-      "translation_bh": "",
+      "translation_bh": "poslije njega",
       "translation_en": "after him"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ",
       "lemma": "بَعْد",
       "occurrences": 54,
       "part_of_speech": "N",
       "text": "بَعْدَ",
-      "translation_bh": "",
+      "translation_bh": "poslije",
       "translation_en": "after"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِى = zamjenica „moj“\nGenitiv",
       "lemma": "بَعْد",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بَعْدِى",
-      "translation_bh": "",
+      "translation_bh": "poslije mene",
       "translation_en": "after me"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\nSlaže se s imenicom: ضَلَـٰلٍۭ بَعِيدٍ = „daleka zabluda“.",
       "lemma": "بَعِيد",
       "occurrences": 10,
       "part_of_speech": "N",
       "text": "بَعِيدٍۢ",
-      "translation_bh": "",
+      "translation_bh": "dalekom",
       "translation_en": "far"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ\nمَا uvodi zavisnu rečenicu.",
       "lemma": "بَعْد",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "بَعْدَ مَا",
-      "translation_bh": "",
+      "translation_bh": "nakon što",
       "translation_en": "after what"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ\nNepromjenjivo (na damu) kad se ne spomene poslije čega.",
       "lemma": "بَعْد",
       "occurrences": 8,
       "part_of_speech": "N",
       "text": "بَعْدُ",
-      "translation_bh": "",
+      "translation_bh": "poslije",
       "translation_en": "after (that)"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
       "lemma": "بَعْد",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "بَعْدِهِم",
-      "translation_bh": "",
+      "translation_bh": "poslije njih",
       "translation_en": "after them"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nضَلَّ ضَلَـٰلًۢا بَعِيدًا = „daleko je zalutao“.",
       "lemma": "بَعِيد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَعِيدًۭا ۗ",
-      "translation_bh": "",
+      "translation_bh": "daleko",
       "translation_en": "great"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "بَعْد",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بَعْدِهِۦٓ ۚ",
-      "translation_bh": "",
+      "translation_bh": "poslije njega",
       "translation_en": "after him"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "بَعْد",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بَعْدِهِۦ ۗ",
-      "translation_bh": "",
+      "translation_bh": "poslije njega",
       "translation_en": "after Him"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nضَلَّ ضَلَـٰلًۢا بَعِيدًا = „daleko je zalutao“.",
       "lemma": "بَعِيد",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بَعِيدًۭا",
-      "translation_bh": "",
+      "translation_bh": "daleko",
       "translation_en": "far away"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nضَلَّ ضَلَـٰلًۢا بَعِيدًا = „daleko je zalutao“.",
       "lemma": "بَعِيد",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "بَعِيدًا",
-      "translation_bh": "",
+      "translation_bh": "daleko",
       "translation_en": "far away"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "بَعْد",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بَعْدِهِۦ ۚ",
-      "translation_bh": "",
+      "translation_bh": "poslije njega",
       "translation_en": "after him"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
       "lemma": "بَعْد",
       "occurrences": 9,
       "part_of_speech": "N",
       "text": "بَعْدِهِمْ",
-      "translation_bh": "",
+      "translation_bh": "poslije njih",
       "translation_en": "after them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nGenitiv",
       "lemma": "بَعْد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَعْدِكُم",
-      "translation_bh": "",
+      "translation_bh": "poslije vas",
       "translation_en": "after you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِى = zamjenica „moj“\nGenitiv",
       "lemma": "بَعْد",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بَعْدِىٓ ۖ",
-      "translation_bh": "",
+      "translation_bh": "poslije mene",
       "translation_en": "after me"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nGenitiv",
       "lemma": "بَعْد",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "بَعْدِهَا",
-      "translation_bh": "",
+      "translation_bh": "poslije toga",
       "translation_en": "after that"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
       "lemma": "بَعْد",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بَعْدِهِمْ ۖ",
-      "translation_bh": "",
+      "translation_bh": "poslije njih",
       "translation_en": "after them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
       "lemma": "بَعْد",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بَعْدَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "poslije njega",
       "translation_en": "after this"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)\nU arapskom je subjekt (put) ženskog roda.",
       "lemma": "بَعُدَتْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "بَعُدَتْ",
-      "translation_bh": "",
+      "translation_bh": "bio je dalek",
       "translation_en": "was long"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nبُعْدًا لِّلْقَوْمِ = „daleko bio narod“ (kletva).",
       "lemma": "بُعْد",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "بُعْدًۭا",
-      "translation_bh": "",
+      "translation_bh": "propast",
       "translation_en": "Away"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)\nبِ pojačava negaciju: „nije daleko“.",
       "lemma": "بَعِيد",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بِبَعِيدٍۢ",
-      "translation_bh": "",
+      "translation_bh": "daleko",
       "translation_en": "far"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)\nŽenski rod jer se misli na pleme Semud.",
       "lemma": "بَعُدَتْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "بَعِدَتْ",
-      "translation_bh": "",
+      "translation_bh": "propao je",
       "translation_en": "was taken away"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
       "lemma": "بَعْد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَعْدِهِمْ ۛ",
-      "translation_bh": "",
+      "translation_bh": "poslije njih",
       "translation_en": "(were) after them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
       "lemma": "بَعْد",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بَعْدِهِمْ ۚ",
-      "translation_bh": "",
+      "translation_bh": "poslije njih",
       "translation_en": "after them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ\nٱلضَّلَـٰلُ ٱلْبَعِيدُ = „daleka zabluda“.",
       "lemma": "بَعِيد",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْبَعِيدُ",
-      "translation_bh": "",
+      "translation_bh": "daleka",
       "translation_en": "far"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nAkuzativ",
       "lemma": "بَعْد",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بَعْدَهَا",
-      "translation_bh": "",
+      "translation_bh": "poslije toga",
       "translation_en": "after it"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nGenitiv",
       "lemma": "بَعْد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَعْدِكَ",
-      "translation_bh": "",
+      "translation_bh": "poslije tebe",
       "translation_en": "after you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُونَ = nastavak muške množine\nNominativ\nPasivni particip.",
       "lemma": "مُبْعَد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُبْعَدُونَ",
-      "translation_bh": "",
+      "translation_bh": "bit će udaljeni",
       "translation_en": "(will be) removed far"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "بَعِيد",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بَعِيدٌۭ",
-      "translation_bh": "",
+      "translation_bh": "daleko",
       "translation_en": "far"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nAkuzativ, neodređeno (tanvin)\nIzraz kletve.",
       "lemma": "بُعْد",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "فَبُعْدًۭا",
-      "translation_bh": "",
+      "translation_bh": "pa daleko bio",
       "translation_en": "So away"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُنَّ = zamjenica „njih“, „njihov“ (ž. r.)\nAkuzativ\nZamjenica se odnosi na tri spomenuta vremena (24:58).",
       "lemma": "بَعْد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَعْدَهُنَّ ۚ",
-      "translation_bh": "",
+      "translation_bh": "poslije toga",
       "translation_en": "after that"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ\nNepromjenjivo (na damu) kad se ne spomene poslije čega.",
       "lemma": "بَعْد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَعْدُ ۚ",
-      "translation_bh": "",
+      "translation_bh": "poslije",
       "translation_en": "and after"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "بَعْد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَعْدِهِۦٓ",
-      "translation_bh": "",
+      "translation_bh": "poslije njega",
       "translation_en": "after him"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "بَعِيد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْبَعِيدِ",
-      "translation_bh": "",
+      "translation_bh": "daleke",
       "translation_en": "far"
     },
     {
-      "description_bh": "",
+      "description_bh": "Imperativ (zapovijed)",
       "lemma": "باعِدْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "بَـٰعِدْ",
-      "translation_bh": "",
+      "translation_bh": "udalji",
       "translation_en": "lengthen (the distance)"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\nSlaže se s imenicom: ضَلَـٰلٍۭ بَعِيدٍ = „daleka zabluda“.",
       "lemma": "بَعِيد",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بَعِيدٍ",
-      "translation_bh": "",
+      "translation_bh": "dalekom",
       "translation_en": "far"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ",
       "lemma": "بُعْد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بُعْدَ",
-      "translation_bh": "",
+      "translation_bh": "udaljenost",
       "translation_en": "(were the) distance"
     }
   ]

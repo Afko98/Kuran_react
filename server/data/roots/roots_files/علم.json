@@ -3,7 +3,7 @@
   "id": 6,
   "lemmas": [
     {
-      "description_bh": "Od ovog korijena nastaju glagoli i imenice koje se odnose na znanje i svijest\nعَلِمَ (ʿalima) = “znati” (glagol)\nعَالِم (ʿālim) = “znalac, onaj koji zna” (imenica)\nعِلْم (ʿilm) = “znanje” (imenica)\nPlural عَالَمِينَ = “svjetovi / sva stvorenja”.",
+      "description_bh": "Srodni glagoli i imenice odnose se na znanje i svijest\nعَلِمَ (ʿalima) = “znati” (glagol)\nعَالِم (ʿālim) = “znalac, onaj koji zna” (imenica)\nعِلْم (ʿilm) = “znanje” (imenica)\nPlural عَالَمِينَ = “svjetovi / sva stvorenja”.",
       "lemma": "عالَم",
       "translation_bh": "znati, biti svjestan"
     },
@@ -43,7 +43,7 @@
       "translation_bh": "ono što je poznato / informacija / činjenica"
     },
     {
-      "description_bh": "عَلّ pojačani oblik korijena intenzivira značenje",
+      "description_bh": "عَلّ pojačani oblik intenzivira značenje",
       "lemma": "عَلّام",
       "translation_bh": "veoma učen / sveznajući / učitelj"
     },
@@ -87,7 +87,7 @@
       "translation_en": "of the universe"
     },
     {
-      "description_bh": "يـ - označava 3. lice muškog roda, množina, prezent / sadašnje vrijeme\nعْلَم - korijen glagola \"znati”\nونَ - sufiks - 3. lice muškog roda, množina, indikativ (present tense)",
+      "description_bh": "يـ - označava 3. lice muškog roda, množina, prezent / sadašnje vrijeme\nعْلَم - glagol \"znati”\nونَ - sufiks - 3. lice muškog roda, množina, indikativ (present tense)",
       "lemma": "عَلِمَ",
       "occurrences": 80,
       "part_of_speech": "V",
@@ -105,7 +105,7 @@
       "translation_en": "[you] know"
     },
     {
-      "description_bh": "يـ - označava 3. lice muškog roda, množina, prezent / sadašnje vrijeme\nعْلَم - korijen glagola \"znati”\nونَ - sufiks - 3. lice muškog roda, množina, indikativ (present tense)",
+      "description_bh": "يـ - označava 3. lice muškog roda, množina, prezent / sadašnje vrijeme\nعْلَم - glagol \"znati”\nونَ - sufiks - 3. lice muškog roda, množina, indikativ (present tense)",
       "lemma": "عَلِمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -294,7 +294,7 @@
       "translation_en": "better knowing"
     },
     {
-      "description_bh": "لِـ\t“da / kako bismo / radi toga da”\tlam at-ta‘līl (لَامُ التَّعْلِيل) → označava svrhu, cilj\nنَـ\t“Mi”\tprefiks za 1. lice množine (mi)\nعْلَمَ\tglagol “znati” (perfektivni korijen, ali ovdje u subjunktivnom obliku)",
+      "description_bh": "لِـ\t“da / kako bismo / radi toga da”\tlam at-ta‘līl (لَامُ التَّعْلِيل) → označava svrhu, cilj\nنَـ\t“Mi”\tprefiks za 1. lice množine (mi)\nعْلَمَ\tglagol “znati” (ovdje u subjunktivnom obliku)",
       "lemma": "عَلِمَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -303,7 +303,7 @@
       "translation_en": "that We make evident"
     },
     {
-      "description_bh": "لَـ\tčestica naglašavanja (lam at-tawkīd)\t“zaista / sigurno / doista”\nيَـ\tprefiks za 3. lice množine (oni) u sadašnjem vremenu\t“oni ...”\nعْلَمُ\tkorijen od ع ل م\tznačenje “znati”\nونَ\tnastavak za množinu (muški rod)\t“...oni”",
+      "description_bh": "لَـ\tčestica naglašavanja (lam at-tawkīd)\t“zaista / sigurno / doista”\nيَـ\tprefiks za 3. lice množine (oni) u sadašnjem vremenu\t“oni ...”\nعْلَمُ\tznačenje “znati”\nونَ\tnastavak za množinu (muški rod)\t“...oni”",
       "lemma": "عَلِمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -348,7 +348,7 @@
       "translation_en": "and know"
     },
     {
-      "description_bh": "مَـ\tprefiks obrazca\tčini imenicu pasivnom\nعْلُومَ\tkorijen glagola u obliku pasiva\t“poznato / saznato”\n-ات\tsufiks množine\t“stvari / činjenice”\nٌ\ttanvin nominativa\toznačava množinu u nominativu (ako je u rečenici subjekat)",
+      "description_bh": "مَـ\tprefiks obrazca\tčini imenicu pasivnom\nعْلُومَ\tglagol u obliku pasiva\t“poznato / saznato”\n-ات\tsufiks množine\t“stvari / činjenice”\nٌ\ttanvin nominativa\toznačava množinu u nominativu (ako je u rečenici subjekat)",
       "lemma": "مَعْلُومَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -357,7 +357,7 @@
       "translation_en": "well known"
     },
     {
-      "description_bh": "يَـ\tprefiks\toznačava 3. lice, muški rod, jednina u sadašnjem / budućem vremenu\nعْلَمْ\tkorijen (ع ل م)\tzna, poznavati\nـهُ\tsufiks\tobjekat “njega / to”",
+      "description_bh": "يَـ\tprefiks\toznačava 3. lice, muški rod, jednina u sadašnjem / budućem vremenu\nعْلَمْ\tzna, poznavati\nـهُ\tsufiks\tobjekat “njega / to”",
       "lemma": "عَلِمَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -366,7 +366,7 @@
       "translation_en": "knows it"
     },
     {
-      "description_bh": "فَ\tčestica\t“pa / zatim / stoga” → povezuje sa prethodnim dijelom rečenice\nٱ\thamza (prikaz u Kur’anu)\tdio arapskog pravopisa, ne mijenja značenje\nاعْلَمُ\tkorijen u imperativu\t“znaj / saznaj”\nوٓا\tsufiks množine\toznačava 2. lice množina → “vi”",
+      "description_bh": "فَ\tčestica\t“pa / zatim / stoga” → povezuje sa prethodnim dijelom rečenice\nٱ\thamza (prikaz u Kur’anu)\tdio arapskog pravopisa, ne mijenja značenje\nاعْلَمُ\timperativ\t“znaj / saznaj”\nوٓا\tsufiks množine\toznačava 2. lice množina → “vi”",
       "lemma": "عَلِمَ",
       "occurrences": 6,
       "part_of_speech": "V",
@@ -1140,7 +1140,7 @@
       "translation_en": "and taught me"
     },
     {
-      "description_bh": "وَ\tveznik\ti / a\nسَ\tprefiks budućeg vremena\t“će” → označava blisku buduću radnju\nيَ\tprefiks 3. lice jednina\ton …\nعَلْم\tkorijen glagola\tznati / saznati",
+      "description_bh": "وَ\tveznik\ti / a\nسَ\tprefiks budućeg vremena\t“će” → označava blisku buduću radnju\nيَ\tprefiks 3. lice jednina\ton …\nعَلْم\tglagol\tznati / saznati",
       "lemma": "عَلِمَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -1185,7 +1185,7 @@
       "translation_en": "known"
     },
     {
-      "description_bh": "مَ\tprefiks obrasca مَفْعُول\tčini glagol pasivnim / imenica od glagola\nعْلُوم\tkorijen u pasivnom obrascu\tsaznato / poznato\nٍ\ttanvin genitiva\toznačava genitiv (posvojno / prijedložno)",
+      "description_bh": "مَ\tprefiks obrasca مَفْعُول\tčini glagol pasivnim / imenica od glagola\nعْلُوم\tpasivni obrazac\tsaznato / poznato\nٍ\ttanvin genitiva\toznačava genitiv (posvojno / prijedložno)",
       "lemma": "مَعْلُوم",
       "occurrences": 5,
       "part_of_speech": "N",
@@ -1212,7 +1212,7 @@
       "translation_en": "And landmarks"
     },
     {
-      "description_bh": "ال\todređeni član\t“to / određeno”\nعِلْم\tkorijen imenice\tznanje / saznanje\nَ\tfatha / akuzativ\toznačava da je imenica u akuzativu (objekat)",
+      "description_bh": "ال\todređeni član\t“to / određeno”\nعِلْم\timenica\tznanje / saznanje\nَ\tfatha / akuzativ\toznačava da je imenica u akuzativu (objekat)",
       "lemma": "عِلْم",
       "occurrences": 9,
       "part_of_speech": "N",
@@ -1266,7 +1266,7 @@
       "translation_en": "that they might know"
     },
     {
-      "description_bh": "وَ\tveznik\ti\nعَلَّمْ\tkorijen u obrascu II + perfekt\tučio / poučio\nنَـ\tsufiks 1. lice množina\tmi …\nهُ\tzamjenica 3. lice jednina muški rod\tnjega",
+      "description_bh": "وَ\tveznik\ti\nعَلَّمْ\tobrazac II + perfekt\tučio / poučio\nنَـ\tsufiks 1. lice množina\tmi …\nهُ\tzamjenica 3. lice jednina muški rod\tnjega",
       "lemma": "عَلَّمَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -1302,7 +1302,7 @@
       "translation_en": "you have been taught"
     },
     {
-      "description_bh": "فَ\tveznik\t–\tuvodi slijed / posljedicu\nسَ\tčestica budućnosti\t–\toznačava buduću radnju\nيَ\tprefiks muḍāri‘\t3. lice\tsubjekat glagola = oni\nعْلَمُ\tkorijen glagola\t–\tradnja = znati / saznati\nونَ\tsufiks\t3. lice množina\tsubjekat množina = oni",
+      "description_bh": "فَ\tveznik\t–\tuvodi slijed / posljedicu\nسَ\tčestica budućnosti\t–\toznačava buduću radnju\nيَ\tprefiks muḍāri‘\t3. lice\tsubjekat glagola = oni\nعْلَمُ\tglagol\t–\tradnja = znati / saznati\nونَ\tsufiks\t3. lice množina\tsubjekat množina = oni",
       "lemma": "عَلِمَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -1320,7 +1320,7 @@
       "translation_en": "and surely you will know"
     },
     {
-      "description_bh": "فَ\tveznik\t“pa / onda / zato” – povezuje rečenicu i pokazuje slijed događaja\nسَ\tprefiks budućeg vremena\t“će” – označava blisku buduću radnju\nتَ\tprefiks 2. lice množina muški rod (sadašnje vrijeme)\t“vi …” (subjekt glagola)\nعَلْم\tkorijen glagola (ع-ل-م)\t“znati / saznati”\nونَ\tsufiks 3. lice množina muški rod\t“oni” (u ovom slučaju spaja se s تَ da označi 2. lice množina)",
+      "description_bh": "فَ\tveznik\t“pa / onda / zato” – povezuje rečenicu i pokazuje slijed događaja\nسَ\tprefiks budućeg vremena\t“će” – označava blisku buduću radnju\nتَ\tprefiks 2. lice množina muški rod (sadašnje vrijeme)\t“vi …” (subjekt glagola)\nعَلْم\tglagol\t“znati / saznati”\nونَ\tsufiks 3. lice množina muški rod\t“oni” (u ovom slučaju spaja se s تَ da označi 2. lice množina)",
       "lemma": "عَلِمَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -1347,7 +1347,7 @@
       "translation_en": "and knowledge"
     },
     {
-      "description_bh": "مَـ\tprefiks\tčini imenicu od korijena (forma ma- = predmet ili apstraktna imenica)\nمَـ\tnastavak / oblik\tdio tvorbe imenice, zajedno sa prefiksom daje „ma‘lūmāt“ = „informacije“\nـَٰتٍ\tsufiks\tmnožinski oblik imenice (feminin, množina) + kasus genitiv / indefinit → „informacije“ ili „podaci“",
+      "description_bh": "مَـ\tprefiks\tčini imenicu od glagola (forma ma- = predmet ili apstraktna imenica)\nمَـ\tnastavak / oblik\tdio tvorbe imenice, zajedno sa prefiksom daje „ma‘lūmāt“ = „informacije“\nـَٰتٍ\tsufiks\tmnožinski oblik imenice (feminin, množina) + kasus genitiv / indefinit → „informacije“ ili „podaci“",
       "lemma": "مَعْلُومَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1374,7 +1374,7 @@
       "translation_en": "any knowledge"
     },
     {
-      "description_bh": "وَ\tveznik\ti\nيَ\tprefiks sadašnjeg vremena\t3. lice jednina muški rod (osnova za množinu)\nعَلْم\tkorijen glagola\tznati / saznati\nونَ\tsufiks 3. lice množina muški rod\toni",
+      "description_bh": "وَ\tveznik\ti\nيَ\tprefiks sadašnjeg vremena\t3. lice jednina muški rod (osnova za množinu)\nعَلْم\tglagol\tznati / saznati\nونَ\tsufiks 3. lice množina muški rod\toni",
       "lemma": "عَلِمَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -1536,7 +1536,7 @@
       "translation_en": "And Allah will surely make evident"
     },
     {
-      "description_bh": "وَ\tveznik\ti / a\nلَ\tnaglasna čestica\t“sigurno / zaista”\nيَ\tprefiks sadašnjeg vremena\t3. lice muški rod\nعَلْم\tkorijen glagola\tznati / saznati\nنَّ\tnaglasna čestica za potvrdu\t“zaista / sigurno”",
+      "description_bh": "وَ\tveznik\ti / a\nلَ\tnaglasna čestica\t“sigurno / zaista”\nيَ\tprefiks sadašnjeg vremena\t3. lice muški rod\nعَلْم\tglagol\tznati / saznati\nنَّ\tnaglasna čestica za potvrdu\t“zaista / sigurno”",
       "lemma": "عَلِمَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -1554,7 +1554,7 @@
       "translation_en": "those of knowledge"
     },
     {
-      "description_bh": "ال\todređeni član\t“to / određeno”\nعِلْم\tkorijen imenice\tznanje / saznanje\nَ\tfatha / akuzativ\toznačava da je imenica u akuzativu (objekat)",
+      "description_bh": "ال\todređeni član\t“to / određeno”\nعِلْم\timenica\tznanje / saznanje\nَ\tfatha / akuzativ\toznačava da je imenica u akuzativu (objekat)",
       "lemma": "عِلْم",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1617,7 +1617,7 @@
       "translation_en": "knowledge"
     },
     {
-      "description_bh": "يـ - označava 3. lice muškog roda, množina, prezent / sadašnje vrijeme\nعْلَم - korijen glagola \"znati”\nونَ - sufiks - 3. lice muškog roda, množina, indikativ (present tense)",
+      "description_bh": "يـ - označava 3. lice muškog roda, množina, prezent / sadašnje vrijeme\nعْلَم - glagol \"znati”\nونَ - sufiks - 3. lice muškog roda, množina, indikativ (present tense)",
       "lemma": "عَلِمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1743,7 +1743,7 @@
       "translation_en": "knowledge"
     },
     {
-      "description_bh": "سَـ\tprefiks budućeg vremena\t“će” / označava buduću radnju\nيَ\tprefiks 3. lice jednina muški rod za sadašnje vrijeme\t“oni …” (u množini se spaja sa sufiksom)\nعَلْم\tkorijen glagola\t“znati / saznati”\nونَ\tsufiks 3. lice množina muški rod\t“oni”",
+      "description_bh": "سَـ\tprefiks budućeg vremena\t“će” / označava buduću radnju\nيَ\tprefiks 3. lice jednina muški rod za sadašnje vrijeme\t“oni …” (u množini se spaja sa sufiksom)\nعَلْم\tglagol\t“znati / saznati”\nونَ\tsufiks 3. lice množina muški rod\t“oni”",
       "lemma": "عَلِمَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -1806,7 +1806,7 @@
       "translation_en": "That He may make evident"
     },
     {
-      "description_bh": "عَلِمَ\tkorijen glagola (ع-ل-م) u perfektu\t“znala / saznala”\nتْ\tsufiks 3. lice jednina ženski rod\tsubjekt je jednina ženski rod (نَفْسٌ)",
+      "description_bh": "عَلِمَ\tglagol u perfektu\t“znala / saznala”\nتْ\tsufiks 3. lice jednina ženski rod\tsubjekt je jednina ženski rod (نَفْسٌ)",
       "lemma": "عَلِمَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -1815,7 +1815,7 @@
       "translation_en": "Will know"
     },
     {
-      "description_bh": "يَ\tprefiks 3. lice jednina muški rod\t“on …”\nعَلَم\tkorijen glagola\t“zna / saznaje”",
+      "description_bh": "يَ\tprefiks 3. lice jednina muški rod\t“on …”\nعَلَم\tglagol\t“zna / saznaje”",
       "lemma": "عَلِمَ",
       "occurrences": 1,
       "part_of_speech": "V",
