@@ -1,344 +1,344 @@
 {
-  "description_bh": "",
+  "description_bh": "Osnovno značenje: biti uz nešto, sa strane.\nOdatle: عِند (kod, pri), عَنِيد (tvrdoglav, prkosan).",
   "id": 47,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "Može označavati i mišljenje („kod njega, u njegovim očima“) ili porijeklo („od“, uz مِنْ).",
       "lemma": "عِند",
-      "translation_bh": ""
+      "translation_bh": "kod, pri"
     },
     {
       "description_bh": "",
       "lemma": "عَنِيد",
-      "translation_bh": ""
+      "translation_bh": "tvrdoglav, prkosan"
     }
   ],
   "root": "عند",
-  "translation_bh": "",
+  "translation_bh": "kod, pri; tvrdoglavost",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ\nعِندَ ٱللَّهِ = „kod Allaha“.",
       "lemma": "عِند",
       "occurrences": 98,
       "part_of_speech": "N",
       "text": "عِندَ",
-      "translation_bh": "",
+      "translation_bh": "kod",
       "translation_en": "with"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv\nDolazi iza مِنْ: مِنْ عِندِ = „od“.",
       "lemma": "عِند",
       "occurrences": 21,
       "part_of_speech": "N",
       "text": "عِندِ",
-      "translation_bh": "",
+      "translation_bh": "od",
       "translation_en": "from"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ\nKada se odnosi na Allaha: „kod Njega“.",
       "lemma": "عِند",
       "occurrences": 12,
       "part_of_speech": "N",
       "text": "عِندَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "kod njega",
       "translation_en": "(that) he has"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ\nKada se odnosi na Allaha: „kod Njega“.",
       "lemma": "عِند",
       "occurrences": 6,
       "part_of_speech": "N",
       "text": "عِندَهُۥٓ",
-      "translation_bh": "",
+      "translation_bh": "kod njega",
       "translation_en": "with Him"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nAkuzativ",
       "lemma": "عِند",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "عِندَهَا",
-      "translation_bh": "",
+      "translation_bh": "kod nje",
       "translation_en": "with her"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nAkuzativ",
       "lemma": "عِند",
       "occurrences": 7,
       "part_of_speech": "N",
       "text": "عِندَنَا",
-      "translation_bh": "",
+      "translation_bh": "kod nas",
       "translation_en": "with us"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nGenitiv\nKada se odnosi na Allaha: „od Tebe“.",
       "lemma": "عِند",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عِندِكَ ۚ",
-      "translation_bh": "",
+      "translation_bh": "od tebe",
       "translation_en": "(from) you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nGenitiv\nKada se odnosi na Allaha: „od Tebe“.",
       "lemma": "عِند",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "عِندِكَ",
-      "translation_bh": "",
+      "translation_bh": "od tebe",
       "translation_en": "you"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nAkuzativ",
       "lemma": "عِند",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "فَعِندَ",
-      "translation_bh": "",
+      "translation_bh": "pa kod",
       "translation_en": "for with"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ",
       "lemma": "عِند",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "عِندَهُمُ",
-      "translation_bh": "",
+      "translation_bh": "kod njih",
       "translation_en": "with them"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik stanja („a“, „dok“)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ",
       "lemma": "عِند",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَعِندَهُمُ",
-      "translation_bh": "",
+      "translation_bh": "a kod njih",
       "translation_en": "while they (have) with them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\nZavisno od ajeta i „kod njega“.",
       "lemma": "عِند",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "عِندِهِۦ",
-      "translation_bh": "",
+      "translation_bh": "od Njega",
       "translation_en": "(of) Him"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ\nKada se odnosi na Allaha: „kod Njega“.",
       "lemma": "عِند",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عِندَهُۥ ۖ",
-      "translation_bh": "",
+      "translation_bh": "kod njega",
       "translation_en": "with Him"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِى = zamjenica „moj“",
       "lemma": "عِند",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "عِندِى",
-      "translation_bh": "",
+      "translation_bh": "kod mene",
       "translation_en": "(that) with me"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
       "lemma": "عِند",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "۞ وَعِندَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "i kod Njega",
       "translation_en": "And with Him"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nAkuzativ",
       "lemma": "عِند",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "عِندَكُم",
-      "translation_bh": "",
+      "translation_bh": "kod vas",
       "translation_en": "with you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nAkuzativ",
       "lemma": "عِند",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عِندَكَ ۖ",
-      "translation_bh": "",
+      "translation_bh": "kod tebe",
       "translation_en": "to you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ",
       "lemma": "عِند",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "عِندَهُمْ",
-      "translation_bh": "",
+      "translation_bh": "kod njih",
       "translation_en": "with them"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ",
       "lemma": "عِند",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "وَعِندَ",
-      "translation_bh": "",
+      "translation_bh": "i kod",
       "translation_en": "and with"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\nZavisno od ajeta i „kod njega“.",
       "lemma": "عِند",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عِندِهِۦٓ",
-      "translation_bh": "",
+      "translation_bh": "od Njega",
       "translation_en": "[near] Him"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nGenitiv",
       "lemma": "عِند",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "عِندِنَا",
-      "translation_bh": "",
+      "translation_bh": "od Nas",
       "translation_en": "from Us"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "عَنِيد",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "عَنِيدٍۢ",
-      "translation_bh": "",
+      "translation_bh": "tvrdoglavog",
       "translation_en": "obstinate"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
       "lemma": "عِند",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَعِندَهُۥٓ",
-      "translation_bh": "",
+      "translation_bh": "i kod Njega",
       "translation_en": "and with Him"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nAkuzativ",
       "lemma": "عِند",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عِندَكُمْ",
-      "translation_bh": "",
+      "translation_bh": "kod vas",
       "translation_en": "(is) with you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nAkuzativ",
       "lemma": "عِند",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "عِندَكَ",
-      "translation_bh": "",
+      "translation_bh": "kod tebe",
       "translation_en": "with you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nGenitiv\nKada se odnosi na Allaha: „od Tebe“.",
       "lemma": "عِند",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عِندِكَ ۖ",
-      "translation_bh": "",
+      "translation_bh": "od tebe",
       "translation_en": "you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِى = zamjenica „moj“",
       "lemma": "عِند",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عِندِىٓ ۚ",
-      "translation_bh": "",
+      "translation_bh": "kod mene",
       "translation_en": "I have"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik stanja („a“, „dok“)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ",
       "lemma": "عِند",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَعِندَهُمْ",
-      "translation_bh": "",
+      "translation_bh": "a kod njih",
       "translation_en": "And with them"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik stanja („a“, „dok“)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ",
       "lemma": "عِند",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "۞ وَعِندَهُمْ",
-      "translation_bh": "",
+      "translation_bh": "a kod njih",
       "translation_en": "And with them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ",
       "lemma": "عِند",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عِندَهُم",
-      "translation_bh": "",
+      "translation_bh": "kod njih",
       "translation_en": "they had"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
       "lemma": "عِند",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَعِندَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "i kod Njega",
       "translation_en": "and with Him"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nGenitiv",
       "lemma": "عِند",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عِندِنَآ ۚ",
-      "translation_bh": "",
+      "translation_bh": "od Nas",
       "translation_en": "Us"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = zamjenica „nas“, „naš“\nAkuzativ",
       "lemma": "عِند",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَعِندَنَا",
-      "translation_bh": "",
+      "translation_bh": "a kod Nas",
       "translation_en": "and with Us"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
       "lemma": "عِند",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَعِندَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "zar kod njega",
       "translation_en": "Is with him"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nGenitiv",
       "lemma": "عِند",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عِندِنَا ۚ",
-      "translation_bh": "",
+      "translation_bh": "od Nas",
       "translation_en": "Us"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "عَنِيد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عَنِيدًۭا",
-      "translation_bh": "",
+      "translation_bh": "prkosan",
       "translation_en": "stubborn"
     }
   ]
