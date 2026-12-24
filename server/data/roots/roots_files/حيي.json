@@ -1,480 +1,480 @@
 {
-  "description_bh": "",
+  "description_bh": "Osnovno značenje: život, suprotno smrti.\nOdatle: حَيَاة (život), أَحْيَا (oživiti), حَىّ (živ), تَحِيَّة (pozdrav), ٱسْتَحْيَا (stidjeti se; ostaviti u životu).",
   "id": 52,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "X glagolska vrsta. Dva značenja koja zavise od konteksta.",
       "lemma": "يَسْتَحْىِۦ",
-      "translation_bh": ""
+      "translation_bh": "stidjeti se; ostaviti u životu"
     },
     {
-      "description_bh": "",
+      "description_bh": "IV glagolska vrsta.",
       "lemma": "أَحْيا",
-      "translation_bh": ""
+      "translation_bh": "oživiti, dati život"
     },
     {
       "description_bh": "",
       "lemma": "حَياة",
-      "translation_bh": ""
+      "translation_bh": "život"
     },
     {
       "description_bh": "",
       "lemma": "حَيّ",
-      "translation_bh": ""
+      "translation_bh": "živ"
     },
     {
-      "description_bh": "",
+      "description_bh": "Ime poslanika.",
       "lemma": "يَحْيَى",
-      "translation_bh": ""
+      "translation_bh": "Jahja"
     },
     {
-      "description_bh": "",
+      "description_bh": "II glagolska vrsta.",
       "lemma": "حَيَّ",
-      "translation_bh": ""
+      "translation_bh": "pozdraviti"
     },
     {
       "description_bh": "",
       "lemma": "تَحِيَّة",
-      "translation_bh": ""
+      "translation_bh": "pozdrav"
     },
     {
       "description_bh": "",
       "lemma": "مَحْيا",
-      "translation_bh": ""
+      "translation_bh": "život"
     },
     {
       "description_bh": "",
       "lemma": "حَىَّ",
-      "translation_bh": ""
+      "translation_bh": "živjeti"
     },
     {
       "description_bh": "",
       "lemma": "حَيَّة",
-      "translation_bh": ""
+      "translation_bh": "zmija"
     },
     {
       "description_bh": "",
       "lemma": "اسْتِحْياء",
-      "translation_bh": ""
+      "translation_bh": "stid, stidljivost"
     },
     {
-      "description_bh": "",
+      "description_bh": "Intenzivni oblik (29:64).",
       "lemma": "حَيَوان",
-      "translation_bh": ""
+      "translation_bh": "pravi život"
     },
     {
       "description_bh": "",
       "lemma": "مُحْى",
-      "translation_bh": ""
+      "translation_bh": "onaj koji oživljava"
     }
   ],
   "root": "حيي",
-  "translation_bh": "",
+  "translation_bh": "život; stid",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nUz لَا: „ne ustručava se, ne stidi se“.",
       "lemma": "يَسْتَحْىِۦ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَسْتَحْىِۦٓ",
-      "translation_bh": "",
+      "translation_bh": "stidi se",
       "translation_en": "ashamed"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
       "lemma": "أَحْيا",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَأَحْيَـٰكُمْ ۖ",
-      "translation_bh": "",
+      "translation_bh": "pa vam je dao život",
       "translation_en": "then He gave you life"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَحْيا",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يُحْيِيكُمْ",
-      "translation_bh": "",
+      "translation_bh": "oživit će vas",
       "translation_en": "He will give you life"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يَسْتَحْىِۦ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "وَيَسْتَحْيُونَ",
-      "translation_bh": "",
+      "translation_bh": "a u životu ostavljaju",
       "translation_en": "and letting live"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَحْيا",
       "occurrences": 6,
       "part_of_speech": "V",
       "text": "يُحْىِ",
-      "translation_bh": "",
+      "translation_bh": "oživljava",
       "translation_en": "revives"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\nUz فِى: „u životu“.",
       "lemma": "حَياة",
       "occurrences": 37,
       "part_of_speech": "N",
       "text": "ٱلْحَيَوٰةِ",
-      "translation_bh": "",
+      "translation_bh": "života",
       "translation_en": "the life"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "حَياة",
       "occurrences": 11,
       "part_of_speech": "N",
       "text": "ٱلْحَيَوٰةَ",
-      "translation_bh": "",
+      "translation_bh": "život",
       "translation_en": "the life"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "حَياة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "حَيَوٰةٍۢ",
-      "translation_bh": "",
+      "translation_bh": "života",
       "translation_en": "life"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "حَيّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَحْيَآءٌۭ",
-      "translation_bh": "",
+      "translation_bh": "živi",
       "translation_en": "(they are) alive"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme)",
       "lemma": "أَحْيا",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "فَأَحْيَا",
-      "translation_bh": "",
+      "translation_bh": "pa je oživio",
       "translation_en": "giving life"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "حَياة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "حَيَوٰةٌۭ",
-      "translation_bh": "",
+      "translation_bh": "život",
       "translation_en": "(is) life"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "حَياة",
       "occurrences": 15,
       "part_of_speech": "N",
       "text": "ٱلْحَيَوٰةُ",
-      "translation_bh": "",
+      "translation_bh": "život",
       "translation_en": "(is) the life"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
       "lemma": "أَحْيا",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَحْيَـٰهُمْ ۚ",
-      "translation_bh": "",
+      "translation_bh": "oživio ih je",
       "translation_en": "He restored them to life"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ\nAllahovo ime: vječno Živi.",
       "lemma": "حَيّ",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "ٱلْحَىُّ",
-      "translation_bh": "",
+      "translation_bh": "Živi",
       "translation_en": "the Ever-Living"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَحْيا",
       "occurrences": 10,
       "part_of_speech": "V",
       "text": "يُحْىِۦ",
-      "translation_bh": "",
+      "translation_bh": "oživljava",
       "translation_en": "grants life"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَحْيا",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أُحْىِۦ",
-      "translation_bh": "",
+      "translation_bh": "dajem život",
       "translation_en": "give life"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَحْيا",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُحْىِ",
-      "translation_bh": "",
+      "translation_bh": "Ti oživljavaš",
       "translation_en": "You give life"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "حَيّ",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "ٱلْحَىَّ",
-      "translation_bh": "",
+      "translation_bh": "živo",
       "translation_en": "the living"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "حَيّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْحَىِّ ۖ",
-      "translation_bh": "",
+      "translation_bh": "živog",
       "translation_en": "the living"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nUz بَشَّرَ: „obradovati nekoga nečim“.",
       "lemma": "يَحْيَى",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِيَحْيَىٰ",
-      "translation_bh": "",
+      "translation_bh": "Jahjom",
       "translation_en": "of Yahya"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nأَ / أُ = prefiks 1. lica jednine („ja“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَحْيا",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَأُحْىِ",
-      "translation_bh": "",
+      "translation_bh": "i oživljavam",
       "translation_en": "and I give life"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "حَيّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَحْيَآءٌ",
-      "translation_bh": "",
+      "translation_bh": "živi",
       "translation_en": "They are alive"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme), pasiv\nPerfekt se uz إِذَا prevodi prezentom.",
       "lemma": "حَيَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "حُيِّيتُم",
-      "translation_bh": "",
+      "translation_bh": "budete pozdravljeni",
       "translation_en": "you are greeted"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)",
       "lemma": "تَحِيَّة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِتَحِيَّةٍۢ",
-      "translation_bh": "",
+      "translation_bh": "pozdravom",
       "translation_en": "with a greeting"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "حَيَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَحَيُّوا۟",
-      "translation_bh": "",
+      "translation_bh": "onda pozdravite",
       "translation_en": "then greet"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)\nZamjenica se odnosi na osobu (نَفْس), imenicu ženskog roda (5:32).",
       "lemma": "أَحْيا",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "أَحْيَاهَا",
-      "translation_bh": "",
+      "translation_bh": "sačuva joj život",
       "translation_en": "saves it"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)",
       "lemma": "أَحْيا",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَحْيَا",
-      "translation_bh": "",
+      "translation_bh": "sačuvao život",
       "translation_en": "he has saved"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nNominativ",
       "lemma": "حَياة",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "حَيَاتُنَا",
-      "translation_bh": "",
+      "translation_bh": "život naš",
       "translation_en": "our life"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“",
       "lemma": "يَحْيَى",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَيَحْيَىٰ",
-      "translation_bh": "",
+      "translation_bh": "i Jahju",
       "translation_en": "and Yahya"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "حَيّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْحَىِّ ۚ",
-      "translation_bh": "",
+      "translation_bh": "živog",
       "translation_en": "the living"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = „mi“ (perfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
       "lemma": "أَحْيا",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَأَحْيَيْنَـٰهُ",
-      "translation_bh": "",
+      "translation_bh": "pa smo ga oživjeli",
       "translation_en": "and We gave him life"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـِى = zamjenica „moj“",
       "lemma": "مَحْيا",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَمَحْيَاىَ",
-      "translation_bh": "",
+      "translation_bh": "i život moj",
       "translation_en": "and my living"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "حَىَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَحْيَوْنَ",
-      "translation_bh": "",
+      "translation_bh": "živjet ćete",
       "translation_en": "you will live"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يَسْتَحْىِۦ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَنَسْتَحْىِۦ",
-      "translation_bh": "",
+      "translation_bh": "a u životu ćemo ostaviti",
       "translation_en": "and we will let live"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَحْيا",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يُحْيِيكُمْ ۖ",
-      "translation_bh": "",
+      "translation_bh": "daje vam život",
       "translation_en": "gives you life"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
       "lemma": "حَىَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيَحْيَىٰ",
-      "translation_bh": "",
+      "translation_bh": "i da živi",
       "translation_en": "and (might) live"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)",
       "lemma": "حَىَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "حَىَّ",
-      "translation_bh": "",
+      "translation_bh": "ostane živ",
       "translation_en": "(were to) live"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nGenitiv",
       "lemma": "حَياة",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "بِٱلْحَيَوٰةِ",
-      "translation_bh": "",
+      "translation_bh": "životom",
       "translation_en": "with the life"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
       "lemma": "تَحِيَّة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَتَحِيَّتُهُمْ",
-      "translation_bh": "",
+      "translation_bh": "a pozdrav njihov",
       "translation_en": "And their greeting"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "حَيّ",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "ٱلْحَىِّ",
-      "translation_bh": "",
+      "translation_bh": "živog",
       "translation_en": "the living"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
       "lemma": "تَحِيَّة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "تَحِيَّتُهُمْ",
-      "translation_bh": "",
+      "translation_bh": "pozdrav njihov",
       "translation_en": "their greetings"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَحْيا",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "نُحْىِۦ",
-      "translation_bh": "",
+      "translation_bh": "oživljavamo",
       "translation_en": "We give life"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\nغَيْرُ أَحْيَآءٍ = „neživi“.",
       "lemma": "حَيّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَحْيَآءٍۢ ۖ",
-      "translation_bh": "",
+      "translation_bh": "živi",
       "translation_en": "not alive"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nلَ = čestica potvrde („zaista“, „sigurno“)\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperfekt (sadašnje / buduće vrijeme)\nNastavak نَّ pojačava tvrdnju.",
       "lemma": "أَحْيا",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَلَنُحْيِيَنَّهُۥ",
-      "translation_bh": "",
+      "translation_bh": "sigurno ćemo mu dati život",
       "translation_en": "then surely We will give him life"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "حَياة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "حَيَوٰةًۭ",
-      "translation_bh": "",
+      "translation_bh": "život",
       "translation_en": "a life"
     },
     {
@@ -483,349 +483,349 @@
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "يَحْيَىٰ",
-      "translation_bh": "",
+      "translation_bh": "Jahja",
       "translation_en": "(will be) Yahya"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَا = čestica dozivanja („o“)",
       "lemma": "يَحْيَى",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "يَـٰيَحْيَىٰ",
-      "translation_bh": "",
+      "translation_bh": "o Jahja",
       "translation_en": "O Yahya"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "حَيّ",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "حَيًّۭا",
-      "translation_bh": "",
+      "translation_bh": "živ",
       "translation_en": "alive"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "حَيّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "حَيًّا",
-      "translation_bh": "",
+      "translation_bh": "živ",
       "translation_en": "alive"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "حَيَّة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "حَيَّةٌۭ",
-      "translation_bh": "",
+      "translation_bh": "zmija",
       "translation_en": "(was) a snake"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nUz وَلَا: „i neće živjeti“.",
       "lemma": "حَىَّ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يَحْيَىٰ",
-      "translation_bh": "",
+      "translation_bh": "živi",
       "translation_en": "live"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nGenitiv",
       "lemma": "حَيّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لِلْحَىِّ",
-      "translation_bh": "",
+      "translation_bh": "Živome",
       "translation_en": "before the Ever-Living"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "حَيّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "حَىٍّ ۖ",
-      "translation_bh": "",
+      "translation_bh": "živo",
       "translation_en": "living thing"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
       "lemma": "أَحْيا",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَحْيَاكُمْ",
-      "translation_bh": "",
+      "translation_bh": "dao vam je život",
       "translation_en": "gave you life"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَحْيا",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُحْيِيكُمْ ۗ",
-      "translation_bh": "",
+      "translation_bh": "oživit će vas",
       "translation_en": "He will give you life (again)"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "حَىَّ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "وَنَحْيَا",
-      "translation_bh": "",
+      "translation_bh": "i živimo",
       "translation_en": "and we live"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "تَحِيَّة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "تَحِيَّةًۭ",
-      "translation_bh": "",
+      "translation_bh": "pozdrav",
       "translation_en": "a greeting"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
       "lemma": "أَحْيا",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِّنُحْـِۧىَ",
-      "translation_bh": "",
+      "translation_bh": "da bismo oživjeli",
       "translation_en": "That We may give life"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nZamjenica „me“ skraćena je na نِ.",
       "lemma": "أَحْيا",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُحْيِينِ",
-      "translation_bh": "",
+      "translation_bh": "oživit će me",
       "translation_en": "he will give me life"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يَسْتَحْىِۦ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيَسْتَحْىِۦ",
-      "translation_bh": "",
+      "translation_bh": "a u životu ostavlja",
       "translation_en": "and letting live"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\nعَلَى ٱسْتِحْيَآءٍ = „stidljivo“.",
       "lemma": "اسْتِحْياء",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱسْتِحْيَآءٍۢ",
-      "translation_bh": "",
+      "translation_bh": "stidljivosti",
       "translation_en": "shyness"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "حَيَوان",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْحَيَوَانُ ۚ",
-      "translation_bh": "",
+      "translation_bh": "pravi život",
       "translation_en": "(is) the life"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَحْيا",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيُحْىِ",
-      "translation_bh": "",
+      "translation_bh": "i oživljava",
       "translation_en": "and He gives life"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَحْيا",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَيُحْىِۦ",
-      "translation_bh": "",
+      "translation_bh": "pa oživi",
       "translation_en": "and gives life"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nNominativ",
       "lemma": "مُحْى",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "لَمُحْىِ",
-      "translation_bh": "",
+      "translation_bh": "zaista Onaj Koji oživljava",
       "translation_en": "surely He (will) give life"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يَسْتَحْىِۦ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَيَسْتَحْىِۦ",
-      "translation_bh": "",
+      "translation_bh": "pa se ustručava",
       "translation_en": "and he is shy"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nUz لَا: „ne ustručava se, ne stidi se“.",
       "lemma": "يَسْتَحْىِۦ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَسْتَحْىِۦ",
-      "translation_bh": "",
+      "translation_bh": "stidi se",
       "translation_en": "is not shy"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَحْيا",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَأَحْيَيْنَا",
-      "translation_bh": "",
+      "translation_bh": "pa smo oživjeli",
       "translation_en": "and We revive"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "حَيّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْأَحْيَآءُ",
-      "translation_bh": "",
+      "translation_bh": "živi",
       "translation_en": "(are) the living"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَحْيا",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نُحْىِ",
-      "translation_bh": "",
+      "translation_bh": "oživljavamo",
       "translation_en": "[We] give life"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَحْيا",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَحْيَيْنَـٰهَا",
-      "translation_bh": "",
+      "translation_bh": "oživjeli smo je",
       "translation_en": "We give it life"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)\nZamjenica se odnosi na kosti (عِظَام).",
       "lemma": "أَحْيا",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُحْيِيهَا",
-      "translation_bh": "",
+      "translation_bh": "oživit će ih",
       "translation_en": "He will give them life"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـتَ = „ti“ (m. r., perfekt)\nـنَا = zamjenica „nas“, „naš“\nPerfekt (prošlo vrijeme)",
       "lemma": "أَحْيا",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَأَحْيَيْتَنَا",
-      "translation_bh": "",
+      "translation_bh": "i Ti si nas oživio",
       "translation_en": "and You gave us life"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "يَسْتَحْىِۦ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَٱسْتَحْيُوا۟",
-      "translation_bh": "",
+      "translation_bh": "a u životu ostavite",
       "translation_en": "and let live"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
       "lemma": "مَحْيا",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَّحْيَاهُمْ",
-      "translation_bh": "",
+      "translation_bh": "život njihov",
       "translation_en": "(in) their life"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nGenitiv",
       "lemma": "حَياة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "حَيَاتِكُمُ",
-      "translation_bh": "",
+      "translation_bh": "života vašeg",
       "translation_en": "your life"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)\nUz أَن: „da oživi“.",
       "lemma": "أَحْيا",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يُحْـِۧىَ",
-      "translation_bh": "",
+      "translation_bh": "oživi",
       "translation_en": "to give life"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَحْيا",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَأَحْيَيْنَا",
-      "translation_bh": "",
+      "translation_bh": "i oživjeli smo",
       "translation_en": "and We give life"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)",
       "lemma": "أَحْيا",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَأَحْيَا",
-      "translation_bh": "",
+      "translation_bh": "i oživljava",
       "translation_en": "and gives life"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nـكَ = zamjenica „tebe“, „tvoj“\nPerfekt (prošlo vrijeme)\nPerfekt se uz إِذَا prevodi prezentom.",
       "lemma": "حَيَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "حَيَّوْكَ",
-      "translation_bh": "",
+      "translation_bh": "pozdravljaju te",
       "translation_en": "they greet you"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـكَ = zamjenica „tebe“, „tvoj“\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nUz لَمْ: „nije te pozdravio“.",
       "lemma": "حَيَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُحَيِّكَ",
-      "translation_bh": "",
+      "translation_bh": "te pozdravio",
       "translation_en": "greets you"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nAkuzativ",
       "lemma": "حَياة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلْحَيَوٰةَ",
-      "translation_bh": "",
+      "translation_bh": "i život",
       "translation_en": "and life"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "حَيّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَحْيَآءًۭ",
-      "translation_bh": "",
+      "translation_bh": "žive",
       "translation_en": "(For the) living"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـِى = zamjenica „moj“",
       "lemma": "حَياة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لِحَيَاتِى",
-      "translation_bh": "",
+      "translation_bh": "za život moj",
       "translation_en": "for my life"
     }
   ]

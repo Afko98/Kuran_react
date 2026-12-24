@@ -1,766 +1,766 @@
 {
-  "description_bh": "",
+  "description_bh": "Osnovno značenje: graditi.\nOdatle: بِنَآء i بُنْيَـٰن (građevina), ٱبْن (sin), بِنْت (kćerka), بَنُونَ (sinovi).",
   "id": 54,
   "lemmas": [
     {
       "description_bh": "",
       "lemma": "بِناء",
-      "translation_bh": ""
+      "translation_bh": "zdanje, građevina"
     },
     {
-      "description_bh": "",
+      "description_bh": "Oblici بَنُونَ / بَنِينَ znače „sinovi, djeca“.",
       "lemma": "بُنَىّ",
-      "translation_bh": ""
+      "translation_bh": "sinak; sinovi"
     },
     {
       "description_bh": "",
       "lemma": "ابْن",
-      "translation_bh": ""
+      "translation_bh": "sin"
     },
     {
       "description_bh": "",
       "lemma": "بِنْت",
-      "translation_bh": ""
+      "translation_bh": "kćerka"
     },
     {
       "description_bh": "",
       "lemma": "بُنْيان",
-      "translation_bh": ""
+      "translation_bh": "građevina"
     },
     {
       "description_bh": "",
       "lemma": "بَنَى",
-      "translation_bh": ""
+      "translation_bh": "graditi"
     },
     {
       "description_bh": "",
       "lemma": "ابْنَت",
-      "translation_bh": ""
+      "translation_bh": "kćerka"
     },
     {
       "description_bh": "",
       "lemma": "بَنّاء",
-      "translation_bh": ""
+      "translation_bh": "graditelj"
     },
     {
       "description_bh": "",
       "lemma": "مَبْنِيَّة",
-      "translation_bh": ""
+      "translation_bh": "sagrađen"
     }
   ],
   "root": "بني",
-  "translation_bh": "",
+  "translation_bh": "gradnja; djeca",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "بِناء",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بِنَآءًۭ",
-      "translation_bh": "",
+      "translation_bh": "zdanje",
       "translation_en": "a canopy"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَا = čestica dozivanja („o“)\nـِى = ostatak nastavka ـِينَ (ن otpada u genitivnoj vezi)\nيَـٰبَنِىٓ إِسْرَٰٓءِيلَ = „o sinovi Israilovi“.",
       "lemma": "بُنَىّ",
       "occurrences": 10,
       "part_of_speech": "N",
       "text": "يَـٰبَنِىٓ",
-      "translation_bh": "",
+      "translation_bh": "o sinovi",
       "translation_en": "O Children"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nAkuzativ",
       "lemma": "ابْن",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "أَبْنَآءَكُمْ",
-      "translation_bh": "",
+      "translation_bh": "sinove vaše",
       "translation_en": "your sons"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِى = ostatak nastavka ـِينَ (ن otpada u genitivnoj vezi)\nGenitiv ili akuzativ: „sinova“ ili „sinove“. بَنِىٓ إِسْرَٰٓءِيلَ = „sinovi Israilovi“.",
       "lemma": "بُنَىّ",
       "occurrences": 31,
       "part_of_speech": "N",
       "text": "بَنِىٓ",
-      "translation_bh": "",
+      "translation_bh": "sinova",
       "translation_en": "(from the) Children"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ",
       "lemma": "ابْن",
       "occurrences": 10,
       "part_of_speech": "N",
       "text": "ٱبْنَ",
-      "translation_bh": "",
+      "translation_bh": "sina",
       "translation_en": "(the) son"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“",
       "lemma": "بُنَىّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَنِيهِ",
-      "translation_bh": "",
+      "translation_bh": "sinove svoje",
       "translation_en": "(upon) his sons"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَا = čestica dozivanja („o“)\nـِى = zamjenica „moj“",
       "lemma": "بُنَىّ",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "يَـٰبَنِىَّ",
-      "translation_bh": "",
+      "translation_bh": "o sinovi moji",
       "translation_en": "O my sons"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـهُ / ـهِ = zamjenica „njega“, „njegov“",
       "lemma": "بُنَىّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لِبَنِيهِ",
-      "translation_bh": "",
+      "translation_bh": "sinovima svojim",
       "translation_en": "to his sons"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ",
       "lemma": "ابْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَبْنَآءَهُمْ ۖ",
-      "translation_bh": "",
+      "translation_bh": "sinove svoje",
       "translation_en": "their sons"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ",
       "lemma": "ابْن",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "وَٱبْنَ",
-      "translation_bh": "",
+      "translation_bh": "i sina",
       "translation_en": "and (of)"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nGenitiv\nوَٱبْنِ ٱلسَّبِيلِ = „i putniku namjerniku“.",
       "lemma": "ابْن",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "وَٱبْنِ",
-      "translation_bh": "",
+      "translation_bh": "i sina",
       "translation_en": "and (of)"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = zamjenica „nas“, „naš“\nGenitiv",
       "lemma": "ابْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَأَبْنَآئِنَا ۖ",
-      "translation_bh": "",
+      "translation_bh": "i sinova naših",
       "translation_en": "and our children"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)",
       "lemma": "بُنَىّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلْبَنِينَ",
-      "translation_bh": "",
+      "translation_bh": "i sinova",
       "translation_en": "and [the] sons"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ",
       "lemma": "ابْن",
       "occurrences": 12,
       "part_of_speech": "N",
       "text": "ٱبْنُ",
-      "translation_bh": "",
+      "translation_bh": "sin",
       "translation_en": "son"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nAkuzativ",
       "lemma": "ابْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَبْنَآءَنَا",
-      "translation_bh": "",
+      "translation_bh": "sinove naše",
       "translation_en": "our sons"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـكُمْ = zamjenica „vas“, „vaš“\nAkuzativ",
       "lemma": "ابْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَأَبْنَآءَكُمْ",
-      "translation_bh": "",
+      "translation_bh": "i sinove vaše",
       "translation_en": "and your sons"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـِى = ostatak nastavka ـِينَ (ن otpada u genitivnoj vezi)",
       "lemma": "بُنَىّ",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "لِّبَنِىٓ",
-      "translation_bh": "",
+      "translation_bh": "sinovima",
       "translation_en": "for (the) Children"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـكُمْ = zamjenica „vas“, „vaš“\nNominativ",
       "lemma": "ابْن",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَأَبْنَآؤُكُمْ",
-      "translation_bh": "",
+      "translation_bh": "i sinovi vaši",
       "translation_en": "and your children "
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـكُمْ = zamjenica „vas“, „vaš“\nNominativ",
       "lemma": "بِنْت",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَبَنَاتُكُمْ",
-      "translation_bh": "",
+      "translation_bh": "i kćeri vaše",
       "translation_en": "and your daughters"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـَات = ženski nastavak za množinu\nNominativ",
       "lemma": "بِنْت",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَبَنَاتُ",
-      "translation_bh": "",
+      "translation_bh": "i kćeri",
       "translation_en": "and daughters"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nGenitiv",
       "lemma": "ابْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَبْنَآئِكُمُ",
-      "translation_bh": "",
+      "translation_bh": "sinova vaših",
       "translation_en": "(of) your sons"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ",
       "lemma": "ابْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَبْنَـٰٓؤُا۟",
-      "translation_bh": "",
+      "translation_bh": "sinovi",
       "translation_en": "(the) children"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَيْنِ = dvojina (akuzativ / genitiv)",
       "lemma": "ابْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱبْنَىْ",
-      "translation_bh": "",
+      "translation_bh": "dvojice sinova",
       "translation_en": "(of) two sons"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv",
       "lemma": "ابْن",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "ٱبْنِ",
-      "translation_bh": "",
+      "translation_bh": "sina",
       "translation_en": "son"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ",
       "lemma": "ابْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَبْنَآءَهُمُ ۘ",
-      "translation_bh": "",
+      "translation_bh": "sinove svoje",
       "translation_en": "their sons"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِينَ = muška množina (akuzativ / genitiv)",
       "lemma": "بُنَىّ",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بَنِينَ",
-      "translation_bh": "",
+      "translation_bh": "sinove",
       "translation_en": "sons"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru), neodređeno (tanvin)",
       "lemma": "بِنْت",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَبَنَـٰتٍۭ",
-      "translation_bh": "",
+      "translation_bh": "i kćeri",
       "translation_en": "and daughters"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَا = čestica dozivanja („o“)\nـِى = ostatak nastavka ـِينَ (ن otpada u genitivnoj vezi)\nيَـٰبَنِىٓ إِسْرَٰٓءِيلَ = „o sinovi Israilovi“.",
       "lemma": "بُنَىّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "۞ يَـٰبَنِىٓ",
-      "translation_bh": "",
+      "translation_bh": "o sinovi",
       "translation_en": "O Children"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ",
       "lemma": "ابْن",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "أَبْنَآءَهُمْ",
-      "translation_bh": "",
+      "translation_bh": "sinove svoje",
       "translation_en": "their sons"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـِى = ostatak nastavka ـِينَ (ن otpada u genitivnoj vezi)\nUz جَاوَزَ prijedlog بِ: „prevesti preko“.",
       "lemma": "بُنَىّ",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بِبَنِىٓ",
-      "translation_bh": "",
+      "translation_bh": "sinove",
       "translation_en": "(the) Children"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
       "lemma": "بُنْيان",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بُنْيَـٰنَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "građevinu svoju",
       "translation_en": "his building"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
       "lemma": "بُنْيان",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بُنْيَـٰنُهُمُ",
-      "translation_bh": "",
+      "translation_bh": "građevina njihova",
       "translation_en": "their building"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "بَنَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "بَنَوْا۟",
-      "translation_bh": "",
+      "translation_bh": "sagradili su",
       "translation_en": "they built"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُو = ostatak nastavka ـُونَ (ن otpada u genitivnoj vezi); krajnji alif je samo pravopisni\nNominativ",
       "lemma": "بُنَىّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَنُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "sinovi",
       "translation_en": "the Children of Israel"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
       "lemma": "ابْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱبْنَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "sina svoga",
       "translation_en": "(to) his son"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَا = čestica dozivanja („o“)\nـِى = zamjenica „moj“",
       "lemma": "بُنَىّ",
       "occurrences": 6,
       "part_of_speech": "N",
       "text": "يَـٰبُنَىَّ",
-      "translation_bh": "",
+      "translation_bh": "o sinko moj",
       "translation_en": "O my son"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِى = zamjenica „moj“",
       "lemma": "ابْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱبْنِى",
-      "translation_bh": "",
+      "translation_bh": "sin moj",
       "translation_en": "my son"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِى = zamjenica „moj“",
       "lemma": "بِنْت",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَنَاتِى",
-      "translation_bh": "",
+      "translation_bh": "kćeri moje",
       "translation_en": "(are) my daughters"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nGenitiv",
       "lemma": "بِنْت",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَنَاتِكَ",
-      "translation_bh": "",
+      "translation_bh": "kćeri tvojih",
       "translation_en": "your daughters"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nAkuzativ\nAkuzativ zbog إِنَّ.",
       "lemma": "ابْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱبْنَكَ",
-      "translation_bh": "",
+      "translation_bh": "sin tvoj",
       "translation_en": "your son"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـِى = zamjenica „moj“",
       "lemma": "بُنَىّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَبَنِىَّ",
-      "translation_bh": "",
+      "translation_bh": "i sinove moje",
       "translation_en": "and my sons"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِى = zamjenica „moj“",
       "lemma": "بِنْت",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَنَاتِىٓ",
-      "translation_bh": "",
+      "translation_bh": "kćeri moje",
       "translation_en": "(are) my daughters"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ",
       "lemma": "بُنْيان",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بُنْيَـٰنَهُم",
-      "translation_bh": "",
+      "translation_bh": "građevinu njihovu",
       "translation_en": "(at) their building"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
       "lemma": "بِنْت",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْبَنَـٰتِ",
-      "translation_bh": "",
+      "translation_bh": "kćeri",
       "translation_en": "daughters"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـِينَ = muška množina (akuzativ / genitiv)",
       "lemma": "بُنَىّ",
       "occurrences": 6,
       "part_of_speech": "N",
       "text": "وَبَنِينَ",
-      "translation_bh": "",
+      "translation_bh": "i sinove",
       "translation_en": "and sons"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)",
       "lemma": "بُنَىّ",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بِٱلْبَنِينَ",
-      "translation_bh": "",
+      "translation_bh": "sinovima",
       "translation_en": "sons"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـِى = ostatak nastavka ـِينَ (ن otpada u genitivnoj vezi)",
       "lemma": "بُنَىّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لِبَنِىٓ",
-      "translation_bh": "",
+      "translation_bh": "sinovima",
       "translation_en": "to the Children of Israel"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "بَنَى",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "ٱبْنُوا۟",
-      "translation_bh": "",
+      "translation_bh": "sagradite",
       "translation_en": "Construct"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "بُنْيان",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بُنْيَـٰنًۭا ۖ",
-      "translation_bh": "",
+      "translation_bh": "građevinu",
       "translation_en": "a structure"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـُونَ = nastavak muške množine\nNominativ",
       "lemma": "بُنَىّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلْبَنُونَ",
-      "translation_bh": "",
+      "translation_bh": "i sinovi",
       "translation_en": "and children"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَا = čestica dozivanja („o“)\nSpojeno: يَا + ٱبْنَ + أُمّ.",
       "lemma": "ابْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "يَبْنَؤُمَّ",
-      "translation_bh": "",
+      "translation_bh": "o sine majke moje",
       "translation_en": "O son of my mother"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nAkuzativ",
       "lemma": "ابْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱبْنَهَآ",
-      "translation_bh": "",
+      "translation_bh": "i sina njenog",
       "translation_en": "and her son"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُنَّ = zamjenica „njih“, „njihov“ (ž. r.)\nGenitiv",
       "lemma": "ابْن",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "أَبْنَآئِهِنَّ",
-      "translation_bh": "",
+      "translation_bh": "sinova svojih",
       "translation_en": "their sons"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv",
       "lemma": "ابْن",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "أَبْنَآءِ",
-      "translation_bh": "",
+      "translation_bh": "sinova",
       "translation_en": "sons"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُونَ = nastavak muške množine\nNominativ",
       "lemma": "بُنَىّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَنُونَ",
-      "translation_bh": "",
+      "translation_bh": "sinovi",
       "translation_en": "sons"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "بَنَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَتَبْنُونَ",
-      "translation_bh": "",
+      "translation_bh": "zar gradite",
       "translation_en": "Do you construct"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِى = zamjenica „moj“",
       "lemma": "ابْنَت",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱبْنَتَىَّ",
-      "translation_bh": "",
+      "translation_bh": "dvije kćeri moje",
       "translation_en": "(of) my daughters"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "ابْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لِٱبْنِهِۦ",
-      "translation_bh": "",
+      "translation_bh": "sinu svome",
       "translation_en": "to his son"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nAkuzativ",
       "lemma": "ابْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَبْنَآءَكُمْ ۚ",
-      "translation_bh": "",
+      "translation_bh": "sinove vaše",
       "translation_en": "your sons"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـَات = ženski nastavak za množinu",
       "lemma": "بِنْت",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "وَبَنَاتِ",
-      "translation_bh": "",
+      "translation_bh": "i kćeri",
       "translation_en": "and (the) daughters"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـكَ = zamjenica „tebe“, „tvoj“\nGenitiv",
       "lemma": "بِنْت",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَبَنَاتِكَ",
-      "translation_bh": "",
+      "translation_bh": "i kćerima tvojim",
       "translation_en": "and your daughters"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "بُنْيان",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بُنْيَـٰنًۭا",
-      "translation_bh": "",
+      "translation_bh": "građevinu",
       "translation_en": "a structure"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـَات = ženski nastavak za množinu\nNominativ",
       "lemma": "بِنْت",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْبَنَاتُ",
-      "translation_bh": "",
+      "translation_bh": "kćeri",
       "translation_en": "(have) daughters"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak muške množine\nNominativ",
       "lemma": "بُنَىّ",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْبَنُونَ",
-      "translation_bh": "",
+      "translation_bh": "sinovi",
       "translation_en": "(are) sons"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
       "lemma": "بِنْت",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْبَنَاتِ",
-      "translation_bh": "",
+      "translation_bh": "kćeri",
       "translation_en": "[the] daughters"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nU 37:153: أَصْطَفَى ٱلْبَنَاتِ عَلَى ٱلْبَنِينَ = „zar je kćeri pretpostavio sinovima“.",
       "lemma": "بُنَىّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْبَنِينَ",
-      "translation_bh": "",
+      "translation_bh": "sinova",
       "translation_en": "sons"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "بَنّاء",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَنَّآءٍۢ",
-      "translation_bh": "",
+      "translation_bh": "graditelja",
       "translation_en": "builder"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "مَبْنِيَّة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَّبْنِيَّةٌۭ",
-      "translation_bh": "",
+      "translation_bh": "sagrađene",
       "translation_en": "built high"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ",
       "lemma": "ابْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَبْنَآءَ",
-      "translation_bh": "",
+      "translation_bh": "sinove",
       "translation_en": "(the) sons"
     },
     {
-      "description_bh": "",
+      "description_bh": "Imperativ (zapovijed)",
       "lemma": "بَنَى",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "ٱبْنِ",
-      "translation_bh": "",
+      "translation_bh": "sagradi",
       "translation_en": "Construct"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَات = ženski nastavak za množinu\nNeodređeno (tanvin)",
       "lemma": "بِنْت",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَنَاتٍۢ",
-      "translation_bh": "",
+      "translation_bh": "kćeri",
       "translation_en": "daughters"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)\nZamjenica se odnosi na nebo (سَمَآء), imenicu ženskog roda.",
       "lemma": "بَنَى",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "بَنَيْنَـٰهَا",
-      "translation_bh": "",
+      "translation_bh": "sagradili smo ga",
       "translation_en": "We structured it"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـَات = ženski nastavak za množinu\nNominativ",
       "lemma": "بِنْت",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْبَنَـٰتُ",
-      "translation_bh": "",
+      "translation_bh": "kćeri",
       "translation_en": "(are) daughters"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "بُنْيان",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بُنْيَـٰنٌۭ",
-      "translation_bh": "",
+      "translation_bh": "građevina",
       "translation_en": "(were) a structure"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ",
       "lemma": "ابْنَت",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱبْنَتَ",
-      "translation_bh": "",
+      "translation_bh": "kćerku",
       "translation_en": "(the) daughter"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nUz يَفْتَدِى prijedlog بِ označava otkup.",
       "lemma": "بُنَىّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِبَنِيهِ",
-      "translation_bh": "",
+      "translation_bh": "sinovima svojim",
       "translation_en": "by his children"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "بَنَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَبَنَيْنَا",
-      "translation_bh": "",
+      "translation_bh": "i sagradili smo",
       "translation_en": "And We constructed"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)\nZamjenica se odnosi na nebo (سَمَآء).",
       "lemma": "بَنَى",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "بَنَىٰهَا",
-      "translation_bh": "",
+      "translation_bh": "sagradio ga",
       "translation_en": "He constructed it"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“",
       "lemma": "بُنَىّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَبَنِيهِ",
-      "translation_bh": "",
+      "translation_bh": "i sinova svojih",
       "translation_en": "and his children"
     }
   ]

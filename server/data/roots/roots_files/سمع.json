@@ -1,708 +1,708 @@
 {
-  "description_bh": "",
+  "description_bh": "Osnovno značenje: čuti i slušati.\nOdatle: سَمْع (sluh), سَمِعَ (čuti), ٱسْتَمَعَ (pažljivo slušati), أَسْمَعَ (učiniti da čuje), سَمِيع (Onaj Koji sve čuje).",
   "id": 53,
   "lemmas": [
     {
       "description_bh": "",
       "lemma": "سَمْع",
-      "translation_bh": ""
+      "translation_bh": "sluh"
     },
     {
-      "description_bh": "",
+      "description_bh": "Znači i „poslušati, prihvatiti“.",
       "lemma": "سَمِعَ",
-      "translation_bh": ""
+      "translation_bh": "čuti"
     },
     {
-      "description_bh": "",
+      "description_bh": "Kao Allahovo ime; za čovjeka: „onaj koji čuje“.",
       "lemma": "سَمِيع",
-      "translation_bh": ""
+      "translation_bh": "Onaj Koji sve čuje"
     },
     {
       "description_bh": "",
       "lemma": "مُسْمَع",
-      "translation_bh": ""
+      "translation_bh": "onaj kome se daje da čuje"
     },
     {
       "description_bh": "",
       "lemma": "سَمّاع",
-      "translation_bh": ""
+      "translation_bh": "koji rado sluša"
     },
     {
-      "description_bh": "",
+      "description_bh": "VIII glagolska vrsta.",
       "lemma": "اسْتَمَعَ",
-      "translation_bh": ""
+      "translation_bh": "slušati, prisluškivati"
     },
     {
-      "description_bh": "",
+      "description_bh": "IV glagolska vrsta.",
       "lemma": "أَسْمَعَ",
-      "translation_bh": ""
+      "translation_bh": "učiniti da čuje"
     },
     {
       "description_bh": "",
       "lemma": "مُسْتَمِع",
-      "translation_bh": ""
+      "translation_bh": "slušalac"
     },
     {
       "description_bh": "",
       "lemma": "مُسْمِع",
-      "translation_bh": ""
+      "translation_bh": "onaj koji čini da čuje"
     },
     {
       "description_bh": "",
       "lemma": "يَسَّمَّعُ",
-      "translation_bh": ""
+      "translation_bh": "prisluškivati"
     }
   ],
   "root": "سمع",
-  "translation_bh": "",
+  "translation_bh": "sluh, slušanje",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
       "lemma": "سَمْع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "سَمْعِهِمْ ۖ",
-      "translation_bh": "",
+      "translation_bh": "sluh njihov",
       "translation_en": "their hearing"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv\nذَهَبَ بِـ = „oduzeti“.",
       "lemma": "سَمْع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِسَمْعِهِمْ",
-      "translation_bh": "",
+      "translation_bh": "sluh njihov",
       "translation_en": "their hearing"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "سَمِعَ",
       "occurrences": 18,
       "part_of_speech": "V",
       "text": "يَسْمَعُونَ",
-      "translation_bh": "",
+      "translation_bh": "slušaju",
       "translation_en": "(who used to) hear"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)\nZnači i „poslušajte“.",
       "lemma": "سَمِعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَٱسْمَعُوا۟ ۖ",
-      "translation_bh": "",
+      "translation_bh": "i slušajte",
       "translation_en": "and listen"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "سَمِعَ",
       "occurrences": 16,
       "part_of_speech": "V",
       "text": "سَمِعْنَا",
-      "translation_bh": "",
+      "translation_bh": "čuli smo",
       "translation_en": "We heard"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)\nZnači i „poslušajte“.",
       "lemma": "سَمِعَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "وَٱسْمَعُوا۟ ۗ",
-      "translation_bh": "",
+      "translation_bh": "i slušajte",
       "translation_en": "and listen"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "سَمِيع",
       "occurrences": 19,
       "part_of_speech": "N",
       "text": "ٱلسَّمِيعُ",
-      "translation_bh": "",
+      "translation_bh": "Onaj Koji sve čuje",
       "translation_en": "the All-Hearing"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "سَمِعَ",
       "occurrences": 5,
       "part_of_speech": "V",
       "text": "يَسْمَعُ",
-      "translation_bh": "",
+      "translation_bh": "čuje",
       "translation_en": "(does) hear"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
       "lemma": "سَمِعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "سَمِعَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "čuo ga",
       "translation_en": "he (has) heard [it]"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "سَمِيع",
       "occurrences": 15,
       "part_of_speech": "N",
       "text": "سَمِيعٌ",
-      "translation_bh": "",
+      "translation_bh": "Onaj Koji sve čuje",
       "translation_en": "(is) All-Hearing"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ",
       "lemma": "سَمِيع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "سَمِيعُ",
-      "translation_bh": "",
+      "translation_bh": "Onaj Koji čuje",
       "translation_en": "(are) All-Hearer"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)",
       "lemma": "سَمِعَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "سَمِعَ",
-      "translation_bh": "",
+      "translation_bh": "čuo",
       "translation_en": "heard"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nلَ = čestica potvrde („zaista“, „sigurno“)\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nNastavak نَّ pojačava tvrdnju.",
       "lemma": "سَمِعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَلَتَسْمَعُنَّ",
-      "translation_bh": "",
+      "translation_bh": "i sigurno ćete čuti",
       "translation_en": "And you will certainly hear"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)",
       "lemma": "سَمِعَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "وَٱسْمَعْ",
-      "translation_bh": "",
+      "translation_bh": "i čuj",
       "translation_en": "and \"Hear"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\nU 4:46 (غَيْرَ مُسْمَعٍ) dvosmislen izraz kojim su se rugali.",
       "lemma": "مُسْمَع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُسْمَعٍۢ",
-      "translation_bh": "",
+      "translation_bh": "ne čuo",
       "translation_en": "to be heard"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "سَمِيع",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "سَمِيعًۢا",
-      "translation_bh": "",
+      "translation_bh": "Onaj Koji sve čuje",
       "translation_en": "All-Hearing"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)\nPerfekt se uz إِذَا prevodi prezentom.",
       "lemma": "سَمِعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "سَمِعْتُمْ",
-      "translation_bh": "",
+      "translation_bh": "čujete",
       "translation_en": "you hear"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "سَمِيع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "سَمِيعًا",
-      "translation_bh": "",
+      "translation_bh": "Onaj Koji sve čuje",
       "translation_en": "All-Hearing"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُونَ = nastavak muške množine\nNominativ",
       "lemma": "سَمّاع",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "سَمَّـٰعُونَ",
-      "translation_bh": "",
+      "translation_bh": "koji rado slušaju",
       "translation_en": "They (are) listeners"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nPerfekt se uz إِذَا prevodi prezentom.",
       "lemma": "سَمِعَ",
       "occurrences": 6,
       "part_of_speech": "V",
       "text": "سَمِعُوا۟",
-      "translation_bh": "",
+      "translation_bh": "čuju",
       "translation_en": "they listen"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "اسْتَمَعَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يَسْتَمِعُ",
-      "translation_bh": "",
+      "translation_bh": "sluša",
       "translation_en": "listen"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "سَمِعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَسْمَعُونَ ۘ",
-      "translation_bh": "",
+      "translation_bh": "slušaju",
       "translation_en": "listen"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nAkuzativ",
       "lemma": "سَمْع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "سَمْعَكُمْ",
-      "translation_bh": "",
+      "translation_bh": "sluh vaš",
       "translation_en": "your hearing"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nUz لَا: „ne čuju“.",
       "lemma": "سَمِعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَسْمَعُوا۟ ۖ",
-      "translation_bh": "",
+      "translation_bh": "čuju",
       "translation_en": "do they not"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "اسْتَمَعَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "فَٱسْتَمِعُوا۟",
-      "translation_bh": "",
+      "translation_bh": "pa slušajte",
       "translation_en": "then listen"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "سَمِعَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "تَسْمَعُونَ",
-      "translation_bh": "",
+      "translation_bh": "slušate",
       "translation_en": "hear"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
       "lemma": "أَسْمَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَّأَسْمَعَهُمْ ۖ",
-      "translation_bh": "",
+      "translation_bh": "sigurno bi učinio da čuju",
       "translation_en": "surely, He (would) have made them hear"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
       "lemma": "أَسْمَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَسْمَعَهُمْ",
-      "translation_bh": "",
+      "translation_bh": "učinio da čuju",
       "translation_en": "He had made them hear"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nNominativ, neodređeno (tanvin)",
       "lemma": "سَمِيع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لَسَمِيعٌ",
-      "translation_bh": "",
+      "translation_bh": "zaista sve čuje",
       "translation_en": "(is) All-Hearing"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
       "lemma": "سَمِعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَسْمَعَ",
-      "translation_bh": "",
+      "translation_bh": "čuje",
       "translation_en": "he hears"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "سَمْع",
       "occurrences": 10,
       "part_of_speech": "N",
       "text": "ٱلسَّمْعَ",
-      "translation_bh": "",
+      "translation_bh": "sluh",
       "translation_en": "the hearing"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "اسْتَمَعَ",
       "occurrences": 6,
       "part_of_speech": "V",
       "text": "يَسْتَمِعُونَ",
-      "translation_bh": "",
+      "translation_bh": "slušaju",
       "translation_en": "listen"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nUz لَا: „ne možeš učiniti da čuju“.",
       "lemma": "أَسْمَعَ",
       "occurrences": 8,
       "part_of_speech": "V",
       "text": "تُسْمِعُ",
-      "translation_bh": "",
+      "translation_bh": "učiniš da čuje",
       "translation_en": "cause the deaf to hear"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nGenitiv",
       "lemma": "سَمِيع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلسَّمِيعِ ۚ",
-      "translation_bh": "",
+      "translation_bh": "i onaj koji čuje",
       "translation_en": "and the hearer"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "سَمِعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "سَمِعَتْ",
-      "translation_bh": "",
+      "translation_bh": "čula je",
       "translation_en": "she heard"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nNominativ\nNpr. لَسَمِيعُ ٱلدُّعَآءِ = „zaista čuje dovu“ (14:39).",
       "lemma": "سَمِيع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لَسَمِيعُ",
-      "translation_bh": "",
+      "translation_bh": "zaista čuje",
       "translation_en": "(is) All-Hearer"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
       "lemma": "سَمْع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَسَمْعِهِمْ",
-      "translation_bh": "",
+      "translation_bh": "i sluh njihov",
       "translation_en": "and their hearing"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)\nOblik koji izražava čuđenje i divljenje.",
       "lemma": "أَسْمَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَأَسْمِعْ ۚ",
-      "translation_bh": "",
+      "translation_bh": "i kako dobro čuje",
       "translation_en": "And how clearly He hears"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "سَمْع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "سَمْعًا",
-      "translation_bh": "",
+      "translation_bh": "slušati",
       "translation_en": "(to) hear"
     },
     {
-      "description_bh": "",
+      "description_bh": "Imperativ (zapovijed)\nOblik koji izražava čuđenje (19:38).",
       "lemma": "أَسْمَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَسْمِعْ",
-      "translation_bh": "",
+      "translation_bh": "kako će dobro čuti",
       "translation_en": "How they will hear"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "سَمِعَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "تَسْمَعُ",
-      "translation_bh": "",
+      "translation_bh": "čuješ",
       "translation_en": "hear"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)",
       "lemma": "اسْتَمَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَٱسْتَمِعْ",
-      "translation_bh": "",
+      "translation_bh": "pa slušaj",
       "translation_en": "so listen"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "سَمِعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَسْمَعُ",
-      "translation_bh": "",
+      "translation_bh": "čujem",
       "translation_en": "I hear"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
       "lemma": "اسْتَمَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱسْتَمَعُوهُ",
-      "translation_bh": "",
+      "translation_bh": "slušaju ga",
       "translation_en": "they listen to it"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "سَمِيع",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "سَمِيعٌۢ",
-      "translation_bh": "",
+      "translation_bh": "Onaj Koji sve čuje",
       "translation_en": "(is) All-Hearer"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = „vi“ (perfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)\nوْ se dodaje radi spajanja sa zamjenicom.",
       "lemma": "سَمِعَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "سَمِعْتُمُوهُ",
-      "translation_bh": "",
+      "translation_bh": "čuli ste ga",
       "translation_en": "you heard it"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُونَ = nastavak muške množine\nNominativ",
       "lemma": "مُسْتَمِع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُّسْتَمِعُونَ",
-      "translation_bh": "",
+      "translation_bh": "koji slušamo",
       "translation_en": "listening"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "اسْتَمَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَسْتَمِعُونَ",
-      "translation_bh": "",
+      "translation_bh": "čujete li",
       "translation_en": "you hear"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nـكُمْ = zamjenica „vas“, „vaš“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "سَمِعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَسْمَعُونَكُمْ",
-      "translation_bh": "",
+      "translation_bh": "čuju li vas",
       "translation_en": "they hear you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\nU 26:212 misli se na prisluškivanje onoga što je na nebu.",
       "lemma": "سَمْع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلسَّمْعِ",
-      "translation_bh": "",
+      "translation_bh": "slušanja",
       "translation_en": "the hearing"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nUz لَمْ: „nije ih čuo“.",
       "lemma": "سَمِعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَسْمَعْهَا",
-      "translation_bh": "",
+      "translation_bh": "čuo ih",
       "translation_en": "he (had) heard them"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "سَمِعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَسَمِعْنَا",
-      "translation_bh": "",
+      "translation_bh": "i čuli smo",
       "translation_en": "and we have heard"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "سَمِيع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "سَمِيعٌۭ",
-      "translation_bh": "",
+      "translation_bh": "Onaj Koji sve čuje",
       "translation_en": "(is) All-Hearer"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nUz لَا: „ne čuju“.",
       "lemma": "سَمِعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَسْمَعُوا۟",
-      "translation_bh": "",
+      "translation_bh": "čuju",
       "translation_en": "they hear"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَسْمَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُسْمِعُ",
-      "translation_bh": "",
+      "translation_bh": "daje da čuje",
       "translation_en": "causes to hear"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)\nبِ pojačava negaciju.",
       "lemma": "مُسْمِع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِمُسْمِعٍۢ",
-      "translation_bh": "",
+      "translation_bh": "onaj koji čini da čuje",
       "translation_en": "can make hear"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)\nZamjenica „me“ skraćena je na نِ.",
       "lemma": "سَمِعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَٱسْمَعُونِ",
-      "translation_bh": "",
+      "translation_bh": "pa me čujte",
       "translation_en": "so listen to me"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nUz لَا: „ne mogu prisluškivati“.",
       "lemma": "يَسَّمَّعُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَسَّمَّعُونَ",
-      "translation_bh": "",
+      "translation_bh": "prisluškuju",
       "translation_en": "they may listen"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
       "lemma": "سَمْع",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "سَمْعُهُمْ",
-      "translation_bh": "",
+      "translation_bh": "sluh njihov",
       "translation_en": "their hearing"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nNominativ",
       "lemma": "سَمْع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "سَمْعُكُمْ",
-      "translation_bh": "",
+      "translation_bh": "sluh vaš",
       "translation_en": "your hearing"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nUz لَا: „ne slušajte“.",
       "lemma": "سَمِعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَسْمَعُوا۟",
-      "translation_bh": "",
+      "translation_bh": "slušajte",
       "translation_en": "listen"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "سَمِعَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "نَسْمَعُ",
-      "translation_bh": "",
+      "translation_bh": "čujemo",
       "translation_en": "hear"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nUz لَمْ: „nije ih čuo“.",
       "lemma": "سَمِعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَسْمَعْهَا ۖ",
-      "translation_bh": "",
+      "translation_bh": "čuo ih",
       "translation_en": "he heard them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "سَمْع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "سَمْعِهِۦ",
-      "translation_bh": "",
+      "translation_bh": "sluh njegov",
       "translation_en": "his hearing"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "سَمْع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "سَمْعًۭا",
-      "translation_bh": "",
+      "translation_bh": "slušati",
       "translation_en": "hearing"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)",
       "lemma": "اسْتَمَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَٱسْتَمِعْ",
-      "translation_bh": "",
+      "translation_bh": "i slušaj",
       "translation_en": "And listen"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
       "lemma": "مُسْتَمِع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُسْتَمِعُهُم",
-      "translation_bh": "",
+      "translation_bh": "slušalac njihov",
       "translation_en": "their listener"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
       "lemma": "سَمِعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَسْمَعْ",
-      "translation_bh": "",
+      "translation_bh": "slušaš",
       "translation_en": "you listen"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)\nZnači i „poslušajte“.",
       "lemma": "سَمِعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَٱسْمَعُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i slušajte",
       "translation_en": "and listen"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)",
       "lemma": "اسْتَمَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱسْتَمَعَ",
-      "translation_bh": "",
+      "translation_bh": "slušao",
       "translation_en": "listened"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nGenitiv",
       "lemma": "سَمْع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لِلسَّمْعِ ۖ",
-      "translation_bh": "",
+      "translation_bh": "radi prisluškivanja",
       "translation_en": "for hearing"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nJusiv u uslovnoj rečenici.",
       "lemma": "اسْتَمَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَسْتَمِعِ",
-      "translation_bh": "",
+      "translation_bh": "prisluškuje",
       "translation_en": "listens"
     }
   ]

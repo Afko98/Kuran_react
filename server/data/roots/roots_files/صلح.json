@@ -1,531 +1,531 @@
 {
-  "description_bh": "",
+  "description_bh": "Suprotno od فَسَاد („nered, pokvarenost“): biti dobar, popravljati, uspostavljati red i mir.",
   "id": 56,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip IV oblika.",
       "lemma": "مُصْلِح",
-      "translation_bh": ""
+      "translation_bh": "onaj koji popravlja, čini red"
     },
     {
       "description_bh": "",
       "lemma": "صالِحَة",
-      "translation_bh": ""
+      "translation_bh": "dobro djelo; čestita žena"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip; također ime poslanika Saliha.",
       "lemma": "صالِح",
-      "translation_bh": ""
+      "translation_bh": "dobar, čestit; Salih"
     },
     {
-      "description_bh": "",
+      "description_bh": "IV glagolski oblik.",
       "lemma": "أَصْلَحَ",
-      "translation_bh": ""
+      "translation_bh": "popraviti, izmiriti"
     },
     {
-      "description_bh": "",
+      "description_bh": "Glagolska imenica IV oblika.",
       "lemma": "إِصْلاح",
-      "translation_bh": ""
+      "translation_bh": "popravljanje, izmirenje"
     },
     {
       "description_bh": "",
       "lemma": "صُلْح",
-      "translation_bh": ""
+      "translation_bh": "nagodba, mir"
     },
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik.",
       "lemma": "صَلَحَ",
-      "translation_bh": ""
+      "translation_bh": "biti dobar, čestit"
     }
   ],
   "root": "صلح",
-  "translation_bh": "",
+  "translation_bh": "dobrota, ispravnost; popravljati, miriti",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nـُونَ = nastavak muške množine\nNominativ",
       "lemma": "مُصْلِح",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "مُصْلِحُونَ",
-      "translation_bh": "",
+      "translation_bh": "oni koji čine red",
       "translation_en": "(are) reformers"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)\nU spoju وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ = „i čine dobra djela“.",
       "lemma": "صالِحَة",
       "occurrences": 56,
       "part_of_speech": "N",
       "text": "ٱلصَّـٰلِحَـٰتِ",
-      "translation_bh": "",
+      "translation_bh": "dobra djela",
       "translation_en": "[the] righteous deeds"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "صالِح",
       "occurrences": 29,
       "part_of_speech": "N",
       "text": "صَـٰلِحًۭا",
-      "translation_bh": "",
+      "translation_bh": "dobro (djelo)",
       "translation_en": "righteous deeds"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv",
       "lemma": "صالِح",
       "occurrences": 19,
       "part_of_speech": "N",
       "text": "ٱلصَّـٰلِحِينَ",
-      "translation_bh": "",
+      "translation_bh": "dobrih, čestitih",
       "translation_en": "the righteous"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَصْلَحَ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "وَأَصْلَحُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i poprave se",
       "translation_en": "and reform[ed]"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme)",
       "lemma": "أَصْلَحَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَأَصْلَحَ",
-      "translation_bh": "",
+      "translation_bh": "pa izmiri",
       "translation_en": "then reconciles"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\n2:220.",
       "lemma": "إِصْلاح",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "إِصْلَاحٌۭ",
-      "translation_bh": "",
+      "translation_bh": "popravljanje",
       "translation_en": "Setting right (their affairs)"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nGenitiv",
       "lemma": "مُصْلِح",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْمُصْلِحِ ۚ",
-      "translation_bh": "",
+      "translation_bh": "onoga koji popravlja",
       "translation_en": "the amender"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)",
       "lemma": "أَصْلَحَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَتُصْلِحُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i da mirite",
       "translation_en": "and make peace"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "إِصْلاح",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "إِصْلَـٰحًۭا ۚ",
-      "translation_bh": "",
+      "translation_bh": "izmirenje",
       "translation_en": "(for) reconciliation"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـَا = nastavak dvojine („njih dvojica“ / „vas dvojica“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَصْلَحَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَأَصْلَحَا",
-      "translation_bh": "",
+      "translation_bh": "i poprave se (njih dvoje)",
       "translation_en": "and correct themselves"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nٱلْ = određeni član\nـَات = ženski nastavak za množinu\nNominativ",
       "lemma": "صالِحَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "فَٱلصَّـٰلِحَـٰتُ",
-      "translation_bh": "",
+      "translation_bh": "zato su čestite žene",
       "translation_en": "So the righteous women"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "إِصْلاح",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "إِصْلَـٰحًۭا",
-      "translation_bh": "",
+      "translation_bh": "izmirenje",
       "translation_en": "reconciliation"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv",
       "lemma": "صالِح",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلصَّـٰلِحِينَ ۚ",
-      "translation_bh": "",
+      "translation_bh": "i čestitih",
       "translation_en": "and the righteous"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "إِصْلاح",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "إِصْلَـٰحٍۭ",
-      "translation_bh": "",
+      "translation_bh": "izmirenje",
       "translation_en": "conciliation"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـَا = nastavak dvojine („njih dvojica“ / „vas dvojica“)\nKonjunktiv (mensub)",
       "lemma": "أَصْلَحَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُصْلِحَا",
-      "translation_bh": "",
+      "translation_bh": "(da) se (njih dvoje) nagode",
       "translation_en": "they make terms of peace"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "صُلْح",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "صُلْحًۭا ۚ",
-      "translation_bh": "",
+      "translation_bh": "nagodbom",
       "translation_en": "a reconciliation"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nNominativ\nوَٱلصُّلْحُ خَيْرٌ = „a nagodba je najbolja“.",
       "lemma": "صُلْح",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلصُّلْحُ",
-      "translation_bh": "",
+      "translation_bh": "a nagodba",
       "translation_en": "and [the] reconciliation"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)",
       "lemma": "أَصْلَحَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُصْلِحُوا۟",
-      "translation_bh": "",
+      "translation_bh": "popravite (odnose)",
       "translation_en": "you reconcile"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)\nU spoju وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ = „i čine dobra djela“.",
       "lemma": "صالِحَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلصَّـٰلِحَـٰتِ ۙ",
-      "translation_bh": "",
+      "translation_bh": "dobra djela",
       "translation_en": "the righteous deeds "
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)",
       "lemma": "أَصْلَحَ",
       "occurrences": 6,
       "part_of_speech": "V",
       "text": "وَأَصْلَحَ",
-      "translation_bh": "",
+      "translation_bh": "i popravi se",
       "translation_en": "and reforms"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nGenitiv",
       "lemma": "إِصْلاح",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "إِصْلَـٰحِهَا",
-      "translation_bh": "",
+      "translation_bh": "njenog dovođenja u red",
       "translation_en": "its reformation"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOvdje je vlastito ime.",
       "lemma": "صالِح",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "صَـٰلِحًۭا ۗ",
-      "translation_bh": "",
+      "translation_bh": "Saliha (ime)",
       "translation_en": "Salih"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَا = čestica dozivanja („o“)\nNominativ",
       "lemma": "صالِح",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "يَـٰصَـٰلِحُ",
-      "translation_bh": "",
+      "translation_bh": "o Salihu",
       "translation_en": "O Salih"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nGenitiv",
       "lemma": "إِصْلاح",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "إِصْلَـٰحِهَا ۚ",
-      "translation_bh": "",
+      "translation_bh": "njenog dovođenja u red",
       "translation_en": "its reformation"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)",
       "lemma": "أَصْلَحَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "وَأَصْلِحْ",
-      "translation_bh": "",
+      "translation_bh": "i čini red",
       "translation_en": "and do right"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak muške množine\nNominativ",
       "lemma": "صالِح",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "ٱلصَّـٰلِحُونَ",
-      "translation_bh": "",
+      "translation_bh": "dobri, čestiti",
       "translation_en": "(are) the righteous"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv",
       "lemma": "مُصْلِح",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْمُصْلِحِينَ",
-      "translation_bh": "",
+      "translation_bh": "onih koji čine red",
       "translation_en": "(of) the reformers"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "أَصْلَحَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَأَصْلِحُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i izgladite (odnose)",
       "translation_en": "and set right"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "صالِح",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "صَـٰلِحٌ ۚ",
-      "translation_bh": "",
+      "translation_bh": "dobro",
       "translation_en": "righteous"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَصْلَحَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُصْلِحُ",
-      "translation_bh": "",
+      "translation_bh": "popravlja / čini da uspije",
       "translation_en": "amend"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "صالِح",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "صَـٰلِحٍۢ ۖ",
-      "translation_bh": "",
+      "translation_bh": "dobrog",
       "translation_en": "righteous"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOvdje je vlastito ime.",
       "lemma": "صالِح",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "صَـٰلِحًۭا ۚ",
-      "translation_bh": "",
+      "translation_bh": "Saliha (ime)",
       "translation_en": "Salih"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "إِصْلاح",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْإِصْلَـٰحَ",
-      "translation_bh": "",
+      "translation_bh": "popravljanje (dobro)",
       "translation_en": "the reform"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\nقَوْمَ صَـٰلِحٍ = „Salihov narod“.",
       "lemma": "صالِح",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "صَـٰلِحٍۢ ۚ",
-      "translation_bh": "",
+      "translation_bh": "Saliha (Salihov)",
       "translation_en": "people of Salih"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِينَ = muška množina (akuzativ / genitiv)\nNeodređeno (tanvin)",
       "lemma": "صالِح",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "صَـٰلِحِينَ",
-      "translation_bh": "",
+      "translation_bh": "dobri, čestiti",
       "translation_en": "righteous"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv",
       "lemma": "صالِح",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بِٱلصَّـٰلِحِينَ",
-      "translation_bh": "",
+      "translation_bh": "dobrima (čestitima)",
       "translation_en": "with the righteous"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)",
       "lemma": "صَلَحَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "صَلَحَ",
-      "translation_bh": "",
+      "translation_bh": "bio čestit",
       "translation_en": "(were) righteous"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَصْلَحَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَأَصْلَحُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "i poprave se",
       "translation_en": "and corrected themselves "
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـَات = ženski nastavak za množinu\nNominativ",
       "lemma": "صالِحَة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلصَّـٰلِحَـٰتُ",
-      "translation_bh": "",
+      "translation_bh": "dobra djela",
       "translation_en": "good deeds"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)\n21:90: Zekerijjaovu ženu učinio je sposobnom da rodi.",
       "lemma": "أَصْلَحَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَأَصْلَحْنَا",
-      "translation_bh": "",
+      "translation_bh": "i Mi smo izliječili (učinili podobnom)",
       "translation_en": "and We cured"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "صالِح",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "صَـٰلِحًا ۖ",
-      "translation_bh": "",
+      "translation_bh": "dobro (djelo)",
       "translation_en": "righteous (deeds)"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv",
       "lemma": "صالِح",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلصَّـٰلِحِينَ",
-      "translation_bh": "",
+      "translation_bh": "i čestitih",
       "translation_en": "and the righteous"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\nOvdje je vlastito ime.",
       "lemma": "صالِح",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "صَـٰلِحٌ",
-      "translation_bh": "",
+      "translation_bh": "Salih (ime)",
       "translation_en": "Salih"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَصْلَحَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يُصْلِحُونَ",
-      "translation_bh": "",
+      "translation_bh": "popravljaju / čine red",
       "translation_en": "reform"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nOvdje je vlastito ime.",
       "lemma": "صالِح",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "صَـٰلِحًا",
-      "translation_bh": "",
+      "translation_bh": "Saliha (ime)",
       "translation_en": "Salih"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)",
       "lemma": "أَصْلَحَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُصْلِحْ",
-      "translation_bh": "",
+      "translation_bh": "popravit će",
       "translation_en": "He will amend"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)\nU spoju وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ = „i čine dobra djela“.",
       "lemma": "صالِحَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلصَّـٰلِحَـٰتِ ۚ",
-      "translation_bh": "",
+      "translation_bh": "dobra djela",
       "translation_en": "righteous deeds"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "صالِح",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلصَّـٰلِحُ",
-      "translation_bh": "",
+      "translation_bh": "dobro",
       "translation_en": "righteous"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)\nU spoju وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ = „i čine dobra djela“.",
       "lemma": "صالِحَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلصَّـٰلِحَـٰتِ ۗ",
-      "translation_bh": "",
+      "translation_bh": "dobra djela",
       "translation_en": "righteous deeds"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَصْلَحَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيُصْلِحُ",
-      "translation_bh": "",
+      "translation_bh": "i popravit će",
       "translation_en": "and improve"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "أَصْلَحَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "فَأَصْلِحُوا۟",
-      "translation_bh": "",
+      "translation_bh": "pa izmirite",
       "translation_en": "then make peace"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nNominativ",
       "lemma": "صالِح",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَصَـٰلِحُ",
-      "translation_bh": "",
+      "translation_bh": "i čestiti",
       "translation_en": "and (the) righteous"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَيْنِ = dvojina (akuzativ / genitiv)",
       "lemma": "صالِح",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "صَـٰلِحَيْنِ",
-      "translation_bh": "",
+      "translation_bh": "dvojice čestitih",
       "translation_en": "righteous"
     }
   ]
