@@ -46581,778 +46581,778 @@
       ]
     },
     "حسن": {
-      "description_bh": "",
+      "description_bh": "Osnovno značenje: ono što je lijepo i dobro.\nOdatle: حُسْن (ljepota, dobrota), حَسَنَة (dobro djelo), أَحْسَنَ (činiti dobro), إِحْسَان (dobročinstvo), مُحْسِن (dobročinitelj).",
       "id": 50,
       "lemmas": [
         {
-          "description_bh": "",
+          "description_bh": "Onaj koji čini dobro i radi najbolje što može.",
           "lemma": "مُحْسِن",
-          "translation_bh": ""
+          "translation_bh": "dobročinitelj"
         },
         {
-          "description_bh": "",
+          "description_bh": "Znači i savršeno, iskreno činjenje.",
           "lemma": "إِحْسان",
-          "translation_bh": ""
+          "translation_bh": "dobročinstvo"
         },
         {
           "description_bh": "",
           "lemma": "حُسْن",
-          "translation_bh": ""
+          "translation_bh": "ljepota, dobrota"
         },
         {
-          "description_bh": "",
+          "description_bh": "Oblik za poređenje.",
           "lemma": "أَحْسَن",
-          "translation_bh": ""
+          "translation_bh": "ljepši, najljepši; bolji, najbolji"
         },
         {
-          "description_bh": "",
+          "description_bh": "IV glagolska vrsta; znači i „učiniti savršeno“.",
           "lemma": "أَحْسَنَ",
-          "translation_bh": ""
+          "translation_bh": "činiti dobro"
         },
         {
           "description_bh": "",
           "lemma": "حَسَنَة",
-          "translation_bh": ""
+          "translation_bh": "dobro djelo; dobro"
         },
         {
           "description_bh": "",
           "lemma": "حَسَن",
-          "translation_bh": ""
+          "translation_bh": "lijep, dobar"
         },
         {
           "description_bh": "",
           "lemma": "حَسُنَ",
-          "translation_bh": ""
+          "translation_bh": "biti lijep"
         },
         {
-          "description_bh": "",
+          "description_bh": "Ženski rod od أَحْسَن; znači i „najljepša nagrada“ (Džennet).",
           "lemma": "حُسْنَى",
-          "translation_bh": ""
+          "translation_bh": "najljepša, najbolja"
         },
         {
           "description_bh": "",
           "lemma": "حُسْنَيَيْن",
-          "translation_bh": ""
+          "translation_bh": "dva dobra"
         },
         {
           "description_bh": "",
           "lemma": "مُحْسِنَة",
-          "translation_bh": ""
+          "translation_bh": "dobročiniteljka"
         }
       ],
       "root": "حسن",
-      "translation_bh": "",
+      "translation_bh": "ljepota, dobrota",
       "translation_en": "",
       "words": [
         {
-          "description_bh": "",
+          "description_bh": "ٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)",
           "lemma": "مُحْسِن",
           "occurrences": 30,
           "part_of_speech": "N",
           "text": "ٱلْمُحْسِنِينَ",
-          "translation_bh": "",
+          "translation_bh": "dobročinitelje",
           "translation_en": "the good-doers (in reward)"
         },
         {
-          "description_bh": "",
+          "description_bh": "Akuzativ, neodređeno (tanvin)\nوَبِٱلْوَٰلِدَيْنِ إِحْسَانًا = „i roditeljima dobročinstvo činite“.",
           "lemma": "إِحْسان",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "إِحْسَانًۭا",
-          "translation_bh": "",
+          "translation_bh": "dobročinstvo",
           "translation_en": "(be) good"
         },
         {
-          "description_bh": "",
+          "description_bh": "Akuzativ, neodređeno (tanvin)",
           "lemma": "حُسْن",
           "occurrences": 2,
           "part_of_speech": "N",
           "text": "حُسْنًۭا",
-          "translation_bh": "",
+          "translation_bh": "lijepo",
           "translation_en": "good"
         },
         {
-          "description_bh": "",
+          "description_bh": "Nominativ, neodređeno (tanvin)\nوَهُوَ مُحْسِنٌ = „čineći dobro“.",
           "lemma": "مُحْسِن",
           "occurrences": 4,
           "part_of_speech": "N",
           "text": "مُحْسِنٌۭ",
-          "translation_bh": "",
+          "translation_bh": "dobročinitelj",
           "translation_en": "(is) a good-doer"
         },
         {
-          "description_bh": "",
+          "description_bh": "Nominativ\nZavisno od ajeta: „bolji, ljepši“ ili „najbolji, najljepši“.",
           "lemma": "أَحْسَن",
           "occurrences": 14,
           "part_of_speech": "N",
           "text": "أَحْسَنُ",
-          "translation_bh": "",
+          "translation_bh": "bolji",
           "translation_en": "(is) better"
         },
         {
-          "description_bh": "",
+          "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)",
           "lemma": "إِحْسان",
           "occurrences": 2,
           "part_of_speech": "N",
           "text": "بِإِحْسَـٰنٍۢ ۗ",
-          "translation_bh": "",
+          "translation_bh": "na lijep način",
           "translation_en": "with kindness"
         },
         {
-          "description_bh": "",
+          "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
           "lemma": "أَحْسَنَ",
           "occurrences": 1,
           "part_of_speech": "V",
           "text": "وَأَحْسِنُوٓا۟ ۛ",
-          "translation_bh": "",
+          "translation_bh": "i činite dobro",
           "translation_en": "And do good"
         },
         {
-          "description_bh": "",
+          "description_bh": "Akuzativ, neodređeno (tanvin)",
           "lemma": "حَسَنَة",
           "occurrences": 6,
           "part_of_speech": "N",
           "text": "حَسَنَةًۭ",
-          "translation_bh": "",
+          "translation_bh": "dobro",
           "translation_en": "good"
         },
         {
-          "description_bh": "",
+          "description_bh": "Akuzativ, neodređeno (tanvin)\nSlaže se s imenicom, npr. قَرْضًا حَسَنًا = „lijep zajam“.",
           "lemma": "حَسَن",
           "occurrences": 9,
           "part_of_speech": "N",
           "text": "حَسَنًۭا",
-          "translation_bh": "",
+          "translation_bh": "lijep",
           "translation_en": "good"
         },
         {
-          "description_bh": "",
+          "description_bh": "Nominativ\nحُسْنُ ٱلْمَـَٔابِ = „lijepo povratište“.",
           "lemma": "حُسْن",
           "occurrences": 2,
           "part_of_speech": "N",
           "text": "حُسْنُ",
-          "translation_bh": "",
+          "translation_bh": "ljepota",
           "translation_en": "(is an) excellent"
         },
         {
-          "description_bh": "",
+          "description_bh": "Genitiv, neodređeno (tanvin)",
           "lemma": "حَسَن",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "حَسَنٍۢ",
-          "translation_bh": "",
+          "translation_bh": "lijepim",
           "translation_en": "good"
         },
         {
-          "description_bh": "",
+          "description_bh": "Nominativ, neodređeno (tanvin)\nDobro djelo ili kakvo dobro (sreća, blagodat).",
           "lemma": "حَسَنَة",
           "occurrences": 6,
           "part_of_speech": "N",
           "text": "حَسَنَةٌۭ",
-          "translation_bh": "",
+          "translation_bh": "dobro",
           "translation_en": "a good"
         },
         {
-          "description_bh": "",
+          "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ",
           "lemma": "حُسْن",
           "occurrences": 3,
           "part_of_speech": "N",
           "text": "وَحُسْنَ",
-          "translation_bh": "",
+          "translation_bh": "i lijepu",
           "translation_en": "and good"
         },
         {
-          "description_bh": "",
+          "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nZavisno od ajeta: „koji su činili dobro“.",
           "lemma": "أَحْسَنَ",
           "occurrences": 5,
           "part_of_speech": "V",
           "text": "أَحْسَنُوا۟",
-          "translation_bh": "",
+          "translation_bh": "čine dobro",
           "translation_en": "did good"
         },
         {
-          "description_bh": "",
+          "description_bh": "Akuzativ, neodređeno (tanvin)",
           "lemma": "إِحْسان",
           "occurrences": 2,
           "part_of_speech": "N",
           "text": "إِحْسَـٰنًۭا",
-          "translation_bh": "",
+          "translation_bh": "dobročinstvo",
           "translation_en": "(do) good"
         },
         {
-          "description_bh": "",
+          "description_bh": "وَ = veznik „i“ / „a“\nNominativ",
           "lemma": "أَحْسَن",
           "occurrences": 4,
           "part_of_speech": "N",
           "text": "وَأَحْسَنُ",
-          "translation_bh": "",
+          "translation_bh": "i ljepše",
           "translation_en": "and more suitable"
         },
         {
-          "description_bh": "",
+          "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)\nDoslovno: „i lijepi su“ (4:69).",
           "lemma": "حَسُنَ",
           "occurrences": 1,
           "part_of_speech": "V",
           "text": "وَحَسُنَ",
-          "translation_bh": "",
+          "translation_bh": "a divni su",
           "translation_en": "And excellent"
         },
         {
-          "description_bh": "",
+          "description_bh": "Genitiv, neodređeno (tanvin)",
           "lemma": "حَسَنَة",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "حَسَنَةٍۢ",
-          "translation_bh": "",
+          "translation_bh": "dobra",
           "translation_en": "(the) good"
         },
         {
-          "description_bh": "",
+          "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv s fethom jer ova riječ ne prima kesru.",
           "lemma": "أَحْسَن",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "بِأَحْسَنَ",
-          "translation_bh": "",
+          "translation_bh": "ljepšim",
           "translation_en": "with better"
         },
         {
-          "description_bh": "",
+          "description_bh": "ٱلْ = određeni član\nUz ٱلْأَسْمَآء: „najljepša imena“; samostalno: „najljepša nagrada“.",
           "lemma": "حُسْنَى",
           "occurrences": 5,
           "part_of_speech": "N",
           "text": "ٱلْحُسْنَىٰ ۚ",
-          "translation_bh": "",
+          "translation_bh": "najljepša",
           "translation_en": "the best"
         },
         {
-          "description_bh": "",
+          "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
           "lemma": "أَحْسَنَ",
           "occurrences": 1,
           "part_of_speech": "V",
           "text": "تُحْسِنُوا۟",
-          "translation_bh": "",
+          "translation_bh": "činite dobro",
           "translation_en": "you do good"
         },
         {
-          "description_bh": "",
+          "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
           "lemma": "أَحْسَنَ",
           "occurrences": 1,
           "part_of_speech": "V",
           "text": "وَّأَحْسَنُوا۟ ۗ",
-          "translation_bh": "",
+          "translation_bh": "i čine dobro",
           "translation_en": "and do good"
         },
         {
-          "description_bh": "",
+          "description_bh": "Akuzativ, neodređeno (tanvin)",
           "lemma": "إِحْسان",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "إِحْسَـٰنًۭا ۖ",
-          "translation_bh": "",
+          "translation_bh": "dobročinstvo",
           "translation_en": "(be) good"
         },
         {
-          "description_bh": "",
+          "description_bh": "Perfekt (prošlo vrijeme)\nZnači i „savršeno učinio“ (32:7).",
           "lemma": "أَحْسَنَ",
           "occurrences": 7,
           "part_of_speech": "V",
           "text": "أَحْسَنَ",
-          "translation_bh": "",
+          "translation_bh": "učinio dobro",
           "translation_en": "did good"
         },
         {
-          "description_bh": "",
+          "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nGenitiv",
           "lemma": "حَسَنَة",
           "occurrences": 5,
           "part_of_speech": "N",
           "text": "بِٱلْحَسَنَةِ",
-          "translation_bh": "",
+          "translation_bh": "s dobrim djelom",
           "translation_en": "with a good deed"
         },
         {
-          "description_bh": "",
+          "description_bh": "ٱلْ = određeni član\nAkuzativ",
           "lemma": "حَسَنَة",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "ٱلْحَسَنَةَ",
-          "translation_bh": "",
+          "translation_bh": "dobro",
           "translation_en": "the good"
         },
         {
-          "description_bh": "",
+          "description_bh": "ٱلْ = određeni član\nNominativ",
           "lemma": "حَسَنَة",
           "occurrences": 2,
           "part_of_speech": "N",
           "text": "ٱلْحَسَنَةُ",
-          "translation_bh": "",
+          "translation_bh": "dobro",
           "translation_en": "the good"
         },
         {
-          "description_bh": "",
+          "description_bh": "ٱلْ = određeni član\nUz ٱلْأَسْمَآء: „najljepša imena“; samostalno: „najljepša nagrada“.",
           "lemma": "حُسْنَى",
           "occurrences": 4,
           "part_of_speech": "N",
           "text": "ٱلْحُسْنَىٰ",
-          "translation_bh": "",
+          "translation_bh": "najljepša",
           "translation_en": "the best"
         },
         {
-          "description_bh": "",
+          "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nGenitiv\nZamjenica se odnosi na ploče (أَلْوَاح).",
           "lemma": "أَحْسَن",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "بِأَحْسَنِهَا ۚ",
-          "translation_bh": "",
+          "translation_bh": "ono najljepše u njima",
           "translation_en": "(the) best of it"
         },
         {
-          "description_bh": "",
+          "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nGenitiv\nMisli se na blagodati kojima su iskušavani (7:168).",
           "lemma": "حَسَنَة",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "بِٱلْحَسَنَـٰتِ",
-          "translation_bh": "",
+          "translation_bh": "dobrima",
           "translation_en": "with the good"
         },
         {
-          "description_bh": "",
+          "description_bh": "Akuzativ, neodređeno (tanvin)\nSlaže se s imenicom, npr. قَرْضًا حَسَنًا = „lijep zajam“.",
           "lemma": "حَسَن",
           "occurrences": 2,
           "part_of_speech": "N",
           "text": "حَسَنًا ۚ",
-          "translation_bh": "",
+          "translation_bh": "lijep",
           "translation_en": "good"
         },
         {
-          "description_bh": "",
+          "description_bh": "ٱلْ = određeni član\nـَيْنِ = dvojina (akuzativ / genitiv)\nPobjeda ili šehadet (9:52).",
           "lemma": "حُسْنَيَيْن",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "ٱلْحُسْنَيَيْنِ ۖ",
-          "translation_bh": "",
+          "translation_bh": "dva dobra",
           "translation_en": "(of) the two best (things)"
         },
         {
-          "description_bh": "",
+          "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)",
           "lemma": "إِحْسان",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "بِإِحْسَـٰنٍۢ",
-          "translation_bh": "",
+          "translation_bh": "čineći dobro",
           "translation_en": "in righteousness"
         },
         {
-          "description_bh": "",
+          "description_bh": "ٱلْ = određeni član\nUz ٱلْأَسْمَآء: „najljepša imena“; samostalno: „najljepša nagrada“.",
           "lemma": "حُسْنَى",
           "occurrences": 3,
           "part_of_speech": "N",
           "text": "ٱلْحُسْنَىٰ ۖ",
-          "translation_bh": "",
+          "translation_bh": "najljepša",
           "translation_en": "the good"
         },
         {
-          "description_bh": "",
+          "description_bh": "Akuzativ\nZavisno od ajeta i „najbolju, najbolje“.",
           "lemma": "أَحْسَن",
           "occurrences": 8,
           "part_of_speech": "N",
           "text": "أَحْسَنَ",
-          "translation_bh": "",
+          "translation_bh": "najljepše",
           "translation_en": "the best"
         },
         {
-          "description_bh": "",
+          "description_bh": "Akuzativ, neodređeno (tanvin)\nSlaže se s imenicom, npr. قَرْضًا حَسَنًا = „lijep zajam“.",
           "lemma": "حَسَن",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "حَسَنًا",
-          "translation_bh": "",
+          "translation_bh": "lijep",
           "translation_en": "a good"
         },
         {
-          "description_bh": "",
+          "description_bh": "Akuzativ, neodređeno (tanvin)\nSlaže se s imenicom, npr. قَرْضًا حَسَنًا = „lijep zajam“.",
           "lemma": "حَسَن",
           "occurrences": 3,
           "part_of_speech": "N",
           "text": "حَسَنًۭا ۚ",
-          "translation_bh": "",
+          "translation_bh": "lijep",
           "translation_en": "a good provision"
         },
         {
-          "description_bh": "",
+          "description_bh": "ٱلْ = određeni član\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
           "lemma": "حَسَنَة",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "ٱلْحَسَنَـٰتِ",
-          "translation_bh": "",
+          "translation_bh": "dobra djela",
           "translation_en": "the good deeds"
         },
         {
-          "description_bh": "",
+          "description_bh": "ٱلْ = određeni član\nGenitiv",
           "lemma": "حَسَنَة",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "ٱلْحَسَنَةِ",
-          "translation_bh": "",
+          "translation_bh": "dobra",
           "translation_en": "the good"
         },
         {
-          "description_bh": "",
+          "description_bh": "وَ = veznik „i“ / „a“\nNominativ",
           "lemma": "حُسْن",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "وَحُسْنُ",
-          "translation_bh": "",
+          "translation_bh": "i lijepo",
           "translation_en": "and a beautiful"
         },
         {
-          "description_bh": "",
+          "description_bh": "Nominativ, neodređeno (tanvin)\nDobro djelo ili kakvo dobro (sreća, blagodat).",
           "lemma": "حَسَنَة",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "حَسَنَةٌۭ ۚ",
-          "translation_bh": "",
+          "translation_bh": "dobro",
           "translation_en": "(is) a good"
         },
         {
-          "description_bh": "",
+          "description_bh": "Akuzativ, neodređeno (tanvin)",
           "lemma": "حَسَنَة",
           "occurrences": 2,
           "part_of_speech": "N",
           "text": "حَسَنَةًۭ ۖ",
-          "translation_bh": "",
+          "translation_bh": "dobro",
           "translation_en": "good"
         },
         {
-          "description_bh": "",
+          "description_bh": "Akuzativ, neodređeno (tanvin)\nSlaže se s imenicom, npr. قَرْضًا حَسَنًا = „lijep zajam“.",
           "lemma": "حَسَن",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "حَسَنًا ۗ",
-          "translation_bh": "",
+          "translation_bh": "lijep",
           "translation_en": "good"
         },
         {
-          "description_bh": "",
+          "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nGenitiv",
           "lemma": "إِحْسان",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "وَٱلْإِحْسَـٰنِ",
-          "translation_bh": "",
+          "translation_bh": "i dobročinstvo",
           "translation_en": "and the good"
         },
         {
-          "description_bh": "",
+          "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv",
           "lemma": "أَحْسَن",
           "occurrences": 3,
           "part_of_speech": "N",
           "text": "بِأَحْسَنِ",
-          "translation_bh": "",
+          "translation_bh": "najljepšim",
           "translation_en": "to (the) best"
         },
         {
-          "description_bh": "",
+          "description_bh": "ٱلْ = određeni član\nGenitiv",
           "lemma": "حَسَنَة",
           "occurrences": 2,
           "part_of_speech": "N",
           "text": "ٱلْحَسَنَةِ ۖ",
-          "translation_bh": "",
+          "translation_bh": "dobra",
           "translation_en": "the good"
         },
         {
-          "description_bh": "",
+          "description_bh": "Nominativ\nZavisno od ajeta: „bolji, ljepši“ ili „najbolji, najljepši“.",
           "lemma": "أَحْسَن",
           "occurrences": 2,
           "part_of_speech": "N",
           "text": "أَحْسَنُ ۚ",
-          "translation_bh": "",
+          "translation_bh": "najbolji",
           "translation_en": "(is) best"
         },
         {
-          "description_bh": "",
+          "description_bh": "ـُونَ = nastavak muške množine\nNominativ",
           "lemma": "مُحْسِن",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "مُّحْسِنُونَ",
-          "translation_bh": "",
+          "translation_bh": "koji čine dobro",
           "translation_en": "(are) good-doers"
         },
         {
-          "description_bh": "",
+          "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)\nPerfekt se u uslovnoj rečenici prevodi prezentom.",
           "lemma": "أَحْسَنَ",
           "occurrences": 2,
           "part_of_speech": "V",
           "text": "أَحْسَنتُمْ",
-          "translation_bh": "",
+          "translation_bh": "činite dobro",
           "translation_en": "you do good"
         },
         {
-          "description_bh": "",
+          "description_bh": "Akuzativ, neodređeno (tanvin)",
           "lemma": "إِحْسان",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "إِحْسَـٰنًا ۚ",
-          "translation_bh": "",
+          "translation_bh": "dobročinstvo",
           "translation_en": "(be) good"
         },
         {
-          "description_bh": "",
+          "description_bh": "وَ = veznik „i“ / „a“\nـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)",
           "lemma": "حَسُنَ",
           "occurrences": 1,
           "part_of_speech": "V",
           "text": "وَحَسُنَتْ",
-          "translation_bh": "",
+          "translation_bh": "i divno je",
           "translation_en": "and good"
         },
         {
-          "description_bh": "",
+          "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
           "lemma": "أَحْسَنَ",
           "occurrences": 1,
           "part_of_speech": "V",
           "text": "يُحْسِنُونَ",
-          "translation_bh": "",
+          "translation_bh": "dobro rade",
           "translation_en": "(were) acquiring good"
         },
         {
-          "description_bh": "",
+          "description_bh": "ٱلْ = određeni član\nUz ٱلْأَسْمَآء: „najljepša imena“; samostalno: „najljepša nagrada“.",
           "lemma": "حُسْنَى",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "ٱلْحُسْنَىٰٓ",
-          "translation_bh": "",
+          "translation_bh": "najljepša",
           "translation_en": "the good"
         },
         {
-          "description_bh": "",
+          "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ",
           "lemma": "أَحْسَن",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "وَأَحْسَنَ",
-          "translation_bh": "",
+          "translation_bh": "i ljepše",
           "translation_en": "and (the) best"
         },
         {
-          "description_bh": "",
+          "description_bh": "Genitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru), neodređeno (tanvin)",
           "lemma": "حَسَنَة",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "حَسَنَـٰتٍۢ ۗ",
-          "translation_bh": "",
+          "translation_bh": "dobra djela",
           "translation_en": "(with) good ones"
         },
         {
-          "description_bh": "",
+          "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)",
           "lemma": "حَسُنَ",
           "occurrences": 1,
           "part_of_speech": "V",
           "text": "حَسُنَتْ",
-          "translation_bh": "",
+          "translation_bh": "lijepa je",
           "translation_en": "Good"
         },
         {
-          "description_bh": "",
+          "description_bh": "Akuzativ, neodređeno (tanvin)",
           "lemma": "حُسْن",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "حُسْنًۢا",
-          "translation_bh": "",
+          "translation_bh": "lijepo",
           "translation_en": "good"
         },
         {
-          "description_bh": "",
+          "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)",
           "lemma": "أَحْسَنَ",
           "occurrences": 1,
           "part_of_speech": "V",
           "text": "وَأَحْسِن",
-          "translation_bh": "",
+          "translation_bh": "i čini dobro",
           "translation_en": "And do good"
         },
         {
-          "description_bh": "",
+          "description_bh": "Akuzativ, neodređeno (tanvin)\nMisli se na postupanje prema roditeljima (29:8).",
           "lemma": "حُسْن",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "حُسْنًۭا ۖ",
-          "translation_bh": "",
+          "translation_bh": "dobročinstvo",
           "translation_en": "goodness to his parents"
         },
         {
-          "description_bh": "",
+          "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv",
           "lemma": "مُحْسِن",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "لِّلْمُحْسِنِينَ",
-          "translation_bh": "",
+          "translation_bh": "dobročiniteljima",
           "translation_en": "for the good-doers"
         },
         {
-          "description_bh": "",
+          "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nـَات = ženski nastavak za množinu\nGenitiv",
           "lemma": "مُحْسِنَة",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "لِلْمُحْسِنَـٰتِ",
-          "translation_bh": "",
+          "translation_bh": "dobročiniteljkama",
           "translation_en": "for the good-doers"
         },
         {
-          "description_bh": "",
+          "description_bh": "ـهُنَّ = zamjenica „njih“, „njihov“ (ž. r.)\nNominativ",
           "lemma": "حُسْن",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "حُسْنُهُنَّ",
-          "translation_bh": "",
+          "translation_bh": "ljepota njihova",
           "translation_en": "their beauty"
         },
         {
-          "description_bh": "",
+          "description_bh": "Akuzativ, neodređeno (tanvin)\nSlaže se s imenicom, npr. قَرْضًا حَسَنًا = „lijep zajam“.",
           "lemma": "حَسَن",
           "occurrences": 2,
           "part_of_speech": "N",
           "text": "حَسَنًۭا ۖ",
-          "translation_bh": "",
+          "translation_bh": "lijep",
           "translation_en": "(as) good"
         },
         {
-          "description_bh": "",
+          "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nAkuzativ",
           "lemma": "حُسْن",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "لَحُسْنَ",
-          "translation_bh": "",
+          "translation_bh": "zaista lijepo",
           "translation_en": "surely, is a good"
         },
         {
-          "description_bh": "",
+          "description_bh": "Nominativ, neodređeno (tanvin)\nDobro djelo ili kakvo dobro (sreća, blagodat).",
           "lemma": "حَسَنَة",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "حَسَنَةٌۭ ۗ",
-          "translation_bh": "",
+          "translation_bh": "dobro",
           "translation_en": "(is) good"
         },
         {
-          "description_bh": "",
+          "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
           "lemma": "أَحْسَن",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "أَحْسَنَهُۥٓ ۚ",
-          "translation_bh": "",
+          "translation_bh": "najljepše od toga",
           "translation_en": "the best thereof"
         },
         {
-          "description_bh": "",
+          "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme)",
           "lemma": "أَحْسَنَ",
           "occurrences": 2,
           "part_of_speech": "V",
           "text": "فَأَحْسَنَ",
-          "translation_bh": "",
+          "translation_bh": "pa je lijepo oblikovao",
           "translation_en": "and perfected"
         },
         {
-          "description_bh": "",
+          "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nٱلْ = određeni član",
           "lemma": "حُسْنَى",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "لَلْحُسْنَىٰ ۚ",
-          "translation_bh": "",
+          "translation_bh": "zaista najljepše",
           "translation_en": "(will be) the best"
         },
         {
-          "description_bh": "",
+          "description_bh": "Akuzativ, neodređeno (tanvin)",
           "lemma": "حُسْن",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "حُسْنًا ۚ",
-          "translation_bh": "",
+          "translation_bh": "lijepo",
           "translation_en": "good"
         },
         {
-          "description_bh": "",
+          "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv",
           "lemma": "مُحْسِن",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "لِلْمُحْسِنِينَ",
-          "translation_bh": "",
+          "translation_bh": "dobročiniteljima",
           "translation_en": "for the good-doers"
         },
         {
-          "description_bh": "",
+          "description_bh": "Akuzativ, neodređeno (tanvin)",
           "lemma": "إِحْسان",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "إِحْسَـٰنًا ۖ",
-          "translation_bh": "",
+          "translation_bh": "dobročinstvo",
           "translation_en": "kindness"
         },
         {
-          "description_bh": "",
+          "description_bh": "ـِينَ = muška množina (akuzativ / genitiv)\nNeodređeno (tanvin)",
           "lemma": "مُحْسِن",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "مُحْسِنِينَ",
-          "translation_bh": "",
+          "translation_bh": "dobročinitelji",
           "translation_en": "good-doers"
         },
         {
-          "description_bh": "",
+          "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član",
           "lemma": "حُسْنَى",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "بِٱلْحُسْنَى",
-          "translation_bh": "",
+          "translation_bh": "najljepšom nagradom",
           "translation_en": "with the best"
         },
         {
-          "description_bh": "",
+          "description_bh": "ٱلْ = određeni član\nGenitiv",
           "lemma": "إِحْسان",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "ٱلْإِحْسَـٰنِ",
-          "translation_bh": "",
+          "translation_bh": "dobročinstvu",
           "translation_en": "for the good"
         },
         {
-          "description_bh": "",
+          "description_bh": "ٱلْ = određeni član\nNominativ",
           "lemma": "إِحْسان",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "ٱلْإِحْسَـٰنُ",
-          "translation_bh": "",
+          "translation_bh": "dobročinstvo",
           "translation_en": "good"
         },
         {
-          "description_bh": "",
+          "description_bh": "Nominativ, neodređeno (tanvin)",
           "lemma": "حَسَن",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "حِسَانٌۭ",
-          "translation_bh": "",
+          "translation_bh": "lijepe",
           "translation_en": "and beautiful ones"
         },
         {
-          "description_bh": "",
+          "description_bh": "Genitiv, neodređeno (tanvin)",
           "lemma": "حَسَن",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "حِسَانٍۢ",
-          "translation_bh": "",
+          "translation_bh": "lijepim",
           "translation_en": "beautiful"
         },
         {
-          "description_bh": "",
+          "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nVjeruje u ono najljepše: Allahovo obećanje, Džennet (92:6).",
           "lemma": "حُسْنَى",
           "occurrences": 2,
           "part_of_speech": "N",
           "text": "بِٱلْحُسْنَىٰ",
-          "translation_bh": "",
+          "translation_bh": "u najljepše",
           "translation_en": "in the best"
         },
         {
-          "description_bh": "",
+          "description_bh": "Genitiv",
           "lemma": "أَحْسَن",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "أَحْسَنِ",
-          "translation_bh": "",
+          "translation_bh": "najljepšem",
           "translation_en": "(the) best"
         }
       ]
@@ -62706,415 +62706,415 @@
       ]
     },
     "خير": {
-      "description_bh": "",
+      "description_bh": "Osnovno značenje: ono što je dobro, bolje i poželjno, te birati.\nOdatle: خَيْر (dobro, bolje), ٱخْتَارَ (izabrati), خِيَرَة (izbor).",
       "id": 48,
       "lemmas": [
         {
-          "description_bh": "",
+          "description_bh": "Ponekad znači „imetak“ (2:180). U poređenju: „bolji, najbolji“.",
           "lemma": "خَيْر",
-          "translation_bh": ""
+          "translation_bh": "dobro; bolji"
         },
         {
-          "description_bh": "",
+          "description_bh": "Množina خَيْرَٰت = dobra djela, blagodati.",
           "lemma": "خَيْرَة",
-          "translation_bh": ""
+          "translation_bh": "dobro djelo"
         },
         {
-          "description_bh": "",
+          "description_bh": "VIII glagolska vrsta.",
           "lemma": "اخْتارَ",
-          "translation_bh": ""
+          "translation_bh": "izabrati"
         },
         {
           "description_bh": "",
           "lemma": "خِيَرَة",
-          "translation_bh": ""
+          "translation_bh": "izbor"
         },
         {
-          "description_bh": "",
+          "description_bh": "V glagolska vrsta.",
           "lemma": "يَتَخَيَّرُ",
-          "translation_bh": ""
+          "translation_bh": "birati"
         }
       ],
       "root": "خير",
-      "translation_bh": "",
+      "translation_bh": "dobro; izbor",
       "translation_en": "",
       "words": [
         {
-          "description_bh": "",
+          "description_bh": "Nominativ, neodređeno (tanvin)\nZavisno od ajeta: „bolje“, „najbolje“ ili „dobro“.",
           "lemma": "خَيْر",
           "occurrences": 59,
           "part_of_speech": "N",
           "text": "خَيْرٌۭ",
-          "translation_bh": "",
+          "translation_bh": "bolje",
           "translation_en": "(is) better"
         },
         {
-          "description_bh": "",
+          "description_bh": "Nominativ, neodređeno (tanvin)\nZavisno od ajeta: „bolje“, „najbolje“ ili „dobro“.",
           "lemma": "خَيْر",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "خَيْرٌ ۚ",
-          "translation_bh": "",
+          "translation_bh": "bolje",
           "translation_en": "(is) better"
         },
         {
-          "description_bh": "",
+          "description_bh": "Nominativ, neodređeno (tanvin)\nZavisno od ajeta: „bolje“, „najbolje“ ili „dobro“.",
           "lemma": "خَيْر",
           "occurrences": 4,
           "part_of_speech": "N",
           "text": "خَيْرٌۭ ۖ",
-          "translation_bh": "",
+          "translation_bh": "bolje",
           "translation_en": "(would have been) better"
         },
         {
-          "description_bh": "",
+          "description_bh": "Genitiv, neodređeno (tanvin)\nمِنْ خَيْرٍ = „bilo kakvo dobro“.",
           "lemma": "خَيْر",
           "occurrences": 14,
           "part_of_speech": "N",
           "text": "خَيْرٍۢ",
-          "translation_bh": "",
+          "translation_bh": "dobra",
           "translation_en": "good"
         },
         {
-          "description_bh": "",
+          "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)\nبِخَيْرٍ مِّن ذَٰلِكُمْ (3:15) = „o boljem od toga“.",
           "lemma": "خَيْر",
           "occurrences": 5,
           "part_of_speech": "N",
           "text": "بِخَيْرٍۢ",
-          "translation_bh": "",
+          "translation_bh": "o boljem",
           "translation_en": "better"
         },
         {
-          "description_bh": "",
+          "description_bh": "ٱلْ = određeni član\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
           "lemma": "خَيْرَة",
           "occurrences": 3,
           "part_of_speech": "N",
           "text": "ٱلْخَيْرَٰتِ ۚ",
-          "translation_bh": "",
+          "translation_bh": "dobra djela",
           "translation_en": "(to) the good"
         },
         {
-          "description_bh": "",
+          "description_bh": "Akuzativ, neodređeno (tanvin)\nU 2:180 znači „imetak“.",
           "lemma": "خَيْر",
           "occurrences": 30,
           "part_of_speech": "N",
           "text": "خَيْرًۭا",
-          "translation_bh": "",
+          "translation_bh": "dobro",
           "translation_en": "good"
         },
         {
-          "description_bh": "",
+          "description_bh": "Akuzativ, neodređeno (tanvin)\nU 2:180 znači „imetak“.",
           "lemma": "خَيْر",
           "occurrences": 2,
           "part_of_speech": "N",
           "text": "خَيْرًا",
-          "translation_bh": "",
+          "translation_bh": "dobro",
           "translation_en": "good"
         },
         {
-          "description_bh": "",
+          "description_bh": "Akuzativ\nDolazi ispred imenice: „najbolji od“.",
           "lemma": "خَيْر",
           "occurrences": 4,
           "part_of_speech": "N",
           "text": "خَيْرَ",
-          "translation_bh": "",
+          "translation_bh": "najbolji",
           "translation_en": "(the) best"
         },
         {
-          "description_bh": "",
+          "description_bh": "ٱلْ = određeni član\nNominativ",
           "lemma": "خَيْر",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "ٱلْخَيْرُ ۖ",
-          "translation_bh": "",
+          "translation_bh": "dobro",
           "translation_en": "(is all) the good"
         },
         {
-          "description_bh": "",
+          "description_bh": "Nominativ",
           "lemma": "خَيْر",
           "occurrences": 20,
           "part_of_speech": "N",
           "text": "خَيْرُ",
-          "translation_bh": "",
+          "translation_bh": "najbolji",
           "translation_en": "(is the) best"
         },
         {
-          "description_bh": "",
+          "description_bh": "ٱلْ = određeni član\nGenitiv",
           "lemma": "خَيْر",
           "occurrences": 5,
           "part_of_speech": "N",
           "text": "ٱلْخَيْرِ",
-          "translation_bh": "",
+          "translation_bh": "dobra",
           "translation_en": "the good"
         },
         {
-          "description_bh": "",
+          "description_bh": "ٱلْ = određeni član\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
           "lemma": "خَيْرَة",
           "occurrences": 4,
           "part_of_speech": "N",
           "text": "ٱلْخَيْرَٰتِ",
-          "translation_bh": "",
+          "translation_bh": "dobra djela",
           "translation_en": "the good deeds"
         },
         {
-          "description_bh": "",
+          "description_bh": "Nominativ, neodređeno (tanvin)\nZavisno od ajeta: „bolje“, „najbolje“ ili „dobro“.",
           "lemma": "خَيْر",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "خَيْرٌۭ ۗ",
-          "translation_bh": "",
+          "translation_bh": "najbolje",
           "translation_en": "(is) best"
         },
         {
-          "description_bh": "",
+          "description_bh": "Akuzativ, neodređeno (tanvin)\nU 2:180 znači „imetak“.",
           "lemma": "خَيْر",
           "occurrences": 2,
           "part_of_speech": "N",
           "text": "خَيْرًۭا ۗ",
-          "translation_bh": "",
+          "translation_bh": "dobro",
           "translation_en": "any good"
         },
         {
-          "description_bh": "",
+          "description_bh": "Nominativ, neodređeno (tanvin)\nZavisno od ajeta: „bolje“, „najbolje“ ili „dobro“.",
           "lemma": "خَيْر",
           "occurrences": 2,
           "part_of_speech": "N",
           "text": "خَيْرٌۭ ۚ",
-          "translation_bh": "",
+          "translation_bh": "najbolje",
           "translation_en": "(is) best"
         },
         {
-          "description_bh": "",
+          "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)",
           "lemma": "اخْتارَ",
           "occurrences": 1,
           "part_of_speech": "V",
           "text": "وَٱخْتَارَ",
-          "translation_bh": "",
+          "translation_bh": "i izabrao je",
           "translation_en": "And chose"
         },
         {
-          "description_bh": "",
+          "description_bh": "ٱلْ = određeni član\nNominativ\nMisli se na blagodati i nagrade.",
           "lemma": "خَيْرَة",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "ٱلْخَيْرَٰتُ ۖ",
-          "translation_bh": "",
+          "translation_bh": "dobra",
           "translation_en": "(are) the good things"
         },
         {
-          "description_bh": "",
+          "description_bh": "Nominativ, neodređeno (tanvin)\nZavisno od ajeta: „bolje“, „najbolje“ ili „dobro“.",
           "lemma": "خَيْر",
           "occurrences": 11,
           "part_of_speech": "N",
           "text": "خَيْرٌ",
-          "translation_bh": "",
+          "translation_bh": "bolje",
           "translation_en": "better"
         },
         {
-          "description_bh": "",
+          "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nGenitiv",
           "lemma": "خَيْر",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "بِٱلْخَيْرِ",
-          "translation_bh": "",
+          "translation_bh": "za dobro",
           "translation_en": "the good"
         },
         {
-          "description_bh": "",
+          "description_bh": "Akuzativ, neodređeno (tanvin)\nU 2:180 znači „imetak“.",
           "lemma": "خَيْر",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "خَيْرًا ۖ",
-          "translation_bh": "",
+          "translation_bh": "dobro",
           "translation_en": "any good"
         },
         {
-          "description_bh": "",
+          "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)",
           "lemma": "خَيْر",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "بِخَيْرٍ ۖ",
-          "translation_bh": "",
+          "translation_bh": "dobrom",
           "translation_en": "with any good"
         },
         {
-          "description_bh": "",
+          "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nGenitiv",
           "lemma": "خَيْر",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "بِٱلْخَيْرِ ۖ",
-          "translation_bh": "",
+          "translation_bh": "za dobro",
           "translation_en": "for the good"
         },
         {
-          "description_bh": "",
+          "description_bh": "وَ = veznik „i“ / „a“\nNominativ, neodređeno (tanvin)",
           "lemma": "خَيْر",
           "occurrences": 2,
           "part_of_speech": "N",
           "text": "وَخَيْرٌ",
-          "translation_bh": "",
+          "translation_bh": "i bolje",
           "translation_en": "and (the) best"
         },
         {
-          "description_bh": "",
+          "description_bh": "وَ = veznik „i“ / „a“\nNominativ, neodređeno (tanvin)",
           "lemma": "خَيْر",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "وَخَيْرٌۭ",
-          "translation_bh": "",
+          "translation_bh": "i bolje",
           "translation_en": "and better"
         },
         {
-          "description_bh": "",
+          "description_bh": "ـتُ = „ja“ (perfekt)\nـكَ = zamjenica „tebe“, „tvoj“\nPerfekt (prošlo vrijeme)",
           "lemma": "اخْتارَ",
           "occurrences": 1,
           "part_of_speech": "V",
           "text": "ٱخْتَرْتُكَ",
-          "translation_bh": "",
+          "translation_bh": "izabrao sam te",
           "translation_en": "(have) chosen you"
         },
         {
-          "description_bh": "",
+          "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nGenitiv",
           "lemma": "خَيْر",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "وَٱلْخَيْرِ",
-          "translation_bh": "",
+          "translation_bh": "i dobrom",
           "translation_en": "and [the] good"
         },
         {
-          "description_bh": "",
+          "description_bh": "ٱلْ = određeni član\nAkuzativ",
           "lemma": "خَيْر",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "ٱلْخَيْرَ",
-          "translation_bh": "",
+          "translation_bh": "dobro",
           "translation_en": "[the] good"
         },
         {
-          "description_bh": "",
+          "description_bh": "Akuzativ, neodređeno (tanvin)\nU 2:180 znači „imetak“.",
           "lemma": "خَيْر",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "خَيْرًۭا ۖ",
-          "translation_bh": "",
+          "translation_bh": "dobro",
           "translation_en": "any good"
         },
         {
-          "description_bh": "",
+          "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
           "lemma": "اخْتارَ",
           "occurrences": 1,
           "part_of_speech": "V",
           "text": "وَيَخْتَارُ ۗ",
-          "translation_bh": "",
+          "translation_bh": "i bira",
           "translation_en": "and chooses"
         },
         {
-          "description_bh": "",
+          "description_bh": "ٱلْ = određeni član\nNominativ",
           "lemma": "خِيَرَة",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "ٱلْخِيَرَةُ ۚ",
-          "translation_bh": "",
+          "translation_bh": "izbor",
           "translation_en": "the choice"
         },
         {
-          "description_bh": "",
+          "description_bh": "ٱلْ = određeni član\nGenitiv",
           "lemma": "خَيْر",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "ٱلْخَيْرِ ۚ",
-          "translation_bh": "",
+          "translation_bh": "dobra",
           "translation_en": "the good"
         },
         {
-          "description_bh": "",
+          "description_bh": "Akuzativ, neodređeno (tanvin)\nU 2:180 znači „imetak“.",
           "lemma": "خَيْر",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "خَيْرًۭا ۚ",
-          "translation_bh": "",
+          "translation_bh": "dobro",
           "translation_en": "any good"
         },
         {
-          "description_bh": "",
+          "description_bh": "ٱلْ = određeni član\nNominativ",
           "lemma": "خِيَرَة",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "ٱلْخِيَرَةُ",
-          "translation_bh": "",
+          "translation_bh": "izbor",
           "translation_en": "(any) choice"
         },
         {
-          "description_bh": "",
+          "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nGenitiv",
           "lemma": "خَيْرَة",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "بِٱلْخَيْرَٰتِ",
-          "translation_bh": "",
+          "translation_bh": "u dobrim djelima",
           "translation_en": "in good deeds"
         },
         {
-          "description_bh": "",
+          "description_bh": "ٱلْ = određeni član\nGenitiv",
           "lemma": "خَيْر",
           "occurrences": 2,
           "part_of_speech": "N",
           "text": "ٱلْأَخْيَارِ",
-          "translation_bh": "",
+          "translation_bh": "najboljih",
           "translation_en": "the best"
         },
         {
-          "description_bh": "",
+          "description_bh": "ـنَا = „mi“ (perfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
           "lemma": "اخْتارَ",
           "occurrences": 1,
           "part_of_speech": "V",
           "text": "ٱخْتَرْنَـٰهُمْ",
-          "translation_bh": "",
+          "translation_bh": "izabrali smo ih",
           "translation_en": "We chose them"
         },
         {
-          "description_bh": "",
+          "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nGenitiv\nمَّنَّاعٍ لِّلْخَيْرِ = „koji sprečava dobro“.",
           "lemma": "خَيْر",
           "occurrences": 2,
           "part_of_speech": "N",
           "text": "لِّلْخَيْرِ",
-          "translation_bh": "",
+          "translation_bh": "dobru",
           "translation_en": "of good"
         },
         {
-          "description_bh": "",
+          "description_bh": "Nominativ, neodređeno (tanvin)\nMisli se na džennetske žene (55:70).",
           "lemma": "خَيْرَة",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "خَيْرَٰتٌ",
-          "translation_bh": "",
+          "translation_bh": "dobre",
           "translation_en": "(are) good"
         },
         {
-          "description_bh": "",
+          "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
           "lemma": "يَتَخَيَّرُ",
           "occurrences": 1,
           "part_of_speech": "V",
           "text": "يَتَخَيَّرُونَ",
-          "translation_bh": "",
+          "translation_bh": "biraju",
           "translation_en": "they select"
         },
         {
-          "description_bh": "",
+          "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nSkraćeno od تَتَخَيَّرُونَ.",
           "lemma": "يَتَخَيَّرُ",
           "occurrences": 1,
           "part_of_speech": "V",
           "text": "تَخَيَّرُونَ",
-          "translation_bh": "",
+          "translation_bh": "birate",
           "translation_en": "you choose"
         },
         {
-          "description_bh": "",
+          "description_bh": "ٱلْ = određeni član\nNominativ",
           "lemma": "خَيْر",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "ٱلْخَيْرُ",
-          "translation_bh": "",
+          "translation_bh": "dobro",
           "translation_en": "the good"
         }
       ]
@@ -138709,346 +138709,346 @@
       ]
     },
     "عند": {
-      "description_bh": "",
+      "description_bh": "Osnovno značenje: biti uz nešto, sa strane.\nOdatle: عِند (kod, pri), عَنِيد (tvrdoglav, prkosan).",
       "id": 47,
       "lemmas": [
         {
-          "description_bh": "",
+          "description_bh": "Može označavati i mišljenje („kod njega, u njegovim očima“) ili porijeklo („od“, uz مِنْ).",
           "lemma": "عِند",
-          "translation_bh": ""
+          "translation_bh": "kod, pri"
         },
         {
           "description_bh": "",
           "lemma": "عَنِيد",
-          "translation_bh": ""
+          "translation_bh": "tvrdoglav, prkosan"
         }
       ],
       "root": "عند",
-      "translation_bh": "",
+      "translation_bh": "kod, pri; tvrdoglavost",
       "translation_en": "",
       "words": [
         {
-          "description_bh": "",
+          "description_bh": "Akuzativ\nعِندَ ٱللَّهِ = „kod Allaha“.",
           "lemma": "عِند",
           "occurrences": 98,
           "part_of_speech": "N",
           "text": "عِندَ",
-          "translation_bh": "",
+          "translation_bh": "kod",
           "translation_en": "with"
         },
         {
-          "description_bh": "",
+          "description_bh": "Genitiv\nDolazi iza مِنْ: مِنْ عِندِ = „od“.",
           "lemma": "عِند",
           "occurrences": 21,
           "part_of_speech": "N",
           "text": "عِندِ",
-          "translation_bh": "",
+          "translation_bh": "od",
           "translation_en": "from"
         },
         {
-          "description_bh": "",
+          "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ\nKada se odnosi na Allaha: „kod Njega“.",
           "lemma": "عِند",
           "occurrences": 12,
           "part_of_speech": "N",
           "text": "عِندَهُۥ",
-          "translation_bh": "",
+          "translation_bh": "kod njega",
           "translation_en": "(that) he has"
         },
         {
-          "description_bh": "",
+          "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ\nKada se odnosi na Allaha: „kod Njega“.",
           "lemma": "عِند",
           "occurrences": 6,
           "part_of_speech": "N",
           "text": "عِندَهُۥٓ",
-          "translation_bh": "",
+          "translation_bh": "kod njega",
           "translation_en": "with Him"
         },
         {
-          "description_bh": "",
+          "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nAkuzativ",
           "lemma": "عِند",
           "occurrences": 3,
           "part_of_speech": "N",
           "text": "عِندَهَا",
-          "translation_bh": "",
+          "translation_bh": "kod nje",
           "translation_en": "with her"
         },
         {
-          "description_bh": "",
+          "description_bh": "ـنَا = zamjenica „nas“, „naš“\nAkuzativ",
           "lemma": "عِند",
           "occurrences": 7,
           "part_of_speech": "N",
           "text": "عِندَنَا",
-          "translation_bh": "",
+          "translation_bh": "kod nas",
           "translation_en": "with us"
         },
         {
-          "description_bh": "",
+          "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nGenitiv\nKada se odnosi na Allaha: „od Tebe“.",
           "lemma": "عِند",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "عِندِكَ ۚ",
-          "translation_bh": "",
+          "translation_bh": "od tebe",
           "translation_en": "(from) you"
         },
         {
-          "description_bh": "",
+          "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nGenitiv\nKada se odnosi na Allaha: „od Tebe“.",
           "lemma": "عِند",
           "occurrences": 3,
           "part_of_speech": "N",
           "text": "عِندِكَ",
-          "translation_bh": "",
+          "translation_bh": "od tebe",
           "translation_en": "you"
         },
         {
-          "description_bh": "",
+          "description_bh": "فَ = veznik „pa“ / „zato“\nAkuzativ",
           "lemma": "عِند",
           "occurrences": 2,
           "part_of_speech": "N",
           "text": "فَعِندَ",
-          "translation_bh": "",
+          "translation_bh": "pa kod",
           "translation_en": "for with"
         },
         {
-          "description_bh": "",
+          "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ",
           "lemma": "عِند",
           "occurrences": 3,
           "part_of_speech": "N",
           "text": "عِندَهُمُ",
-          "translation_bh": "",
+          "translation_bh": "kod njih",
           "translation_en": "with them"
         },
         {
-          "description_bh": "",
+          "description_bh": "وَ = veznik stanja („a“, „dok“)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ",
           "lemma": "عِند",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "وَعِندَهُمُ",
-          "translation_bh": "",
+          "translation_bh": "a kod njih",
           "translation_en": "while they (have) with them"
         },
         {
-          "description_bh": "",
+          "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\nZavisno od ajeta i „kod njega“.",
           "lemma": "عِند",
           "occurrences": 3,
           "part_of_speech": "N",
           "text": "عِندِهِۦ",
-          "translation_bh": "",
+          "translation_bh": "od Njega",
           "translation_en": "(of) Him"
         },
         {
-          "description_bh": "",
+          "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ\nKada se odnosi na Allaha: „kod Njega“.",
           "lemma": "عِند",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "عِندَهُۥ ۖ",
-          "translation_bh": "",
+          "translation_bh": "kod njega",
           "translation_en": "with Him"
         },
         {
-          "description_bh": "",
+          "description_bh": "ـِى = zamjenica „moj“",
           "lemma": "عِند",
           "occurrences": 5,
           "part_of_speech": "N",
           "text": "عِندِى",
-          "translation_bh": "",
+          "translation_bh": "kod mene",
           "translation_en": "(that) with me"
         },
         {
-          "description_bh": "",
+          "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
           "lemma": "عِند",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "۞ وَعِندَهُۥ",
-          "translation_bh": "",
+          "translation_bh": "i kod Njega",
           "translation_en": "And with Him"
         },
         {
-          "description_bh": "",
+          "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nAkuzativ",
           "lemma": "عِند",
           "occurrences": 2,
           "part_of_speech": "N",
           "text": "عِندَكُم",
-          "translation_bh": "",
+          "translation_bh": "kod vas",
           "translation_en": "with you"
         },
         {
-          "description_bh": "",
+          "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nAkuzativ",
           "lemma": "عِند",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "عِندَكَ ۖ",
-          "translation_bh": "",
+          "translation_bh": "kod tebe",
           "translation_en": "to you"
         },
         {
-          "description_bh": "",
+          "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ",
           "lemma": "عِند",
           "occurrences": 3,
           "part_of_speech": "N",
           "text": "عِندَهُمْ",
-          "translation_bh": "",
+          "translation_bh": "kod njih",
           "translation_en": "with them"
         },
         {
-          "description_bh": "",
+          "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ",
           "lemma": "عِند",
           "occurrences": 3,
           "part_of_speech": "N",
           "text": "وَعِندَ",
-          "translation_bh": "",
+          "translation_bh": "i kod",
           "translation_en": "and with"
         },
         {
-          "description_bh": "",
+          "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\nZavisno od ajeta i „kod njega“.",
           "lemma": "عِند",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "عِندِهِۦٓ",
-          "translation_bh": "",
+          "translation_bh": "od Njega",
           "translation_en": "[near] Him"
         },
         {
-          "description_bh": "",
+          "description_bh": "ـنَا = zamjenica „nas“, „naš“\nGenitiv",
           "lemma": "عِند",
           "occurrences": 5,
           "part_of_speech": "N",
           "text": "عِندِنَا",
-          "translation_bh": "",
+          "translation_bh": "od Nas",
           "translation_en": "from Us"
         },
         {
-          "description_bh": "",
+          "description_bh": "Genitiv, neodređeno (tanvin)",
           "lemma": "عَنِيد",
           "occurrences": 3,
           "part_of_speech": "N",
           "text": "عَنِيدٍۢ",
-          "translation_bh": "",
+          "translation_bh": "tvrdoglavog",
           "translation_en": "obstinate"
         },
         {
-          "description_bh": "",
+          "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
           "lemma": "عِند",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "وَعِندَهُۥٓ",
-          "translation_bh": "",
+          "translation_bh": "i kod Njega",
           "translation_en": "and with Him"
         },
         {
-          "description_bh": "",
+          "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nAkuzativ",
           "lemma": "عِند",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "عِندَكُمْ",
-          "translation_bh": "",
+          "translation_bh": "kod vas",
           "translation_en": "(is) with you"
         },
         {
-          "description_bh": "",
+          "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nAkuzativ",
           "lemma": "عِند",
           "occurrences": 3,
           "part_of_speech": "N",
           "text": "عِندَكَ",
-          "translation_bh": "",
+          "translation_bh": "kod tebe",
           "translation_en": "with you"
         },
         {
-          "description_bh": "",
+          "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nGenitiv\nKada se odnosi na Allaha: „od Tebe“.",
           "lemma": "عِند",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "عِندِكَ ۖ",
-          "translation_bh": "",
+          "translation_bh": "od tebe",
           "translation_en": "you"
         },
         {
-          "description_bh": "",
+          "description_bh": "ـِى = zamjenica „moj“",
           "lemma": "عِند",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "عِندِىٓ ۚ",
-          "translation_bh": "",
+          "translation_bh": "kod mene",
           "translation_en": "I have"
         },
         {
-          "description_bh": "",
+          "description_bh": "وَ = veznik stanja („a“, „dok“)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ",
           "lemma": "عِند",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "وَعِندَهُمْ",
-          "translation_bh": "",
+          "translation_bh": "a kod njih",
           "translation_en": "And with them"
         },
         {
-          "description_bh": "",
+          "description_bh": "وَ = veznik stanja („a“, „dok“)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ",
           "lemma": "عِند",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "۞ وَعِندَهُمْ",
-          "translation_bh": "",
+          "translation_bh": "a kod njih",
           "translation_en": "And with them"
         },
         {
-          "description_bh": "",
+          "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ",
           "lemma": "عِند",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "عِندَهُم",
-          "translation_bh": "",
+          "translation_bh": "kod njih",
           "translation_en": "they had"
         },
         {
-          "description_bh": "",
+          "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
           "lemma": "عِند",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "وَعِندَهُۥ",
-          "translation_bh": "",
+          "translation_bh": "i kod Njega",
           "translation_en": "and with Him"
         },
         {
-          "description_bh": "",
+          "description_bh": "ـنَا = zamjenica „nas“, „naš“\nGenitiv",
           "lemma": "عِند",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "عِندِنَآ ۚ",
-          "translation_bh": "",
+          "translation_bh": "od Nas",
           "translation_en": "Us"
         },
         {
-          "description_bh": "",
+          "description_bh": "وَ = veznik „i“ / „a“\nـنَا = zamjenica „nas“, „naš“\nAkuzativ",
           "lemma": "عِند",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "وَعِندَنَا",
-          "translation_bh": "",
+          "translation_bh": "a kod Nas",
           "translation_en": "and with Us"
         },
         {
-          "description_bh": "",
+          "description_bh": "أَ = upitna čestica („zar“, „da li“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
           "lemma": "عِند",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "أَعِندَهُۥ",
-          "translation_bh": "",
+          "translation_bh": "zar kod njega",
           "translation_en": "Is with him"
         },
         {
-          "description_bh": "",
+          "description_bh": "ـنَا = zamjenica „nas“, „naš“\nGenitiv",
           "lemma": "عِند",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "عِندِنَا ۚ",
-          "translation_bh": "",
+          "translation_bh": "od Nas",
           "translation_en": "Us"
         },
         {
-          "description_bh": "",
+          "description_bh": "Akuzativ, neodređeno (tanvin)",
           "lemma": "عَنِيد",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "عَنِيدًۭا",
-          "translation_bh": "",
+          "translation_bh": "prkosan",
           "translation_en": "stubborn"
         }
       ]
@@ -203397,522 +203397,522 @@
       ]
     },
     "نور": {
-      "description_bh": "",
+      "description_bh": "Osnovno značenje: svjetlost i sjaj.\nOdatle: نُور (svjetlost), نَار (vatra), مُنِير (koji osvjetljava).",
       "id": 49,
       "lemmas": [
         {
-          "description_bh": "",
+          "description_bh": "ٱلنَّار najčešće označava džehennemsku Vatru.",
           "lemma": "نار",
-          "translation_bh": ""
+          "translation_bh": "vatra"
         },
         {
           "description_bh": "",
           "lemma": "نُور",
-          "translation_bh": ""
+          "translation_bh": "svjetlost"
         },
         {
           "description_bh": "",
           "lemma": "مُنِير",
-          "translation_bh": ""
+          "translation_bh": "koji osvjetljava"
         }
       ],
       "root": "نور",
-      "translation_bh": "",
+      "translation_bh": "svjetlost; vatra",
       "translation_en": "",
       "words": [
         {
-          "description_bh": "",
+          "description_bh": "Akuzativ, neodređeno (tanvin)",
           "lemma": "نار",
           "occurrences": 14,
           "part_of_speech": "N",
           "text": "نَارًۭا",
-          "translation_bh": "",
+          "translation_bh": "vatru",
           "translation_en": "a fire"
         },
         {
-          "description_bh": "",
+          "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv\nذَهَبَ بِـ = „oduzeti“.",
           "lemma": "نُور",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "بِنُورِهِمْ",
-          "translation_bh": "",
+          "translation_bh": "svjetlost njihovu",
           "translation_en": "their light"
         },
         {
-          "description_bh": "",
+          "description_bh": "ٱلْ = određeni član\nAkuzativ",
           "lemma": "نار",
           "occurrences": 10,
           "part_of_speech": "N",
           "text": "ٱلنَّارَ",
-          "translation_bh": "",
+          "translation_bh": "Vatru",
           "translation_en": "the Fire"
         },
         {
-          "description_bh": "",
+          "description_bh": "ٱلْ = određeni član\nGenitiv",
           "lemma": "نار",
           "occurrences": 14,
           "part_of_speech": "N",
           "text": "ٱلنَّارِ ۖ",
-          "translation_bh": "",
+          "translation_bh": "Vatre",
           "translation_en": "(of) the Fire"
         },
         {
-          "description_bh": "",
+          "description_bh": "ٱلْ = određeni član\nNominativ",
           "lemma": "نار",
           "occurrences": 13,
           "part_of_speech": "N",
           "text": "ٱلنَّارُ",
-          "translation_bh": "",
+          "translation_bh": "Vatra",
           "translation_en": "the Fire"
         },
         {
-          "description_bh": "",
+          "description_bh": "ٱلْ = određeni član\nGenitiv",
           "lemma": "نار",
           "occurrences": 53,
           "part_of_speech": "N",
           "text": "ٱلنَّارِ",
-          "translation_bh": "",
+          "translation_bh": "Vatre",
           "translation_en": "the Fire"
         },
         {
-          "description_bh": "",
+          "description_bh": "ٱلْ = određeni član\nGenitiv",
           "lemma": "نُور",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "ٱلنُّورِ ۖ",
-          "translation_bh": "",
+          "translation_bh": "svjetlosti",
           "translation_en": "[the] light"
         },
         {
-          "description_bh": "",
+          "description_bh": "ٱلْ = određeni član\nGenitiv",
           "lemma": "نُور",
           "occurrences": 4,
           "part_of_speech": "N",
           "text": "ٱلنُّورِ",
-          "translation_bh": "",
+          "translation_bh": "svjetlosti",
           "translation_en": "the light"
         },
         {
-          "description_bh": "",
+          "description_bh": "Nominativ, neodređeno (tanvin)",
           "lemma": "نار",
           "occurrences": 2,
           "part_of_speech": "N",
           "text": "نَارٌۭ",
-          "translation_bh": "",
+          "translation_bh": "vatra",
           "translation_en": "(is) fire"
         },
         {
-          "description_bh": "",
+          "description_bh": "ٱلْ = određeni član\nGenitiv",
           "lemma": "نار",
           "occurrences": 3,
           "part_of_speech": "N",
           "text": "ٱلنَّارِ ۚ",
-          "translation_bh": "",
+          "translation_bh": "Vatre",
           "translation_en": "(of) the Fire"
         },
         {
-          "description_bh": "",
+          "description_bh": "ٱلْ = određeni član\nNominativ",
           "lemma": "نار",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "ٱلنَّارُ ۚ",
-          "translation_bh": "",
+          "translation_bh": "Vatra",
           "translation_en": "(will be) the Fire"
         },
         {
-          "description_bh": "",
+          "description_bh": "ٱلْ = određeni član\nNominativ",
           "lemma": "نار",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "ٱلنَّارُ ۗ",
-          "translation_bh": "",
+          "translation_bh": "Vatra",
           "translation_en": "the fire"
         },
         {
-          "description_bh": "",
+          "description_bh": "ٱلْ = određeni član\nGenitiv\nٱلْكِتَـٰبِ ٱلْمُنِيرِ = „Knjiga koja osvjetljava“.",
           "lemma": "مُنِير",
           "occurrences": 2,
           "part_of_speech": "N",
           "text": "ٱلْمُنِيرِ",
-          "translation_bh": "",
+          "translation_bh": "svijetle",
           "translation_en": "[the] Enlightening"
         },
         {
-          "description_bh": "",
+          "description_bh": "Akuzativ, neodređeno (tanvin)",
           "lemma": "نار",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "نَارًۭا ۖ",
-          "translation_bh": "",
+          "translation_bh": "vatru",
           "translation_en": "fire"
         },
         {
-          "description_bh": "",
+          "description_bh": "Akuzativ, neodređeno (tanvin)",
           "lemma": "نار",
           "occurrences": 3,
           "part_of_speech": "N",
           "text": "نَارًا",
-          "translation_bh": "",
+          "translation_bh": "vatru",
           "translation_en": "(to) Fire"
         },
         {
-          "description_bh": "",
+          "description_bh": "Akuzativ, neodređeno (tanvin)",
           "lemma": "نار",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "نَارًۭا ۚ",
-          "translation_bh": "",
+          "translation_bh": "vatru",
           "translation_en": "(into) a Fire"
         },
         {
-          "description_bh": "",
+          "description_bh": "Akuzativ, neodređeno (tanvin)",
           "lemma": "نُور",
           "occurrences": 9,
           "part_of_speech": "N",
           "text": "نُورًۭا",
-          "translation_bh": "",
+          "translation_bh": "svjetlost",
           "translation_en": "a light"
         },
         {
-          "description_bh": "",
+          "description_bh": "Nominativ, neodređeno (tanvin)",
           "lemma": "نُور",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "نُورٌۭ",
-          "translation_bh": "",
+          "translation_bh": "svjetlost",
           "translation_en": "a light"
         },
         {
-          "description_bh": "",
+          "description_bh": "وَ = veznik „i“ / „a“\nNominativ, neodređeno (tanvin)",
           "lemma": "نُور",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "وَنُورٌۭ ۚ",
-          "translation_bh": "",
+          "translation_bh": "i svjetlost",
           "translation_en": "and light"
         },
         {
-          "description_bh": "",
+          "description_bh": "وَ = veznik „i“ / „a“\nNominativ, neodređeno (tanvin)",
           "lemma": "نُور",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "وَنُورٌۭ",
-          "translation_bh": "",
+          "translation_bh": "i svjetlost",
           "translation_en": "and light"
         },
         {
-          "description_bh": "",
+          "description_bh": "ٱلْ = određeni član\nNominativ",
           "lemma": "نار",
           "occurrences": 6,
           "part_of_speech": "N",
           "text": "ٱلنَّارُ ۖ",
-          "translation_bh": "",
+          "translation_bh": "Vatra",
           "translation_en": "(will be) the Fire"
         },
         {
-          "description_bh": "",
+          "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nAkuzativ",
           "lemma": "نُور",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "وَٱلنُّورَ ۖ",
-          "translation_bh": "",
+          "translation_bh": "i svjetlost",
           "translation_en": "and the light"
         },
         {
-          "description_bh": "",
+          "description_bh": "Genitiv, neodređeno (tanvin)",
           "lemma": "نار",
           "occurrences": 5,
           "part_of_speech": "N",
           "text": "نَّارٍۢ",
-          "translation_bh": "",
+          "translation_bh": "vatre",
           "translation_en": "fire"
         },
         {
-          "description_bh": "",
+          "description_bh": "ٱلْ = određeni član\nAkuzativ",
           "lemma": "نُور",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "ٱلنُّورَ",
-          "translation_bh": "",
+          "translation_bh": "svjetlost",
           "translation_en": "the light"
         },
         {
-          "description_bh": "",
+          "description_bh": "Akuzativ",
           "lemma": "نُور",
           "occurrences": 2,
           "part_of_speech": "N",
           "text": "نُورَ",
-          "translation_bh": "",
+          "translation_bh": "svjetlost",
           "translation_en": "Allah's light"
         },
         {
-          "description_bh": "",
+          "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
           "lemma": "نُور",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "نُورَهُۥ",
-          "translation_bh": "",
+          "translation_bh": "svjetlost Svoju",
           "translation_en": "His Light"
         },
         {
-          "description_bh": "",
+          "description_bh": "Genitiv",
           "lemma": "نار",
           "occurrences": 4,
           "part_of_speech": "N",
           "text": "نَارِ",
-          "translation_bh": "",
+          "translation_bh": "vatre",
           "translation_en": "the Fire"
         },
         {
-          "description_bh": "",
+          "description_bh": "Akuzativ\nU 9:63 akuzativ dolazi zbog أَنَّ. Kao objekat znači „vatru“.",
           "lemma": "نار",
           "occurrences": 3,
           "part_of_speech": "N",
           "text": "نَارَ",
-          "translation_bh": "",
+          "translation_bh": "vatra",
           "translation_en": "(is the) Fire"
         },
         {
-          "description_bh": "",
+          "description_bh": "Nominativ",
           "lemma": "نار",
           "occurrences": 3,
           "part_of_speech": "N",
           "text": "نَارُ",
-          "translation_bh": "",
+          "translation_bh": "vatra",
           "translation_en": "(The) Fire"
         },
         {
-          "description_bh": "",
+          "description_bh": "فَ = veznik „pa“ / „zato“\nٱلْ = određeni član\nNominativ",
           "lemma": "نار",
           "occurrences": 2,
           "part_of_speech": "N",
           "text": "فَٱلنَّارُ",
-          "translation_bh": "",
+          "translation_bh": "pa Vatra",
           "translation_en": "then the Fire"
         },
         {
-          "description_bh": "",
+          "description_bh": "ٱلْ = određeni član\nAkuzativ",
           "lemma": "نار",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "ٱلنَّارَ ۖ",
-          "translation_bh": "",
+          "translation_bh": "Vatru",
           "translation_en": "(into) the Fire"
         },
         {
-          "description_bh": "",
+          "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nNominativ",
           "lemma": "نُور",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "وَٱلنُّورُ ۗ",
-          "translation_bh": "",
+          "translation_bh": "i svjetlost",
           "translation_en": "and the light"
         },
         {
-          "description_bh": "",
+          "description_bh": "Genitiv",
           "lemma": "نار",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "نَّارِ",
-          "translation_bh": "",
+          "translation_bh": "vatre",
           "translation_en": "fire"
         },
         {
-          "description_bh": "",
+          "description_bh": "يَا = čestica dozivanja („o“)",
           "lemma": "نار",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "يَـٰنَارُ",
-          "translation_bh": "",
+          "translation_bh": "o vatro",
           "translation_en": "O fire"
         },
         {
-          "description_bh": "",
+          "description_bh": "Genitiv, neodređeno (tanvin)",
           "lemma": "مُنِير",
           "occurrences": 2,
           "part_of_speech": "N",
           "text": "مُّنِيرٍۢ",
-          "translation_bh": "",
+          "translation_bh": "koja osvjetljava",
           "translation_en": "enlightening"
         },
         {
-          "description_bh": "",
+          "description_bh": "Nominativ",
           "lemma": "نُور",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "نُورُ",
-          "translation_bh": "",
+          "translation_bh": "Svjetlost",
           "translation_en": "(is the) Light"
         },
         {
-          "description_bh": "",
+          "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
           "lemma": "نُور",
           "occurrences": 2,
           "part_of_speech": "N",
           "text": "نُورِهِۦ",
-          "translation_bh": "",
+          "translation_bh": "svjetlosti Njegove",
           "translation_en": "(of) His Light"
         },
         {
-          "description_bh": "",
+          "description_bh": "Nominativ, neodređeno (tanvin)",
           "lemma": "نار",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "نَارٌۭ ۚ",
-          "translation_bh": "",
+          "translation_bh": "vatra",
           "translation_en": "fire"
         },
         {
-          "description_bh": "",
+          "description_bh": "Nominativ, neodređeno (tanvin)",
           "lemma": "نُور",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "نُّورٌ",
-          "translation_bh": "",
+          "translation_bh": "svjetlost",
           "translation_en": "Light"
         },
         {
-          "description_bh": "",
+          "description_bh": "Genitiv, neodređeno (tanvin)",
           "lemma": "نُور",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "نُورٍۢ ۗ",
-          "translation_bh": "",
+          "translation_bh": "svjetlosti",
           "translation_en": "Light"
         },
         {
-          "description_bh": "",
+          "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\nيَهْدِى ٱللَّهُ لِنُورِهِۦ = „Allah upućuje ka svjetlosti Svojoj“.",
           "lemma": "نُور",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "لِنُورِهِۦ",
-          "translation_bh": "",
+          "translation_bh": "svjetlosti Svojoj",
           "translation_en": "to His Light"
         },
         {
-          "description_bh": "",
+          "description_bh": "Genitiv, neodređeno (tanvin)",
           "lemma": "نُور",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "نُّورٍ",
-          "translation_bh": "",
+          "translation_bh": "svjetlosti",
           "translation_en": "light"
         },
         {
-          "description_bh": "",
+          "description_bh": "Akuzativ, neodređeno (tanvin)",
           "lemma": "مُنِير",
           "occurrences": 2,
           "part_of_speech": "N",
           "text": "مُّنِيرًۭا",
-          "translation_bh": "",
+          "translation_bh": "koji sija",
           "translation_en": "shining"
         },
         {
-          "description_bh": "",
+          "description_bh": "ٱلْ = određeni član\nGenitiv",
           "lemma": "نُور",
           "occurrences": 3,
           "part_of_speech": "N",
           "text": "ٱلنُّورِ ۚ",
-          "translation_bh": "",
+          "translation_bh": "svjetlosti",
           "translation_en": "the light"
         },
         {
-          "description_bh": "",
+          "description_bh": "ٱلْ = određeni član\nNominativ",
           "lemma": "نُور",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "ٱلنُّورُ",
-          "translation_bh": "",
+          "translation_bh": "svjetlost",
           "translation_en": "[the] light"
         },
         {
-          "description_bh": "",
+          "description_bh": "Genitiv, neodređeno (tanvin)",
           "lemma": "نُور",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "نُورٍۢ",
-          "translation_bh": "",
+          "translation_bh": "svjetlosti",
           "translation_en": "a light"
         },
         {
-          "description_bh": "",
+          "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv",
           "lemma": "نُور",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "بِنُورِ",
-          "translation_bh": "",
+          "translation_bh": "svjetlošću",
           "translation_en": "with (the) light"
         },
         {
-          "description_bh": "",
+          "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nNominativ",
           "lemma": "نار",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "وَٱلنَّارُ",
-          "translation_bh": "",
+          "translation_bh": "i Vatra",
           "translation_en": "and the Fire"
         },
         {
-          "description_bh": "",
+          "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
           "lemma": "نُور",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "نُورُهُم",
-          "translation_bh": "",
+          "translation_bh": "svjetlost njihova",
           "translation_en": "their light"
         },
         {
-          "description_bh": "",
+          "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nGenitiv",
           "lemma": "نُور",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "نُّورِكُمْ",
-          "translation_bh": "",
+          "translation_bh": "svjetlosti vaše",
           "translation_en": "your light"
         },
         {
-          "description_bh": "",
+          "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
           "lemma": "نُور",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "وَنُورُهُمْ ۖ",
-          "translation_bh": "",
+          "translation_bh": "i svjetlost njihova",
           "translation_en": "and their light"
         },
         {
-          "description_bh": "",
+          "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nGenitiv\nGenitiv jer se nadovezuje na prijedlog بِ (64:8).",
           "lemma": "نُور",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "وَٱلنُّورِ",
-          "translation_bh": "",
+          "translation_bh": "i u svjetlost",
           "translation_en": "and the Light"
         },
         {
-          "description_bh": "",
+          "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
           "lemma": "نُور",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "نُورُهُمْ",
-          "translation_bh": "",
+          "translation_bh": "svjetlost njihova",
           "translation_en": "Their light"
         },
         {
-          "description_bh": "",
+          "description_bh": "ـنَا = zamjenica „nas“, „naš“\nAkuzativ",
           "lemma": "نُور",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "نُورَنَا",
-          "translation_bh": "",
+          "translation_bh": "svjetlost našu",
           "translation_en": "our light"
         },
         {
-          "description_bh": "",
+          "description_bh": "Nominativ, neodređeno (tanvin)",
           "lemma": "نار",
           "occurrences": 1,
           "part_of_speech": "N",
           "text": "نَارٌ",
-          "translation_bh": "",
+          "translation_bh": "vatra",
           "translation_en": "A Fire"
         }
       ]
