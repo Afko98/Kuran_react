@@ -1,874 +1,874 @@
 {
-  "description_bh": "",
+  "description_bh": "Ići za nekim ili nečim; slijediti u vjeri i postupcima, ali i goniti, sustizati.",
   "id": 58,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik.",
       "lemma": "تَبِعَ",
-      "translation_bh": ""
+      "translation_bh": "slijediti"
     },
     {
-      "description_bh": "",
+      "description_bh": "VIII glagolski oblik (ٱفْتَعَلَ): svjesno i ustrajno slijediti.",
       "lemma": "اتَّبَعَ",
-      "translation_bh": ""
+      "translation_bh": "slijediti, povoditi se"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip.",
       "lemma": "تابِع",
-      "translation_bh": ""
+      "translation_bh": "onaj koji slijedi; pratilac"
     },
     {
-      "description_bh": "",
+      "description_bh": "Glagolska imenica VIII oblika.",
       "lemma": "اتِّباع",
-      "translation_bh": ""
+      "translation_bh": "slijeđenje"
     },
     {
-      "description_bh": "",
+      "description_bh": "IV glagolski oblik.",
       "lemma": "أَتْبَعَ",
-      "translation_bh": ""
+      "translation_bh": "sustići; dati da slijedi"
     },
     {
       "description_bh": "",
       "lemma": "مُتَتابِعَيْن",
-      "translation_bh": ""
+      "translation_bh": "uzastopna (dva)"
     },
     {
       "description_bh": "",
       "lemma": "تَبَع",
-      "translation_bh": ""
+      "translation_bh": "sljedbenici"
     },
     {
       "description_bh": "",
       "lemma": "تَبِيع",
-      "translation_bh": ""
+      "translation_bh": "onaj koji traži odgovornost, osvetnik"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasivni particip VIII oblika.",
       "lemma": "مُتَّبَع",
-      "translation_bh": ""
+      "translation_bh": "onaj koga gone, slijeđen"
     }
   ],
   "root": "تبع",
-  "translation_bh": "",
+  "translation_bh": "slijediti, pratiti",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)",
       "lemma": "تَبِعَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "تَبِعَ",
-      "translation_bh": "",
+      "translation_bh": "bude slijedio",
       "translation_en": "follows"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "اتَّبَعَ",
       "occurrences": 6,
       "part_of_speech": "V",
       "text": "وَٱتَّبَعُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i slijedili su",
       "translation_en": "And they followed"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nKonjunktiv (mensub)",
       "lemma": "اتَّبَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَتَّبِعَ",
-      "translation_bh": "",
+      "translation_bh": "(da) slijediš",
       "translation_en": "you follow"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتَ = „ti“ (m. r., perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "اتَّبَعَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "ٱتَّبَعْتَ",
-      "translation_bh": "",
+      "translation_bh": "(ako bi) slijedio",
       "translation_en": "you follow"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "اتَّبَعَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "يَتَّبِعُ",
-      "translation_bh": "",
+      "translation_bh": "slijedi",
       "translation_en": "follows"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "تَبِعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَبِعُوا۟",
-      "translation_bh": "",
+      "translation_bh": "(ne bi) slijedili",
       "translation_en": "they would follow"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)\nU niječnoj rečenici بِ pojačava negaciju: „ti nećeš slijediti“.",
       "lemma": "تابِع",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بِتَابِعٍۢ",
-      "translation_bh": "",
+      "translation_bh": "onaj koji slijedi",
       "translation_en": "a follower"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "اتَّبَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱتُّبِعُوا۟",
-      "translation_bh": "",
+      "translation_bh": "(koji) su bili slijeđeni",
       "translation_en": "were followed"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "اتَّبَعَ",
       "occurrences": 5,
       "part_of_speech": "V",
       "text": "ٱتَّبَعُوا۟",
-      "translation_bh": "",
+      "translation_bh": "(koji) su slijedili",
       "translation_en": "followed"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)",
       "lemma": "اتَّبَعَ",
       "occurrences": 7,
       "part_of_speech": "V",
       "text": "تَتَّبِعُوا۟",
-      "translation_bh": "",
+      "translation_bh": "slijedite (uz لَا: ne slijedite)",
       "translation_en": "follow"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "اتَّبَعَ",
       "occurrences": 6,
       "part_of_speech": "V",
       "text": "ٱتَّبِعُوا۟",
-      "translation_bh": "",
+      "translation_bh": "slijedite!",
       "translation_en": "Follow"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "اتَّبَعَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "نَتَّبِعُ",
-      "translation_bh": "",
+      "translation_bh": "slijedimo",
       "translation_en": "we follow"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nNominativ, neodređeno (tanvin)\nDoslovno: „onda slijeđenje“; 2:178: فَٱتِّبَاعٌۢ بِٱلْمَعْرُوفِ.",
       "lemma": "اتِّباع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "فَٱتِّبَاعٌۢ",
-      "translation_bh": "",
+      "translation_bh": "neka onda postupi",
       "translation_en": "then follows up"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَتْبَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُتْبِعُونَ",
-      "translation_bh": "",
+      "translation_bh": "propraćaju",
       "translation_en": "they follow"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "تَبِعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَتْبَعُهَآ",
-      "translation_bh": "",
+      "translation_bh": "(koju) prati",
       "translation_en": "followed [it]"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "اتَّبَعَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "فَيَتَّبِعُونَ",
-      "translation_bh": "",
+      "translation_bh": "pa slijede (povode se za)",
       "translation_en": "[so] they follow"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)\nـنِ = „mene“: krajnje ـِى je ispušteno.",
       "lemma": "اتَّبَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱتَّبَعَنِ ۗ",
-      "translation_bh": "",
+      "translation_bh": "(ko) me slijedi",
       "translation_en": "follow me"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـنِى = zamjenica „mene“, „me“\nImperativ (zapovijed)",
       "lemma": "اتَّبَعَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "فَٱتَّبِعُونِى",
-      "translation_bh": "",
+      "translation_bh": "onda slijedite mene!",
       "translation_en": "then follow me"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "اتَّبَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَٱتَّبَعْنَا",
-      "translation_bh": "",
+      "translation_bh": "i slijedimo (slijedili smo)",
       "translation_en": "and we follow[ed]"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـكَ = zamjenica „tebe“, „tvoj“\nPerfekt (prošlo vrijeme)",
       "lemma": "اتَّبَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱتَّبَعُوكَ",
-      "translation_bh": "",
+      "translation_bh": "(koji) te slijede",
       "translation_en": "follow[ed] you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
       "lemma": "اتَّبَعَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "ٱتَّبَعُوهُ",
-      "translation_bh": "",
+      "translation_bh": "slijedili su ga",
       "translation_en": "follow him"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "اتَّبَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَٱتَّبِعُوا۟",
-      "translation_bh": "",
+      "translation_bh": "zato slijedite!",
       "translation_en": "then follow"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)",
       "lemma": "اتَّبَعَ",
       "occurrences": 8,
       "part_of_speech": "V",
       "text": "ٱتَّبَعَ",
-      "translation_bh": "",
+      "translation_bh": "slijedio je",
       "translation_en": "pursues"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـنَا = „mi“ (perfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
       "lemma": "اتَّبَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَّٱتَّبَعْنَـٰكُمْ ۗ",
-      "translation_bh": "",
+      "translation_bh": "sigurno bismo vas slijedili",
       "translation_en": "certainly we (would have) followed you"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "اتَّبَعَ",
       "occurrences": 8,
       "part_of_speech": "V",
       "text": "يَتَّبِعُونَ",
-      "translation_bh": "",
+      "translation_bh": "slijede",
       "translation_en": "follow"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "اتَّبَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَٱتَّبَعْتُمُ",
-      "translation_bh": "",
+      "translation_bh": "sigurno biste slijedili",
       "translation_en": "surely you (would have) followed"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nـَيْنِ = dvojina (akuzativ / genitiv)",
       "lemma": "مُتَتابِعَيْن",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "مُتَتَابِعَيْنِ",
-      "translation_bh": "",
+      "translation_bh": "uzastopna (dva)",
       "translation_en": "consecutively"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)",
       "lemma": "اتَّبَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيَتَّبِعْ",
-      "translation_bh": "",
+      "translation_bh": "i (ko) bude slijedio",
       "translation_en": "and he follows"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)",
       "lemma": "اتَّبَعَ",
       "occurrences": 5,
       "part_of_speech": "V",
       "text": "وَٱتَّبَعَ",
-      "translation_bh": "",
+      "translation_bh": "i slijedi",
       "translation_en": "and follows"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ",
       "lemma": "اتِّباع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱتِّبَاعَ",
-      "translation_bh": "",
+      "translation_bh": "slijeđenje",
       "translation_en": "(the) following"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nJusiv (medžzum)",
       "lemma": "اتَّبَعَ",
       "occurrences": 6,
       "part_of_speech": "V",
       "text": "تَتَّبِعْ",
-      "translation_bh": "",
+      "translation_bh": "slijedi (uz لَا: ne slijedi)",
       "translation_en": "follow"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)",
       "lemma": "اتَّبَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَتَّبِعُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "slijedite (uz لَا: ne slijedite)",
       "translation_en": "follow"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "اتَّبَعَ",
       "occurrences": 5,
       "part_of_speech": "V",
       "text": "أَتَّبِعُ",
-      "translation_bh": "",
+      "translation_bh": "(ja) slijedim",
       "translation_en": "(do) I follow"
     },
     {
-      "description_bh": "",
+      "description_bh": "Imperativ (zapovijed)",
       "lemma": "اتَّبَعَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "ٱتَّبِعْ",
-      "translation_bh": "",
+      "translation_bh": "slijedi!",
       "translation_en": "Follow"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "اتَّبَعَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "تَتَّبِعُونَ",
-      "translation_bh": "",
+      "translation_bh": "slijedite",
       "translation_en": "you follow"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperativ (zapovijed)",
       "lemma": "اتَّبَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَٱتَّبِعُوهُ ۖ",
-      "translation_bh": "",
+      "translation_bh": "zato ga slijedite!",
       "translation_en": "so follow it"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperativ (zapovijed)",
       "lemma": "اتَّبَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَٱتَّبِعُوهُ",
-      "translation_bh": "",
+      "translation_bh": "zato ga slijedite!",
       "translation_en": "so follow it"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nPerfekt (prošlo vrijeme)",
       "lemma": "تَبِعَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "تَبِعَكَ",
-      "translation_bh": "",
+      "translation_bh": "(ko) te bude slijedio",
       "translation_en": "follows you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "اتَّبَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱتَّبَعْتُمْ",
-      "translation_bh": "",
+      "translation_bh": "(ako) budete slijedili",
       "translation_en": "you follow"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperativ (zapovijed)",
       "lemma": "اتَّبَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَٱتَّبِعُوهُ",
-      "translation_bh": "",
+      "translation_bh": "i slijedite ga!",
       "translation_en": "and follow him"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
       "lemma": "أَتْبَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَأَتْبَعَهُ",
-      "translation_bh": "",
+      "translation_bh": "pa ga je sustigao (stao pratiti)",
       "translation_en": "so followed him"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـكُمْ = zamjenica „vas“, „vaš“\nJusiv (medžzum)",
       "lemma": "اتَّبَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَتَّبِعُوكُمْ ۚ",
-      "translation_bh": "",
+      "translation_bh": "(neće) vas slijediti",
       "translation_en": "will they follow you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nPerfekt (prošlo vrijeme)",
       "lemma": "اتَّبَعَ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "ٱتَّبَعَكَ",
-      "translation_bh": "",
+      "translation_bh": "(ko) te slijedi",
       "translation_en": "follows you"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـكَ = zamjenica „tebe“, „tvoj“\nPerfekt (prošlo vrijeme)",
       "lemma": "اتَّبَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَّٱتَّبَعُوكَ",
-      "translation_bh": "",
+      "translation_bh": "sigurno bi te slijedili",
       "translation_en": "surely they (would) have followed you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
       "lemma": "اتَّبَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱتَّبَعُوهُم",
-      "translation_bh": "",
+      "translation_bh": "(koji) su ih slijedili",
       "translation_en": "followed them"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nPasiv, konjunktiv (mensub)",
       "lemma": "اتَّبَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُتَّبَعَ",
-      "translation_bh": "",
+      "translation_bh": "(da) bude slijeđen",
       "translation_en": "he should be followed"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـَا = nastavak dvojine („njih dvojica“ / „vas dvojica“)\nـنَّ = nun potvrde („sigurno“, „nikako“)\nJusiv (medžzum)",
       "lemma": "اتَّبَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَتَّبِعَآنِّ",
-      "translation_bh": "",
+      "translation_bh": "(vas dvojica nikako ne) slijedite",
       "translation_en": "follow"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
       "lemma": "أَتْبَعَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "فَأَتْبَعَهُمْ",
-      "translation_bh": "",
+      "translation_bh": "pa ih je potjerao (i sustigao)",
       "translation_en": "and followed them"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)",
       "lemma": "اتَّبَعَ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "وَٱتَّبِعْ",
-      "translation_bh": "",
+      "translation_bh": "i slijedi!",
       "translation_en": "And follow"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "اتَّبَعَ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "وَٱتَّبَعُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "i slijedili su",
       "translation_en": "and followed"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "أَتْبَعَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "وَأُتْبِعُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i bili su propraćeni",
       "translation_en": "And they were followed"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "اتَّبَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَٱتَّبَعُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "pa su slijedili",
       "translation_en": "but they followed"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـتُ = „ja“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "اتَّبَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَٱتَّبَعْتُ",
-      "translation_bh": "",
+      "translation_bh": "i slijedim",
       "translation_en": "And I follow"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنِى = zamjenica „mene“, „me“\nPerfekt (prošlo vrijeme)",
       "lemma": "اتَّبَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱتَّبَعَنِى ۖ",
-      "translation_bh": "",
+      "translation_bh": "(ko) me slijedi",
       "translation_en": "follows me"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "تَبَع",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "تَبَعًۭا",
-      "translation_bh": "",
+      "translation_bh": "sljedbenici",
       "translation_en": "followers"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنِى = zamjenica „mene“, „me“\nPerfekt (prošlo vrijeme)",
       "lemma": "تَبِعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَبِعَنِى",
-      "translation_bh": "",
+      "translation_bh": "(ko) me bude slijedio",
       "translation_en": "follows me"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nJusiv (medžzum)",
       "lemma": "اتَّبَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَنَتَّبِعِ",
-      "translation_bh": "",
+      "translation_bh": "i slijedit ćemo",
       "translation_en": "and we will follow"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
       "lemma": "أَتْبَعَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "فَأَتْبَعَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "pa ga je sustigao (stao pratiti)",
       "translation_en": "then follows him"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n17:69.",
       "lemma": "تَبِيع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "تَبِيعًۭا",
-      "translation_bh": "",
+      "translation_bh": "onoga ko bi (Nas) pozvao na odgovornost",
       "translation_en": "an avenger"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nـكَ = zamjenica „tebe“, „tvoj“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "اتَّبَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَتَّبِعُكَ",
-      "translation_bh": "",
+      "translation_bh": "(da) te slijedim",
       "translation_en": "I follow you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتَ = „ti“ (m. r., perfekt)\nـنِى = zamjenica „mene“, „me“\nPerfekt (prošlo vrijeme)",
       "lemma": "اتَّبَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱتَّبَعْتَنِى",
-      "translation_bh": "",
+      "translation_bh": "(ako) me budeš slijedio",
       "translation_en": "you follow me"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme)\n18:85: فَأَتْبَعَ سَبَبًا = „i on krenu jednim putem“.",
       "lemma": "أَتْبَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَأَتْبَعَ",
-      "translation_bh": "",
+      "translation_bh": "pa je krenuo",
       "translation_en": "So he followed"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)",
       "lemma": "أَتْبَعَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "أَتْبَعَ",
-      "translation_bh": "",
+      "translation_bh": "krenuo je (slijedio)",
       "translation_en": "he followed"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـنِى = zamjenica „mene“, „me“\nImperativ (zapovijed)",
       "lemma": "اتَّبَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَٱتَّبِعْنِىٓ",
-      "translation_bh": "",
+      "translation_bh": "zato me slijedi!",
       "translation_en": "so follow me"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nKonjunktiv (mensub)\nـنِ = „mene“: krajnje ـِى je ispušteno.",
       "lemma": "اتَّبَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَتَّبِعَنِ ۖ",
-      "translation_bh": "",
+      "translation_bh": "(da) me slijediš",
       "translation_en": "you follow me"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nKonjunktiv (mensub)",
       "lemma": "اتَّبَعَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "فَنَتَّبِعَ",
-      "translation_bh": "",
+      "translation_bh": "pa da slijedimo",
       "translation_en": "so we (could) have followed"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "اتَّبَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيَتَّبِعُ",
-      "translation_bh": "",
+      "translation_bh": "i slijedi",
       "translation_en": "and follows"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)\n23:44.",
       "lemma": "أَتْبَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَأَتْبَعْنَا",
-      "translation_bh": "",
+      "translation_bh": "pa smo dali da slijede (jedni druge)",
       "translation_en": "so We made (them) follow "
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)",
       "lemma": "اتَّبَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَتَّبِعْ",
-      "translation_bh": "",
+      "translation_bh": "(ko) slijedi",
       "translation_en": "follows"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv",
       "lemma": "تابِع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلتَّـٰبِعِينَ",
-      "translation_bh": "",
+      "translation_bh": "pratilaca (sluga)",
       "translation_en": "the attendants"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nـُونَ = nastavak muške množine\nNominativ",
       "lemma": "مُتَّبَع",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "مُّتَّبَعُونَ",
-      "translation_bh": "",
+      "translation_bh": "bit ćete gonjeni",
       "translation_en": "(will be) followed"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
       "lemma": "أَتْبَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَأَتْبَعُوهُم",
-      "translation_bh": "",
+      "translation_bh": "pa su pošli za njima (sustigli ih)",
       "translation_en": "So they followed them"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـكَ = zamjenica „tebe“, „tvoj“\nPerfekt (prošlo vrijeme)",
       "lemma": "اتَّبَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَٱتَّبَعَكَ",
-      "translation_bh": "",
+      "translation_bh": "a slijede te",
       "translation_en": "while followed you"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "اتَّبَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَتَّبِعُهُمُ",
-      "translation_bh": "",
+      "translation_bh": "slijede ih",
       "translation_en": "follow them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمَا = zamjenica „vas dvoje“\nPerfekt (prošlo vrijeme)",
       "lemma": "اتَّبَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱتَّبَعَكُمَا",
-      "translation_bh": "",
+      "translation_bh": "(ko) vas dvojicu slijedi",
       "translation_en": "follow you"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
       "lemma": "أَتْبَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَأَتْبَعْنَـٰهُمْ",
-      "translation_bh": "",
+      "translation_bh": "i pratili smo ih (prokletstvom)",
       "translation_en": "And We caused to follow them"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nJusiv (medžzum)",
       "lemma": "اتَّبَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَتَّبِعْهُ",
-      "translation_bh": "",
+      "translation_bh": "ja ću ga slijediti",
       "translation_en": "that I may follow it"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nJusiv (medžzum)",
       "lemma": "اتَّبَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَّتَّبِعِ",
-      "translation_bh": "",
+      "translation_bh": "(ako) budemo slijedili",
       "translation_en": "we follow"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
       "lemma": "اتَّبَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَٱتَّبَعُوهُ",
-      "translation_bh": "",
+      "translation_bh": "pa su ga slijedili",
       "translation_en": "so they followed him"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nJusiv (medžzum)",
       "lemma": "اتَّبَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَتَّبِعِ",
-      "translation_bh": "",
+      "translation_bh": "slijedi (uz لَا: ne slijedi)",
       "translation_en": "follow"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "اتَّبَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَٱتَّبِعُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "i slijedite!",
       "translation_en": "And follow"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nImperativ (zapovijed)\nـنِ = „mene“: krajnje ـِى je ispušteno.",
       "lemma": "اتَّبَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱتَّبِعُونِ",
-      "translation_bh": "",
+      "translation_bh": "slijedite me!",
       "translation_en": "Follow me"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nImperativ (zapovijed)\nـنِ = „Mene“: krajnje ـِى je ispušteno.",
       "lemma": "اتَّبَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَٱتَّبِعُونِ ۚ",
-      "translation_bh": "",
+      "translation_bh": "i slijedite Me!",
       "translation_en": "and follow Me"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nImperativ (zapovijed)\nـهَا se odnosi na شَرِيعَة (ž. r.), 45:18.",
       "lemma": "اتَّبَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَٱتَّبِعْهَا",
-      "translation_bh": "",
+      "translation_bh": "pa ga slijedi",
       "translation_en": "so follow it"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـكُمْ = zamjenica „vas“, „vaš“\nJusiv (medžzum)",
       "lemma": "اتَّبَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَتَّبِعْكُمْ ۖ",
-      "translation_bh": "",
+      "translation_bh": "(da) vas slijedimo",
       "translation_en": "(to) follow you"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـنَا = zamjenica „nas“, „naš“\nKonjunktiv (mensub)",
       "lemma": "اتَّبَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَتَّبِعُونَا",
-      "translation_bh": "",
+      "translation_bh": "(nećete) nas slijediti",
       "translation_en": "will you follow us"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـَتْ = „ona“ (3. lice ž. r., perfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)\n52:21: potomci (zbirna imenica, ž. r.).",
       "lemma": "اتَّبَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَٱتَّبَعَتْهُمْ",
-      "translation_bh": "",
+      "translation_bh": "i slijedili su ih",
       "translation_en": "and followed them"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "اتَّبَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَّتَّبِعُهُۥٓ",
-      "translation_bh": "",
+      "translation_bh": "(zar) da ga slijedimo",
       "translation_en": "(that) we should follow him"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)",
       "lemma": "اتَّبَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَٱتَّبِعْ",
-      "translation_bh": "",
+      "translation_bh": "onda slijedi!",
       "translation_en": "then follow"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَتْبَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نُتْبِعُهُمُ",
-      "translation_bh": "",
+      "translation_bh": "priključit ćemo im",
       "translation_en": "We follow them up"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "تَبِعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَتْبَعُهَا",
-      "translation_bh": "",
+      "translation_bh": "za njom slijedi",
       "translation_en": "Follows it"
     }
   ]

@@ -18,7 +18,7 @@
       "translation_bh": "milost"
     },
     {
-      "description_bh": "رُحْم / رَحِم – osnovni oblik (jednina)\n\nأَرْحام – množinski oblik",
+      "description_bh": "Množina od رَحِم („materica“; preneseno: rodbinska veza).",
       "lemma": "أَرْحام",
       "translation_bh": "materice / rodbinske veze / srodstva"
     },
@@ -38,14 +38,14 @@
       "translation_bh": "Onaj koji pokazuje milost / Milostivi"
     },
     {
-      "description_bh": "رُحْم / رَحِم – osnovni oblik (jednina)\n\nأَرْحام – množinski oblik",
+      "description_bh": "U 18:81: وَأَقْرَبَ رُحْمًا („i samilosniji“).",
       "lemma": "رُحْم",
-      "translation_bh": "materica / rodbinska veza / srodstvo"
+      "translation_bh": "samilost, nježnost"
     },
     {
-      "description_bh": "često u Kur’anu u kombinaciji sa prijedlogom بِ: بِمَرْحَمَةٍ → „s milošću / pomoću milosti“",
+      "description_bh": "مَـ = prefiks glagolske imenice\nـَة = nastavak ženskog roda\nU Kur'anu jednom: 90:17 (بِٱلْمَرْحَمَةِ).",
       "lemma": "مَرْحَمَة",
-      "translation_bh": "milo, milost / mjesto milosti / dobro-blagodat"
+      "translation_bh": "samilost, milosrđe"
     }
   ],
   "root": "رحم",
@@ -53,7 +53,7 @@
   "translation_en": "milost / materica / rodbinska veza",
   "words": [
     {
-      "description_bh": "ـٰنِ sufiks / oblik - intenzivni ili opisni sufiks; daje značenje “Milostivi” u smislu savršene milosti i dobrote\nٱلرَّحْمَـٰنِ = beskrajna, sveobuhvatna milost, koju Allah pruža svemu stvorenom.",
+      "description_bh": "ٱلْ = određeni član\nOblik فَعْلَان (sa ـَان): punina osobine.\nGenitiv (kesra)",
       "lemma": "رَحْمٰن",
       "occurrences": 18,
       "part_of_speech": "N",
@@ -62,7 +62,7 @@
       "translation_en": "the Most Gracious"
     },
     {
-      "description_bh": "ـِيمِ naglašava trajnu, posebnu milost; često se prevodi „Samilosni“ ili „Onaj koji stalno pokazuje milost“\nٱلرَّحِيمِ = milost koja posebno pogađa vjernike, stalna i trajna.",
+      "description_bh": "ٱلْ = određeni član\nOblik فَعِيل: trajna osobina („Milostivi“).\nGenitiv",
       "lemma": "رَحِيم",
       "occurrences": 6,
       "part_of_speech": "N",
@@ -85,7 +85,7 @@
       "occurrences": 7,
       "part_of_speech": "N",
       "text": "وَرَحْمَتُهُۥ",
-      "translation_bh": "i Njegove milosti",
+      "translation_bh": "i Njegova milost",
       "translation_en": "and His Mercy"
     },
     {
@@ -152,12 +152,12 @@
       "translation_en": "(for) Mercy"
     },
     {
-      "description_bh": "أَ\tnije prefiks ovdje — riječ أَرْحَام dolazi iz imenice رَحِم (maternica), množina je „أَرْحَام“",
+      "description_bh": "ـهُنَّ = zamjenica „njih“, „njihov“ (ž. r.)\nأَ je dio oblika množine أَفْعَال, nije prefiks.\nGenitiv",
       "lemma": "أَرْحام",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَرْحَامِهِنَّ",
-      "translation_bh": "njihovim maternicama",
+      "translation_bh": "maternicama njihovim",
       "translation_en": "their wombs"
     },
     {
@@ -265,7 +265,7 @@
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَرَحْمَةًۭ ۚ",
-      "translation_bh": "i milostiv",
+      "translation_bh": "i milost",
       "translation_en": "and mercy"
     },
     {
@@ -274,7 +274,7 @@
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلرَّحْمَةَ ۚ",
-      "translation_bh": "milostiv",
+      "translation_bh": "milost",
       "translation_en": "the Mercy"
     },
     {
@@ -292,7 +292,7 @@
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلرَّحْمَةَ ۖ",
-      "translation_bh": "milostiv",
+      "translation_bh": "milost",
       "translation_en": "the Mercy"
     },
     {
@@ -301,7 +301,7 @@
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلرَّحْمَةِ ۚ",
-      "translation_bh": "milostiv",
+      "translation_bh": "milosti",
       "translation_en": "(of) mercy"
     },
     {
@@ -319,7 +319,7 @@
       "occurrences": 9,
       "part_of_speech": "N",
       "text": "وَرَحْمَةًۭ",
-      "translation_bh": "i milostiv",
+      "translation_bh": "i milost",
       "translation_en": "and mercy"
     },
     {
@@ -355,7 +355,7 @@
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِرَحْمَةٍ ۚ",
-      "translation_bh": "sa milosti",
+      "translation_bh": "s milošću",
       "translation_en": "Mercy"
     },
     {
@@ -373,16 +373,16 @@
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "بِرَحْمَةٍۢ",
-      "translation_bh": "sa milosti",
+      "translation_bh": "s milošću",
       "translation_en": "by Mercy"
     },
     {
-      "description_bh": "Glagol je prezent / buduće vrijeme",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـنَا = zamjenica „nas“, „naš“\nJusiv (medžzum) iza لَمْ: لَئِن لَّمْ يَرْحَمْنَا = „ako nam se ne smiluje“ (7:149).",
       "lemma": "رَحِمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَرْحَمْنَا",
-      "translation_bh": "(On) se smilovao nama",
+      "translation_bh": "smiluje nam se",
       "translation_en": "has Mercy on us"
     },
     {
@@ -490,7 +490,7 @@
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَرَحْمَةً ۚ",
-      "translation_bh": "i milostiv",
+      "translation_bh": "i milost",
       "translation_en": "and (as) mercy"
     },
     {
@@ -553,7 +553,7 @@
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِرَحْمَتِنَا",
-      "translation_bh": "milost Svoju",
+      "translation_bh": "Našom milošću",
       "translation_en": "Our Mercy"
     },
     {
@@ -589,7 +589,7 @@
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَرْحَمَكُمْ ۚ",
-      "translation_bh": "(On) smiluje na vas",
+      "translation_bh": "(da vam se) smiluje",
       "translation_en": "(may) have mercy upon you"
     },
     {
@@ -598,7 +598,7 @@
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلرَّحْمَةِ",
-      "translation_bh": "milostiv",
+      "translation_bh": "milosti",
       "translation_en": "[the] mercy"
     },
     {
@@ -634,7 +634,7 @@
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلرَّحْمَـٰنَ ۖ",
-      "translation_bh": "Svemilosni",
+      "translation_bh": "Svemilosnog",
       "translation_en": "the Most Gracious"
     },
     {
@@ -652,7 +652,7 @@
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلرَّحْمَةِ ۖ",
-      "translation_bh": "milostiv",
+      "translation_bh": "milosti",
       "translation_en": "(of) the Mercy"
     },
     {
@@ -719,7 +719,7 @@
       "translation_en": "Our Mercy"
     },
     {
-      "description_bh": "ـٰنِ sufiks / oblik - intenzivni ili opisni sufiks; daje značenje “Milostivi” u smislu savršene milosti i dobrote\nٱلرَّحْمَـٰنِ = beskrajna, sveobuhvatna milost, koju Allah pruža svemu stvorenom.",
+      "description_bh": "ٱلْ = određeni član\nOblik فَعْلَان (sa ـَان): punina osobine.\nGenitiv (kesra)",
       "lemma": "رَحْمٰن",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -742,7 +742,7 @@
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "رَحِمْنَـٰهُمْ",
-      "translation_bh": "i kada Smo im se  smilovali",
+      "translation_bh": "Mi smo im se smilovali",
       "translation_en": "We had mercy on them"
     },
     {
@@ -868,7 +868,7 @@
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلرَّحْمَـٰنَ",
-      "translation_bh": "Svemilosni",
+      "translation_bh": "Svemilosnog",
       "translation_en": "the Most Gracious"
     },
     {
@@ -895,7 +895,7 @@
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِرَحْمَةٍ",
-      "translation_bh": "sa milosti",
+      "translation_bh": "s milošću",
       "translation_en": "mercy"
     },
     {
@@ -980,7 +980,7 @@
       "translation_en": "the Most Gracious"
     },
     {
-      "description_bh": "ـٰنِ sufiks / oblik - intenzivni ili opisni sufiks; daje značenje “Milostivi” u smislu savršene milosti i dobrote\nٱلرَّحْمَـٰنِ = beskrajna, sveobuhvatna milost, koju Allah pruža svemu stvorenom.",
+      "description_bh": "ٱلْ = određeni član\nOblik فَعْلَان (sa ـَان): punina osobine.\nGenitiv (kesra)",
       "lemma": "رَحْمٰن",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -998,7 +998,7 @@
       "translation_en": "has mercy upon us"
     },
     {
-      "description_bh": "ـٰنِ sufiks / oblik - intenzivni ili opisni sufiks; daje značenje “Milostivi” u smislu savršene milosti i dobrote\nٱلرَّحْمَـٰنِ = beskrajna, sveobuhvatna milost, koju Allah pruža svemu stvorenom.",
+      "description_bh": "ٱلْ = određeni član\nOblik فَعْلَان (sa ـَان): punina osobine.\nGenitiv (kesra)",
       "lemma": "رَحْمٰن",
       "occurrences": 1,
       "part_of_speech": "N",

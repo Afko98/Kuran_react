@@ -46,7 +46,7 @@
       "occurrences": 660,
       "part_of_speech": "N",
       "text": "ٱللَّهُ",
-      "translation_bh": "Allah (Nomenativ)",
+      "translation_bh": "Allah (nominativ)",
       "translation_en": "Allah"
     },
     {
@@ -86,7 +86,7 @@
       "translation_en": "Allah"
     },
     {
-      "description_bh": "لِّلَّهِ = لِـ + الـ + اللهِ (isto kao لِلَّهِ ali naglašeno)\nلِـ = prijedlog „za, pripada, od strane“\nالـ = određeni član „the“\nاللهِ = Allah u genitivu (majrūr)",
+      "description_bh": "لِـ = prijedlog „za“, „pripada“\nٱللَّهِ = Allah u genitivu (alif se poslije لِ ne piše)\nŠedda na prvom ل nastaje stapanjem s prethodnim glasom (tedžvid: idgam); značenje je isto kao لِلَّهِ.",
       "lemma": "اللَّه",
       "occurrences": 12,
       "part_of_speech": "N",
@@ -185,7 +185,7 @@
       "translation_en": "And your God"
     },
     {
-      "description_bh": "(neodređeno, subjekat rečenice)",
+      "description_bh": "Neodređeno (tanvin), nominativ: subjekat ili imenski dio predikata.",
       "lemma": "إِلٰه",
       "occurrences": 13,
       "part_of_speech": "N",
@@ -194,7 +194,7 @@
       "translation_en": "(is) God"
     },
     {
-      "description_bh": "objekat nakon negacije (posebno u „lā ilāha“)",
+      "description_bh": "Imenica uz لَا koja negira cijelu vrstu (لَا إِلَـٰهَ = „nema boga“); nije objekat.",
       "lemma": "إِلٰه",
       "occurrences": 37,
       "part_of_speech": "N",
@@ -203,7 +203,7 @@
       "translation_en": "god"
     },
     {
-      "description_bh": "لِّلَّهِ = لِـ + الـ + اللهِ (isto kao لِلَّهِ ali naglašeno)\nلِـ = prijedlog „za, pripada, od strane“\nالـ = određeni član „the“\nاللهِ = Allah u genitivu (majrūr)",
+      "description_bh": "لِـ = prijedlog „za“, „pripada“\nٱللَّهِ = Allah u genitivu (alif se poslije لِ ne piše)\nŠedda na prvom ل nastaje stapanjem s prethodnim glasom (tedžvid: idgam); značenje je isto kao لِلَّهِ.",
       "lemma": "اللَّه",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -244,7 +244,7 @@
       "occurrences": 22,
       "part_of_speech": "N",
       "text": "ٱللَّهُ ۖ",
-      "translation_bh": "Allah (Nomenativ)",
+      "translation_bh": "Allah (nominativ)",
       "translation_en": "Allah"
     },
     {
@@ -257,7 +257,7 @@
       "translation_en": "Allah"
     },
     {
-      "description_bh": "يَا اللَّهُ → yā Allāhu („O Allahu“)\nAli Arapi često koriste skraćeni, svečaniji oblik:\nٱللَّهُمَّ → Allāhumma",
+      "description_bh": "يَا ٱللَّهُ → ٱللَّهُمَّ: uobičajen oblik dozivanja u kojem ـمَّ na kraju zamjenjuje يَا.",
       "lemma": "اللَّهُمَّ",
       "occurrences": 5,
       "part_of_speech": "N",
@@ -302,7 +302,7 @@
       "translation_en": "by Allah"
     },
     {
-      "description_bh": "إِلَـٰه + ـَيْنِ → إِلَـٰهَيْنِ\nإِلَـٰه → osnovna imenica (bog)\nـَيْنِ → nastavak dvojnine za akuzativ/genitiv",
+      "description_bh": "إِلَـٰه + ـَيْنِ → إِلَـٰهَيْنِ\nإِلَـٰه → osnovna imenica (bog)\nـَيْنِ → nastavak dvojine za akuzativ/genitiv",
       "lemma": "إِلٰه",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -311,7 +311,7 @@
       "translation_en": "(as) two gods"
     },
     {
-      "description_bh": "لِّلَّهِ = لِـ + الـ + اللهِ (isto kao لِلَّهِ ali naglašeno)\nلِـ = prijedlog „za, pripada, od strane“\nالـ = određeni član „the“\nاللهِ = Allah u genitivu (majrūr)",
+      "description_bh": "لِـ = prijedlog „za“, „pripada“\nٱللَّهِ = Allah u genitivu (alif se poslije لِ ne piše)\nŠedda na prvom ل nastaje stapanjem s prethodnim glasom (tedžvid: idgam); značenje je isto kao لِلَّهِ.",
       "lemma": "اللَّه",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -338,7 +338,7 @@
       "translation_en": "By Allah"
     },
     {
-      "description_bh": "(neodređeno, subjekat rečenice)",
+      "description_bh": "Neodređeno (tanvin), nominativ: subjekat ili imenski dio predikata.",
       "lemma": "إِلٰه",
       "occurrences": 4,
       "part_of_speech": "N",
@@ -433,7 +433,7 @@
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "ءَالِهَتِنَا",
-      "translation_bh": "naši bogovi",
+      "translation_bh": "naših bogova",
       "translation_en": "our gods"
     },
     {
@@ -500,7 +500,7 @@
       "translation_en": "gods"
     },
     {
-      "description_bh": "Arapski nema posebne oblike za akuzativ i genitiv kada se doda sufiks (poput ـي).",
+      "description_bh": "ـِى = zamjenica „moj“\nUz ovu zamjenicu padež se ne vidi: nominativ, genitiv i akuzativ izgledaju isto.",
       "lemma": "إِلٰه",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -527,16 +527,16 @@
       "translation_en": "and the god"
     },
     {
-      "description_bh": "ili tvog boga... zavisno od konteksta",
+      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nGenitiv (kesra), npr. iza prijedloga إِلَىٰٓ („ka“).",
       "lemma": "إِلٰه",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "إِلَـٰهِكَ",
-      "translation_bh": "tvoj bog",
+      "translation_bh": "tvoga boga",
       "translation_en": "your god"
     },
     {
-      "description_bh": "ili vašeg Boga... zavisno od konteksta (akuzativ)",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nNominativ (damma ispred zamjenice).",
       "lemma": "إِلٰه",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -554,12 +554,12 @@
       "translation_en": "gods"
     },
     {
-      "description_bh": "ili vaše bogove... zavisno od konteksta (akuzativ)",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nAkuzativ",
       "lemma": "إِلٰه",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "ءَالِهَتَكُمْ",
-      "translation_bh": "vaši bogovi",
+      "translation_bh": "vaše bogove",
       "translation_en": "your gods"
     },
     {
@@ -712,7 +712,7 @@
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْـَٔالِهَةَ",
-      "translation_bh": "bogovi (određeno)",
+      "translation_bh": "bogove (određeno)",
       "translation_en": "the gods"
     },
     {
@@ -721,7 +721,7 @@
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ءَالِهَتِكُمْ ۖ",
-      "translation_bh": "vaši bogovi",
+      "translation_bh": "vaših (svojih) bogova",
       "translation_en": "your gods"
     },
     {
@@ -748,7 +748,7 @@
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ءَالِهَةًۢ ۖ",
-      "translation_bh": "bogovi",
+      "translation_bh": "bogove",
       "translation_en": "gods as a way of approach"
     }
   ]

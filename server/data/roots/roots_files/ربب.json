@@ -5,7 +5,7 @@
     {
       "description_bh": "",
       "lemma": "رَبّ",
-      "translation_bh": "posjedovati / brinuti / voditi / biti Gospodar"
+      "translation_bh": "Gospodar (vlasnik, odgajatelj)"
     },
     {
       "description_bh": "Vjerski učenjaci koji poučavaju i odgajaju.",
@@ -73,7 +73,7 @@
       "translation_en": "his Lord"
     },
     {
-      "description_bh": "هِمْ - njigovo",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“",
       "lemma": "رَبّ",
       "occurrences": 47,
       "part_of_speech": "N",
@@ -82,7 +82,7 @@
       "translation_en": "their Lord"
     },
     {
-      "description_bh": "كُمْ - vaše",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“",
       "lemma": "رَبّ",
       "occurrences": 20,
       "part_of_speech": "N",
@@ -91,16 +91,16 @@
       "translation_en": "your Lord"
     },
     {
-      "description_bh": "كَ - tvoje",
+      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nAkuzativ; iza إِنَّ prevodi se „Gospodar tvoj“.",
       "lemma": "رَبّ",
       "occurrences": 52,
       "part_of_speech": "N",
       "text": "رَبَّكَ",
-      "translation_bh": "Gospodar tvoj",
+      "translation_bh": "Gospodara tvoga (svoga)",
       "translation_en": "(to) your Lord"
     },
     {
-      "description_bh": "كُمْ - vaše",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“",
       "lemma": "رَبّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -109,7 +109,7 @@
       "translation_en": "your Lord"
     },
     {
-      "description_bh": "كُمْ - vaše",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“",
       "lemma": "رَبّ",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -226,7 +226,7 @@
       "translation_en": "your Lord"
     },
     {
-      "description_bh": "نَآ - naš\nU Kur'anu se najčešće koristi oblik akuzativa/genitiva za fraze poput „رَبَّنَا“ (npr. „Gospodaru naš“) jer je u kontekstu poziva, molitve ili vapaja, što gramatički stavlja riječ u akuzativ (kao direktni objekat poziva).",
+      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nDozivanje bez يَا: رَبَّ je u akuzativu jer je u genitivnoj vezi sa zamjenicom نَا.",
       "lemma": "رَبّ",
       "occurrences": 26,
       "part_of_speech": "N",
@@ -235,7 +235,7 @@
       "translation_en": "Our Lord"
     },
     {
-      "description_bh": "Gospodaru njegovom / Gospodara svoga... zavisno od recenice\nرَبِّهِ - nastavak genitiva/akuzativa",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv (kesra).",
       "lemma": "رَبّ",
       "occurrences": 4,
       "part_of_speech": "N",
@@ -271,7 +271,7 @@
       "translation_en": "his Lord"
     },
     {
-      "description_bh": "rijec je u akuzativu / genitivu\nرَبُّنَا → genitiv → naš Gospodar",
+      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nGenitiv (kesra). Uporedi: رَبُّنَا = nominativ, رَبَّنَا = akuzativ / dozivanje.",
       "lemma": "رَبّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -312,7 +312,7 @@
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لِرَبِّكِ",
-      "translation_bh": "(pripada/za) Gospodaru tvome (z.r.)",
+      "translation_bh": "(pripada/za) Gospodaru tvome (ž. r.)",
       "translation_en": "to your Lord"
     },
     {
@@ -325,7 +325,7 @@
       "translation_en": "your Lord"
     },
     {
-      "description_bh": "genitivu / akuzativu",
+      "description_bh": "ـِى = zamjenica „moj“\nUz ovu zamjenicu padež se ne vidi.",
       "lemma": "رَبّ",
       "occurrences": 61,
       "part_of_speech": "N",
@@ -343,12 +343,12 @@
       "translation_en": "your Lord"
     },
     {
-      "description_bh": "akuzativ (kao objekat)",
+      "description_bh": "Množina od رَبّ.\nAkuzativ, neodređeno (tanvin)",
       "lemma": "رَبّ",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "أَرْبَابًۭا",
-      "translation_bh": "bogovima",
+      "translation_bh": "gospodare (bogove)",
       "translation_en": "(as) lords"
     },
     {
@@ -370,12 +370,12 @@
       "translation_en": "worshippers of the Lord"
     },
     {
-      "description_bh": "akuzativ (kao objekat)",
+      "description_bh": "Množina od رَبّ.\nAkuzativ, neodređeno (tanvin)",
       "lemma": "رَبّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَرْبَابًا ۗ",
-      "translation_bh": "bogovima",
+      "translation_bh": "gospodare (bogove)",
       "translation_en": "(as) lords"
     },
     {
@@ -397,7 +397,7 @@
       "translation_en": "(were) religious scholars"
     },
     {
-      "description_bh": "U Kur'anu se najčešće koristi oblik akuzativa/genitiva za fraze poput „رَبَّنَا“ (npr. „Gospodaru naš“) jer je u kontekstu poziva, molitve ili vapaja, što gramatički stavlja riječ u akuzativ (kao direktni objekat poziva).",
+      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nDozivanje bez يَا: رَبَّ je u akuzativu jer je u genitivnoj vezi sa zamjenicom نَا.",
       "lemma": "رَبّ",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -429,7 +429,7 @@
       "occurrences": 7,
       "part_of_speech": "N",
       "text": "رَبَّهُمْ",
-      "translation_bh": "njigovog Gospodara",
+      "translation_bh": "njihovog Gospodara",
       "translation_en": "their Lord"
     },
     {
@@ -478,7 +478,7 @@
       "translation_en": "(the) Lord"
     },
     {
-      "description_bh": "ـونَ ' množina, nominativ ' označava mušku množinu subjekta",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـُونَ = nastavak muške množine\nNominativ",
       "lemma": "رَبّانِيِّن",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -487,7 +487,7 @@
       "translation_en": "and the Rabbis"
     },
     {
-      "description_bh": "ـونَ ' množina, nominativ ' označava mušku množinu subjekta",
+      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak muške množine\nNominativ",
       "lemma": "رَبّانِيِّن",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -730,12 +730,12 @@
       "translation_en": "your Lord"
     },
     {
-      "description_bh": "Gospodaru njegovom / Gospodara svoga... zavisno od recenice\nرَبِّهِ - nastavak genitiva/akuzativa",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "رَبّ",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "رَبِّهِۦ ۖ",
-      "translation_bh": "Gospodara njihova",
+      "translation_bh": "Gospodara svoga / njegova",
       "translation_en": "(of) its Lord"
     },
     {
@@ -798,7 +798,7 @@
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِرَبِّكُمْ ۖ",
-      "translation_bh": "(u) Gospodar vaš",
+      "translation_bh": "(u) Gospodara vašeg",
       "translation_en": "your Lord"
     },
     {
@@ -852,7 +852,7 @@
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَرَبِّىٓ",
-      "translation_bh": "Gospodara mi moga",
+      "translation_bh": "tako mi Gospodara moga",
       "translation_en": "by my Lord"
     },
     {
@@ -870,7 +870,7 @@
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَرَبِّكُم ۚ",
-      "translation_bh": "i vaš Gospodar",
+      "translation_bh": "i Gospodara vašeg",
       "translation_en": "and your Lord"
     },
     {
@@ -946,7 +946,7 @@
       "translation_en": "(from) my Lord"
     },
     {
-      "description_bh": "Genitiv\nDozivanje: krajnje ـِى („moj“) otpada, ostaje samo kesra.",
+      "description_bh": "Akuzativ (dozivanje)\nDozivanje: krajnje ـِى („moj“) otpada, ostaje samo kesra.",
       "lemma": "رَبّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -969,7 +969,7 @@
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "رَّبِّهِۦٓ ۗ",
-      "translation_bh": "Gospodar njegov",
+      "translation_bh": "Gospodara njegova",
       "translation_en": "his Lord"
     },
     {
@@ -996,7 +996,7 @@
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "رَّبِّهِۦ ۗ",
-      "translation_bh": "Gospodar njegov",
+      "translation_bh": "Gospodara njegova",
       "translation_en": "his Lord"
     },
     {
@@ -1050,16 +1050,16 @@
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "رَبِّكِ",
-      "translation_bh": "Gospodara tvoga (ž.r)",
+      "translation_bh": "Gospodara tvoga (ž. r.)",
       "translation_en": "(of) your Lord"
     },
     {
-      "description_bh": "بِـ → prijedlog, znači “po, s, kod”\nPrijedlog uvijek traži genitiv (majrūr)\nرَبِّ → imenica “Gospodar” u genitivu zbog prijedloga\nكَ → zamjenica = “tvoj” (2. lice jednine muškog roda)",
+      "description_bh": "بِـ = prijedlog; u وَكَفَىٰ بِرَبِّكَ samo pojačava i ne prevodi se\nـكَ = zamjenica „tebe“, „tvoj“\nGenitiv (iza prijedloga)",
       "lemma": "رَبّ",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "بِرَبِّكَ",
-      "translation_bh": "(sa/kod) Gospodar tvoj",
+      "translation_bh": "Gospodar tvoj",
       "translation_en": "(is) your Lord"
     },
     {
@@ -1135,7 +1135,7 @@
       "translation_en": "My Lord"
     },
     {
-      "description_bh": "بِـ “sa, u, prema, kod, u vezi s” (dolazi jer se prepisuje neko nečemu)\n",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـِى = zamjenica „moj“\nUz أَشْرَكَ: „pripisivati nekoga Gospodaru kao druga“.",
       "lemma": "رَبّ",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -1176,7 +1176,7 @@
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "رَبُّكِ",
-      "translation_bh": "Gospodar tvoj (ž.r)",
+      "translation_bh": "Gospodar tvoj (ž. r.)",
       "translation_en": "your Lord"
     },
     {
@@ -1221,7 +1221,7 @@
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "رَبَّهُۥٓ",
-      "translation_bh": "Gospodaru njegovom",
+      "translation_bh": "Gospodara svoga",
       "translation_en": "(to) his Lord"
     },
     {
@@ -1279,7 +1279,7 @@
       "translation_en": "our Lord"
     },
     {
-      "description_bh": "يَـٰ - dozivanje",
+      "description_bh": "يَا = čestica dozivanja („o“)\nـِى („moj“) je izostavljen, ostaje samo kesra.",
       "lemma": "رَبّ",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -1356,7 +1356,7 @@
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "رَّبِّكُم",
-      "translation_bh": "Gospodar vaš",
+      "translation_bh": "Gospodara vašeg",
       "translation_en": "your Lord"
     },
     {
@@ -1401,7 +1401,7 @@
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَرَبُّكُمْ ۖ",
-      "translation_bh": "i vašeg Gospodara",
+      "translation_bh": "i vaš Gospodar",
       "translation_en": "and your Lord"
     },
     {
@@ -1482,7 +1482,7 @@
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "رَبُّكِ ۖ",
-      "translation_bh": "tvoj Gospodar (ž.r)",
+      "translation_bh": "tvoj Gospodar (ž. r.)",
       "translation_en": "your Lord"
     },
     {
@@ -1540,7 +1540,7 @@
       "translation_en": "our Lord"
     },
     {
-      "description_bh": "بِـ “sa, u, prema, kod, u vezi s” (dolazi jer se prepisuje neko nečemu)",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـنَا = zamjenica „nas“, „naš“\nUz أَشْرَكَ: „pripisivati nekoga Gospodaru kao druga“.",
       "lemma": "رَبّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1567,7 +1567,7 @@
       "translation_en": "And your Lord"
     },
     {
-      "description_bh": "بِـ “sa, u, prema, kod, u vezi s” (dolazi jer se prepisuje neko nečemu)",
+      "description_bh": "وَ = veznik „i“ / „a“\nلِ = prijedlog „za“, „radi“, „pripada“\nـكَ = zamjenica „tebe“, „tvoj“\nGenitiv",
       "lemma": "رَبّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1590,7 +1590,7 @@
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "لِرَبِّهَا",
-      "translation_bh": "(pokorila se) Gospodara svoga",
+      "translation_bh": "(pokorila se) Gospodaru svome",
       "translation_en": "to its Lord"
     },
     {

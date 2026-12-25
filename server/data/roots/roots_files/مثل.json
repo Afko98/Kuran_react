@@ -1,747 +1,747 @@
 {
-  "description_bh": "",
+  "description_bh": "مَثَل je „primjer, poređenje“, a مِثْل „nešto slično, isto kao“.",
   "id": 60,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "Množina: أَمْثَال.",
       "lemma": "مَثَل",
-      "translation_bh": ""
+      "translation_bh": "primjer, poređenje"
     },
     {
-      "description_bh": "",
+      "description_bh": "Množina: أَمْثَال.",
       "lemma": "مِثْل",
-      "translation_bh": ""
+      "translation_bh": "slično, isto kao"
     },
     {
       "description_bh": "",
       "lemma": "مَثُلَة",
-      "translation_bh": ""
+      "translation_bh": "kazna za primjer"
     },
     {
-      "description_bh": "",
+      "description_bh": "V glagolski oblik.",
       "lemma": "تَمَثَّلَ",
-      "translation_bh": ""
+      "translation_bh": "uzeti lik"
     },
     {
-      "description_bh": "",
+      "description_bh": "Superlativ ženskog roda.",
       "lemma": "مُثْلَى",
-      "translation_bh": ""
+      "translation_bh": "najuzorniji (ž. r.)"
     },
     {
-      "description_bh": "",
+      "description_bh": "Superlativ.",
       "lemma": "أَمْثَل",
-      "translation_bh": ""
+      "translation_bh": "najrazboritiji, najbolji"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nepravilna množina od تِمْثَال.",
       "lemma": "تَماثِيل",
-      "translation_bh": ""
+      "translation_bh": "kipovi"
     }
   ],
   "root": "مثل",
-  "translation_bh": "",
+  "translation_bh": "primjer, sličnost",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
       "lemma": "مَثَل",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "مَثَلُهُمْ",
-      "translation_bh": "",
+      "translation_bh": "njihov primjer",
       "translation_en": "Their example"
     },
     {
-      "description_bh": "",
+      "description_bh": "كَ = prijedlog „kao“, „poput“\nGenitiv",
       "lemma": "مَثَل",
       "occurrences": 13,
       "part_of_speech": "N",
       "text": "كَمَثَلِ",
-      "translation_bh": "",
+      "translation_bh": "kao primjer",
       "translation_en": "(is) like (the) example"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "مِثْل",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "مِّثْلِهِۦ",
-      "translation_bh": "",
+      "translation_bh": "njemu slično",
       "translation_en": "like it"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "مَثَل",
       "occurrences": 10,
       "part_of_speech": "N",
       "text": "مَثَلًۭا",
-      "translation_bh": "",
+      "translation_bh": "primjer",
       "translation_en": "an example"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "مَثَل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَثَلًۭا ۘ",
-      "translation_bh": "",
+      "translation_bh": "primjer",
       "translation_en": "example"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nGenitiv",
       "lemma": "مِثْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مِثْلِهَآ ۗ",
-      "translation_bh": "",
+      "translation_bh": "njemu slično",
       "translation_en": "similar (to) it"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ",
       "lemma": "مِثْل",
       "occurrences": 10,
       "part_of_speech": "N",
       "text": "مِثْلَ",
-      "translation_bh": "",
+      "translation_bh": "isto kao, slično",
       "translation_en": "similar"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ",
       "lemma": "مِثْل",
       "occurrences": 7,
       "part_of_speech": "N",
       "text": "مِّثْلَ",
-      "translation_bh": "",
+      "translation_bh": "isto kao, slično",
       "translation_en": "similar"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv",
       "lemma": "مِثْل",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "بِمِثْلِ",
-      "translation_bh": "",
+      "translation_bh": "u ono (isto) kao",
       "translation_en": "in (the) like"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nNominativ",
       "lemma": "مَثَل",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "وَمَثَلُ",
-      "translation_bh": "",
+      "translation_bh": "a primjer",
       "translation_en": "And (the) example"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ\n2:214: مَّثَلُ ٱلَّذِينَ خَلَوْا۟ = „ono što je zadesilo one prije vas“.",
       "lemma": "مَثَل",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "مَّثَلُ",
-      "translation_bh": "",
+      "translation_bh": "primjer",
       "translation_en": "like (came to)"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ",
       "lemma": "مِثْل",
       "occurrences": 6,
       "part_of_speech": "N",
       "text": "مِثْلُ",
-      "translation_bh": "",
+      "translation_bh": "jednako, kao",
       "translation_en": "(is the) like"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ",
       "lemma": "مَثَل",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "فَمَثَلُهُۥ",
-      "translation_bh": "",
+      "translation_bh": "pa je njegov primjer",
       "translation_en": "Then his example"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَيْنِ = dvojina (akuzativ / genitiv)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“",
       "lemma": "مِثْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مِّثْلَيْهِمْ",
-      "translation_bh": "",
+      "translation_bh": "dvostruko više od njih",
       "translation_en": "twice of them"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ",
       "lemma": "مَثَل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَثَلَ",
-      "translation_bh": "",
+      "translation_bh": "primjer",
       "translation_en": "(the) likeness"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ\n2:214: مَّثَلُ ٱلَّذِينَ خَلَوْا۟ = „ono što je zadesilo one prije vas“.",
       "lemma": "مَثَل",
       "occurrences": 9,
       "part_of_speech": "N",
       "text": "مَثَلُ",
-      "translation_bh": "",
+      "translation_bh": "primjer",
       "translation_en": "Example"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ",
       "lemma": "مِثْل",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "مِّثْلُهُۥ ۚ",
-      "translation_bh": "",
+      "translation_bh": "njemu slična",
       "translation_en": "like it"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَيْنِ = dvojina (akuzativ / genitiv)\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)",
       "lemma": "مِثْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مِّثْلَيْهَا",
-      "translation_bh": "",
+      "translation_bh": "dvostruko veću od toga",
       "translation_en": "twice of it"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
       "lemma": "مِثْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مِّثْلُهُمْ ۗ",
-      "translation_bh": "",
+      "translation_bh": "(isti) kao oni",
       "translation_en": "(would be) like them"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
       "lemma": "مِثْل",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "وَمِثْلَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "i još toliko",
       "translation_en": "and the like of it"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ",
       "lemma": "مِثْل",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "مِّثْلُ",
-      "translation_bh": "",
+      "translation_bh": "jednako, kao",
       "translation_en": "(is) similar"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nNominativ\nMnožina.",
       "lemma": "مَثَل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَمْثَالُكُم ۚ",
-      "translation_bh": "",
+      "translation_bh": "(zajednice) poput vas",
       "translation_en": "like you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ\n6:122: كَمَن مَّثَلُهُۥ فِى ٱلظُّلُمَـٰتِ.",
       "lemma": "مَثَل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَّثَلُهُۥ",
-      "translation_bh": "",
+      "translation_bh": "(onaj čiji je) primjer",
       "translation_en": "[similar to him]"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nGenitiv\n6:160: عَشْرُ أَمْثَالِهَا = „desetorostruko“.",
       "lemma": "مَثَل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَمْثَالِهَا ۖ",
-      "translation_bh": "",
+      "translation_bh": "(deset puta) toliko",
       "translation_en": "the like of it"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nAkuzativ",
       "lemma": "مِثْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مِثْلَهَا",
-      "translation_bh": "",
+      "translation_bh": "samo toliko (koliko ono)",
       "translation_en": "the like of it"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ",
       "lemma": "مِثْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مِّثْلُهُۥ",
-      "translation_bh": "",
+      "translation_bh": "njemu slična",
       "translation_en": "similar to it"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "مَثَل",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "مَثَلًا",
-      "translation_bh": "",
+      "translation_bh": "primjer",
       "translation_en": "(as) an example"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nNominativ\nMnožina.",
       "lemma": "مَثَل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَمْثَالُكُمْ ۖ",
-      "translation_bh": "",
+      "translation_bh": "(robovi) kao i vi",
       "translation_en": "like you"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nGenitiv",
       "lemma": "مِثْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِمِثْلِهَا",
-      "translation_bh": "",
+      "translation_bh": "istom mjerom",
       "translation_en": "(is) like it"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ\n2:214: مَّثَلُ ٱلَّذِينَ خَلَوْا۟ = „ono što je zadesilo one prije vas“.",
       "lemma": "مَثَل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "۞ مَثَلُ",
-      "translation_bh": "",
+      "translation_bh": "primjer",
       "translation_en": "(The) example"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "مَثَل",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "مَثَلًا ۚ",
-      "translation_bh": "",
+      "translation_bh": "primjer",
       "translation_en": "(in) comparison"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nAkuzativ",
       "lemma": "مِثْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مِّثْلَنَا",
-      "translation_bh": "",
+      "translation_bh": "kao i mi",
       "translation_en": "like us"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـَات = ženski nastavak za množinu\nNominativ",
       "lemma": "مَثُلَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْمَثُلَـٰتُ ۗ",
-      "translation_bh": "",
+      "translation_bh": "kazne za primjer",
       "translation_en": "[the] similar punishments"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "مَثَل",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "ٱلْأَمْثَالَ",
-      "translation_bh": "",
+      "translation_bh": "primjere",
       "translation_en": "the examples"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ\n2:214: مَّثَلُ ٱلَّذِينَ خَلَوْا۟ = „ono što je zadesilo one prije vas“.",
       "lemma": "مَثَل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "۞ مَّثَلُ",
-      "translation_bh": "",
+      "translation_bh": "primjer",
       "translation_en": "The example"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nNominativ",
       "lemma": "مِثْل",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "مِّثْلُنَا",
-      "translation_bh": "",
+      "translation_bh": "kao i mi",
       "translation_en": "like us"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nNominativ",
       "lemma": "مِثْل",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "مِّثْلُكُمْ",
-      "translation_bh": "",
+      "translation_bh": "kao i vi",
       "translation_en": "like you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ\n16:60: وَلِلَّهِ ٱلْمَثَلُ ٱلْأَعْلَىٰ = „a Allahu pripada najuzvišenije svojstvo“.",
       "lemma": "مَثَل",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْمَثَلُ",
-      "translation_bh": "",
+      "translation_bh": "primjer (svojstvo)",
       "translation_en": "(is) the similitude"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "مَثَل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْأَمْثَالَ ۚ",
-      "translation_bh": "",
+      "translation_bh": "primjere",
       "translation_en": "the similitude"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "مِثْل",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بِمِثْلِهِۦ",
-      "translation_bh": "",
+      "translation_bh": "njemu slično",
       "translation_en": "the like of it"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "مَثَل",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "مَثَلٍۢ",
-      "translation_bh": "",
+      "translation_bh": "primjer",
       "translation_en": "example"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ",
       "lemma": "مِثْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مِثْلَهُمْ",
-      "translation_bh": "",
+      "translation_bh": "njima slične",
       "translation_en": "the like of them"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "مَثَل",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "مَّثَلًۭا",
-      "translation_bh": "",
+      "translation_bh": "primjer",
       "translation_en": "the example"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ",
       "lemma": "مَثَل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَّثَلَ",
-      "translation_bh": "",
+      "translation_bh": "primjer",
       "translation_en": "the example"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "مَثَل",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "مَثَلٍۢ ۚ",
-      "translation_bh": "",
+      "translation_bh": "primjer",
       "translation_en": "example"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme)",
       "lemma": "تَمَثَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَتَمَثَّلَ",
-      "translation_bh": "",
+      "translation_bh": "pa joj se prikazao (u liku)",
       "translation_en": "then he assumed for her the likeness"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـَىٰ = nastavak ženskog roda superlativa; odnosi se na طَرِيقَة.",
       "lemma": "مُثْلَى",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْمُثْلَىٰ",
-      "translation_bh": "",
+      "translation_bh": "najuzorniji",
       "translation_en": "the exemplary"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
       "lemma": "أَمْثَل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَمْثَلُهُمْ",
-      "translation_bh": "",
+      "translation_bh": "najrazboritiji među njima",
       "translation_en": "(the) best of them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nNominativ",
       "lemma": "مِثْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مِّثْلُكُمْ ۖ",
-      "translation_bh": "",
+      "translation_bh": "kao i vi",
       "translation_en": "like you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "تَماثِيل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلتَّمَاثِيلُ",
-      "translation_bh": "",
+      "translation_bh": "kipovi",
       "translation_en": "[the] statues"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ",
       "lemma": "مِثْل",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَمِثْلَهُم",
-      "translation_bh": "",
+      "translation_bh": "i još toliko njih",
       "translation_en": "and (the) like thereof"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "مَثَل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَثَلٌۭ",
-      "translation_bh": "",
+      "translation_bh": "primjer",
       "translation_en": "an example"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nAkuzativ",
       "lemma": "مِثْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مِّثْلَكُمْ",
-      "translation_bh": "",
+      "translation_bh": "kao što ste vi",
       "translation_en": "like you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nGenitiv",
       "lemma": "مِثْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مِثْلِنَا",
-      "translation_bh": "",
+      "translation_bh": "kao što smo mi",
       "translation_en": "like ourselves"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "مِثْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لِمِثْلِهِۦٓ",
-      "translation_bh": "",
+      "translation_bh": "nečemu takvom",
       "translation_en": "(to the) like of it"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ, neodređeno (tanvin)",
       "lemma": "مَثَل",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَمَثَلًۭا",
-      "translation_bh": "",
+      "translation_bh": "i primjer",
       "translation_en": "and an example"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ\nMnožina od مَثَل.",
       "lemma": "مَثَل",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْأَمْثَـٰلَ",
-      "translation_bh": "",
+      "translation_bh": "primjere",
       "translation_en": "the examples"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)",
       "lemma": "مَثَل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِمَثَلٍ",
-      "translation_bh": "",
+      "translation_bh": "s nekim primjerom",
       "translation_en": "with an example"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ\nMnožina od مَثَل.",
       "lemma": "مَثَل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْأَمْثَـٰلَ ۖ",
-      "translation_bh": "",
+      "translation_bh": "primjere",
       "translation_en": "the examples"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ\nMnožina od مَثَل.",
       "lemma": "مَثَل",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْأَمْثَـٰلُ",
-      "translation_bh": "",
+      "translation_bh": "primjeri",
       "translation_en": "examples"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nGenitiv iza مِن (s fethom jer je diptot).",
       "lemma": "تَماثِيل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَتَمَـٰثِيلَ",
-      "translation_bh": "",
+      "translation_bh": "i kipove",
       "translation_en": "and statues"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "مَثَل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَّثَلًا",
-      "translation_bh": "",
+      "translation_bh": "primjer",
       "translation_en": "an example"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ",
       "lemma": "مِثْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مِثْلَهُم ۚ",
-      "translation_bh": "",
+      "translation_bh": "slične njima",
       "translation_en": "(the) like of them"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nGenitiv",
       "lemma": "مِثْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لِمِثْلِ",
-      "translation_bh": "",
+      "translation_bh": "za ovako nešto",
       "translation_en": "For (the) like"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nAkuzativ",
       "lemma": "مِثْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مِثْلَهَا ۖ",
-      "translation_bh": "",
+      "translation_bh": "samo toliko (koliko ono)",
       "translation_en": "(the) like thereof"
     },
     {
-      "description_bh": "",
+      "description_bh": "كَ = prijedlog „kao“, „poput“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\n42:11: لَيْسَ كَمِثْلِهِۦ شَىْءٌ; كَ i مِثْل zajedno pojačavaju negaciju: „ništa nije kao On“.",
       "lemma": "مِثْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كَمِثْلِهِۦ",
-      "translation_bh": "",
+      "translation_bh": "kao On",
       "translation_en": "like Him"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nNominativ",
       "lemma": "مِثْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مِّثْلُهَا ۖ",
-      "translation_bh": "",
+      "translation_bh": "isto takvo",
       "translation_en": "like it"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "مِثْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مِثْلِهِۦ",
-      "translation_bh": "",
+      "translation_bh": "njemu slično",
       "translation_en": "(the) like thereof"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ\n47:3 = „primjere njihove“; 76:28 = „njima slične“.",
       "lemma": "مَثَل",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "أَمْثَـٰلَهُمْ",
-      "translation_bh": "",
+      "translation_bh": "njima slične; njihove primjere",
       "translation_en": "their similitudes"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nNominativ",
       "lemma": "مَثَل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَمْثَـٰلُهَا",
-      "translation_bh": "",
+      "translation_bh": "slične tome",
       "translation_en": "its likeness"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nAkuzativ",
       "lemma": "مَثَل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَمْثَـٰلَكُم",
-      "translation_bh": "",
+      "translation_bh": "poput vas",
       "translation_en": "(the) likes of you"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
       "lemma": "مَثَل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَمَثَلُهُمْ",
-      "translation_bh": "",
+      "translation_bh": "i njihov primjer",
       "translation_en": "And their similitude"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "مِثْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مِّثْلِهِۦٓ",
-      "translation_bh": "",
+      "translation_bh": "njemu slično",
       "translation_en": "like it"
     },
     {
-      "description_bh": "",
+      "description_bh": "كَ = prijedlog „kao“, „poput“\nGenitiv",
       "lemma": "مَثَل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كَأَمْثَـٰلِ",
-      "translation_bh": "",
+      "translation_bh": "poput",
       "translation_en": "Like"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nAkuzativ",
       "lemma": "مَثَل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَمْثَـٰلَكُمْ",
-      "translation_bh": "",
+      "translation_bh": "slične vama",
       "translation_en": "your likeness[es]"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُنَّ = zamjenica „njih“, „njihov“ (ž. r.)\nAkuzativ",
       "lemma": "مِثْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مِثْلَهُنَّ",
-      "translation_bh": "",
+      "translation_bh": "isto toliko (kao njih)",
       "translation_en": "(the) like of them"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "مَثَل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَثَلًۭا ۚ",
-      "translation_bh": "",
+      "translation_bh": "primjer",
       "translation_en": "example"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nNominativ",
       "lemma": "مِثْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مِثْلُهَا",
-      "translation_bh": "",
+      "translation_bh": "isto takvo",
       "translation_en": "like them"
     }
   ]

@@ -3,12 +3,12 @@
   "id": 2,
   "lemmas": [
     {
-      "description_bh": "pripada osnovnom glagolu 3. osobe jednine muškog roda u perfektu",
+      "description_bh": "Glagol (perfekt, 3. lice jednine muškog roda).",
       "lemma": "قالَ",
       "translation_bh": "rekao je"
     },
     {
-      "description_bh": "povezano s glagolom قَالَ (qāla)\nوَكَانَ قَوْلُهُمْ لَا يَتَفَرَّقُ\n„A njihova riječ se ne razlikuje / ne mijenja“",
+      "description_bh": "Npr. 3:147: وَمَا كَانَ قَوْلَهُمْ إِلَّآ أَن قَالُوا۟ = „A njihove riječi bile su samo to da su rekli“.",
       "lemma": "قَوْل",
       "translation_bh": "riječ / govor / izjava"
     },
@@ -23,9 +23,9 @@
       "translation_bh": "onaj koji govori / govornik / kazatelj"
     },
     {
-      "description_bh": "isticanje lažne tvrdnje - od glagola قَالَ (qāla)",
+      "description_bh": "V glagolski oblik (تَفَعَّلَ); v. 69:44.",
       "lemma": "تَقَوَّلَ",
-      "translation_bh": "lagao / pretjerano govorio / izrekao neistinu"
+      "translation_bh": "izmisliti riječi i (lažno) ih pripisati nekome"
     },
     {
       "description_bh": "množinski oblik imenice قَوْل (qawl)",
@@ -74,7 +74,7 @@
       "translation_en": "they (will) say"
     },
     {
-      "description_bh": "U arapskom jeziku imperfekt može označavati sadašnje ili buduće vrijeme, zavisno od konteksta.",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -101,12 +101,12 @@
       "translation_en": "then He said"
     },
     {
-      "description_bh": "U arapskom jeziku imperfekt može označavati sadašnje ili buduće vrijeme, zavisno od konteksta.",
+      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nJusiv (medžzum) iza لَمْ: أَلَمْ أَقُل = „zar nisam rekao“.",
       "lemma": "قالَ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "أَقُل",
-      "translation_bh": "ja govorim / ja ću reći",
+      "translation_bh": "(zar nisam) rekao",
       "translation_en": "I say"
     },
     {
@@ -115,7 +115,7 @@
       "occurrences": 13,
       "part_of_speech": "V",
       "text": "قُلْنَا",
-      "translation_bh": "mi govorimo / rekli smo mi",
+      "translation_bh": "rekli smo (Mi)",
       "translation_en": "We said"
     },
     {
@@ -137,7 +137,7 @@
       "translation_en": "you said"
     },
     {
-      "description_bh": "وا lice množina muškog roda",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "قالَ",
       "occurrences": 7,
       "part_of_speech": "V",
@@ -200,25 +200,25 @@
       "translation_en": "(do) you say"
     },
     {
-      "description_bh": "misli se na dvoje ljudi (muškaraca)\nيَ = prefiks 3. lice\nقُول = osnova imperfekta\nآ = sufiks dvojine",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـَا = nastavak dvojine („njih dvojica“ / „vas dvojica“)\nKonjunktiv (mensub): حَتَّىٰ يَقُولَآ = „dok ne kažu“ (2:102).",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَقُولَآ",
-      "translation_bh": "oni govore / oni će govoriti (dvojina)",
+      "translation_bh": "(dok) njih dvojica (ne) kažu",
       "translation_en": "they [both] say"
     },
     {
-      "description_bh": "imperativ \nوا lice množina muškog roda",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperfekt u jusivu ili konjunktivu (ن otpada), nije imperativ.",
       "lemma": "قالَ",
       "occurrences": 13,
       "part_of_speech": "V",
       "text": "تَقُولُوا۟",
-      "translation_bh": "vi recite / govorite!",
+      "translation_bh": "(da) govorite / kažete",
       "translation_en": "say"
     },
     {
-      "description_bh": "وَ = veznik „i“\nقَالَ = glagol u perfektu\nتِ = sufiks 3. lice jednina ženskog roda",
+      "description_bh": "وَ = veznik „i“ / „a“\nـَتْ = „ona“ (3. lice ž. r., perfekt); kesra na kraju je zbog spajanja\nPerfekt (prošlo vrijeme)",
       "lemma": "قالَ",
       "occurrences": 8,
       "part_of_speech": "V",
@@ -295,7 +295,7 @@
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "يَقُولَ",
-      "translation_bh": "da kaze / da izgovori",
+      "translation_bh": "da kaže / da izgovori",
       "translation_en": "said"
     },
     {
@@ -304,7 +304,7 @@
       "occurrences": 30,
       "part_of_speech": "V",
       "text": "قُلِ",
-      "translation_bh": "reci ti / govori (ženski oblik)",
+      "translation_bh": "reci!",
       "translation_en": "Say"
     },
     {
@@ -371,7 +371,7 @@
       "translation_en": "she said"
     },
     {
-      "description_bh": "وا lice množina muškog roda",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "قالَ",
       "occurrences": 2,
       "part_of_speech": "V",

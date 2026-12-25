@@ -3,9 +3,9 @@
   "id": 6,
   "lemmas": [
     {
-      "description_bh": "Srodni glagoli i imenice odnose se na znanje i svijest\nعَلِمَ (ʿalima) = “znati” (glagol)\nعَالِم (ʿālim) = “znalac, onaj koji zna” (imenica)\nعِلْم (ʿilm) = “znanje” (imenica)\nPlural عَالَمِينَ = “svjetovi / sva stvorenja”.",
+      "description_bh": "Množina: ٱلْعَـٰلَمِينَ = „svjetovi“ (sva stvorenja).",
       "lemma": "عالَم",
-      "translation_bh": "znati, biti svjestan"
+      "translation_bh": "svijet"
     },
     {
       "description_bh": "",
@@ -28,17 +28,17 @@
       "translation_bh": "znanje, spoznaja"
     },
     {
-      "description_bh": "يـ\tprefiks - 3. lice, jednina, muški rod, sadašnje vrijeme (prezent)\nتَعَلَّم\tform II (فَعَّلَ) refleksivni / intenzivni oblik\toznačava učenje ili sticanje znanja\nـُ\tsufiks - 3. lice, jednina, muški rod, indikativ",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nV glagolski oblik (تَفَعَّلَ): primati znanje, učiti.",
       "lemma": "يَتَعَلَّمُ",
-      "translation_bh": "on uči / on se uči / on stiče znanje"
+      "translation_bh": "učiti, sticati znanje"
     },
     {
-      "description_bh": "أَ prefiks čini komparativ / superlativ u formi af‘al (forma IV) “više / najviše”",
+      "description_bh": "أَ = prefiks komparativa / superlativa (oblik أَفْعَلُ); nije glagolski oblik.",
       "lemma": "أَعْلَم",
-      "translation_bh": "znati više / najviše / nadmoćno znati"
+      "translation_bh": "koji bolje / najbolje zna"
     },
     {
-      "description_bh": "مَـ prefiks čini pasivni oblik (forma I pasiv)\nة - ženski rod",
+      "description_bh": "مَـ = prefiks imenice mjesta / načina (pasivni particip)\nـَة = nastavak ženskog roda\nOblik مَفْعُول.",
       "lemma": "مَعْلُومَة",
       "translation_bh": "ono što je poznato / informacija / činjenica"
     },
@@ -53,7 +53,7 @@
       "translation_bh": "učen / znalac / onaj koji zna"
     },
     {
-      "description_bh": "مَـ prefiks čini pasivni oblik (forma I pasiv)",
+      "description_bh": "مَـ = prefiks pasivnog participa\nOblik مَفْعُول.",
       "lemma": "مَعْلُوم",
       "translation_bh": "poznat / ono što je poznato / poznata stvar"
     },
@@ -63,12 +63,12 @@
       "translation_bh": "znak / oznaka / simbol"
     },
     {
-      "description_bh": "أَ prefiks često koristi u komparativima ili u oblikovanju množine (forma IV ili af‘āl)",
+      "description_bh": "Množina od عَلَم (oblik أَفْعَال). U Kur'anu كَٱلْأَعْلَـٰمِ = „kao brda“.",
       "lemma": "أَعْلام",
-      "translation_bh": "znakovi / oznake / simboli"
+      "translation_bh": "brda (visovi); znakovi"
     },
     {
-      "description_bh": "مَـ prefiks čini pasivni oblik (forma I pasiv)",
+      "description_bh": "مُـ = prefiks participa\nPasivni particip II oblika (عَلَّمَ).",
       "lemma": "مُعَلَّم",
       "translation_bh": "naučen / poučen / ono što je poučeno"
     }
@@ -123,12 +123,12 @@
       "translation_en": "(is) All-Knowing"
     },
     {
-      "description_bh": "أَ prefiks koristi se za formiranje komparativa / superlativa (forma IV af‘al)\nOvo je forma IV komparativ / superlativ, često se koristi za opisivanje Allahovog savršenog znanja.",
+      "description_bh": "Dva značenja:\nأَ = prefiks 1. lica jednine, kad je glagol „ja znam“ (2:30);\nأَ = prefiks superlativa (أَفْعَلُ), kad znači „najbolje zna“ (3:36).",
       "lemma": "عَلِمَ",
       "occurrences": 8,
       "part_of_speech": "V",
       "text": "أَعْلَمُ",
-      "translation_bh": "Ja znam",
+      "translation_bh": "(Ja) znam",
       "translation_en": "[I] know"
     },
     {
@@ -137,7 +137,7 @@
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَعَلَّمَ",
-      "translation_bh": "I pouči / I poučo",
+      "translation_bh": "i pouči / i poučio je",
       "translation_en": "And He taught"
     },
     {
@@ -168,7 +168,7 @@
       "translation_en": "(are) the All-Knowing"
     },
     {
-      "description_bh": "أَ prefiks forme أَفْعَلَ ili oznaka 1. lica u perfektnom glagolu",
+      "description_bh": "وَ = veznik „i“ / „a“\nأَ / أُ = prefiks 1. lica jednine („ja“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَلِمَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -285,21 +285,21 @@
       "translation_en": "and will teach them"
     },
     {
-      "description_bh": "أَ prefiks koristi se za formiranje komparativa / superlativa (forma IV af‘al)\nOvo je forma IV komparativ / superlativ, često se koristi za opisivanje Allahovog savršenog znanja.",
+      "description_bh": "Dva značenja:\nأَ = prefiks 1. lica jednine, kad je glagol „ja znam“ (2:30);\nأَ = prefiks superlativa (أَفْعَلُ), kad znači „najbolje zna“ (3:36).",
       "lemma": "أَعْلَم",
       "occurrences": 47,
       "part_of_speech": "N",
       "text": "أَعْلَمُ",
-      "translation_bh": "Ja znam",
+      "translation_bh": "najbolje zna",
       "translation_en": "better knowing"
     },
     {
-      "description_bh": "لِـ\t“da / kako bismo / radi toga da”\tlam at-ta‘līl (لَامُ التَّعْلِيل) → označava svrhu, cilj\nنَـ\t“Mi”\tprefiks za 1. lice množine (mi)\nعْلَمَ\tglagol “znati” (ovdje u subjunktivnom obliku)",
+      "description_bh": "لِ = čestica „da bi“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nKonjunktiv (mensub)",
       "lemma": "عَلِمَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "لِنَعْلَمَ",
-      "translation_bh": "da bi Mi znali / kako Bismo znali",
+      "translation_bh": "da bismo znali",
       "translation_en": "that We make evident"
     },
     {
@@ -339,7 +339,7 @@
       "translation_en": "All-Knowing"
     },
     {
-      "description_bh": "فَ\tveznik\t“pa / onda”\nٱعْلَمُوا۟\tglagol\timperativ, 2. lice množina muški rod → “znajte / saznajte”",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "عَلِمَ",
       "occurrences": 17,
       "part_of_speech": "V",
@@ -348,12 +348,12 @@
       "translation_en": "and know"
     },
     {
-      "description_bh": "مَـ\tprefiks obrazca\tčini imenicu pasivnom\nعْلُومَ\tglagol u obliku pasiva\t“poznato / saznato”\n-ات\tsufiks množine\t“stvari / činjenice”\nٌ\ttanvin nominativa\toznačava množinu u nominativu (ako je u rečenici subjekat)",
+      "description_bh": "مَـ = prefiks pasivnog participa\nـَات = ženski nastavak za množinu\nNominativ, neodređeno (tanvin)",
       "lemma": "مَعْلُومَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَّعْلُومَـٰتٌۭ ۚ",
-      "translation_bh": "poznatim / stvari koje su poznate",
+      "translation_bh": "poznati (određeni)",
       "translation_en": "well known"
     },
     {
@@ -492,7 +492,7 @@
       "translation_en": "teaching"
     },
     {
-      "description_bh": "عِلْم → “znanje / saznanje”\nNema oblik množine عَالَمِينَ, množina za “znanje” je مَعْلُومَات ili ostaje kao nebrojivo عِلْم\nDakle, kada vidimo oblik عَالَمِينَ, gramatički to može biti samo množina imenice عَالَم, a ne od عِلْم.\nKontekst + množinski oblik + prijedlog li- → jasno ukazuje da se radi o svjetovima, ne o znanju",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nMnožina od عَالَم („svijet“), a ne od عِلْم („znanje“).",
       "lemma": "عالَم",
       "occurrences": 9,
       "part_of_speech": "N",
@@ -560,7 +560,7 @@
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "تَعْلَمُوا۟",
-      "translation_bh": "vi znate",
+      "translation_bh": "(da) znate",
       "translation_en": "you know"
     },
     {
@@ -569,7 +569,7 @@
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَعَلِمَهُ",
-      "translation_bh": "da ga sazna / da bi znao / da bi bio obaviješten",
+      "translation_bh": "sigurno bi to saznali",
       "translation_en": "surely would have known it"
     },
     {
@@ -578,7 +578,7 @@
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَعَلَّمَكَ",
-      "translation_bh": "i pučava te (On)",
+      "translation_bh": "i poučio te",
       "translation_en": "and taught you"
     },
     {
@@ -623,7 +623,7 @@
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُعَلِّمُونَهُنَّ",
-      "translation_bh": "On vas naučio / (Vi poučavate ih)",
+      "translation_bh": "(vi) ih poučavate",
       "translation_en": "you teach them"
     },
     {
@@ -677,7 +677,7 @@
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "عَلَّـٰمُ",
-      "translation_bh": "dobro znaš (onaj koji dobro zna sve)",
+      "translation_bh": "onaj koji sve dobro zna (Znalac)",
       "translation_en": "(are the) Knower"
     },
     {
@@ -717,7 +717,7 @@
       "translation_en": "You know"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nAkuzativ",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv (s fethom jer je diptot)",
       "lemma": "أَعْلَم",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -888,7 +888,7 @@
       "translation_en": "its knowledge"
     },
     {
-      "description_bh": "فَ\tveznik\t“pa / onda”\nٱعْلَمُوا۟\tglagol\timperativ, 2. lice množina muški rod → “znajte / saznajte”",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "عَلِمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -942,7 +942,7 @@
       "translation_en": "they know"
     },
     {
-      "description_bh": "Rijec je u genitivu",
+      "description_bh": "Riječ je u genitivu",
       "lemma": "عالِم",
       "occurrences": 5,
       "part_of_speech": "N",
@@ -1073,7 +1073,7 @@
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَلِنُعَلِّمَهُۥ",
-      "translation_bh": "i kao bi ga poučili / i da ga poučimo (Mi)",
+      "translation_bh": "i da bismo ga poučili",
       "translation_en": "that We might teach him"
     },
     {
@@ -1095,12 +1095,12 @@
       "translation_en": "has taught me"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـِينَ = muška množina (akuzativ / genitiv)",
+      "description_bh": "بِ = prijedlog koji pojačava negaciju (ne prevodi se)\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv",
       "lemma": "عالِم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِعَـٰلِمِينَ",
-      "translation_bh": "sa učenima / sa znalcima",
+      "translation_bh": "(nismo) znalci",
       "translation_en": "learned"
     },
     {
@@ -1145,7 +1145,7 @@
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "وَسَيَعْلَمُ",
-      "translation_bh": "i znati će on / i saznat će",
+      "translation_bh": "i saznat će",
       "translation_en": "and will know"
     },
     {
@@ -1181,7 +1181,7 @@
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "مَّعْلُومٌۭ",
-      "translation_bh": "poznatu / ponzat / određenu",
+      "translation_bh": "poznat, određen",
       "translation_en": "known"
     },
     {
@@ -1190,7 +1190,7 @@
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "مَّعْلُومٍۢ",
-      "translation_bh": "poznatog / ponzat / određenog",
+      "translation_bh": "poznatog, određenog",
       "translation_en": "known"
     },
     {
@@ -1244,7 +1244,7 @@
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَلِتَعْلَمُوا۟",
-      "translation_bh": "i da bi ste znali (vi)",
+      "translation_bh": "i da biste znali",
       "translation_en": "and that you may know"
     },
     {
@@ -1262,11 +1262,11 @@
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِيَعْلَمُوٓا۟",
-      "translation_bh": "da oni saznali",
+      "translation_bh": "da bi saznali",
       "translation_en": "that they might know"
     },
     {
-      "description_bh": "وَ\tveznik\ti\nعَلَّمْ\tobrazac II + perfekt\tučio / poučio\nنَـ\tsufiks 1. lice množina\tmi …\nهُ\tzamjenica 3. lice jednina muški rod\tnjega",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
       "lemma": "عَلَّمَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -1311,7 +1311,7 @@
       "translation_en": "then they will know"
     },
     {
-      "description_bh": "سَ\tjednostavno buduće\tسَيَعْلَمُونَ\t“oni će znati”\nلَ\tnaglašena budućnost / odlučnost\tلَتَعْلَمُنَّ\t“vi ćete sigurno znati / neizbježno ćete znati”\n\nلَ već označava buduće vrijeme i naglašava odlučnost.\n\nAko bismo dodali i سَ, bilo bi redundantno: سَلَتَعْلَمُنَّ – gramatički neispravno.",
+      "description_bh": "وَ = veznik „i“ / „a“\nلَ = čestica potvrde („zaista“, „sigurno“)\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُنَّ = nun potvrde; nastavak množine ـُو otpada ispred njega\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَلِمَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -1320,7 +1320,7 @@
       "translation_en": "and surely you will know"
     },
     {
-      "description_bh": "فَ\tveznik\t“pa / onda / zato” – povezuje rečenicu i pokazuje slijed događaja\nسَ\tprefiks budućeg vremena\t“će” – označava blisku buduću radnju\nتَ\tprefiks 2. lice množina muški rod (sadašnje vrijeme)\t“vi …” (subjekt glagola)\nعَلْم\tglagol\t“znati / saznati”\nونَ\tsufiks 3. lice množina muški rod\t“oni” (u ovom slučaju spaja se s تَ da označi 2. lice množina)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nسَ = čestica budućeg vremena („će“)\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَلِمَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -1347,7 +1347,7 @@
       "translation_en": "and knowledge"
     },
     {
-      "description_bh": "مَـ\tprefiks\tčini imenicu od glagola (forma ma- = predmet ili apstraktna imenica)\nمَـ\tnastavak / oblik\tdio tvorbe imenice, zajedno sa prefiksom daje „ma‘lūmāt“ = „informacije“\nـَٰتٍ\tsufiks\tmnožinski oblik imenice (feminin, množina) + kasus genitiv / indefinit → „informacije“ ili „podaci“",
+      "description_bh": "مَـ = prefiks pasivnog participa\nـَات = ženski nastavak za množinu\nGenitiv, neodređeno (tanvin)",
       "lemma": "مَعْلُومَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1374,7 +1374,7 @@
       "translation_en": "any knowledge"
     },
     {
-      "description_bh": "وَ\tveznik\ti\nيَ\tprefiks sadašnjeg vremena\t3. lice jednina muški rod (osnova za množinu)\nعَلْم\tglagol\tznati / saznati\nونَ\tsufiks 3. lice množina muški rod\toni",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَلِمَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -1460,7 +1460,7 @@
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "عُلِّمْنَا",
-      "translation_bh": "mii smo poučeni",
+      "translation_bh": "mi smo poučeni",
       "translation_en": "We have been taught"
     },
     {
@@ -1491,12 +1491,12 @@
       "translation_en": "(in) knowledge"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nلِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nKonjunktiv (mensub)",
+      "description_bh": "وَ = veznik „i“ / „a“\nلِ = čestica „da bi“\nتَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nKonjunktiv (mensub)\n28:13: odnosi se na Musaovu majku.",
       "lemma": "عَلِمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَلِتَعْلَمَ",
-      "translation_bh": "i da bi ti znao",
+      "translation_bh": "i da bi ona znala",
       "translation_en": "and that she would know"
     },
     {
@@ -1527,12 +1527,12 @@
       "translation_en": "he know"
     },
     {
-      "description_bh": "يَ\tprefiks glagola\ttreće lice jednine muškog roda, sadašnje / buduće vrijeme → „On…“",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nلَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـنَّ = nun potvrde („sigurno“, „nikako“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَلِمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَلَيَعْلَمَنَّ",
-      "translation_bh": "zato / pa On sigurno zna",
+      "translation_bh": "i sigurno će znati (pokazati)",
       "translation_en": "And Allah will surely make evident"
     },
     {
@@ -1599,12 +1599,12 @@
       "translation_en": "those who have knowledge"
     },
     {
-      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)\nOvo je 3. lice ženskog roda („ona je saznala“, npr. نَفْسٌ = duša).",
+      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt); kesra na kraju je zbog spajanja\nPerfekt (prošlo vrijeme)\nOdnosi se na ٱلْجِنَّةُ („džini“, zbirna imenica ž. r.): 37:158.",
       "lemma": "عَلِمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "عَلِمَتِ",
-      "translation_bh": "ti si znala",
+      "translation_bh": "znaju (džini)",
       "translation_en": "know"
     },
     {
@@ -1644,7 +1644,7 @@
       "translation_en": "knowledge"
     },
     {
-      "description_bh": "Riječ „كَٱلْأَعْلَـٰمِ“ možete prevesti kao „kao brda / kao veliki stupovi / kao znaci“ — dakle metafora za velike brodove na moru koje Bog stvara i pokreće.",
+      "description_bh": "كَ = prijedlog „kao“, „poput“\nٱلْ = određeni član\nMnožina od عَلَم („brdo, vis“); أَ je dio oblika množine.\nGenitiv",
       "lemma": "أَعْلام",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -1757,7 +1757,7 @@
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "عَلَّمَ",
-      "translation_bh": "on poučava",
+      "translation_bh": "poučio je",
       "translation_en": "He taught"
     },
     {
