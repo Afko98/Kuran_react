@@ -1,532 +1,532 @@
 {
-  "description_bh": "",
+  "description_bh": "Osnovno značenje: uho, slušanje. Odatle: أَذِنَ („poslušati, dozvoliti“), أَذَّنَ („oglasiti“) i إِذْن („dozvola“).",
   "id": 111,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "Množina: ءَاذَان.",
       "lemma": "أُذُن",
-      "translation_bh": ""
+      "translation_bh": "uho"
     },
     {
       "description_bh": "",
       "lemma": "إِذْن",
-      "translation_bh": ""
+      "translation_bh": "dozvola; volja"
     },
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik. أَذِنَ لِـ = „dozvoliti kome“; u 84:2 „poslušati“.",
       "lemma": "أَذِنَ",
-      "translation_bh": ""
+      "translation_bh": "dozvoliti; poslušati"
     },
     {
-      "description_bh": "",
+      "description_bh": "II glagolski oblik (فَعَّلَ).",
       "lemma": "أَذَّنَ",
-      "translation_bh": ""
+      "translation_bh": "oglasiti; glasno objaviti"
     },
     {
       "description_bh": "",
       "lemma": "مُؤَذِّن",
-      "translation_bh": ""
+      "translation_bh": "glasnik (koji oglašava)"
     },
     {
-      "description_bh": "",
+      "description_bh": "V glagolski oblik (تَفَعَّلَ).",
       "lemma": "تَأَذَّنَ",
-      "translation_bh": ""
+      "translation_bh": "objaviti; oglasiti"
     },
     {
       "description_bh": "",
       "lemma": "أَذان",
-      "translation_bh": ""
+      "translation_bh": "objava; oglas"
     },
     {
-      "description_bh": "",
+      "description_bh": "X glagolski oblik (ٱسْتَفْعَلَ).",
       "lemma": "اسْتَأْذَنَ",
-      "translation_bh": ""
+      "translation_bh": "tražiti dozvolu"
     },
     {
-      "description_bh": "",
+      "description_bh": "IV glagolski oblik (أَفْعَلَ).",
       "lemma": "آذَن",
-      "translation_bh": ""
+      "translation_bh": "obavijestiti"
     }
   ],
   "root": "أذن",
-  "translation_bh": "",
+  "translation_bh": "uho; dozvola; objava",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
       "lemma": "أُذُن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ءَاذَانِهِم",
-      "translation_bh": "",
+      "translation_bh": "uši svoje",
       "translation_en": "their ears"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv",
       "lemma": "إِذْن",
       "occurrences": 23,
       "part_of_speech": "N",
       "text": "بِإِذْنِ",
-      "translation_bh": "",
+      "translation_bh": "dozvolom",
       "translation_en": "by (the) permission"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "إِذْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِإِذْنِهِۦ ۗ",
-      "translation_bh": "",
+      "translation_bh": "Njegovom dozvolom",
       "translation_en": "with His permission"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "إِذْن",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بِإِذْنِهِۦ ۖ",
-      "translation_bh": "",
+      "translation_bh": "Njegovom dozvolom",
       "translation_en": "by His permission"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "إِذْن",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بِإِذْنِهِۦ ۚ",
-      "translation_bh": "",
+      "translation_bh": "Njegovom dozvolom",
       "translation_en": "by His permission"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)\n2:279: „znajte da vas čeka rat“.",
       "lemma": "أَذِنَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَأْذَنُوا۟",
-      "translation_bh": "",
+      "translation_bh": "onda znajte (budite obaviješteni)!",
       "translation_en": "then be informed"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nبِ = prijedlog „s“, „u“, „pomoću“\nGenitiv",
       "lemma": "إِذْن",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "فَبِإِذْنِ",
-      "translation_bh": "",
+      "translation_bh": "pa (to bi) dozvolom",
       "translation_en": "(was) by (the) permission"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ",
       "lemma": "أُذُن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ءَاذَانَ",
-      "translation_bh": "",
+      "translation_bh": "uši",
       "translation_en": "(the) ears"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "إِذْن",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "بِإِذْنِهِۦ",
-      "translation_bh": "",
+      "translation_bh": "Njegovom dozvolom",
       "translation_en": "by His permission"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nAkuzativ",
       "lemma": "أُذُن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلْأُذُنَ",
-      "translation_bh": "",
+      "translation_bh": "i uho",
       "translation_en": "and the ear"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nGenitiv",
       "lemma": "أُذُن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِٱلْأُذُنِ",
-      "translation_bh": "",
+      "translation_bh": "za uho",
       "translation_en": "for the ear"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـِى = zamjenica „moj“\nGenitiv",
       "lemma": "إِذْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِإِذْنِى",
-      "translation_bh": "",
+      "translation_bh": "dozvolom Mojom",
       "translation_en": "by My permission"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـِى = zamjenica „moj“\nGenitiv",
       "lemma": "إِذْن",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "بِإِذْنِى ۖ",
-      "translation_bh": "",
+      "translation_bh": "dozvolom Mojom",
       "translation_en": "by My permission"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
       "lemma": "أُذُن",
       "occurrences": 6,
       "part_of_speech": "N",
       "text": "ءَاذَانِهِمْ",
-      "translation_bh": "",
+      "translation_bh": "ušima njihovim",
       "translation_en": "their ears"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme)\nPerfekt za siguran budući događaj (Sudnji dan).",
       "lemma": "أَذَّنَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَأَذَّنَ",
-      "translation_bh": "",
+      "translation_bh": "pa će oglasiti",
       "translation_en": "Then will announce"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "مُؤَذِّن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُؤَذِّنٌۢ",
-      "translation_bh": "",
+      "translation_bh": "glasnik",
       "translation_en": "an announcer"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nKonjunktiv (mensub)\nءَا = أَ („ja“) spojeno s korijenskim hemzetom.",
       "lemma": "أَذِنَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "ءَاذَنَ",
-      "translation_bh": "",
+      "translation_bh": "dozvolim",
       "translation_en": "I give permission"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)",
       "lemma": "تَأَذَّنَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "تَأَذَّنَ",
-      "translation_bh": "",
+      "translation_bh": "objavio je",
       "translation_en": "declared"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "أُذُن",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "ءَاذَانٌۭ",
-      "translation_bh": "",
+      "translation_bh": "uši",
       "translation_en": "(are) ears"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nNominativ, neodređeno (tanvin)",
       "lemma": "أَذان",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَأَذَٰنٌۭ",
-      "translation_bh": "",
+      "translation_bh": "i objava (oglas)",
       "translation_en": "And an announcement"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتَ = „ti“ (m. r., perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَذِنَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَذِنتَ",
-      "translation_bh": "",
+      "translation_bh": "dozvolio si",
       "translation_en": "you grant leave"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـكَ = zamjenica „tebe“, „tvoj“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "اسْتَأْذَنَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يَسْتَـْٔذِنُكَ",
-      "translation_bh": "",
+      "translation_bh": "traži od tebe dozvolu",
       "translation_en": "(Would) not ask your permission"
     },
     {
-      "description_bh": "",
+      "description_bh": "Imperativ (zapovijed)\nٱئْـ = pomoćni hemze + korijensko hemze.",
       "lemma": "أَذِنَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱئْذَن",
-      "translation_bh": "",
+      "translation_bh": "dozvoli (mi)!",
       "translation_en": "Grant me leave"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\n9:61: tj. vjeruje sve što čuje.",
       "lemma": "أُذُن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أُذُنٌۭ ۚ",
-      "translation_bh": "",
+      "translation_bh": "uho (sve sluša)",
       "translation_en": "(all) ear"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ\n9:61: أُذُنُ خَيْرٍ = „sluša ono što je dobro“.",
       "lemma": "أُذُن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أُذُنُ",
-      "translation_bh": "",
+      "translation_bh": "uho (sluša)",
       "translation_en": "An ear"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـكَ = zamjenica „tebe“, „tvoj“\nPerfekt (prošlo vrijeme)",
       "lemma": "اسْتَأْذَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَٱسْتَـْٔذَنُوكَ",
-      "translation_bh": "",
+      "translation_bh": "pa zatraže od tebe dozvolu",
       "translation_en": "and they ask you permission"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـكَ = zamjenica „tebe“, „tvoj“\nPerfekt (prošlo vrijeme)\nGlagol je u jednini jer stoji ispred subjekta u množini.",
       "lemma": "اسْتَأْذَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱسْتَـْٔذَنَكَ",
-      "translation_bh": "",
+      "translation_bh": "zatražili su od tebe dozvolu",
       "translation_en": "ask your permission"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nPasiv, konjunktiv (mensub)",
       "lemma": "أَذِنَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِيُؤْذَنَ",
-      "translation_bh": "",
+      "translation_bh": "da im bude dozvoljeno",
       "translation_en": "that permission be granted"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُونَ = nastavak muške množine\nـكَ = zamjenica „tebe“, „tvoj“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "اسْتَأْذَنَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يَسْتَـْٔذِنُونَكَ",
-      "translation_bh": "",
+      "translation_bh": "traže od tebe dozvolu",
       "translation_en": "ask your permission"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "إِذْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "إِذْنِهِۦ ۚ",
-      "translation_bh": "",
+      "translation_bh": "dozvole Njegove",
       "translation_en": "His permission"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)",
       "lemma": "أَذِنَ",
       "occurrences": 5,
       "part_of_speech": "V",
       "text": "أَذِنَ",
-      "translation_bh": "",
+      "translation_bh": "dozvolio je",
       "translation_en": "permitted"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)",
       "lemma": "أَذَّنَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَذَّنَ",
-      "translation_bh": "",
+      "translation_bh": "povikao je (oglasio je)",
       "translation_en": "called out"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "مُؤَذِّن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُؤَذِّنٌ",
-      "translation_bh": "",
+      "translation_bh": "glasnik",
       "translation_en": "an announcer"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)",
       "lemma": "أَذِنَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يَأْذَنَ",
-      "translation_bh": "",
+      "translation_bh": "dozvoli",
       "translation_en": "permits"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَذِنَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يُؤْذَنُ",
-      "translation_bh": "",
+      "translation_bh": "bit će dozvoljeno",
       "translation_en": "will be permitted"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُ = „ja“ (perfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
       "lemma": "آذَن",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ءَاذَنتُكُمْ",
-      "translation_bh": "",
+      "translation_bh": "obavijestio sam vas",
       "translation_en": "I (have) announced to you"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)",
       "lemma": "أَذَّنَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَأَذِّن",
-      "translation_bh": "",
+      "translation_bh": "i oglasi (pozovi)!",
       "translation_en": "And proclaim"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasiv, perfekt (prošlo vrijeme)",
       "lemma": "أَذِنَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أُذِنَ",
-      "translation_bh": "",
+      "translation_bh": "dozvoljeno je",
       "translation_en": "Permission is given"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "إِذْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِإِذْنِهِۦٓ ۗ",
-      "translation_bh": "",
+      "translation_bh": "Njegovom dozvolom",
       "translation_en": "by His permission"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nPasiv, konjunktiv (mensub)",
       "lemma": "أَذِنَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يُؤْذَنَ",
-      "translation_bh": "",
+      "translation_bh": "bude dozvoljeno",
       "translation_en": "permission has been given"
     },
     {
-      "description_bh": "",
+      "description_bh": "لْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـكُمْ = zamjenica „vas“, „vaš“\nJusiv (medžzum)",
       "lemma": "اسْتَأْذَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِيَسْتَـْٔذِنكُمُ",
-      "translation_bh": "",
+      "translation_bh": "neka od vas traže dozvolu",
       "translation_en": "Let ask your permission"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)",
       "lemma": "اسْتَأْذَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَلْيَسْتَـْٔذِنُوا۟",
-      "translation_bh": "",
+      "translation_bh": "neka (i oni) traže dozvolu",
       "translation_en": "then let them ask permission"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nPerfekt (prošlo vrijeme)\nGlagol je u jednini jer stoji ispred subjekta u množini.",
       "lemma": "اسْتَأْذَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱسْتَـْٔذَنَ",
-      "translation_bh": "",
+      "translation_bh": "tražili su dozvolu",
       "translation_en": "asked permission"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nKonjunktiv (mensub)",
       "lemma": "اسْتَأْذَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَسْتَـْٔذِنُوهُ ۚ",
-      "translation_bh": "",
+      "translation_bh": "zatraže od njega dozvolu",
       "translation_en": "they (have) asked his permission"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـكَ = zamjenica „tebe“, „tvoj“\nPerfekt (prošlo vrijeme)",
       "lemma": "اسْتَأْذَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱسْتَـْٔذَنُوكَ",
-      "translation_bh": "",
+      "translation_bh": "zatraže od tebe dozvolu",
       "translation_en": "they ask your permission"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)",
       "lemma": "أَذِنَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَأْذَن",
-      "translation_bh": "",
+      "translation_bh": "onda dozvoli!",
       "translation_en": "then give permission"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَيْنِ = dvojina (akuzativ / genitiv)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nنَ dvojine ispada zbog genitivne veze.",
       "lemma": "أُذُن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أُذُنَيْهِ",
-      "translation_bh": "",
+      "translation_bh": "ušima njegovim (oba uha)",
       "translation_en": "his ears"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nImperfekt (sadašnje / buduće vrijeme)\nGlagol je u jednini uz فَرِيق („skupina“).",
       "lemma": "اسْتَأْذَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيَسْتَـْٔذِنُ",
-      "translation_bh": "",
+      "translation_bh": "a traže dozvolu",
       "translation_en": "And asked permission"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nGenitiv",
       "lemma": "أُذُن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ءَاذَانِنَا",
-      "translation_bh": "",
+      "translation_bh": "ušima našim",
       "translation_en": "our ears"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nـكَ = zamjenica „tebe“, „tvoj“\nPerfekt (prošlo vrijeme)\nKorijensko ن stopljeno je s ـنَا.",
       "lemma": "آذَن",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ءَاذَنَّـٰكَ",
-      "translation_bh": "",
+      "translation_bh": "izjavljujemo Ti (obavještavamo Te)",
       "translation_en": "We announce (to) You"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)\nUz لَمْ: prošlo vrijeme.",
       "lemma": "أَذِنَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَأْذَنۢ",
-      "translation_bh": "",
+      "translation_bh": "(nije) dozvolio",
       "translation_en": "Allah has given permission of it"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\n9:61: tj. vjeruje sve što čuje.",
       "lemma": "أُذُن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أُذُنٌۭ",
-      "translation_bh": "",
+      "translation_bh": "uho (sve sluša)",
       "translation_en": "an ear"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)\n84:2, 84:5: „poslušala Gospodara svoga“.",
       "lemma": "أَذِنَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "وَأَذِنَتْ",
-      "translation_bh": "",
+      "translation_bh": "i poslušala je",
       "translation_en": "And has listened"
     }
   ]

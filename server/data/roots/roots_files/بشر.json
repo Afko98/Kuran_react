@@ -1,164 +1,164 @@
 {
-  "description_bh": "",
+  "description_bh": "Osnovno značenje: površina kože. Odatle: بَشَر („čovjek“), بُشْرَى („radosna vijest“ od koje se lice ozari) i بَاشَرَ („intimno se približiti“).",
   "id": 94,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "II glagolski oblik (فَعَّلَ).",
       "lemma": "بُشِّرَ",
-      "translation_bh": ""
+      "translation_bh": "obradovati (radosnom viješću)"
     },
     {
       "description_bh": "",
       "lemma": "بُشْرَى",
-      "translation_bh": ""
+      "translation_bh": "radosna vijest"
     },
     {
       "description_bh": "",
       "lemma": "بَشِير",
-      "translation_bh": ""
+      "translation_bh": "donosilac radosne vijesti"
     },
     {
-      "description_bh": "",
+      "description_bh": "III glagolski oblik (فَاعَلَ).",
       "lemma": "باشِرُ",
-      "translation_bh": ""
+      "translation_bh": "imati intimni odnos"
     },
     {
-      "description_bh": "",
+      "description_bh": "Particip II glagolskog oblika.",
       "lemma": "مُبَشِّر",
-      "translation_bh": ""
+      "translation_bh": "koji donosi radosnu vijest"
     },
     {
       "description_bh": "",
       "lemma": "بَشَر",
-      "translation_bh": ""
+      "translation_bh": "čovjek; ljudi"
     },
     {
-      "description_bh": "",
+      "description_bh": "X glagolski oblik (ٱسْتَفْعَلَ).",
       "lemma": "يَسْتَبْشِرُ",
-      "translation_bh": ""
+      "translation_bh": "radovati se"
     },
     {
       "description_bh": "",
       "lemma": "بُشْر",
-      "translation_bh": ""
+      "translation_bh": "vjesnik radosti"
     },
     {
-      "description_bh": "",
+      "description_bh": "Particip II glagolskog oblika, ženska množina.",
       "lemma": "مُبَشِّرَة",
-      "translation_bh": ""
+      "translation_bh": "koji donose radosnu vijest (vjetrovi)"
     },
     {
-      "description_bh": "",
+      "description_bh": "IV glagolski oblik (أَفْعَلَ).",
       "lemma": "أَبْشِرُ",
-      "translation_bh": ""
+      "translation_bh": "radovati se"
     },
     {
-      "description_bh": "",
+      "description_bh": "Particip X glagolskog oblika.",
       "lemma": "مُسْتَبْشِرَة",
-      "translation_bh": ""
+      "translation_bh": "radostan"
     }
   ],
   "root": "بشر",
-  "translation_bh": "",
+  "translation_bh": "radosna vijest; čovjek",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)\nKesra na kraju je samo veza s narednim ٱ.",
       "lemma": "بُشِّرَ",
       "occurrences": 11,
       "part_of_speech": "V",
       "text": "وَبَشِّرِ",
-      "translation_bh": "",
+      "translation_bh": "i obraduj!",
       "translation_en": "And give good news"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“",
       "lemma": "بُشْرَى",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "وَبُشْرَىٰ",
-      "translation_bh": "",
+      "translation_bh": "i radosna vijest",
       "translation_en": "and glad tiding(s)"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "بَشِير",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "بَشِيرًۭا",
-      "translation_bh": "",
+      "translation_bh": "(kao) donosioca radosne vijesti",
       "translation_en": "(as) a bearer of good news"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـهُنَّ = zamjenica „njih“, „njihov“ (ž. r.)\nImperativ (zapovijed)",
       "lemma": "باشِرُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "بَـٰشِرُوهُنَّ",
-      "translation_bh": "",
+      "translation_bh": "imajte odnose s njima!",
       "translation_en": "have relations with them"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـهُنَّ = zamjenica „njih“, „njihov“ (ž. r.)\nJusiv (medžzum)",
       "lemma": "باشِرُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُبَـٰشِرُوهُنَّ",
-      "translation_bh": "",
+      "translation_bh": "(ne) imajte odnose s njima",
       "translation_en": "have relations with them"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)\nAkuzativ",
       "lemma": "مُبَشِّر",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "مُبَشِّرِينَ",
-      "translation_bh": "",
+      "translation_bh": "(kao) donosioce radosne vijesti",
       "translation_en": "(as) bearers of glad tidings"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperativ (zapovijed)\nUz „bolnu patnju“ ima ironično značenje.",
       "lemma": "بُشِّرَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "فَبَشِّرْهُم",
-      "translation_bh": "",
+      "translation_bh": "pa ih obraduj!",
       "translation_en": "then give them tidings"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـكَ = zamjenica „tebe“, „tvoj“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "بُشِّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُبَشِّرُكَ",
-      "translation_bh": "",
+      "translation_bh": "javlja ti radosnu vijest",
       "translation_en": "gives you glad tidings"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـكِ = zamjenica „tebe“, „tvoj“ (ž. r.)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "بُشِّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُبَشِّرُكِ",
-      "translation_bh": "",
+      "translation_bh": "javlja ti radosnu vijest (ženi)",
       "translation_en": "gives you glad tidings"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "بَشَر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَشَرٌۭ ۖ",
-      "translation_bh": "",
+      "translation_bh": "čovjek (smrtnik)",
       "translation_en": "any man"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nGenitiv, neodređeno (tanvin)",
       "lemma": "بَشَر",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "لِبَشَرٍ",
-      "translation_bh": "",
+      "translation_bh": "čovjeku (smrtniku)",
       "translation_en": "for a human"
     },
     {
@@ -167,457 +167,457 @@
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "بُشْرَىٰ",
-      "translation_bh": "",
+      "translation_bh": "radosna vijest",
       "translation_en": "(as) good news"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يَسْتَبْشِرُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيَسْتَبْشِرُونَ",
-      "translation_bh": "",
+      "translation_bh": "i raduju se",
       "translation_en": "and they receive good tidings"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يَسْتَبْشِرُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "۞ يَسْتَبْشِرُونَ",
-      "translation_bh": "",
+      "translation_bh": "raduju se",
       "translation_en": "They receive good tidings"
     },
     {
-      "description_bh": "",
+      "description_bh": "Imperativ (zapovijed)\n4:138: ironično – „obraduj licemjere“ patnjom.",
       "lemma": "بُشِّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "بَشِّرِ",
-      "translation_bh": "",
+      "translation_bh": "obraduj!",
       "translation_en": "Give tidings"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)\nAkuzativ",
       "lemma": "مُبَشِّر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُّبَشِّرِينَ",
-      "translation_bh": "",
+      "translation_bh": "(kao) donosioce radosne vijesti",
       "translation_en": "bearers of glad tidings"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "بَشَر",
       "occurrences": 13,
       "part_of_speech": "N",
       "text": "بَشَرٌۭ",
-      "translation_bh": "",
+      "translation_bh": "čovjek (smrtnik)",
       "translation_en": "human beings"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "بَشِير",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَشِيرٍۢ",
-      "translation_bh": "",
+      "translation_bh": "donosioca radosne vijesti",
       "translation_en": "bearer of glad tidings"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "بَشِير",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَشِيرٌۭ",
-      "translation_bh": "",
+      "translation_bh": "donosilac radosne vijesti",
       "translation_en": "a bearer of glad tidings"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "بَشَر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَشَرٍۢ",
-      "translation_bh": "",
+      "translation_bh": "čovjeku (smrtniku)",
       "translation_en": "a human being"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nVjetrovi kao vjesnici kiše.",
       "lemma": "بُشْر",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "بُشْرًۢا",
-      "translation_bh": "",
+      "translation_bh": "(kao) radosnu vijest",
       "translation_en": "(as) glad tidings"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nNominativ, neodređeno (tanvin)",
       "lemma": "بَشِير",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَبَشِيرٌۭ",
-      "translation_bh": "",
+      "translation_bh": "i donosilac radosne vijesti",
       "translation_en": "and a bearer of good tidings"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "بُشِّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُبَشِّرُهُمْ",
-      "translation_bh": "",
+      "translation_bh": "javlja im radosnu vijest",
       "translation_en": "Their Lord gives them glad tidings"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "يَسْتَبْشِرُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَٱسْتَبْشِرُوا۟",
-      "translation_bh": "",
+      "translation_bh": "pa se radujte!",
       "translation_en": "So rejoice"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يَسْتَبْشِرُ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "يَسْتَبْشِرُونَ",
-      "translation_bh": "",
+      "translation_bh": "raduju se",
       "translation_en": "rejoice"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član",
       "lemma": "بُشْرَى",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْبُشْرَىٰ",
-      "translation_bh": "",
+      "translation_bh": "radosna vijest",
       "translation_en": "(are) the glad tidings"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "بَشَر",
       "occurrences": 8,
       "part_of_speech": "N",
       "text": "بَشَرًۭا",
-      "translation_bh": "",
+      "translation_bh": "čovjeka; čovjek",
       "translation_en": "a man"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član",
       "lemma": "بُشْرَى",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بِٱلْبُشْرَىٰ",
-      "translation_bh": "",
+      "translation_bh": "s radosnom viješću",
       "translation_en": "with glad tidings"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = „mi“ (perfekt)\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "بُشِّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَبَشَّرْنَـٰهَا",
-      "translation_bh": "",
+      "translation_bh": "pa smo je obradovali",
       "translation_en": "Then We gave her glad tidings"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَا = čestica dozivanja („o“)",
       "lemma": "بُشْرَى",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "يَـٰبُشْرَىٰ",
-      "translation_bh": "",
+      "translation_bh": "o radosti!",
       "translation_en": "O good news"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "بَشَر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَشَرًا",
-      "translation_bh": "",
+      "translation_bh": "čovjeka; čovjek",
       "translation_en": "a man"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "بَشِير",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْبَشِيرُ",
-      "translation_bh": "",
+      "translation_bh": "donosilac radosne vijesti (glasonoša)",
       "translation_en": "the bearer of glad tidings"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـكَ = zamjenica „tebe“, „tvoj“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "بُشِّرَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "نُبَشِّرُكَ",
-      "translation_bh": "",
+      "translation_bh": "javljamo ti radosnu vijest",
       "translation_en": "[we] bring glad tidings to you"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nـتُمْ = „vi“ (perfekt)\nـنِى = zamjenica „mene“, „me“\nPerfekt (prošlo vrijeme)\nIspred zamjenice dodaje se و (تُمُو).",
       "lemma": "بُشِّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَبَشَّرْتُمُونِى",
-      "translation_bh": "",
+      "translation_bh": "zar mi donosite radosnu vijest",
       "translation_en": "Do you give me glad tidings"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "بُشِّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُبَشِّرُونَ",
-      "translation_bh": "",
+      "translation_bh": "javljate radosnu vijest",
       "translation_en": "you give glad tidings"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nـكَ = zamjenica „tebe“, „tvoj“\nPerfekt (prošlo vrijeme)",
       "lemma": "بُشِّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "بَشَّرْنَـٰكَ",
-      "translation_bh": "",
+      "translation_bh": "obradovali smo te",
       "translation_en": "We give you glad tidings"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasiv, perfekt (prošlo vrijeme)\n16:58, 43:17: javljeno mu je da mu se rodila kći.",
       "lemma": "بُشِّرَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "بُشِّرَ",
-      "translation_bh": "",
+      "translation_bh": "bude mu javljeno (radosnom viješću)",
       "translation_en": "is given good news"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "بَشَر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَشَرٌۭ ۗ",
-      "translation_bh": "",
+      "translation_bh": "čovjek (smrtnik)",
       "translation_en": "a human being"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "بُشِّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيُبَشِّرُ",
-      "translation_bh": "",
+      "translation_bh": "i raduje",
       "translation_en": "and gives glad tidings"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nAkuzativ, neodređeno (tanvin)",
       "lemma": "مُبَشِّر",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "مُبَشِّرًۭا",
-      "translation_bh": "",
+      "translation_bh": "(kao) donosioca radosne vijesti",
       "translation_en": "(as) a bearer of glad tidings"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)",
       "lemma": "بُشِّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيُبَشِّرَ",
-      "translation_bh": "",
+      "translation_bh": "i da obraduje",
       "translation_en": "and give glad tidings"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "بَشَر",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْبَشَرِ",
-      "translation_bh": "",
+      "translation_bh": "ljudi",
       "translation_en": "human being"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nKonjunktiv (mensub)",
       "lemma": "بُشِّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِتُبَشِّرَ",
-      "translation_bh": "",
+      "translation_bh": "da obraduješ",
       "translation_en": "that you may give glad tidings"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nGenitiv, neodređeno (tanvin)",
       "lemma": "بَشَر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لِبَشَرٍۢ",
-      "translation_bh": "",
+      "translation_bh": "čovjeku (smrtniku)",
       "translation_en": "for any man"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـَيْنِ = dvojina (akuzativ / genitiv)",
       "lemma": "بَشَر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لِبَشَرَيْنِ",
-      "translation_bh": "",
+      "translation_bh": "dvojici ljudi",
       "translation_en": "(in) two men"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru), neodređeno (tanvin)",
       "lemma": "مُبَشِّرَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُبَشِّرَٰتٍۢ",
-      "translation_bh": "",
+      "translation_bh": "(kao) vjesnike radosti",
       "translation_en": "(as) bearers of glad tidings"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperativ (zapovijed)\n31:7, 45:8: ironično – „bolnom patnjom“.",
       "lemma": "بُشِّرَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "فَبَشِّرْهُ",
-      "translation_bh": "",
+      "translation_bh": "pa ga obraduj!",
       "translation_en": "So give him tidings"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nمُـ = prefiks participa\nAkuzativ, neodređeno (tanvin)",
       "lemma": "مُبَشِّر",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَمُبَشِّرًۭا",
-      "translation_bh": "",
+      "translation_bh": "i (kao) donosioca radosne vijesti",
       "translation_en": "and a bearer of glad tidings"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = „mi“ (perfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
       "lemma": "بُشِّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَبَشَّرْنَـٰهُ",
-      "translation_bh": "",
+      "translation_bh": "pa smo ga obradovali",
       "translation_en": "So We gave him the glad tidings"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
       "lemma": "بُشِّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَبَشَّرْنَـٰهُ",
-      "translation_bh": "",
+      "translation_bh": "i obradovali smo ga",
       "translation_en": "And We gave him glad tidings"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član",
       "lemma": "بُشْرَى",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْبُشْرَىٰ ۚ",
-      "translation_bh": "",
+      "translation_bh": "radosna vijest",
       "translation_en": "(are) glad tidings"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)",
       "lemma": "بُشِّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَبَشِّرْ",
-      "translation_bh": "",
+      "translation_bh": "pa obraduj!",
       "translation_en": "So give glad tidings"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "أَبْشِرُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَأَبْشِرُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i radujte se!",
       "translation_en": "but receive the glad tidings"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "بُشِّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُبَشِّرُ",
-      "translation_bh": "",
+      "translation_bh": "raduje (javlja radosnu vijest)",
       "translation_en": "Allah gives glad tidings"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
       "lemma": "بُشِّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَبَشَّرُوهُ",
-      "translation_bh": "",
+      "translation_bh": "i obradovali su ga",
       "translation_en": "and they gave him glad tidings"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nAkuzativ, neodređeno (tanvin)",
       "lemma": "بَشَر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَبَشَرًۭا",
-      "translation_bh": "",
+      "translation_bh": "zar čovjeka",
       "translation_en": "Is (it) a human being"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“",
       "lemma": "بُشْرَى",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بُشْرَىٰكُمُ",
-      "translation_bh": "",
+      "translation_bh": "radosna vijest za vas",
       "translation_en": "Glad tidings for you"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nمُـ = prefiks participa\nAkuzativ, neodređeno (tanvin)",
       "lemma": "مُبَشِّر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَمُبَشِّرًۢا",
-      "translation_bh": "",
+      "translation_bh": "i (kao) donosioca radosne vijesti",
       "translation_en": "and bringing glad tidings"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nNominativ, neodređeno (tanvin)",
       "lemma": "بَشَر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَبَشَرٌۭ",
-      "translation_bh": "",
+      "translation_bh": "zar (neki) ljudi",
       "translation_en": "Shall human beings"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nGenitiv\n74:29: لَوَّاحَةٌ لِّلْبَشَرِ = „koja prži kožu“; 74:36: „ljudima“.",
       "lemma": "بَشَر",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "لِّلْبَشَرِ",
-      "translation_bh": "",
+      "translation_bh": "ljudima; kože",
       "translation_en": "the human (skin)"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nGenitiv\n74:29: لَوَّاحَةٌ لِّلْبَشَرِ = „koja prži kožu“; 74:36: „ljudima“.",
       "lemma": "بَشَر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لِلْبَشَرِ",
-      "translation_bh": "",
+      "translation_bh": "ljudima; kože",
       "translation_en": "to (the) human beings"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nNominativ, neodređeno (tanvin)",
       "lemma": "مُسْتَبْشِرَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُّسْتَبْشِرَةٌۭ",
-      "translation_bh": "",
+      "translation_bh": "radosna (lica)",
       "translation_en": "rejoicing at good news"
     }
   ]

@@ -1,427 +1,427 @@
 {
-  "description_bh": "",
+  "description_bh": "Osnovno značenje: vratiti se tamo odakle se krenulo; vratiti nekoga ili nešto.",
   "id": 108,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik. Može biti neprijelazan („vratiti se“) i prijelazan („vratiti koga“).",
       "lemma": "رَجَعَ",
-      "translation_bh": ""
+      "translation_bh": "vratiti se; vratiti"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip.",
       "lemma": "راجِع",
-      "translation_bh": ""
+      "translation_bh": "koji se vraća"
     },
     {
-      "description_bh": "",
+      "description_bh": "VI glagolski oblik (تَفَاعَلَ).",
       "lemma": "يَتَراجَعَ",
-      "translation_bh": ""
+      "translation_bh": "vratiti se jedno drugom"
     },
     {
       "description_bh": "",
       "lemma": "مَرْجِع",
-      "translation_bh": ""
+      "translation_bh": "povratak"
     },
     {
       "description_bh": "",
       "lemma": "رَجْع",
-      "translation_bh": ""
+      "translation_bh": "vraćanje"
     },
     {
       "description_bh": "",
       "lemma": "رُجْعَى",
-      "translation_bh": ""
+      "translation_bh": "povratak"
     }
   ],
   "root": "رجع",
-  "translation_bh": "",
+  "translation_bh": "vratiti se; povratak",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nUz لَا: „neće se vratiti“.",
       "lemma": "رَجَعَ",
       "occurrences": 16,
       "part_of_speech": "V",
       "text": "يَرْجِعُونَ",
-      "translation_bh": "",
+      "translation_bh": "vraćaju se; vratit će se",
       "translation_en": "[they] will not return"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "رَجَعَ",
       "occurrences": 19,
       "part_of_speech": "V",
       "text": "تُرْجَعُونَ",
-      "translation_bh": "",
+      "translation_bh": "bit ćete vraćeni",
       "translation_en": "you will be returned"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُونَ = nastavak muške množine\nNominativ\n2:156: إِنَّا إِلَيْهِ رَاجِعُونَ = „mi se Njemu vraćamo“.",
       "lemma": "راجِع",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "رَٰجِعُونَ",
-      "translation_bh": "",
+      "translation_bh": "koji se vraćaju",
       "translation_en": "will return"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)\nIza إِذَا perfekt ima značenje budućnosti.",
       "lemma": "رَجَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "رَجَعْتُمْ ۗ",
-      "translation_bh": "",
+      "translation_bh": "vratite se",
       "translation_en": "you return"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nPasiv, imperfekt (sadašnje / buduće vrijeme)\nUz ٱلْأُمُور („sve stvari“): glagol u ženskom rodu jednine.",
       "lemma": "رَجَعَ",
       "occurrences": 6,
       "part_of_speech": "V",
       "text": "تُرْجَعُ",
-      "translation_bh": "",
+      "translation_bh": "vraćaju se (bit će vraćene)",
       "translation_en": "return"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـَا = nastavak dvojine („njih dvojica“ / „vas dvojica“)\nKonjunktiv (mensub)",
       "lemma": "يَتَراجَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَتَرَاجَعَآ",
-      "translation_bh": "",
+      "translation_bh": "da se vrate jedno drugom",
       "translation_en": "they return to each other"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nNominativ",
       "lemma": "مَرْجِع",
       "occurrences": 8,
       "part_of_speech": "N",
       "text": "مَرْجِعُكُمْ",
-      "translation_bh": "",
+      "translation_bh": "povratak vaš",
       "translation_en": "(is) your return"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "رَجَعَ",
       "occurrences": 6,
       "part_of_speech": "V",
       "text": "يُرْجَعُونَ",
-      "translation_bh": "",
+      "translation_bh": "bit će vraćeni",
       "translation_en": "they will be returned"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
       "lemma": "مَرْجِع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَّرْجِعُهُمْ",
-      "translation_bh": "",
+      "translation_bh": "povratak njihov",
       "translation_en": "(is) their return"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nNominativ",
       "lemma": "مَرْجِع",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "مَّرْجِعُكُمْ",
-      "translation_bh": "",
+      "translation_bh": "povratak vaš",
       "translation_en": "(is) your return"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)",
       "lemma": "رَجَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "رَجَعَ",
-      "translation_bh": "",
+      "translation_bh": "vratio se",
       "translation_en": "returned"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nPerfekt (prošlo vrijeme)\nOvdje prijelazno: „Allah te vrati“. Iza إِنْ perfekt ima uvjetno značenje.",
       "lemma": "رَجَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "رَّجَعَكَ",
-      "translation_bh": "",
+      "translation_bh": "vrati te",
       "translation_en": "Allah returns you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)\nIza إِذَا perfekt ima značenje budućnosti.",
       "lemma": "رَجَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "رَجَعْتُمْ",
-      "translation_bh": "",
+      "translation_bh": "vratite se",
       "translation_en": "you (have) returned"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "رَجَعَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "رَجَعُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "vrate se (vratili su se)",
       "translation_en": "they return"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
       "lemma": "مَرْجِع",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "مَرْجِعُهُمْ",
-      "translation_bh": "",
+      "translation_bh": "povratak njihov",
       "translation_en": "(is) their return"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nNominativ",
       "lemma": "مَرْجِع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَرْجِعُكُمْ ۖ",
-      "translation_bh": "",
+      "translation_bh": "povratak vaš",
       "translation_en": "(is) your return"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "رَجَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُرْجَعُ",
-      "translation_bh": "",
+      "translation_bh": "vraća se (bit će vraćen)",
       "translation_en": "will be returned"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "رَجَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَرْجِعُ",
-      "translation_bh": "",
+      "translation_bh": "da se vratim",
       "translation_en": "return"
     },
     {
-      "description_bh": "",
+      "description_bh": "Imperativ (zapovijed)",
       "lemma": "رَجَعَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "ٱرْجِعْ",
-      "translation_bh": "",
+      "translation_bh": "vrati se!",
       "translation_en": "Return"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "رَجَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱرْجِعُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "vratite se!",
       "translation_en": "Return"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = „mi“ (perfekt)\nـكَ = zamjenica „tebe“, „tvoj“\nPerfekt (prošlo vrijeme)",
       "lemma": "رَجَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَرَجَعْنَـٰكَ",
-      "translation_bh": "",
+      "translation_bh": "i tako smo te vratili",
       "translation_en": "So We returned you"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme)",
       "lemma": "رَجَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَرَجَعَ",
-      "translation_bh": "",
+      "translation_bh": "pa se vratio",
       "translation_en": "Then Musa returned"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\n20:89, 34:31: يَرْجِعُ ... ٱلْقَوْلَ / قَوْلًا = „uzvraća riječ, odgovara“.",
       "lemma": "رَجَعَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "يَرْجِعُ",
-      "translation_bh": "",
+      "translation_bh": "uzvraća (odgovara)",
       "translation_en": "it (could) return"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)",
       "lemma": "رَجَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَرْجِعَ",
-      "translation_bh": "",
+      "translation_bh": "vrati se",
       "translation_en": "returns"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "رَجَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَٱرْجِعُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "i vratite se!",
       "translation_en": "but return"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\n21:64: „vratili su se sebi“ (zamislili su se).",
       "lemma": "رَجَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَرَجَعُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "pa su se vratili",
       "translation_en": "So they returned"
     },
     {
-      "description_bh": "",
+      "description_bh": "Imperativ (zapovijed)\nـُو = množina iz poštovanja (obraćanje Gospodaru).\nـنِ = zamjenica „me“ (krajnje ـِى je izostavljeno).",
       "lemma": "رَجَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱرْجِعُونِ",
-      "translation_bh": "",
+      "translation_bh": "vratite me!",
       "translation_en": "Send me back"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "رَجَعَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "ٱرْجِعُوا۟",
-      "translation_bh": "",
+      "translation_bh": "vratite se!",
       "translation_en": "Go back"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "رَجَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَٱرْجِعُوا۟ ۖ",
-      "translation_bh": "",
+      "translation_bh": "pa se vratite!",
       "translation_en": "then go back"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = zamjenica „nas“, „naš“\nImperativ (zapovijed)",
       "lemma": "رَجَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَٱرْجِعْنَا",
-      "translation_bh": "",
+      "translation_bh": "pa nas vrati!",
       "translation_en": "so return us"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "رَجَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَٱرْجِعُوا۟ ۚ",
-      "translation_bh": "",
+      "translation_bh": "pa se vratite!",
       "translation_en": "so return"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ\nAkuzativ iza إِنَّ.",
       "lemma": "مَرْجِع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَرْجِعَهُمْ",
-      "translation_bh": "",
+      "translation_bh": "povratak njihov",
       "translation_en": "their return"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُ = „ja“ (perfekt)\nPasiv, perfekt (prošlo vrijeme)\nIza إِنْ perfekt ima uvjetno značenje.",
       "lemma": "رَجَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "رُّجِعْتُ",
-      "translation_bh": "",
+      "translation_bh": "budem vraćen",
       "translation_en": "I am returned"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "رَجْع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "رَجْعٌۢ",
-      "translation_bh": "",
+      "translation_bh": "povratak",
       "translation_en": "(is) a return"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "رَجَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَرْجِعُونَهَآ",
-      "translation_bh": "",
+      "translation_bh": "vratite je (dušu)",
       "translation_en": "Bring it back"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـهُنَّ = zamjenica „njih“, „njihov“ (ž. r.)\nJusiv (medžzum)",
       "lemma": "رَجَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَرْجِعُوهُنَّ",
-      "translation_bh": "",
+      "translation_bh": "(ne) vraćajte ih (žene)",
       "translation_en": "return them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)\nIza إِنْ perfekt ima uvjetno značenje: „ako se vratimo“.",
       "lemma": "رَجَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "رَّجَعْنَآ",
-      "translation_bh": "",
+      "translation_bh": "vratimo se",
       "translation_en": "we return"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)\nKesra na kraju je samo veza s narednim ٱ.",
       "lemma": "رَجَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَٱرْجِعِ",
-      "translation_bh": "",
+      "translation_bh": "pa vrati (pogled)!",
       "translation_en": "So return"
     },
     {
-      "description_bh": "",
+      "description_bh": "Imperativ (zapovijed)\nKesra na kraju je samo veza s narednim ٱ.",
       "lemma": "رَجَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱرْجِعِ",
-      "translation_bh": "",
+      "translation_bh": "vrati (pogled)!",
       "translation_en": "return"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "رَجْع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "رَجْعِهِۦ",
-      "translation_bh": "",
+      "translation_bh": "njegovo vraćanje (u život)",
       "translation_en": "return him"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\n86:11: „neba koje (kišu) vraća“.",
       "lemma": "رَجْع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلرَّجْعِ",
-      "translation_bh": "",
+      "translation_bh": "vraćanje (kiša koja se vraća)",
       "translation_en": "returns"
     },
     {
-      "description_bh": "",
+      "description_bh": "Imperativ (zapovijed)\nـِى = nastavak ženskog roda u imperativu (obraćanje duši).",
       "lemma": "رَجَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱرْجِعِىٓ",
-      "translation_bh": "",
+      "translation_bh": "vrati se!",
       "translation_en": "Return"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ\nZavršno ـَى ne mijenja se po padežima.",
       "lemma": "رُجْعَى",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلرُّجْعَىٰٓ",
-      "translation_bh": "",
+      "translation_bh": "povratak",
       "translation_en": "(is) the return"
     }
   ]

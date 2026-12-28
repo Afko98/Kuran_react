@@ -1,793 +1,793 @@
 {
-  "description_bh": "",
+  "description_bh": "Osnovno značenje: ono što je iza i što dolazi poslije. Odatle: خَلِيفَة („nasljednik, namjesnik“), ٱخْتَلَفَ („razilaziti se“) i أَخْلَفَ („prekršiti obećanje; nadoknaditi“).",
   "id": 88,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "Množina: خُلَفَآء / خَلَـٰٓئِف.",
       "lemma": "خَلِيفَة",
-      "translation_bh": ""
+      "translation_bh": "namjesnik; nasljednik"
     },
     {
       "description_bh": "",
       "lemma": "خَلْف",
-      "translation_bh": ""
+      "translation_bh": "iza; (zli) nasljednici"
     },
     {
-      "description_bh": "",
+      "description_bh": "IV glagolski oblik (أَفْعَلَ).",
       "lemma": "أَخْلَفُ",
-      "translation_bh": ""
+      "translation_bh": "prekršiti (obećanje); nadoknaditi"
     },
     {
-      "description_bh": "",
+      "description_bh": "VIII glagolski oblik (ٱفْتَعَلَ).",
       "lemma": "اخْتَلَفَ",
-      "translation_bh": ""
+      "translation_bh": "razilaziti se; biti različit"
     },
     {
-      "description_bh": "",
+      "description_bh": "Glagolska imenica VIII oblika.",
       "lemma": "اخْتِلاف",
-      "translation_bh": ""
+      "translation_bh": "razlika; smjenjivanje"
     },
     {
       "description_bh": "",
       "lemma": "خِلاف",
-      "translation_bh": ""
+      "translation_bh": "suprotna strana; iza"
     },
     {
-      "description_bh": "",
+      "description_bh": "X glagolski oblik (ٱسْتَفْعَلَ).",
       "lemma": "اسْتَخْلَفَ",
-      "translation_bh": ""
+      "translation_bh": "postaviti za nasljednika"
     },
     {
-      "description_bh": "",
+      "description_bh": "Particip VIII glagolskog oblika.",
       "lemma": "مُخْتَلِف",
-      "translation_bh": ""
+      "translation_bh": "različit; koji se razilazi"
     },
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik.",
       "lemma": "خَلَفَ",
-      "translation_bh": ""
+      "translation_bh": "naslijediti; zamijeniti"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasivni particip II oblika.",
       "lemma": "مُخَلَّف",
-      "translation_bh": ""
+      "translation_bh": "koji je izostao (ostavljen)"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip.",
       "lemma": "خالِف",
-      "translation_bh": ""
+      "translation_bh": "koji ostaje kod kuće"
     },
     {
-      "description_bh": "",
+      "description_bh": "Množina od خَالِفَة.",
       "lemma": "خَوالِف",
-      "translation_bh": ""
+      "translation_bh": "one koje ostaju (žene)"
     },
     {
-      "description_bh": "",
+      "description_bh": "II glagolski oblik, pasiv.",
       "lemma": "خُلِّفُ",
-      "translation_bh": ""
+      "translation_bh": "biti ostavljen"
     },
     {
-      "description_bh": "",
+      "description_bh": "V glagolski oblik (تَفَعَّلَ).",
       "lemma": "يَتَخَلَّفُ",
-      "translation_bh": ""
+      "translation_bh": "izostati"
     },
     {
-      "description_bh": "",
+      "description_bh": "III glagolski oblik (فَاعَلَ).",
       "lemma": "يُخالِفُ",
-      "translation_bh": ""
+      "translation_bh": "postupati suprotno; suprotstavljati se"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip IV oblika.",
       "lemma": "مُخْلِف",
-      "translation_bh": ""
+      "translation_bh": "koji krši obećanje"
     },
     {
       "description_bh": "",
       "lemma": "خِلْفَة",
-      "translation_bh": ""
+      "translation_bh": "smjenjivanje"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasivni particip X oblika.",
       "lemma": "مُسْتَخْلَف",
-      "translation_bh": ""
+      "translation_bh": "postavljen za namjesnika"
     }
   ],
   "root": "خلف",
-  "translation_bh": "",
+  "translation_bh": "iza; naslijediti; razilaziti se",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "خَلِيفَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "خَلِيفَةًۭ ۖ",
-      "translation_bh": "",
+      "translation_bh": "namjesnika",
       "translation_en": "a vicegerent"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nAkuzativ\n2:66: „i za one poslije“.",
       "lemma": "خَلْف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "خَلْفَهَا",
-      "translation_bh": "",
+      "translation_bh": "iza nje; poslije nje",
       "translation_en": "after them"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)\nUz لَن: „neće prekršiti“.",
       "lemma": "أَخْلَفُ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يُخْلِفَ",
-      "translation_bh": "",
+      "translation_bh": "prekršiti",
       "translation_en": "will break"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nـتَـ = dodatak VIII glagolskog oblika.",
       "lemma": "اخْتَلَفَ",
       "occurrences": 9,
       "part_of_speech": "V",
       "text": "يَخْتَلِفُونَ",
-      "translation_bh": "",
+      "translation_bh": "se razilaze",
       "translation_en": "differing"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nGenitiv",
       "lemma": "اخْتِلاف",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "وَٱخْتِلَـٰفِ",
-      "translation_bh": "",
+      "translation_bh": "i smjenjivanju",
       "translation_en": "and alternation"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "اخْتَلَفَ",
       "occurrences": 8,
       "part_of_speech": "V",
       "text": "ٱخْتَلَفُوا۟",
-      "translation_bh": "",
+      "translation_bh": "su se razišli",
       "translation_en": "who differed"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)\nGlagol je u jednini jer stoji ispred subjekta u množini.",
       "lemma": "اخْتَلَفَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "ٱخْتَلَفَ",
-      "translation_bh": "",
+      "translation_bh": "razišli su se",
       "translation_en": "differ[ed]"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ",
       "lemma": "خَلْف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "خَلْفَهُمْ ۖ",
-      "translation_bh": "",
+      "translation_bh": "iza njih",
       "translation_en": "(is) behind them"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَخْلَفُ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "يُخْلِفُ",
-      "translation_bh": "",
+      "translation_bh": "krši (obećanje)",
       "translation_en": "break"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nـتَـ = dodatak VIII glagolskog oblika.",
       "lemma": "اخْتَلَفَ",
       "occurrences": 6,
       "part_of_speech": "V",
       "text": "تَخْتَلِفُونَ",
-      "translation_bh": "",
+      "translation_bh": "se razilazite",
       "translation_en": "differing"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "اخْتَلَفَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَٱخْتَلَفُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i razišli se",
       "translation_en": "and differed"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv\n3:170: oni koji su ostali iza njih (još nisu poginuli).",
       "lemma": "خَلْف",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "خَلْفِهِمْ",
-      "translation_bh": "",
+      "translation_bh": "iza njih",
       "translation_en": "(but are) left behind "
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَخْلَفُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُخْلِفُ",
-      "translation_bh": "",
+      "translation_bh": "(Ti ne) kršiš",
       "translation_en": "break"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "اخْتِلاف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱخْتِلَـٰفًۭا",
-      "translation_bh": "",
+      "translation_bh": "proturječnosti",
       "translation_en": "contradiction"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\n5:33: مِّنْ خِلَـٰفٍ = „unakrst“.",
       "lemma": "خِلاف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "خِلَـٰفٍ",
-      "translation_bh": "",
+      "translation_bh": "suprotnih strana",
       "translation_en": "opposite sides"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nJusiv (medžzum)",
       "lemma": "اسْتَخْلَفَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيَسْتَخْلِفْ",
-      "translation_bh": "",
+      "translation_bh": "i postavit će za nasljednike",
       "translation_en": "and grant succession"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nAkuzativ, neodređeno (tanvin)",
       "lemma": "مُخْتَلِف",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "مُخْتَلِفًا",
-      "translation_bh": "",
+      "translation_bh": "različit",
       "translation_en": "diverse"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ\nDiptota: ne prima tanvin.",
       "lemma": "خَلِيفَة",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "خَلَـٰٓئِفَ",
-      "translation_bh": "",
+      "translation_bh": "nasljednicima (namjesnicima)",
       "translation_en": "successors"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ\nDiptota: ne prima tanvin.",
       "lemma": "خَلِيفَة",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "خُلَفَآءَ",
-      "translation_bh": "",
+      "translation_bh": "nasljednicima",
       "translation_en": "successors"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\n5:33: مِّنْ خِلَـٰفٍ = „unakrst“.",
       "lemma": "خِلاف",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "خِلَـٰفٍۢ",
-      "translation_bh": "",
+      "translation_bh": "suprotnih strana",
       "translation_en": "opposite (sides)"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـكُمْ = zamjenica „vas“, „vaš“\nKonjunktiv (mensub)",
       "lemma": "اسْتَخْلَفَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيَسْتَخْلِفَكُمْ",
-      "translation_bh": "",
+      "translation_bh": "i da vas postavi za nasljednike",
       "translation_en": "and make you successors"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنِى = zamjenica „mene“, „me“\nImperativ (zapovijed)\n7:142: Musa kaže Harunu.",
       "lemma": "خَلَفَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱخْلُفْنِى",
-      "translation_bh": "",
+      "translation_bh": "zamijeni me!",
       "translation_en": "Take my place"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = „vi“ (perfekt)\nـنِى = zamjenica „mene“, „me“\nPerfekt (prošlo vrijeme)\nIspred zamjenice dodaje se و (تُمُو).",
       "lemma": "خَلَفَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "خَلَفْتُمُونِى",
-      "translation_bh": "",
+      "translation_bh": "ste me zamijenili (postupali poslije mene)",
       "translation_en": "you have done in my place"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme)\nGlagol je u jednini ispred subjekta.",
       "lemma": "خَلَفَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَخَلَفَ",
-      "translation_bh": "",
+      "translation_bh": "pa su naslijedili",
       "translation_en": "Then succeeded"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "خَلْف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "خَلْفٌۭ",
-      "translation_bh": "",
+      "translation_bh": "(zli) nasljednici",
       "translation_en": "successors"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)\n8:42: ne biste se složili oko roka susreta.",
       "lemma": "اخْتَلَفَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَٱخْتَلَفْتُمْ",
-      "translation_bh": "",
+      "translation_bh": "sigurno biste se razišli",
       "translation_en": "certainly you would have failed"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ",
       "lemma": "خَلْف",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "خَلْفَهُمْ",
-      "translation_bh": "",
+      "translation_bh": "iza njih",
       "translation_en": "(are) behind them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَخْلَفُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَخْلَفُوا۟",
-      "translation_bh": "",
+      "translation_bh": "su iznevjerili (prekršili)",
       "translation_en": "they broke"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nـُونَ = nastavak muške množine\nNominativ",
       "lemma": "مُخَلَّف",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "ٱلْمُخَلَّفُونَ",
-      "translation_bh": "",
+      "translation_bh": "oni koji su izostali",
       "translation_en": "those who remained behind"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ\n9:81: iza Allahovog Poslanika (ili: suprotno njemu).",
       "lemma": "خِلاف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "خِلَـٰفَ",
-      "translation_bh": "",
+      "translation_bh": "iza (ostavši iza)",
       "translation_en": "behind"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv",
       "lemma": "خالِف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْخَـٰلِفِينَ",
-      "translation_bh": "",
+      "translation_bh": "onima koji ostaju (kod kuće)",
       "translation_en": "those who stay behind"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "خَوالِف",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْخَوَالِفِ",
-      "translation_bh": "",
+      "translation_bh": "onima (ženama) koje ostaju",
       "translation_en": "those who stay behind"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "خُلِّفُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "خُلِّفُوا۟",
-      "translation_bh": "",
+      "translation_bh": "su ostavljeni",
       "translation_en": "were left behind"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)\n9:120: „da izostanu iza Poslanika“.",
       "lemma": "يَتَخَلَّفُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَتَخَلَّفُوا۟",
-      "translation_bh": "",
+      "translation_bh": "izostanu",
       "translation_en": "they remain behind"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv",
       "lemma": "اخْتِلاف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱخْتِلَـٰفِ",
-      "translation_bh": "",
+      "translation_bh": "smjenjivanju",
       "translation_en": "(the) alternation"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "اخْتَلَفَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَٱخْتَلَفُوا۟ ۚ",
-      "translation_bh": "",
+      "translation_bh": "pa su se razišli",
       "translation_en": "then they differed"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nAkuzativ\n10:92: „da budeš znak onima poslije tebe“.",
       "lemma": "خَلْف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "خَلْفَكَ",
-      "translation_bh": "",
+      "translation_bh": "(onima) iza tebe",
       "translation_en": "succeed you"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "اسْتَخْلَفَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيَسْتَخْلِفُ",
-      "translation_bh": "",
+      "translation_bh": "i postavit će namjesnike",
       "translation_en": "And my Lord will give succession"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nـكُمْ = zamjenica „vas“, „vaš“\nKonjunktiv (mensub)",
       "lemma": "يُخالِفُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أُخَالِفَكُمْ",
-      "translation_bh": "",
+      "translation_bh": "da postupam suprotno vama",
       "translation_en": "I differ from you"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "اخْتَلَفَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "فَٱخْتُلِفَ",
-      "translation_bh": "",
+      "translation_bh": "pa je nastalo razilaženje",
       "translation_en": "but differences arose"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)\nAkuzativ",
       "lemma": "مُخْتَلِف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُخْتَلِفِينَ",
-      "translation_bh": "",
+      "translation_bh": "razilazeći se",
       "translation_en": "to differ"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "خَلْف",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "خَلْفِهِۦ",
-      "translation_bh": "",
+      "translation_bh": "iza njega",
       "translation_en": "and behind him"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـتُ = „ja“ (perfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
       "lemma": "أَخْلَفُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَأَخْلَفْتُكُمْ ۖ",
-      "translation_bh": "",
+      "translation_bh": "pa sam vas iznevjerio",
       "translation_en": "but I betrayed you"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nAkuzativ",
       "lemma": "مُخْلِف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُخْلِفَ",
-      "translation_bh": "",
+      "translation_bh": "onaj koji krši",
       "translation_en": "will fail"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nNominativ, neodređeno (tanvin)",
       "lemma": "مُخْتَلِف",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "مُّخْتَلِفٌ",
-      "translation_bh": "",
+      "translation_bh": "različit",
       "translation_en": "(of) varying"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nAkuzativ",
       "lemma": "خِلاف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "خِلَـٰفَكَ",
-      "translation_bh": "",
+      "translation_bh": "poslije tebe (iza tebe)",
       "translation_en": "after you"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme)\nGlagol je u jednini ispred subjekta „stranke“.",
       "lemma": "اخْتَلَفَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "فَٱخْتَلَفَ",
-      "translation_bh": "",
+      "translation_bh": "pa su se razišle",
       "translation_en": "But differed"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme)\nGlagol je u jednini ispred subjekta.",
       "lemma": "خَلَفَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "۞ فَخَلَفَ",
-      "translation_bh": "",
+      "translation_bh": "pa su naslijedili",
       "translation_en": "Then succeeded"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "خَلْف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "خَلْفٌ",
-      "translation_bh": "",
+      "translation_bh": "(zli) nasljednici",
       "translation_en": "successors"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nAkuzativ",
       "lemma": "خَلْف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "خَلْفَنَا",
-      "translation_bh": "",
+      "translation_bh": "iza nas",
       "translation_en": "(is) behind us"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَخْلَفُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نُخْلِفُهُۥ",
-      "translation_bh": "",
+      "translation_bh": "(nećemo ga) prekršiti",
       "translation_en": "we will fail it"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَخْلَفُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَأَخْلَفْتُم",
-      "translation_bh": "",
+      "translation_bh": "pa ste prekršili",
       "translation_en": "so you broke"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَخْلَفُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَخْلَفْنَا",
-      "translation_bh": "",
+      "translation_bh": "(nismo) prekršili",
       "translation_en": "we broke"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPasiv, konjunktiv (mensub)\n20:97: uz لَن: rok koji te neće mimoići.",
       "lemma": "أَخْلَفُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُخْلَفَهُۥ ۖ",
-      "translation_bh": "",
+      "translation_bh": "(nećeš) ga mimoići",
       "translation_en": "you will fail to (keep) it"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ",
       "lemma": "خَلْف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "خَلْفَهُمْ ۗ",
-      "translation_bh": "",
+      "translation_bh": "iza njih",
       "translation_en": "(is) after them"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ",
       "lemma": "اخْتِلاف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱخْتِلَـٰفُ",
-      "translation_bh": "",
+      "translation_bh": "smjenjivanje",
       "translation_en": "(is the) alternation"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـنَّ = nun potvrde („sigurno“, „nikako“)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“",
       "lemma": "اسْتَخْلَفَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَيَسْتَخْلِفَنَّهُمْ",
-      "translation_bh": "",
+      "translation_bh": "sigurno će ih postaviti za namjesnike",
       "translation_en": "surely He will grant them succession"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nPerfekt (prošlo vrijeme)",
       "lemma": "اسْتَخْلَفَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱسْتَخْلَفَ",
-      "translation_bh": "",
+      "translation_bh": "postavio je za nasljednike",
       "translation_en": "He gave succession"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يُخالِفُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُخَالِفُونَ",
-      "translation_bh": "",
+      "translation_bh": "postupaju suprotno",
       "translation_en": "oppose"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "خِلْفَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "خِلْفَةًۭ",
-      "translation_bh": "",
+      "translation_bh": "da se smjenjuju",
       "translation_en": "(in) succession"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nNominativ",
       "lemma": "اخْتِلاف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱخْتِلَـٰفُ",
-      "translation_bh": "",
+      "translation_bh": "i različitost",
       "translation_en": "and the diversity"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ",
       "lemma": "خَلْف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "خَلْفَهُم",
-      "translation_bh": "",
+      "translation_bh": "iza njih",
       "translation_en": "(is) behind them"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperfekt (sadašnje / buduće vrijeme)\n34:39: ovdje أَخْلَفَ znači „nadoknaditi“, a ne „prekršiti“.",
       "lemma": "أَخْلَفُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُخْلِفُهُۥ ۖ",
-      "translation_bh": "",
+      "translation_bh": "nadoknadi ga",
       "translation_en": "will compensate it"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nAkuzativ, neodređeno (tanvin)",
       "lemma": "مُخْتَلِف",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "مُّخْتَلِفًا",
-      "translation_bh": "",
+      "translation_bh": "različit",
       "translation_en": "(of) various"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nNominativ, neodređeno (tanvin)",
       "lemma": "مُخْتَلِف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُخْتَلِفٌ",
-      "translation_bh": "",
+      "translation_bh": "različit",
       "translation_en": "(are) various"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nAkuzativ",
       "lemma": "خَلْف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "خَلْفَكُمْ",
-      "translation_bh": "",
+      "translation_bh": "iza vas",
       "translation_en": "(is) behind you"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "خَلِيفَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "خَلِيفَةًۭ",
-      "translation_bh": "",
+      "translation_bh": "namjesnika",
       "translation_en": "a vicegerent"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nـتَـ = dodatak VIII glagolskog oblika.",
       "lemma": "اخْتَلَفَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَخْتَلِفُونَ ۗ",
-      "translation_bh": "",
+      "translation_bh": "se razilaze",
       "translation_en": "differ"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "خَلْف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "خَلْفِهِۦ ۖ",
-      "translation_bh": "",
+      "translation_bh": "iza njega",
       "translation_en": "behind it"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)\nـتَـ = dodatak VIII glagolskog oblika.",
       "lemma": "اخْتَلَفَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱخْتَلَفْتُمْ",
-      "translation_bh": "",
+      "translation_bh": "se razilazite",
       "translation_en": "you differ"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "خَلَفَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَخْلُفُونَ",
-      "translation_bh": "",
+      "translation_bh": "koji nasljeđuju (smjenjuju)",
       "translation_en": "succeeding"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "اخْتَلَفَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱخْتَلَفُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "su se razišli",
       "translation_en": "they differed"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "خَلْف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "خَلْفِهِۦٓ",
-      "translation_bh": "",
+      "translation_bh": "iza njega",
       "translation_en": "and after him"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv",
       "lemma": "مُخَلَّف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لِّلْمُخَلَّفِينَ",
-      "translation_bh": "",
+      "translation_bh": "onima koji su izostali",
       "translation_en": "to those who remained behind"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nGenitiv, neodređeno (tanvin)",
       "lemma": "مُخْتَلِف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُّخْتَلِفٍۢ",
-      "translation_bh": "",
+      "translation_bh": "proturječnom",
       "translation_en": "differing"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـِينَ = muška množina (akuzativ / genitiv)\nAkuzativ",
       "lemma": "مُسْتَخْلَف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُّسْتَخْلَفِينَ",
-      "translation_bh": "",
+      "translation_bh": "postavljeni za namjesnike (upravitelje)",
       "translation_en": "trustees"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nـُونَ = nastavak muške množine\nNominativ",
       "lemma": "مُخْتَلِف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُخْتَلِفُونَ",
-      "translation_bh": "",
+      "translation_bh": "(o kojoj se) razilaze",
       "translation_en": "(in) disagreement"
     }
   ]

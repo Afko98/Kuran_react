@@ -1,413 +1,413 @@
 {
-  "description_bh": "",
+  "description_bh": "Osnovno značenje: čvrsto stegnuti; snaga i žestina.",
   "id": 112,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "Komparativ / superlativ (أَفْعَل).",
       "lemma": "أَشَدّ",
-      "translation_bh": ""
+      "translation_bh": "jači; žešći; najžešći"
     },
     {
-      "description_bh": "",
+      "description_bh": "Množina: شِدَاد, أَشِدَّآء.",
       "lemma": "شَدِيد",
-      "translation_bh": ""
+      "translation_bh": "jak; žestok; strog"
     },
     {
       "description_bh": "",
       "lemma": "أَشُدّ",
-      "translation_bh": ""
+      "translation_bh": "zrelost; puna snaga"
     },
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik.",
       "lemma": "شَدَدْ",
-      "translation_bh": ""
+      "translation_bh": "stegnuti; učvrstiti"
     },
     {
-      "description_bh": "",
+      "description_bh": "VIII glagolski oblik (ٱفْتَعَلَ).",
       "lemma": "اشْتَدَّتْ",
-      "translation_bh": ""
+      "translation_bh": "žestoko raznijeti"
     }
   ],
   "root": "شدد",
-  "translation_bh": "",
+  "translation_bh": "jak; žestok; stegnuti",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "Nominativ",
       "lemma": "أَشَدّ",
       "occurrences": 18,
       "part_of_speech": "N",
       "text": "أَشَدُّ",
-      "translation_bh": "",
+      "translation_bh": "žešći; jači",
       "translation_en": "stronger"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv",
       "lemma": "أَشَدّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَشَدِّ",
-      "translation_bh": "",
+      "translation_bh": "najžešćoj",
       "translation_en": "(the) most severe"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ\nشَدِيدُ ٱلْعِقَابِ = „strog u kažnjavanju“.",
       "lemma": "شَدِيد",
       "occurrences": 15,
       "part_of_speech": "N",
       "text": "شَدِيدُ",
-      "translation_bh": "",
+      "translation_bh": "strog (žestok)",
       "translation_en": "(is) severe"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ",
       "lemma": "أَشَدّ",
       "occurrences": 9,
       "part_of_speech": "N",
       "text": "أَشَدَّ",
-      "translation_bh": "",
+      "translation_bh": "jače; žešće",
       "translation_en": "(with) greater"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "شَدِيد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "شَدِيدٌۭ ۗ",
-      "translation_bh": "",
+      "translation_bh": "žestoka (teška)",
       "translation_en": "severe"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "شَدِيد",
       "occurrences": 6,
       "part_of_speech": "N",
       "text": "شَدِيدًۭا",
-      "translation_bh": "",
+      "translation_bh": "žestokom (žestoko)",
       "translation_en": "severe"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ",
       "lemma": "أَشَدّ",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَأَشَدَّ",
-      "translation_bh": "",
+      "translation_bh": "i jači",
       "translation_en": "and stronger"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nNominativ",
       "lemma": "أَشَدّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَأَشَدُّ",
-      "translation_bh": "",
+      "translation_bh": "i jači (žešći)",
       "translation_en": "and Stronger"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "شَدِيد",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "شَدِيدٌۢ",
-      "translation_bh": "",
+      "translation_bh": "žestoka (teška)",
       "translation_en": "severe"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
       "lemma": "أَشُدّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَشُدَّهُۥ ۖ",
-      "translation_bh": "",
+      "translation_bh": "zrelost svoju",
       "translation_en": "his maturity"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "شَدِيد",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "شَدِيدًۭا ۖ",
-      "translation_bh": "",
+      "translation_bh": "žestokom (žestoko)",
       "translation_en": "severe"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "شَدِيد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلشَّدِيدَ",
-      "translation_bh": "",
+      "translation_bh": "žestoku",
       "translation_en": "the severe"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)\n10:88: „stegni srca njihova“. Udvojeno د se u imperativu razdvaja.",
       "lemma": "شَدَدْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَٱشْدُدْ",
-      "translation_bh": "",
+      "translation_bh": "i stegni (zapečati)!",
       "translation_en": "and harden"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "شَدِيد",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "شَدِيدٍۢ",
-      "translation_bh": "",
+      "translation_bh": "jakom; žestokom",
       "translation_en": "strong"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "شَدِيد",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "شَدِيدٌ",
-      "translation_bh": "",
+      "translation_bh": "žestoka (teška)",
       "translation_en": "(and) severe"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
       "lemma": "أَشُدّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَشُدَّهُۥٓ",
-      "translation_bh": "",
+      "translation_bh": "zrelost svoju",
       "translation_en": "his maturity"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\n12:48: „teške (godine)“; 66:6: „strogi (meleci)“.",
       "lemma": "شَدِيد",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "شِدَادٌۭ",
-      "translation_bh": "",
+      "translation_bh": "teške; strogi",
       "translation_en": "hard (years)"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nNominativ",
       "lemma": "شَدِيد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لَشَدِيدُ",
-      "translation_bh": "",
+      "translation_bh": "doista strog",
       "translation_en": "(is) severe"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "شَدِيد",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "شَدِيدٍ",
-      "translation_bh": "",
+      "translation_bh": "jakom; žestokom",
       "translation_en": "severe"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nNominativ, neodređeno (tanvin)\n100:8: „silno voli (imetak)“, tj. škrt je.",
       "lemma": "شَدِيد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لَشَدِيدٌۭ",
-      "translation_bh": "",
+      "translation_bh": "doista žestok (jak)",
       "translation_en": "(is) surely severe"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "اشْتَدَّتْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱشْتَدَّتْ",
-      "translation_bh": "",
+      "translation_bh": "žestoko raznese",
       "translation_en": "blows furiously"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
       "lemma": "أَشُدّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَشُدَّهُۥ ۚ",
-      "translation_bh": "",
+      "translation_bh": "zrelost svoju",
       "translation_en": "his maturity"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "شَدِيد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "شَدِيدًۭا ۚ",
-      "translation_bh": "",
+      "translation_bh": "žestokom (žestoko)",
       "translation_en": "severe"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمَا = zamjenica „njih dvoje“, „njihov“\nAkuzativ",
       "lemma": "أَشُدّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَشُدَّهُمَا",
-      "translation_bh": "",
+      "translation_bh": "zrelost njih dvojice",
       "translation_en": "their maturity"
     },
     {
-      "description_bh": "",
+      "description_bh": "Imperativ (zapovijed)\nUdvojeno د se u imperativu razdvaja.",
       "lemma": "شَدَدْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱشْدُدْ",
-      "translation_bh": "",
+      "translation_bh": "učvrsti (pojačaj)!",
       "translation_en": "Reinforce"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "شَدِيد",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "شَدِيدٌۭ",
-      "translation_bh": "",
+      "translation_bh": "žestoka (teška)",
       "translation_en": "(will be) severe"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nAkuzativ",
       "lemma": "أَشُدّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَشُدَّكُمْ ۖ",
-      "translation_bh": "",
+      "translation_bh": "zrelost vašu",
       "translation_en": "[your] maturity"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "شَدِيد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "شَدِيدًا",
-      "translation_bh": "",
+      "translation_bh": "žestokom (žestoko)",
       "translation_en": "severe"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
       "lemma": "أَشُدّ",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "أَشُدَّهُۥ",
-      "translation_bh": "",
+      "translation_bh": "zrelost svoju",
       "translation_en": "his full strength"
     },
     {
-      "description_bh": "",
+      "description_bh": "سَ = čestica budućeg vremena („će“)\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "شَدَدْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "سَنَشُدُّ",
-      "translation_bh": "",
+      "translation_bh": "pojačat ćemo",
       "translation_en": "We will strengthen"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "شَدِيد",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "شَدِيدٌۭ ۖ",
-      "translation_bh": "",
+      "translation_bh": "žestoka (teška)",
       "translation_en": "severe"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "شَدَدْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَشَدَدْنَا",
-      "translation_bh": "",
+      "translation_bh": "i učvrstili smo",
       "translation_en": "And We strengthened"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv",
       "lemma": "شَدِيد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "شَدِيدِ",
-      "translation_bh": "",
+      "translation_bh": "strogog",
       "translation_en": "severe"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nAkuzativ",
       "lemma": "أَشُدّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَشُدَّكُمْ",
-      "translation_bh": "",
+      "translation_bh": "zrelost vašu",
       "translation_en": "your maturity"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "شَدَدْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَشُدُّوا۟",
-      "translation_bh": "",
+      "translation_bh": "onda stegnite (okove)!",
       "translation_en": "then bind firmly"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ",
       "lemma": "شَدِيد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَشِدَّآءُ",
-      "translation_bh": "",
+      "translation_bh": "strogi (žestoki)",
       "translation_en": "(are) firm"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "شَدِيد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلشَّدِيدِ",
-      "translation_bh": "",
+      "translation_bh": "žestokom",
       "translation_en": "the severe"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "شَدِيد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "شَدِيدًا ۖ",
-      "translation_bh": "",
+      "translation_bh": "žestokom (žestoko)",
       "translation_en": "severe"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "شَدِيد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "شَدِيدٌۭ ۚ",
-      "translation_bh": "",
+      "translation_bh": "žestoka (teška)",
       "translation_en": "(is) severe"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "شَدَدْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَشَدَدْنَآ",
-      "translation_bh": "",
+      "translation_bh": "i učvrstili smo",
       "translation_en": "and We strengthened"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "شَدِيد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "شِدَادًۭا",
-      "translation_bh": "",
+      "translation_bh": "čvrstih (silnih)",
       "translation_en": "strong"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nNominativ, neodređeno (tanvin)\n100:8: „silno voli (imetak)“, tj. škrt je.",
       "lemma": "شَدِيد",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "لَشَدِيدٌ",
-      "translation_bh": "",
+      "translation_bh": "doista žestok (jak)",
       "translation_en": "(is) surely strong"
     }
   ]

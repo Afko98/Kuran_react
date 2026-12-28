@@ -1,680 +1,680 @@
 {
-  "description_bh": "",
+  "description_bh": "Osnovno značenje: أَنذَرَ = „upozoriti na opasnost“, a نَذَرَ = „zavjetovati se“.",
   "id": 82,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "IV glagolski oblik (أَفْعَلَ).",
       "lemma": "أَنذَرَ",
-      "translation_bh": ""
+      "translation_bh": "upozoriti"
     },
     {
-      "description_bh": "",
+      "description_bh": "Množina: نُذُر.",
       "lemma": "نَذِير",
-      "translation_bh": ""
+      "translation_bh": "upozoritelj"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip IV oblika.",
       "lemma": "مُنذِر",
-      "translation_bh": ""
+      "translation_bh": "koji upozorava"
     },
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik.",
       "lemma": "نَذَرْ",
-      "translation_bh": ""
+      "translation_bh": "zavjetovati se"
     },
     {
       "description_bh": "",
       "lemma": "نَذْر",
-      "translation_bh": ""
+      "translation_bh": "zavjet"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasivni particip IV oblika.",
       "lemma": "مُنذَر",
-      "translation_bh": ""
+      "translation_bh": "upozoren"
     },
     {
-      "description_bh": "",
+      "description_bh": "Množina od نَذْر.",
       "lemma": "نُذُور",
-      "translation_bh": ""
+      "translation_bh": "zavjeti"
     },
     {
       "description_bh": "",
       "lemma": "نُذْر",
-      "translation_bh": ""
+      "translation_bh": "upozorenje"
     }
   ],
   "root": "نذر",
-  "translation_bh": "",
+  "translation_bh": "upozoriti; zavjetovati se",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nـتَ = „ti“ (m. r., perfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)\nسَوَآءٌ عَلَيْهِمْ ءَأَنذَرْتَهُمْ = „svejedno im je upozoravao ih ti ili ne“.",
       "lemma": "أَنذَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "ءَأَنذَرْتَهُمْ",
-      "translation_bh": "",
+      "translation_bh": "da li ih ti upozorio",
       "translation_en": "whether you warn them"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nJusiv (medžzum)\nUz لَمْ: „(ili) ih ne upozorio“.",
       "lemma": "أَنذَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "تُنذِرْهُمْ",
-      "translation_bh": "",
+      "translation_bh": "upozoriš ih",
       "translation_en": "you warn them"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ, neodređeno (tanvin)",
       "lemma": "نَذِير",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَنَذِيرًۭا ۖ",
-      "translation_bh": "",
+      "translation_bh": "i (kao) upozoritelja",
       "translation_en": "and (as) a warner"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nمُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)\nAkuzativ",
       "lemma": "مُنذِر",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَمُنذِرِينَ",
-      "translation_bh": "",
+      "translation_bh": "i kao one koji upozoravaju",
       "translation_en": "and (as) warners"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "نَذَرْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَذَرْتُم",
-      "translation_bh": "",
+      "translation_bh": "ste se zavjetovali",
       "translation_en": "you vow"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "نَذْر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نَّذْرٍۢ",
-      "translation_bh": "",
+      "translation_bh": "zavjeta",
       "translation_en": "vow(s)"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُ = „ja“ (perfekt)\nPerfekt (prošlo vrijeme)\n3:35 govori Imranova žena, 19:26 Merjema.",
       "lemma": "نَذَرْ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "نَذَرْتُ",
-      "translation_bh": "",
+      "translation_bh": "zavjetovala sam",
       "translation_en": "[I] vowed"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "نَذِير",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نَذِيرٍۢ ۖ",
-      "translation_bh": "",
+      "translation_bh": "upozoritelja",
       "translation_en": "a warner"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nNominativ, neodređeno (tanvin)",
       "lemma": "نَذِير",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَنَذِيرٌۭ ۗ",
-      "translation_bh": "",
+      "translation_bh": "i upozoritelj",
       "translation_en": "and a warner"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nأَ / أُ = prefiks 1. lica jednine („ja“)\nـكُمْ = zamjenica „vas“, „vaš“\nKonjunktiv (mensub)",
       "lemma": "أَنذَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِأُنذِرَكُم",
-      "translation_bh": "",
+      "translation_bh": "da vas upozorim",
       "translation_en": "that I may warn you"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nمُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)\nAkuzativ",
       "lemma": "مُنذِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَمُنذِرِينَ ۖ",
-      "translation_bh": "",
+      "translation_bh": "i kao one koji upozoravaju",
       "translation_en": "and (as) warners"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)",
       "lemma": "أَنذَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "وَأَنذِرْ",
-      "translation_bh": "",
+      "translation_bh": "i upozori!",
       "translation_en": "And warn"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nلِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nKonjunktiv (mensub)",
       "lemma": "أَنذَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَلِتُنذِرَ",
-      "translation_bh": "",
+      "translation_bh": "i da upozoriš",
       "translation_en": "so that you may warn"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nـكُمْ = zamjenica „vas“, „vaš“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَنذَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "وَيُنذِرُونَكُمْ",
-      "translation_bh": "",
+      "translation_bh": "i upozoravaju vas",
       "translation_en": "and warning you"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nKonjunktiv (mensub)",
       "lemma": "أَنذَرَ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "لِتُنذِرَ",
-      "translation_bh": "",
+      "translation_bh": "da upozoriš",
       "translation_en": "that you warn"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nKonjunktiv (mensub)",
       "lemma": "أَنذَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِيُنذِرَكُمْ",
-      "translation_bh": "",
+      "translation_bh": "da vas upozori",
       "translation_en": "that he may warn you"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nKonjunktiv (mensub)",
       "lemma": "أَنذَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِيُنذِرَكُمْ ۚ",
-      "translation_bh": "",
+      "translation_bh": "da vas upozori",
       "translation_en": "that he may warn you"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "نَذِير",
       "occurrences": 20,
       "part_of_speech": "N",
       "text": "نَذِيرٌۭ",
-      "translation_bh": "",
+      "translation_bh": "upozoritelj",
       "translation_en": "a warner"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nلِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)",
       "lemma": "أَنذَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَلِيُنذِرُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i da bi upozoravali",
       "translation_en": "and that they may warn"
     },
     {
-      "description_bh": "",
+      "description_bh": "Imperativ (zapovijed)\nKesra na kraju je samo veza s narednim ٱ.",
       "lemma": "أَنذَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَنذِرِ",
-      "translation_bh": "",
+      "translation_bh": "upozori!",
       "translation_en": "Warn"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv",
       "lemma": "مُنذَر",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "ٱلْمُنذَرِينَ",
-      "translation_bh": "",
+      "translation_bh": "onih koji su upozoreni",
       "translation_en": "(of) those who were warned"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nNominativ\nMnožina od نَذِير.",
       "lemma": "نَذِير",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلنُّذُرُ",
-      "translation_bh": "",
+      "translation_bh": "i opomene (upozoritelji)",
       "translation_en": "and the warners"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "نَذِير",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نَذِيرٌۭ ۚ",
-      "translation_bh": "",
+      "translation_bh": "upozoritelj",
       "translation_en": "(are) a warner"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nNominativ, neodređeno (tanvin)",
       "lemma": "مُنذِر",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "مُنذِرٌۭ ۖ",
-      "translation_bh": "",
+      "translation_bh": "koji upozorava",
       "translation_en": "(are) a warner"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)\nKesra na kraju je samo veza s narednim ٱ.",
       "lemma": "أَنذَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَأَنذِرِ",
-      "translation_bh": "",
+      "translation_bh": "i upozori!",
       "translation_en": "And warn"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nلِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nPasiv, konjunktiv (mensub)",
       "lemma": "أَنذَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَلِيُنذَرُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i da budu upozoreni",
       "translation_en": "that they may be warned"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "نَذِير",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلنَّذِيرُ",
-      "translation_bh": "",
+      "translation_bh": "upozoritelj",
       "translation_en": "a warner"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "أَنذَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَنذِرُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "upozorite!",
       "translation_en": "Warn"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ, neodređeno (tanvin)",
       "lemma": "نَذِير",
       "occurrences": 6,
       "part_of_speech": "N",
       "text": "وَنَذِيرًۭا",
-      "translation_bh": "",
+      "translation_bh": "i (kao) upozoritelja",
       "translation_en": "and a warner"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)",
       "lemma": "أَنذَرَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "لِّيُنذِرَ",
-      "translation_bh": "",
+      "translation_bh": "da upozori",
       "translation_en": "to warn"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)",
       "lemma": "أَنذَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيُنذِرَ",
-      "translation_bh": "",
+      "translation_bh": "i da upozori",
       "translation_en": "And to warn"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nمُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)\nAkuzativ",
       "lemma": "مُنذِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَمُنذِرِينَ ۚ",
-      "translation_bh": "",
+      "translation_bh": "i kao one koji upozoravaju",
       "translation_en": "and (as) warners"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPasiv, perfekt (prošlo vrijeme)\n18:56: „ono čime su upozoreni“.",
       "lemma": "أَنذَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "أُنذِرُوا۟",
-      "translation_bh": "",
+      "translation_bh": "budu upozoreni",
       "translation_en": "they are warned"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperativ (zapovijed)",
       "lemma": "أَنذَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "وَأَنذِرْهُمْ",
-      "translation_bh": "",
+      "translation_bh": "i upozori ih!",
       "translation_en": "And warn them"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nKonjunktiv (mensub)",
       "lemma": "أَنذَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "وَتُنذِرَ",
-      "translation_bh": "",
+      "translation_bh": "i da upozoriš",
       "translation_en": "and warn"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nـكُمْ = zamjenica „vas“, „vaš“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَنذَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أُنذِرُكُم",
-      "translation_bh": "",
+      "translation_bh": "upozoravam vas",
       "translation_en": "I warn you"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "نَذَرْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُنذَرُونَ",
-      "translation_bh": "",
+      "translation_bh": "budu upozoreni",
       "translation_en": "they are warned"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ",
       "lemma": "نُذُور",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نُذُورَهُمْ",
-      "translation_bh": "",
+      "translation_bh": "svoje zavjete",
       "translation_en": "their vows"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n25:1: „da bude upozoritelj“; 74:36: „upozorenje ljudima“.",
       "lemma": "نَذِير",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "نَذِيرًا",
-      "translation_bh": "",
+      "translation_bh": "upozoritelja; (kao) upozorenje",
       "translation_en": "a warner "
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n25:1: „da bude upozoritelj“; 74:36: „upozorenje ljudima“.",
       "lemma": "نَذِير",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نَّذِيرًۭا",
-      "translation_bh": "",
+      "translation_bh": "upozoritelja; (kao) upozorenje",
       "translation_en": "a warner"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv",
       "lemma": "مُنذِر",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْمُنذِرِينَ",
-      "translation_bh": "",
+      "translation_bh": "onih koji upozoravaju",
       "translation_en": "the warners"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nـُونَ = nastavak muške množine\nNominativ",
       "lemma": "مُنذِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُنذِرُونَ",
-      "translation_bh": "",
+      "translation_bh": "oni koji upozoravaju",
       "translation_en": "warners"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "نَذِير",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "نَّذِيرٍۢ",
-      "translation_bh": "",
+      "translation_bh": "upozoritelja",
       "translation_en": "warner"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "نَذِير",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "نَّذِيرٍ",
-      "translation_bh": "",
+      "translation_bh": "upozoritelja",
       "translation_en": "warner"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَنذَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "تُنذِرُ",
-      "translation_bh": "",
+      "translation_bh": "upozoravaš",
       "translation_en": "you can warn"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "نَذِير",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نَذِيرٌ",
-      "translation_bh": "",
+      "translation_bh": "upozoritelj",
       "translation_en": "a warner"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ, neodređeno (tanvin)",
       "lemma": "نَذِير",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَنَذِيرًۭا ۚ",
-      "translation_bh": "",
+      "translation_bh": "i (kao) upozoritelja",
       "translation_en": "and (as) a warner"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "نَذِير",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلنَّذِيرُ ۖ",
-      "translation_bh": "",
+      "translation_bh": "upozoritelj",
       "translation_en": "the warner"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasiv, perfekt (prošlo vrijeme)\n36:6: مَّآ أُنذِرَ ءَابَآؤُهُمْ = „čiji preci nisu upozoreni“.",
       "lemma": "أَنذَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أُنذِرَ",
-      "translation_bh": "",
+      "translation_bh": "upozoreni (bili)",
       "translation_en": "were warned"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)\nAkuzativ",
       "lemma": "مُنذِر",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "مُّنذِرِينَ",
-      "translation_bh": "",
+      "translation_bh": "upozoritelje; upozoravajući",
       "translation_en": "warners"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nNominativ, neodređeno (tanvin)",
       "lemma": "مُنذِر",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "مُّنذِرٌۭ",
-      "translation_bh": "",
+      "translation_bh": "koji upozorava",
       "translation_en": "a warner"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)",
       "lemma": "أَنذَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِيُنذِرَ",
-      "translation_bh": "",
+      "translation_bh": "da upozori",
       "translation_en": "to warn"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُ = „ja“ (perfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
       "lemma": "أَنذَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَنذَرْتُكُمْ",
-      "translation_bh": "",
+      "translation_bh": "upozorio sam vas",
       "translation_en": "I have warned you"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nKonjunktiv (mensub)",
       "lemma": "أَنذَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِّتُنذِرَ",
-      "translation_bh": "",
+      "translation_bh": "da upozoriš",
       "translation_en": "that you may warn"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)\nAkuzativ",
       "lemma": "مُنذِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُنذِرِينَ",
-      "translation_bh": "",
+      "translation_bh": "upozoritelje; upozoravajući",
       "translation_en": "(ever) warning"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)",
       "lemma": "أَنذَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَنذَرَ",
-      "translation_bh": "",
+      "translation_bh": "upozorio je",
       "translation_en": "he warned"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "نَذِير",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "ٱلنُّذُرُ",
-      "translation_bh": "",
+      "translation_bh": "upozoritelji; opomene",
       "translation_en": "[the] warners"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "نَذِير",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلنُّذُرِ",
-      "translation_bh": "",
+      "translation_bh": "opomena (upozoritelja)",
       "translation_en": "the warners"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nKesra na kraju je skraćena zamjenica ـِى („Moje“).",
       "lemma": "نَذِير",
       "occurrences": 6,
       "part_of_speech": "N",
       "text": "وَنُذُرِ",
-      "translation_bh": "",
+      "translation_bh": "i Moje opomene",
       "translation_en": "and My warnings"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nGenitiv\nبِ ide uz glagol كَذَّبَ („poricati“).",
       "lemma": "نَذِير",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "بِٱلنُّذُرِ",
-      "translation_bh": "",
+      "translation_bh": "opomene",
       "translation_en": "the warnings"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
       "lemma": "أَنذَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَنذَرَهُم",
-      "translation_bh": "",
+      "translation_bh": "upozorio ih je",
       "translation_en": "he warned them"
     },
     {
-      "description_bh": "",
+      "description_bh": "Kesra na kraju je skraćena zamjenica ـِى („Moje“).",
       "lemma": "نَذِير",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نَذِيرِ",
-      "translation_bh": "",
+      "translation_bh": "Moje upozorenje",
       "translation_en": "(was) My warning"
     },
     {
-      "description_bh": "",
+      "description_bh": "Imperativ (zapovijed)",
       "lemma": "أَنذَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَنذِرْ",
-      "translation_bh": "",
+      "translation_bh": "upozori!",
       "translation_en": "Warn"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)",
       "lemma": "أَنذَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَأَنذِرْ",
-      "translation_bh": "",
+      "translation_bh": "pa upozori!",
       "translation_en": "and warn"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n25:1: „da bude upozoritelj“; 74:36: „upozorenje ljudima“.",
       "lemma": "نَذِير",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نَذِيرًۭا",
-      "translation_bh": "",
+      "translation_bh": "upozoritelja; (kao) upozorenje",
       "translation_en": "A warning"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nGenitiv\n76:7: يُوفُونَ بِٱلنَّذْرِ = „ispunjavaju zavjet“.",
       "lemma": "نَذْر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِٱلنَّذْرِ",
-      "translation_bh": "",
+      "translation_bh": "zavjet",
       "translation_en": "the vows"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "نُذْر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نُذْرًا",
-      "translation_bh": "",
+      "translation_bh": "upozorenje",
       "translation_en": "warning"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
       "lemma": "أَنذَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَنذَرْنَـٰكُمْ",
-      "translation_bh": "",
+      "translation_bh": "upozorili smo vas",
       "translation_en": "[We] have warned you"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nNominativ",
       "lemma": "مُنذِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُنذِرُ",
-      "translation_bh": "",
+      "translation_bh": "koji upozorava",
       "translation_en": "(are) a warner"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـتُ = „ja“ (perfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
       "lemma": "أَنذَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَأَنذَرْتُكُمْ",
-      "translation_bh": "",
+      "translation_bh": "pa sam vas upozorio",
       "translation_en": "So I warn you"
     }
   ]

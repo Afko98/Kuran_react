@@ -1,345 +1,345 @@
 {
-  "description_bh": "",
+  "description_bh": "Osnovno značenje: višak, ono što je preko potrebnog. Odatle: فَضْل („dobrota, blagodat“) i فَضَّلَ („dati prednost, odlikovati“).",
   "id": 109,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "II glagolski oblik (فَعَّلَ).",
       "lemma": "فَضَّلَ",
-      "translation_bh": ""
+      "translation_bh": "odlikovati; dati prednost"
     },
     {
       "description_bh": "",
       "lemma": "فَضْل",
-      "translation_bh": ""
+      "translation_bh": "dobrota; blagodat; obilje"
     },
     {
-      "description_bh": "",
+      "description_bh": "Glagolska imenica II oblika.",
       "lemma": "تَفْضِيل",
-      "translation_bh": ""
+      "translation_bh": "odlikovanje"
     },
     {
-      "description_bh": "",
+      "description_bh": "V glagolski oblik (تَفَعَّلَ).",
       "lemma": "يَتَفَضَّلَ",
-      "translation_bh": ""
+      "translation_bh": "uzdizati se iznad drugih"
     }
   ],
   "root": "فضل",
-  "translation_bh": "",
+  "translation_bh": "dobrota; prednost",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "ـتُ = „ja“ (perfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
       "lemma": "فَضَّلَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "فَضَّلْتُكُمْ",
-      "translation_bh": "",
+      "translation_bh": "odlikovao sam vas",
       "translation_en": "[I] preferred you"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ",
       "lemma": "فَضْل",
       "occurrences": 11,
       "part_of_speech": "N",
       "text": "فَضْلُ",
-      "translation_bh": "",
+      "translation_bh": "dobrota (blagodat)",
       "translation_en": "(for the) Grace"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "فَضْل",
       "occurrences": 12,
       "part_of_speech": "N",
       "text": "فَضْلِهِۦ",
-      "translation_bh": "",
+      "translation_bh": "dobrote Njegove",
       "translation_en": "His Grace"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "فَضْل",
       "occurrences": 7,
       "part_of_speech": "N",
       "text": "ٱلْفَضْلِ",
-      "translation_bh": "",
+      "translation_bh": "dobrote",
       "translation_en": "(of) [the] Bounty"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "فَضْل",
       "occurrences": 8,
       "part_of_speech": "N",
       "text": "فَضْلًۭا",
-      "translation_bh": "",
+      "translation_bh": "blagodat (obilje)",
       "translation_en": "bounty"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "فَضْل",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "ٱلْفَضْلَ",
-      "translation_bh": "",
+      "translation_bh": "dobrotu (velikodušnost)",
       "translation_en": "the graciousness"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "فَضْل",
       "occurrences": 7,
       "part_of_speech": "N",
       "text": "فَضْلٍ",
-      "translation_bh": "",
+      "translation_bh": "dobrote (prednosti)",
       "translation_en": "(of) bounty"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "فَضَّلَ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "فَضَّلْنَا",
-      "translation_bh": "",
+      "translation_bh": "odlikovali smo (dali smo prednost)",
       "translation_en": "We (have) preferred"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ, neodređeno (tanvin)",
       "lemma": "فَضْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَفَضْلًۭا ۗ",
-      "translation_bh": "",
+      "translation_bh": "i obilje",
       "translation_en": "and bounty"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nGenitiv, neodređeno (tanvin)",
       "lemma": "فَضْل",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "وَفَضْلٍۢ",
-      "translation_bh": "",
+      "translation_bh": "i dobrotu",
       "translation_en": "and Bounty"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)",
       "lemma": "فَضَّلَ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "فَضَّلَ",
-      "translation_bh": "",
+      "translation_bh": "odlikovao je",
       "translation_en": "(has) bestowed"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "فَضْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "فَضْلِهِۦٓ ۗ",
-      "translation_bh": "",
+      "translation_bh": "dobrote Njegove",
       "translation_en": "His bounty"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "فَضْل",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "فَضْلِهِۦ ۗ",
-      "translation_bh": "",
+      "translation_bh": "dobrote Njegove",
       "translation_en": "His Bounty "
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "فَضْل",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "فَضْلِهِۦ ۖ",
-      "translation_bh": "",
+      "translation_bh": "dobrote Njegove",
       "translation_en": "His Bounty"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "فَضْل",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "ٱلْفَضْلُ",
-      "translation_bh": "",
+      "translation_bh": "dobrota (blagodat)",
       "translation_en": "(is) the Bounty"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "فَضْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "فَضْلٌۭ",
-      "translation_bh": "",
+      "translation_bh": "dobrota; prednost",
       "translation_en": "bounty"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)",
       "lemma": "فَضَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَفَضَّلَ",
-      "translation_bh": "",
+      "translation_bh": "i dao je prednost",
       "translation_en": "preferred"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "فَضْل",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "فَضْلٍۢ",
-      "translation_bh": "",
+      "translation_bh": "dobrote (prednosti)",
       "translation_en": "superiority"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
       "lemma": "فَضَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَضَّلَكُمْ",
-      "translation_bh": "",
+      "translation_bh": "odlikovao vas je",
       "translation_en": "has preferred you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "فَضْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "فَضْلِهِۦٓ",
-      "translation_bh": "",
+      "translation_bh": "dobrote Njegove",
       "translation_en": "His Bounty"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "فَضْل",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "فَضْلِهِۦ ۚ",
-      "translation_bh": "",
+      "translation_bh": "dobrote Njegove",
       "translation_en": "His Bounty"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv",
       "lemma": "فَضْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِفَضْلِ",
-      "translation_bh": "",
+      "translation_bh": "dobroti (radi dobrote)",
       "translation_en": "In the Bounty"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\n10:107: لِ dolazi uz رَآدّ („niko ne može odbiti Njegovu dobrotu“).",
       "lemma": "فَضْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لِفَضْلِهِۦ ۚ",
-      "translation_bh": "",
+      "translation_bh": "dobrotu Njegovu",
       "translation_en": "(of) His Bounty"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ\n11:3: „njegovu nagradu“ (onoga ko čini dobro).",
       "lemma": "فَضْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "فَضْلَهُۥ ۖ",
-      "translation_bh": "",
+      "translation_bh": "dobrotu Njegovu; nagradu njegovu",
       "translation_en": "His Grace"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "فَضْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "فَضْلٍۭ",
-      "translation_bh": "",
+      "translation_bh": "dobrote (prednosti)",
       "translation_en": "merit"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv",
       "lemma": "فَضْل",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "فَضْلِ",
-      "translation_bh": "",
+      "translation_bh": "dobrote",
       "translation_en": "(the) Grace"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "فَضَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَنُفَضِّلُ",
-      "translation_bh": "",
+      "translation_bh": "a dajemo prednost",
       "translation_en": "but We cause to exceed"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "فَضَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فُضِّلُوا۟",
-      "translation_bh": "",
+      "translation_bh": "kojima je dana prednost",
       "translation_en": "were favored"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nMasdar koji pojačava glagol.",
       "lemma": "تَفْضِيل",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "تَفْضِيلًۭا",
-      "translation_bh": "",
+      "translation_bh": "odlikovanjem (uveliko)",
       "translation_en": "(in) excellence"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "فَضْل",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "فَضْلِهِۦٓ ۚ",
-      "translation_bh": "",
+      "translation_bh": "dobrote Njegove",
       "translation_en": "His Bounty"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
       "lemma": "فَضَّلَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "وَفَضَّلْنَـٰهُمْ",
-      "translation_bh": "",
+      "translation_bh": "i odlikovali smo ih",
       "translation_en": "and We preferred them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ\n11:3: „njegovu nagradu“ (onoga ko čini dobro).",
       "lemma": "فَضْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "فَضْلَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "dobrotu Njegovu; nagradu njegovu",
       "translation_en": "His Bounty"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)",
       "lemma": "يَتَفَضَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَتَفَضَّلَ",
-      "translation_bh": "",
+      "translation_bh": "da se uzdigne iznad (vas)",
       "translation_en": "assert (his) superiority"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nPerfekt (prošlo vrijeme)",
       "lemma": "فَضَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَضَّلَنَا",
-      "translation_bh": "",
+      "translation_bh": "odlikovao nas je",
       "translation_en": "has favored us"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "فَضْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "فَضْلًۭا ۖ",
-      "translation_bh": "",
+      "translation_bh": "blagodat (obilje)",
       "translation_en": "Bounty"
     }
   ]

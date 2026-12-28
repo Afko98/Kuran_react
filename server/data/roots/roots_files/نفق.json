@@ -1,406 +1,406 @@
 {
-  "description_bh": "",
+  "description_bh": "Osnovno značenje: prolaz s dva izlaza; nestajati. Odatle: أَنْفَقَ („trošiti, udjeljivati“), نَفَق („tunel“) i مُنَافِق („licemjer“, koji na jedna vrata uđe, a na druga izađe).",
   "id": 101,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "IV glagolski oblik (أَفْعَلَ).",
       "lemma": "أَنفَقَ",
-      "translation_bh": ""
+      "translation_bh": "trošiti; udjeljivati"
     },
     {
       "description_bh": "",
       "lemma": "نَفَقَة",
-      "translation_bh": ""
+      "translation_bh": "ono što se potroši; izdržavanje"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip IV oblika.",
       "lemma": "مُنفِق",
-      "translation_bh": ""
+      "translation_bh": "koji udjeljuje"
     },
     {
-      "description_bh": "",
+      "description_bh": "III glagolski oblik (فَاعَلَ).",
       "lemma": "نافَقُ",
-      "translation_bh": ""
+      "translation_bh": "biti licemjer"
     },
     {
-      "description_bh": "",
+      "description_bh": "Particip III glagolskog oblika.",
       "lemma": "مُنافِق",
-      "translation_bh": ""
+      "translation_bh": "licemjer (munafik)"
     },
     {
       "description_bh": "",
       "lemma": "نَفَق",
-      "translation_bh": ""
+      "translation_bh": "tunel; prolaz"
     },
     {
-      "description_bh": "",
+      "description_bh": "Ženski rod od مُنَـٰفِق.",
       "lemma": "مُنافِقَة",
-      "translation_bh": ""
+      "translation_bh": "licemjerka"
     },
     {
-      "description_bh": "",
+      "description_bh": "Glagolska imenica III oblika.",
       "lemma": "نِفاق",
-      "translation_bh": ""
+      "translation_bh": "licemjerstvo"
     },
     {
-      "description_bh": "",
+      "description_bh": "Glagolska imenica IV oblika.",
       "lemma": "إِنفاق",
-      "translation_bh": ""
+      "translation_bh": "trošenje"
     }
   ],
   "root": "نفق",
-  "translation_bh": "",
+  "translation_bh": "trošiti; licemjerstvo",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَنفَقَ",
       "occurrences": 19,
       "part_of_speech": "V",
       "text": "يُنفِقُونَ",
-      "translation_bh": "",
+      "translation_bh": "udjeljuju; troše",
       "translation_en": "they spend"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "أَنفَقَ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "وَأَنفِقُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i udjeljujte!",
       "translation_en": "And spend"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَنفَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُنفِقُونَ ۖ",
-      "translation_bh": "",
+      "translation_bh": "udjeljuju; troše",
       "translation_en": "they (should) spend"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)\nIza مَا perfekt ima uvjetno značenje.",
       "lemma": "أَنفَقَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "أَنفَقْتُم",
-      "translation_bh": "",
+      "translation_bh": "udijelite",
       "translation_en": "you spend"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "أَنفَقَ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "أَنفِقُوا۟",
-      "translation_bh": "",
+      "translation_bh": "udjeljujte!",
       "translation_en": "Spend"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَنفَقَ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "أَنفَقُوا۟",
-      "translation_bh": "",
+      "translation_bh": "udijele; potrošili su",
       "translation_en": "they spend"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَنفَقَ",
       "occurrences": 5,
       "part_of_speech": "V",
       "text": "يُنفِقُ",
-      "translation_bh": "",
+      "translation_bh": "udjeljuje; troši",
       "translation_en": "spends"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَنفَقَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "تُنفِقُونَ",
-      "translation_bh": "",
+      "translation_bh": "udjeljujete",
       "translation_en": "you spend"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "نَفَقَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نَّفَقَةٍ",
-      "translation_bh": "",
+      "translation_bh": "troška (onoga što udijelite)",
       "translation_en": "(your) expenditures"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)",
       "lemma": "أَنفَقَ",
       "occurrences": 8,
       "part_of_speech": "V",
       "text": "تُنفِقُوا۟",
-      "translation_bh": "",
+      "translation_bh": "udijelite",
       "translation_en": "you spend"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)\nAkuzativ",
       "lemma": "مُنفِق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلْمُنفِقِينَ",
-      "translation_bh": "",
+      "translation_bh": "i one koji udjeljuju",
       "translation_en": "and those who spend"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "نافَقُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَافَقُوا۟ ۚ",
-      "translation_bh": "",
+      "translation_bh": "su licemjeri (licemjerno postupaju)",
       "translation_en": "(are) hypocrites"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَنفَقَ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "وَأَنفَقُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i udijelili",
       "translation_en": "and spent"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)",
       "lemma": "مُنافِق",
       "occurrences": 15,
       "part_of_speech": "N",
       "text": "ٱلْمُنَـٰفِقِينَ",
-      "translation_bh": "",
+      "translation_bh": "licemjere; licemjera",
       "translation_en": "the hypocrites"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "نَفَق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نَفَقًۭا",
-      "translation_bh": "",
+      "translation_bh": "tunel (prolaz)",
       "translation_en": "a tunnel"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nسَ = čestica budućeg vremena („će“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَنفَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَسَيُنفِقُونَهَا",
-      "translation_bh": "",
+      "translation_bh": "i potrošit će ih",
       "translation_en": "So they will spend it"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nـُونَ = nastavak muške množine\nNominativ",
       "lemma": "مُنافِق",
       "occurrences": 7,
       "part_of_speech": "N",
       "text": "ٱلْمُنَـٰفِقُونَ",
-      "translation_bh": "",
+      "translation_bh": "licemjeri",
       "translation_en": "the hypocrites"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتَ = „ti“ (m. r., perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَنفَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَنفَقْتَ",
-      "translation_bh": "",
+      "translation_bh": "(da si) potrošio",
       "translation_en": "you (had) spent"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)\nـهَا se odnosi na zlato i srebro.",
       "lemma": "أَنفَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُنفِقُونَهَا",
-      "translation_bh": "",
+      "translation_bh": "troše ih",
       "translation_en": "spend it"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَات = ženski nastavak za množinu\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
       "lemma": "نَفَقَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نَفَقَـٰتُهُمْ",
-      "translation_bh": "",
+      "translation_bh": "njihovi prilozi",
       "translation_en": "their contributions"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nمُـ = prefiks participa\nـَات = ženski nastavak za množinu\nNominativ",
       "lemma": "مُنافِقَة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَٱلْمُنَـٰفِقَـٰتُ",
-      "translation_bh": "",
+      "translation_bh": "i licemjerke",
       "translation_en": "and the hypocrite women"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nمُـ = prefiks participa\nـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
       "lemma": "مُنافِقَة",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "وَٱلْمُنَـٰفِقَـٰتِ",
-      "translation_bh": "",
+      "translation_bh": "i licemjerke",
       "translation_en": "and the hypocrite women"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)",
       "lemma": "مُنافِق",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "وَٱلْمُنَـٰفِقِينَ",
-      "translation_bh": "",
+      "translation_bh": "i licemjera",
       "translation_en": "and the hypocrites"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "نِفاق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نِفَاقًۭا",
-      "translation_bh": "",
+      "translation_bh": "licemjerstvom",
       "translation_en": "(with) hypocrisy"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ, neodređeno (tanvin)\n9:97: „najtvrđi u nevjerstvu i licemjerstvu“.",
       "lemma": "نِفاق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَنِفَاقًۭا",
-      "translation_bh": "",
+      "translation_bh": "i licemjerstvu",
       "translation_en": "and hypocrisy"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nـُونَ = nastavak muške množine\nNominativ",
       "lemma": "مُنافِق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُنَـٰفِقُونَ ۖ",
-      "translation_bh": "",
+      "translation_bh": "licemjera (ima)",
       "translation_en": "(are) hypocrites"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "نِفاق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلنِّفَاقِ",
-      "translation_bh": "",
+      "translation_bh": "licemjerstvu",
       "translation_en": "the hypocrisy"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "نَفَقَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نَفَقَةًۭ",
-      "translation_bh": "",
+      "translation_bh": "(nikakav) trošak",
       "translation_en": "any spending"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)",
       "lemma": "أَنفَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيُنفِقُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i da udjeljuju",
       "translation_en": "and (to) spend"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\n17:100: „bojeći se da ćete potrošiti“.",
       "lemma": "إِنفاق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْإِنفَاقِ ۚ",
-      "translation_bh": "",
+      "translation_bh": "trošenja (da će potrošiti)",
       "translation_en": "(of) spending"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)",
       "lemma": "أَنفَقَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "أَنفَقَ",
-      "translation_bh": "",
+      "translation_bh": "potrošio je",
       "translation_en": "he (had) spent"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)",
       "lemma": "مُنافِق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلْمُنَـٰفِقِينَ ۗ",
-      "translation_bh": "",
+      "translation_bh": "i licemjera",
       "translation_en": "and the hypocrites"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)",
       "lemma": "أَنفَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِتُنفِقُوا۟",
-      "translation_bh": "",
+      "translation_bh": "da udjeljujete",
       "translation_en": "to spend"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "نافَقُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَافَقُوا۟",
-      "translation_bh": "",
+      "translation_bh": "su licemjeri (licemjerno postupaju)",
       "translation_en": "(were) hypocrites"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَنفَقَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "أَنفَقُوا۟ ۚ",
-      "translation_bh": "",
+      "translation_bh": "udijele; potrošili su",
       "translation_en": "they have spent"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَنفَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَنفَقْتُمْ",
-      "translation_bh": "",
+      "translation_bh": "potrošili ste",
       "translation_en": "you have spent"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "أَنفَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَأَنفِقُوا۟",
-      "translation_bh": "",
+      "translation_bh": "onda trošite (izdržavajte ih)!",
       "translation_en": "then spend"
     },
     {
-      "description_bh": "",
+      "description_bh": "لْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)",
       "lemma": "أَنفَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِيُنفِقْ",
-      "translation_bh": "",
+      "translation_bh": "neka troši",
       "translation_en": "Let spend"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)",
       "lemma": "أَنفَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَلْيُنفِقْ",
-      "translation_bh": "",
+      "translation_bh": "neka troši",
       "translation_en": "let him spend"
     }
   ]

@@ -1,367 +1,367 @@
 {
-  "description_bh": "",
+  "description_bh": "Osnovno značenje: vraćati se izvoru. Odatle: أَوَّل („prvi“), ءَال („rod, sljedbenici“) i تَأْوِيل („tumačenje, ishod“).",
   "id": 91,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "Ženski rod: أُولَىٰ.",
       "lemma": "أَوَّل",
-      "translation_bh": ""
+      "translation_bh": "prvi; predak"
     },
     {
       "description_bh": "",
       "lemma": "آل",
-      "translation_bh": ""
+      "translation_bh": "porodica; rod; sljedbenici"
     },
     {
-      "description_bh": "",
+      "description_bh": "Glagolska imenica II oblika.",
       "lemma": "تَأْوِيل",
-      "translation_bh": ""
+      "translation_bh": "tumačenje; ishod (ostvarenje)"
     }
   ],
   "root": "أول",
-  "translation_bh": "",
+  "translation_bh": "prvi; rod; tumačenje",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ",
       "lemma": "أَوَّل",
       "occurrences": 16,
       "part_of_speech": "N",
       "text": "أَوَّلَ",
-      "translation_bh": "",
+      "translation_bh": "prvi",
       "translation_en": "(the) first"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv",
       "lemma": "آل",
       "occurrences": 9,
       "part_of_speech": "N",
       "text": "ءَالِ",
-      "translation_bh": "",
+      "translation_bh": "roda (sljedbenika)",
       "translation_en": "(the) people"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ",
       "lemma": "آل",
       "occurrences": 11,
       "part_of_speech": "N",
       "text": "ءَالَ",
-      "translation_bh": "",
+      "translation_bh": "rod; porodicu",
       "translation_en": "(the) people"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ",
       "lemma": "آل",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ءَالُ",
-      "translation_bh": "",
+      "translation_bh": "porodica; rod",
       "translation_en": "(by the) family"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nNominativ",
       "lemma": "آل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَءَالُ",
-      "translation_bh": "",
+      "translation_bh": "i porodica",
       "translation_en": "and family"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "تَأْوِيل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "تَأْوِيلِهِۦ ۗ",
-      "translation_bh": "",
+      "translation_bh": "tumačenja njegovog",
       "translation_en": "its interpretation"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ\n3:7: „njegovo tumačenje“; 7:53: „njegovo ostvarenje“.",
       "lemma": "تَأْوِيل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "تَأْوِيلَهُۥٓ",
-      "translation_bh": "",
+      "translation_bh": "tumačenje njegovo; ostvarenje njegovo",
       "translation_en": "its interpretation"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ",
       "lemma": "آل",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَءَالَ",
-      "translation_bh": "",
+      "translation_bh": "i porodicu",
       "translation_en": "and (the) family"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n4:59, 17:35: أَحْسَنُ تَأْوِيلًا = „ljepšeg ishoda“.",
       "lemma": "تَأْوِيل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "تَأْوِيلًا",
-      "translation_bh": "",
+      "translation_bh": "po ishodu",
       "translation_en": "(for final) determination"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـنَا = zamjenica „nas“, „naš“\nGenitiv",
       "lemma": "أَوَّل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لِّأَوَّلِنَا",
-      "translation_bh": "",
+      "translation_bh": "za prve među nama",
       "translation_en": "for first of us"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv\nأَسَـٰطِيرُ ٱلْأَوَّلِينَ = „priče drevnih naroda“.",
       "lemma": "أَوَّل",
       "occurrences": 30,
       "part_of_speech": "N",
       "text": "ٱلْأَوَّلِينَ",
-      "translation_bh": "",
+      "translation_bh": "prijašnjih (predaka)",
       "translation_en": "(of) the former (people)"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ",
       "lemma": "أَوَّل",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "أَوَّلُ",
-      "translation_bh": "",
+      "translation_bh": "prvi",
       "translation_en": "(the) first"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\n7:38: ženski rod أُولَىٰ jer se misli na zajednice.",
       "lemma": "أَوَّل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لِأُولَىٰهُمْ",
-      "translation_bh": "",
+      "translation_bh": "za prve među njima",
       "translation_en": "about the first of them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
       "lemma": "أَوَّل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أُولَىٰهُمْ",
-      "translation_bh": "",
+      "translation_bh": "prvi među njima",
       "translation_en": "(the) first of them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ\n3:7: „njegovo tumačenje“; 7:53: „njegovo ostvarenje“.",
       "lemma": "تَأْوِيل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "تَأْوِيلَهُۥ ۚ",
-      "translation_bh": "",
+      "translation_bh": "tumačenje njegovo; ostvarenje njegovo",
       "translation_en": "(for) its fulfillment"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ",
       "lemma": "تَأْوِيل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "تَأْوِيلُهُۥ",
-      "translation_bh": "",
+      "translation_bh": "njegovo ostvarenje",
       "translation_en": "its fulfillment"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak muške množine\nNominativ",
       "lemma": "أَوَّل",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "ٱلْأَوَّلُونَ",
-      "translation_bh": "",
+      "translation_bh": "prvi; prijašnji",
       "translation_en": "the first"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv\n9:108: مِنْ أَوَّلِ يَوْمٍ = „od prvog dana“.",
       "lemma": "أَوَّل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَوَّلِ",
-      "translation_bh": "",
+      "translation_bh": "prvog",
       "translation_en": "(the) first"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ",
       "lemma": "تَأْوِيل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "تَأْوِيلُهُۥ ۚ",
-      "translation_bh": "",
+      "translation_bh": "njegovo ostvarenje",
       "translation_en": "its interpretation"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv",
       "lemma": "تَأْوِيل",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "تَأْوِيلِ",
-      "translation_bh": "",
+      "translation_bh": "tumačenja",
       "translation_en": "(the) interpretation"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "تَأْوِيل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِتَأْوِيلِهِۦٓ ۖ",
-      "translation_bh": "",
+      "translation_bh": "o njegovom tumačenju",
       "translation_en": "of its interpretation"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "تَأْوِيل",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بِتَأْوِيلِهِۦ",
-      "translation_bh": "",
+      "translation_bh": "o njegovom tumačenju",
       "translation_en": "of its interpretation"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv\n12:44: بِ ide uz عَـٰلِمِينَ („znati o nečemu“).",
       "lemma": "تَأْوِيل",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بِتَأْوِيلِ",
-      "translation_bh": "",
+      "translation_bh": "o tumačenju",
       "translation_en": "(are) in the interpretation"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ",
       "lemma": "تَأْوِيل",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "تَأْوِيلُ",
-      "translation_bh": "",
+      "translation_bh": "tumačenje",
       "translation_en": "(is the) interpretation"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمَا = zamjenica „njih dvoje“, „njihov“\nGenitiv\n17:5: prve od dvije smutnje.",
       "lemma": "أَوَّل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أُولَىٰهُمَا",
-      "translation_bh": "",
+      "translation_bh": "prve od te dvije",
       "translation_en": "(for) the first of the two"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n4:59, 17:35: أَحْسَنُ تَأْوِيلًا = „ljepšeg ishoda“.",
       "lemma": "تَأْوِيل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "تَأْوِيلًۭا",
-      "translation_bh": "",
+      "translation_bh": "po ishodu",
       "translation_en": "(in) result"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak muške množine\nNominativ",
       "lemma": "أَوَّل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْأَوَّلُونَ ۚ",
-      "translation_bh": "",
+      "translation_bh": "prvi; prijašnji",
       "translation_en": "the former (people)"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\n20:51: „prijašnja pokoljenja“; 93:4: مِنَ ٱلْأُولَىٰ = „od ovog (prvog) svijeta“.",
       "lemma": "أَوَّل",
       "occurrences": 11,
       "part_of_speech": "N",
       "text": "ٱلْأُولَىٰ",
-      "translation_bh": "",
+      "translation_bh": "prvi; prijašnji (ženski rod)",
       "translation_en": "the former"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\n20:51: „prijašnja pokoljenja“; 93:4: مِنَ ٱلْأُولَىٰ = „od ovog (prvog) svijeta“.",
       "lemma": "أَوَّل",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْأُولَىٰ ۖ",
-      "translation_bh": "",
+      "translation_bh": "prvi; prijašnji (ženski rod)",
       "translation_en": "the former"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv\nأَسَـٰطِيرُ ٱلْأَوَّلِينَ = „priče drevnih naroda“.",
       "lemma": "أَوَّل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْأَوَّلِينَ ۚ",
-      "translation_bh": "",
+      "translation_bh": "prijašnjih (predaka)",
       "translation_en": "(of) the former (people)"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv\n40:45: بِ ide uz حَاقَ („zadesiti“).",
       "lemma": "آل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِـَٔالِ",
-      "translation_bh": "",
+      "translation_bh": "rod (faraonov)",
       "translation_en": "(the) people"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "أَوَّل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْأَوَّلِ ۚ",
-      "translation_bh": "",
+      "translation_bh": "prvim",
       "translation_en": "the first"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član",
       "lemma": "أَوَّل",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَٱلْأُولَىٰ",
-      "translation_bh": "",
+      "translation_bh": "i ovaj (prvi) svijet",
       "translation_en": "and the first"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\n20:51: „prijašnja pokoljenja“; 93:4: مِنَ ٱلْأُولَىٰ = „od ovog (prvog) svijeta“.",
       "lemma": "أَوَّل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْأُولَىٰٓ",
-      "translation_bh": "",
+      "translation_bh": "prvi; prijašnji (ženski rod)",
       "translation_en": "the former"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ\n57:3: jedno od Allahovih imena.",
       "lemma": "أَوَّل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْأَوَّلُ",
-      "translation_bh": "",
+      "translation_bh": "Prvi",
       "translation_en": "(is) the First"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nGenitiv\n59:2: „pri prvom progonstvu (okupljanju)“.",
       "lemma": "أَوَّل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لِأَوَّلِ",
-      "translation_bh": "",
+      "translation_bh": "pri prvom",
       "translation_en": "at (the) first"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)",
       "lemma": "أَوَّل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلْأَوَّلِينَ",
-      "translation_bh": "",
+      "translation_bh": "i prijašnje",
       "translation_en": "and the former (people)"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član",
       "lemma": "أَوَّل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلْأُولَىٰٓ",
-      "translation_bh": "",
+      "translation_bh": "i ovaj (prvi) svijet",
       "translation_en": "and the first"
     }
   ]

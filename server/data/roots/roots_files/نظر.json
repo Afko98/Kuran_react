@@ -1,537 +1,537 @@
 {
-  "description_bh": "",
+  "description_bh": "Osnovno značenje: gledati, posmatrati, razmisliti, a također i čekati. IV oblik أَنظَرَ = „dati odgodu“, VIII ٱنتَظَرَ = „čekati“.",
   "id": 84,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik.",
       "lemma": "نَظَرَ",
-      "translation_bh": ""
+      "translation_bh": "gledati; razmisliti"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip.",
       "lemma": "ناظِر",
-      "translation_bh": ""
+      "translation_bh": "koji gleda; koji čeka"
     },
     {
-      "description_bh": "",
+      "description_bh": "IV glagolski oblik (أَفْعَلَ).",
       "lemma": "يُنظَرُ",
-      "translation_bh": ""
+      "translation_bh": "dati odgodu (počekati)"
     },
     {
       "description_bh": "",
       "lemma": "نَظِرَة",
-      "translation_bh": ""
+      "translation_bh": "odgoda"
     },
     {
-      "description_bh": "",
+      "description_bh": "VIII glagolski oblik (ٱفْتَعَلَ).",
       "lemma": "يَنتَظِرُ",
-      "translation_bh": ""
+      "translation_bh": "čekati; iščekivati"
     },
     {
-      "description_bh": "",
+      "description_bh": "Particip VIII glagolskog oblika.",
       "lemma": "مُنتَظِر",
-      "translation_bh": ""
+      "translation_bh": "koji čeka"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasivni particip IV oblika.",
       "lemma": "مُنظَر",
-      "translation_bh": ""
+      "translation_bh": "kome je data odgoda"
     },
     {
       "description_bh": "",
       "lemma": "ناظِرَة",
-      "translation_bh": ""
+      "translation_bh": "koja gleda"
     },
     {
       "description_bh": "",
       "lemma": "نَظْرَة",
-      "translation_bh": ""
+      "translation_bh": "pogled"
     },
     {
       "description_bh": "",
       "lemma": "نَظَر",
-      "translation_bh": ""
+      "translation_bh": "gledanje; pogled"
     }
   ],
   "root": "نظر",
-  "translation_bh": "",
+  "translation_bh": "gledati; čekati",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\n2:50: وَأَنتُمْ تَنظُرُونَ = „dok ste gledali“.",
       "lemma": "نَظَرَ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "تَنظُرُونَ",
-      "translation_bh": "",
+      "translation_bh": "gledate; gledali ste",
       "translation_en": "(were) looking"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)",
       "lemma": "ناظِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلنَّـٰظِرِينَ",
-      "translation_bh": "",
+      "translation_bh": "one koji gledaju",
       "translation_en": "(to) those who see (it).'"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nImperativ (zapovijed)",
       "lemma": "نَظَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱنظُرْنَا",
-      "translation_bh": "",
+      "translation_bh": "pogledaj nas! (pričekaj nas)",
       "translation_en": "Unzurna"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nPasiv, imperfekt (sadašnje / buduće vrijeme)\nUz لَا: „neće im se dati odgoda“.",
       "lemma": "يُنظَرُ",
       "occurrences": 6,
       "part_of_speech": "V",
       "text": "يُنظَرُونَ",
-      "translation_bh": "",
+      "translation_bh": "bit će im data odgoda",
       "translation_en": "will be reprieved"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\n2:210: هَلْ يَنظُرُونَ = „zar čekaju“; 7:198: „gledaju te“.",
       "lemma": "نَظَرَ",
       "occurrences": 19,
       "part_of_speech": "V",
       "text": "يَنظُرُونَ",
-      "translation_bh": "",
+      "translation_bh": "čekaju; gledaju",
       "translation_en": "they waiting"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)",
       "lemma": "نَظَرَ",
       "occurrences": 13,
       "part_of_speech": "V",
       "text": "فَٱنظُرْ",
-      "translation_bh": "",
+      "translation_bh": "pa pogledaj!",
       "translation_en": "Then look"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)",
       "lemma": "نَظَرَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "وَٱنظُرْ",
-      "translation_bh": "",
+      "translation_bh": "i pogledaj!",
       "translation_en": "and look"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nNominativ, neodređeno (tanvin)\n2:280: odgodu dužniku dok ne bude imao.",
       "lemma": "نَظِرَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "فَنَظِرَةٌ",
-      "translation_bh": "",
+      "translation_bh": "onda odgoda",
       "translation_en": "then postponement"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "نَظَرَ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "يَنظُرُ",
-      "translation_bh": "",
+      "translation_bh": "gleda; pogleda",
       "translation_en": "look"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "نَظَرَ",
       "occurrences": 5,
       "part_of_speech": "V",
       "text": "فَٱنظُرُوا۟",
-      "translation_bh": "",
+      "translation_bh": "pa pogledajte!",
       "translation_en": "and see"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = zamjenica „nas“, „naš“\nImperativ (zapovijed)",
       "lemma": "نَظَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَٱنظُرْنَا",
-      "translation_bh": "",
+      "translation_bh": "i pogledaj nas!",
       "translation_en": "and look (at) us"
     },
     {
-      "description_bh": "",
+      "description_bh": "Imperativ (zapovijed)",
       "lemma": "نَظَرَ",
       "occurrences": 10,
       "part_of_speech": "V",
       "text": "ٱنظُرْ",
-      "translation_bh": "",
+      "translation_bh": "pogledaj!",
       "translation_en": "See"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "نَظَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "ٱنظُرُوا۟",
-      "translation_bh": "",
+      "translation_bh": "pogledajte!",
       "translation_en": "see"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "نَظَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱنظُرُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "pogledajte!",
       "translation_en": "Look"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "يَنتَظِرُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱنتَظِرُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "čekajte!",
       "translation_en": "Wait"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nـُونَ = nastavak muške množine\nNominativ",
       "lemma": "مُنتَظِر",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "مُنتَظِرُونَ",
-      "translation_bh": "",
+      "translation_bh": "(mi) čekamo",
       "translation_en": "(are) those who wait"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنِى = zamjenica „mene“, „me“\nImperativ (zapovijed)",
       "lemma": "يُنظَرُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَنظِرْنِىٓ",
-      "translation_bh": "",
+      "translation_bh": "daj mi odgodu!",
       "translation_en": "Give me respite"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv",
       "lemma": "مُنظَر",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "ٱلْمُنظَرِينَ",
-      "translation_bh": "",
+      "translation_bh": "onih kojima je data odgoda",
       "translation_en": "the ones given respite"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "يَنتَظِرُ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "فَٱنتَظِرُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "pa čekajte!",
       "translation_en": "Then wait"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv",
       "lemma": "مُنتَظِر",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "ٱلْمُنتَظِرِينَ",
-      "translation_bh": "",
+      "translation_bh": "onih koji čekaju",
       "translation_en": "the ones who wait"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "نَظَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَٱنظُرُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i pogledajte!",
       "translation_en": "And see"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv",
       "lemma": "ناظِر",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "لِلنَّـٰظِرِينَ",
-      "translation_bh": "",
+      "translation_bh": "onima koji gledaju",
       "translation_en": "for the observers"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)",
       "lemma": "نَظَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَيَنظُرَ",
-      "translation_bh": "",
+      "translation_bh": "pa da vidi",
       "translation_en": "then see"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nJusiv (medžzum)\n7:143: „pokaži mi se da Te vidim“.",
       "lemma": "نَظَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَنظُرْ",
-      "translation_bh": "",
+      "translation_bh": "da pogledam",
       "translation_en": "(that) I may look"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)\nUz لَمْ: prošlo vrijeme.",
       "lemma": "نَظَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَنظُرُوا۟",
-      "translation_bh": "",
+      "translation_bh": "(zar nisu) pogledali",
       "translation_en": "they look"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nJusiv (medžzum)\nـِ na kraju je skraćena zamjenica ـِى („meni“).\nUz لَا: „i ne dajite mi odgode“.",
       "lemma": "يُنظَرُ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "تُنظِرُونِ",
-      "translation_bh": "",
+      "translation_bh": "(ne) dajte mi odgodu",
       "translation_en": "give me respite"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)",
       "lemma": "نَظَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَّظَرَ",
-      "translation_bh": "",
+      "translation_bh": "pogleda",
       "translation_en": "look"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nKonjunktiv (mensub)",
       "lemma": "نَظَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِنَنظُرَ",
-      "translation_bh": "",
+      "translation_bh": "da vidimo",
       "translation_en": "so that We may see"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يَنتَظِرُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَنتَظِرُونَ",
-      "translation_bh": "",
+      "translation_bh": "čekaju",
       "translation_en": "they wait"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "يَنتَظِرُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَٱنتَظِرُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "i čekajte!",
       "translation_en": "And wait"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)",
       "lemma": "نَظَرَ",
       "occurrences": 6,
       "part_of_speech": "V",
       "text": "فَيَنظُرُوا۟",
-      "translation_bh": "",
+      "translation_bh": "pa da vide",
       "translation_en": "and seen"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)\nAkuzativ",
       "lemma": "مُنظَر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُّنظَرِينَ",
-      "translation_bh": "",
+      "translation_bh": "kojima se daje odgoda",
       "translation_en": "given respite"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـنِى = zamjenica „mene“, „me“\nImperativ (zapovijed)",
       "lemma": "يُنظَرُ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "فَأَنظِرْنِىٓ",
-      "translation_bh": "",
+      "translation_bh": "pa mi daj odgodu!",
       "translation_en": "Then give me respite"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)",
       "lemma": "نَظَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "فَلْيَنظُرْ",
-      "translation_bh": "",
+      "translation_bh": "pa neka pogleda!",
       "translation_en": "and let him see"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nـُونَ = nastavak muške množine\nNominativ\n26:203: „hoće li nam se dati odgoda?“",
       "lemma": "مُنظَر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُنظَرُونَ",
-      "translation_bh": "",
+      "translation_bh": "(oni) kojima se daje odgoda",
       "translation_en": "(to be) reprieved"
     },
     {
-      "description_bh": "",
+      "description_bh": "سَ = čestica budućeg vremena („će“)\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "نَظَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "سَنَنظُرُ",
-      "translation_bh": "",
+      "translation_bh": "vidjet ćemo",
       "translation_en": "We will see"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)\nـِى = nastavak ženskog roda u imperativu.",
       "lemma": "نَظَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَٱنظُرِى",
-      "translation_bh": "",
+      "translation_bh": "pa razmisli! (ženi)",
       "translation_en": "so look"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nNominativ, neodređeno (tanvin)\n27:35: kraljica od Sabe čeka s čime će se izaslanici vratiti.",
       "lemma": "ناظِرَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "فَنَاظِرَةٌۢ",
-      "translation_bh": "",
+      "translation_bh": "pa ću vidjeti (sačekati)",
       "translation_en": "and see"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nJusiv (medžzum)",
       "lemma": "نَظَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَنظُرْ",
-      "translation_bh": "",
+      "translation_bh": "da vidimo",
       "translation_en": "we will see"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)",
       "lemma": "يَنتَظِرُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَٱنتَظِرْ",
-      "translation_bh": "",
+      "translation_bh": "i čekaj!",
       "translation_en": "and wait"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nـُونَ = nastavak muške množine\nNominativ",
       "lemma": "مُنتَظِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُّنتَظِرُونَ",
-      "translation_bh": "",
+      "translation_bh": "(mi) čekamo",
       "translation_en": "(are) waiting"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يَنتَظِرُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَنتَظِرُ ۖ",
-      "translation_bh": "",
+      "translation_bh": "čeka",
       "translation_en": "awaits"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِينَ = muška množina (akuzativ / genitiv)\nAkuzativ\n33:53: „ne čekajući da jelo bude gotovo“.",
       "lemma": "ناظِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نَـٰظِرِينَ",
-      "translation_bh": "",
+      "translation_bh": "čekajući",
       "translation_en": "awaiting"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme)",
       "lemma": "نَظَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَنَظَرَ",
-      "translation_bh": "",
+      "translation_bh": "pa je pogledao",
       "translation_en": "Then he glanced"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "نَظْرَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نَظْرَةًۭ",
-      "translation_bh": "",
+      "translation_bh": "pogled",
       "translation_en": "a glance"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)\nAkuzativ",
       "lemma": "مُنظَر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُنظَرِينَ",
-      "translation_bh": "",
+      "translation_bh": "kojima se daje odgoda",
       "translation_en": "given respite"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ\n47:20: „gledaju te pogledom onoga koga hvata smrtna nesvijest“.",
       "lemma": "نَظَر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نَظَرَ",
-      "translation_bh": "",
+      "translation_bh": "pogledom",
       "translation_en": "a look"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)\nUz لَمْ: prošlo vrijeme.",
       "lemma": "نَظَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَنظُرُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "(zar nisu) pogledali",
       "translation_en": "they look"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـنَا = zamjenica „nas“, „naš“\nImperativ (zapovijed)",
       "lemma": "نَظَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱنظُرُونَا",
-      "translation_bh": "",
+      "translation_bh": "sačekajte nas! (pogledajte nas)",
       "translation_en": "Wait for us"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nلْ / لِ = lam zapovijedi („neka“)\nتَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nJusiv (medžzum)",
       "lemma": "نَظَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَلْتَنظُرْ",
-      "translation_bh": "",
+      "translation_bh": "i neka pogleda",
       "translation_en": "and let look"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)",
       "lemma": "نَظَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَظَرَ",
-      "translation_bh": "",
+      "translation_bh": "pogleda",
       "translation_en": "he looked"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\n75:23: „u Gospodara svoga gledat će“.",
       "lemma": "ناظِرَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نَاظِرَةٌۭ",
-      "translation_bh": "",
+      "translation_bh": "gledat će (gledajući)",
       "translation_en": "looking"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)\nKesra na kraju je samo veza s narednim ٱ.",
       "lemma": "نَظَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "فَلْيَنظُرِ",
-      "translation_bh": "",
+      "translation_bh": "pa neka pogleda!",
       "translation_en": "Then let look"
     }
   ]

@@ -1,555 +1,555 @@
 {
-  "description_bh": "",
+  "description_bh": "Osnovno značenje: dragovoljno se pokoriti. Odatle: أَطَاعَ („pokoriti se“), ٱسْتَطَاعَ („moći“) i تَطَوَّعَ („dobrovoljno učiniti“).",
   "id": 86,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "V glagolski oblik (تَفَعَّلَ).",
       "lemma": "تَطَوَّعَ",
-      "translation_bh": ""
+      "translation_bh": "dobrovoljno učiniti (dobro djelo)"
     },
     {
-      "description_bh": "",
+      "description_bh": "X glagolski oblik (ٱسْتَفْعَلَ).",
       "lemma": "اسْتَطاعَ",
-      "translation_bh": ""
+      "translation_bh": "moći; biti u stanju"
     },
     {
-      "description_bh": "",
+      "description_bh": "IV glagolski oblik (أَفْعَلَ).",
       "lemma": "أَطاعَ",
-      "translation_bh": ""
+      "translation_bh": "pokoriti se; poslušati"
     },
     {
       "description_bh": "",
       "lemma": "طَوْع",
-      "translation_bh": ""
+      "translation_bh": "dragovoljnost"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasiv od أَطَاعَ.",
       "lemma": "يُطاعُ",
-      "translation_bh": ""
+      "translation_bh": "biti poslušan (da mu se pokoravaju)"
     },
     {
       "description_bh": "",
       "lemma": "طاعَة",
-      "translation_bh": ""
+      "translation_bh": "pokornost"
     },
     {
-      "description_bh": "",
+      "description_bh": "II glagolski oblik (فَعَّلَ).",
       "lemma": "طَوَّعَتْ",
-      "translation_bh": ""
+      "translation_bh": "navesti; učiniti lahkim"
     },
     {
-      "description_bh": "",
+      "description_bh": "Od مُتَطَوِّع: تَ je stopljeno sa ط.",
       "lemma": "مُطَّوِّع",
-      "translation_bh": ""
+      "translation_bh": "koji dobrovoljno daje"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip.",
       "lemma": "طائِع",
-      "translation_bh": ""
+      "translation_bh": "dragovoljan; poslušan"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasivni particip IV oblika.",
       "lemma": "مُطاع",
-      "translation_bh": ""
+      "translation_bh": "kome se pokoravaju"
     }
   ],
   "root": "طوع",
-  "translation_bh": "",
+  "translation_bh": "pokornost; moći",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)\nIza مَن perfekt ima uvjetno značenje.",
       "lemma": "تَطَوَّعَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "تَطَوَّعَ",
-      "translation_bh": "",
+      "translation_bh": "dobrovoljno učini",
       "translation_en": "voluntarily does"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\n2:217: „ako budu mogli“; 51:45: „nisu mogli“.",
       "lemma": "اسْتَطاعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱسْتَطَـٰعُوا۟ ۚ",
-      "translation_bh": "",
+      "translation_bh": "budu mogli; mogli su",
       "translation_en": "they are able"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "اسْتَطاعَ",
       "occurrences": 15,
       "part_of_speech": "V",
       "text": "يَسْتَطِيعُونَ",
-      "translation_bh": "",
+      "translation_bh": "mogu",
       "translation_en": "they are able"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nImperfekt (sadašnje / buduće vrijeme)\n5:112: هَلْ يَسْتَطِيعُ رَبُّكَ = „može li Gospodar tvoj“.",
       "lemma": "اسْتَطاعَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يَسْتَطِيعُ",
-      "translation_bh": "",
+      "translation_bh": "može",
       "translation_en": "capable"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)\n2:285: سَمِعْنَا وَأَطَعْنَا = „čujemo i pokoravamo se“.",
       "lemma": "أَطاعَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "وَأَطَعْنَا ۖ",
-      "translation_bh": "",
+      "translation_bh": "i pokoravamo se",
       "translation_en": "and we obeyed"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "أَطاعَ",
       "occurrences": 5,
       "part_of_speech": "V",
       "text": "أَطِيعُوا۟",
-      "translation_bh": "",
+      "translation_bh": "pokoravajte se!",
       "translation_en": "Obey"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nImperativ (zapovijed)\nـنِ na kraju je skraćena zamjenica ـنِى („meni“).",
       "lemma": "أَطاعَ",
       "occurrences": 11,
       "part_of_speech": "V",
       "text": "وَأَطِيعُونِ",
-      "translation_bh": "",
+      "translation_bh": "i budite mi poslušni!",
       "translation_en": "and obey me"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n3:83: طَوْعًا وَكَرْهًا = „milom ili silom“.",
       "lemma": "طَوْع",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "طَوْعًۭا",
-      "translation_bh": "",
+      "translation_bh": "dragovoljno",
       "translation_en": "willingly"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nPerfekt (prošlo vrijeme)\n3:97: „ko je u mogućnosti (ići na hadždž)“.",
       "lemma": "اسْتَطاعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱسْتَطَاعَ",
-      "translation_bh": "",
+      "translation_bh": "je u mogućnosti; može",
       "translation_en": "is able"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)",
       "lemma": "أَطاعَ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "تُطِيعُوا۟",
-      "translation_bh": "",
+      "translation_bh": "poslušate; pokorite se",
       "translation_en": "you obey"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "أَطاعَ",
       "occurrences": 13,
       "part_of_speech": "V",
       "text": "وَأَطِيعُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i pokoravajte se!",
       "translation_en": "And obey"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـنَا = zamjenica „nas“, „naš“\nPerfekt (prošlo vrijeme)\nUz لَوْ: „da su nas poslušali“.",
       "lemma": "أَطاعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَطَاعُونَا",
-      "translation_bh": "",
+      "translation_bh": "su nas poslušali",
       "translation_en": "they (had) obeyed us"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)\nKesra na kraju je samo veza s narednim ٱ.",
       "lemma": "أَطاعَ",
       "occurrences": 6,
       "part_of_speech": "V",
       "text": "يُطِعِ",
-      "translation_bh": "",
+      "translation_bh": "(ko) se pokorava",
       "translation_en": "obeys"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nJusiv (medžzum)\nUz لَمْ.",
       "lemma": "اسْتَطاعَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يَسْتَطِعْ",
-      "translation_bh": "",
+      "translation_bh": "(ko ne) može",
       "translation_en": "able to"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَ = nastavak ženske množine\nـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
       "lemma": "أَطاعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَطَعْنَكُمْ",
-      "translation_bh": "",
+      "translation_bh": "(ako) vam budu poslušne",
       "translation_en": "they obey you"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)\n2:285: سَمِعْنَا وَأَطَعْنَا = „čujemo i pokoravamo se“.",
       "lemma": "أَطاعَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "وَأَطَعْنَا",
-      "translation_bh": "",
+      "translation_bh": "i pokoravamo se",
       "translation_en": "and we obey[ed]"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nPasiv, konjunktiv (mensub)",
       "lemma": "يُطاعُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِيُطَاعَ",
-      "translation_bh": "",
+      "translation_bh": "da mu se pokoravaju",
       "translation_en": "to be obeyed"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)",
       "lemma": "أَطاعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَطَاعَ",
-      "translation_bh": "",
+      "translation_bh": "pokorio se",
       "translation_en": "he obeyed"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "طاعَة",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "طَاعَةٌۭ",
-      "translation_bh": "",
+      "translation_bh": "pokornost",
       "translation_en": "(We pledge) obedience"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)\nUz لَن.",
       "lemma": "اسْتَطاعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَسْتَطِيعُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "(nećete) moći",
       "translation_en": "will you be able"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)\n5:30: „duša ga njegova navede da ubije brata“.",
       "lemma": "طَوَّعَتْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَطَوَّعَتْ",
-      "translation_bh": "",
+      "translation_bh": "pa ga navede",
       "translation_en": "Then prompted"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـتَ = „ti“ (m. r., perfekt)\nPerfekt (prošlo vrijeme)\nUz إِنْ: „ako možeš“.",
       "lemma": "اسْتَطاعَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "ٱسْتَطَعْتَ",
-      "translation_bh": "",
+      "translation_bh": "možeš",
       "translation_en": "you are able"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nJusiv (medžzum)",
       "lemma": "أَطاعَ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "تُطِعْ",
-      "translation_bh": "",
+      "translation_bh": "poslušaš; (ne) slušaj",
       "translation_en": "you obey"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = „vi“ (perfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)\nIspred zamjenice dodaje se و (تُمُو).",
       "lemma": "أَطاعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَطَعْتُمُوهُمْ",
-      "translation_bh": "",
+      "translation_bh": "(ako) ih poslušate",
       "translation_en": "you obey them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "اسْتَطاعَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "ٱسْتَطَعْتُم",
-      "translation_bh": "",
+      "translation_bh": "možete",
       "translation_en": "you able (to)"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)\n9:42: لَوِ ٱسْتَطَعْنَا = „da smo mogli“.",
       "lemma": "اسْتَطاعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱسْتَطَعْنَا",
-      "translation_bh": "",
+      "translation_bh": "smo mogli",
       "translation_en": "we were able"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n3:83: طَوْعًا وَكَرْهًا = „milom ili silom“.",
       "lemma": "طَوْع",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "طَوْعًا",
-      "translation_bh": "",
+      "translation_bh": "dragovoljno",
       "translation_en": "willingly"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَطاعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيُطِيعُونَ",
-      "translation_bh": "",
+      "translation_bh": "i pokoravaju se",
       "translation_en": "and they obey"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)\nAkuzativ",
       "lemma": "مُطَّوِّع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْمُطَّوِّعِينَ",
-      "translation_bh": "",
+      "translation_bh": "one koji dobrovoljno daju",
       "translation_en": "the ones who give willingly"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـتُ = „ja“ (perfekt)\nPerfekt (prošlo vrijeme)\n11:88: مَا ٱسْتَطَعْتُ = „koliko god mogu“.",
       "lemma": "اسْتَطاعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱسْتَطَعْتُ ۚ",
-      "translation_bh": "",
+      "translation_bh": "(koliko) mogu",
       "translation_en": "as much as I am able"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nKonjunktiv (mensub)",
       "lemma": "اسْتَطاعَ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "تَسْتَطِيعَ",
-      "translation_bh": "",
+      "translation_bh": "(nećeš) moći",
       "translation_en": "you will be able"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nJusiv (medžzum)\nUz لَمْ: prošlo vrijeme.",
       "lemma": "اسْتَطاعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَسْتَطِع",
-      "translation_bh": "",
+      "translation_bh": "(nisi) mogao",
       "translation_en": "you were able"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nJusiv (medžzum)\nSkraćen oblik od تَسْتَطِع (ispalo تَ iz X oblika).",
       "lemma": "اسْتَطاعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَسْطِع",
-      "translation_bh": "",
+      "translation_bh": "(nisi) mogao",
       "translation_en": "you were able"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nSkraćen oblik od ٱسْتَطَاعُوا (ispalo تَ).",
       "lemma": "اسْتَطاعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱسْطَـٰعُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "(nisu) mogli",
       "translation_en": "they were able"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\n2:217: „ako budu mogli“; 51:45: „nisu mogli“.",
       "lemma": "اسْتَطاعَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "ٱسْتَطَـٰعُوا۟",
-      "translation_bh": "",
+      "translation_bh": "budu mogli; mogli su",
       "translation_en": "they were able"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "أَطاعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَأَطِيعُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "i pokoravajte se!",
       "translation_en": "and obey"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَطاعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَطَعْتُم",
-      "translation_bh": "",
+      "translation_bh": "(ako) poslušate",
       "translation_en": "you obey"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)\n2:285: سَمِعْنَا وَأَطَعْنَا = „čujemo i pokoravamo se“.",
       "lemma": "أَطاعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَأَطَعْنَا ۚ",
-      "translation_bh": "",
+      "translation_bh": "i pokoravamo se",
       "translation_en": "and we obey"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nJusiv (medžzum)",
       "lemma": "أَطاعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُطِيعُوهُ",
-      "translation_bh": "",
+      "translation_bh": "mu budete poslušni",
       "translation_en": "you obey him"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "اسْتَطاعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَسْتَطِيعُونَ",
-      "translation_bh": "",
+      "translation_bh": "(ne) možete",
       "translation_en": "you are able"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nJusiv (medžzum)\nKesra na kraju je samo veza s narednim ٱ.",
       "lemma": "أَطاعَ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "تُطِعِ",
-      "translation_bh": "",
+      "translation_bh": "(ne) slušaj",
       "translation_en": "obey"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)",
       "lemma": "أَطاعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُطِيعُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "poslušate; pokorite se",
       "translation_en": "obey"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـهُمَا = zamjenica „njih dvoje“, „njihov“\nJusiv (medžzum)",
       "lemma": "أَطاعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُطِعْهُمَآ ۚ",
-      "translation_bh": "",
+      "translation_bh": "(ne) slušaj ih dvoje",
       "translation_en": "obey both of them"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـهُمَا = zamjenica „njih dvoje“, „njihov“\nJusiv (medžzum)",
       "lemma": "أَطاعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُطِعْهُمَا ۖ",
-      "translation_bh": "",
+      "translation_bh": "(ne) slušaj ih dvoje",
       "translation_en": "obey both of them"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَ = nastavak ženske množine\nImperativ (zapovijed)",
       "lemma": "أَطاعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَأَطِعْنَ",
-      "translation_bh": "",
+      "translation_bh": "i pokoravajte se! (ženama)",
       "translation_en": "and obey"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)\n33:66: „kamo sreće da smo poslušali“.",
       "lemma": "أَطاعَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "أَطَعْنَا",
-      "translation_bh": "",
+      "translation_bh": "smo poslušali",
       "translation_en": "we (had) obeyed"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nPasiv, imperfekt (sadašnje / buduće vrijeme)\n40:18: zagovornik koji bi bio uslišan.",
       "lemma": "يُطاعُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُطَاعُ",
-      "translation_bh": "",
+      "translation_bh": "koji bude poslušan",
       "translation_en": "(who) is obeyed"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِينَ = muška množina (akuzativ / genitiv)\nAkuzativ",
       "lemma": "طائِع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "طَآئِعِينَ",
-      "translation_bh": "",
+      "translation_bh": "dragovoljno (poslušni)",
       "translation_en": "willingly"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
       "lemma": "أَطاعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَأَطَاعُوهُ ۚ",
-      "translation_bh": "",
+      "translation_bh": "pa su ga poslušali",
       "translation_en": "and they obeyed him"
     },
     {
-      "description_bh": "",
+      "description_bh": "سَ = čestica budućeg vremena („će“)\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـكُمْ = zamjenica „vas“, „vaš“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَطاعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "سَنُطِيعُكُمْ",
-      "translation_bh": "",
+      "translation_bh": "poslušat ćemo vas",
       "translation_en": "We will obey you"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nImperfekt (sadašnje / buduće vrijeme)\nUz لَوْ: „da vas sluša“.",
       "lemma": "أَطاعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُطِيعُكُمْ",
-      "translation_bh": "",
+      "translation_bh": "bi vas poslušao",
       "translation_en": "he were to obey you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "اسْتَطاعَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "ٱسْتَطَعْتُمْ",
-      "translation_bh": "",
+      "translation_bh": "možete",
       "translation_en": "you are able"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)\n59:11: uz لَا: „nikome se nećemo pokoriti“.",
       "lemma": "أَطاعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نُطِيعُ",
-      "translation_bh": "",
+      "translation_bh": "poslušat ćemo",
       "translation_en": "we will obey"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nGenitiv, neodređeno (tanvin)\n81:21: odnosi se na Džibrila.",
       "lemma": "مُطاع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُّطَاعٍۢ",
-      "translation_bh": "",
+      "translation_bh": "kome se pokoravaju",
       "translation_en": "One to be obeyed"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nJusiv (medžzum)",
       "lemma": "أَطاعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُطِعْهُ",
-      "translation_bh": "",
+      "translation_bh": "(ne) slušaj ga",
       "translation_en": "obey him"
     }
   ]

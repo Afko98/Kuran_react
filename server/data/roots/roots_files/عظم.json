@@ -1,238 +1,238 @@
 {
-  "description_bh": "",
+  "description_bh": "Osnovno značenje: veličina (عَظِيم = „velik“). Od istih slova je i عَظْم („kost“).",
   "id": 87,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "ٱلْعَظِيم je jedno od Allahovih imena.",
       "lemma": "عَظِيم",
-      "translation_bh": ""
+      "translation_bh": "velik; golem; veličanstven"
     },
     {
-      "description_bh": "",
+      "description_bh": "Množina od عَظْم.",
       "lemma": "عِظام",
-      "translation_bh": ""
+      "translation_bh": "kosti"
     },
     {
       "description_bh": "",
       "lemma": "عَظْم",
-      "translation_bh": ""
+      "translation_bh": "kost"
     },
     {
-      "description_bh": "",
+      "description_bh": "Komparativ.",
       "lemma": "أَعْظَم",
-      "translation_bh": ""
+      "translation_bh": "veći"
     },
     {
-      "description_bh": "",
+      "description_bh": "II glagolski oblik (فَعَّلَ).",
       "lemma": "يُعَظِّمْ",
-      "translation_bh": ""
+      "translation_bh": "veličati; poštovati"
     },
     {
-      "description_bh": "",
+      "description_bh": "IV glagolski oblik (أَفْعَلَ).",
       "lemma": "يُعْظِمْ",
-      "translation_bh": ""
+      "translation_bh": "uvećati"
     }
   ],
   "root": "عظم",
-  "translation_bh": "",
+  "translation_bh": "veličina; kost",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "عَظِيم",
       "occurrences": 23,
       "part_of_speech": "N",
       "text": "عَظِيمٌۭ",
-      "translation_bh": "",
+      "translation_bh": "velik; golem",
       "translation_en": "great"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "عَظِيم",
       "occurrences": 18,
       "part_of_speech": "N",
       "text": "ٱلْعَظِيمِ",
-      "translation_bh": "",
+      "translation_bh": "velikog; Veličanstvenog",
       "translation_en": "[the] Great"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "عَظِيم",
       "occurrences": 16,
       "part_of_speech": "N",
       "text": "ٱلْعَظِيمُ",
-      "translation_bh": "",
+      "translation_bh": "Veličanstveni; veliki",
       "translation_en": "the Most Great"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "عِظام",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْعِظَامِ",
-      "translation_bh": "",
+      "translation_bh": "kosti",
       "translation_en": "the bones"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "عَظِيم",
       "occurrences": 8,
       "part_of_speech": "N",
       "text": "عَظِيمٌ",
-      "translation_bh": "",
+      "translation_bh": "velik; golem",
       "translation_en": "great"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "عَظِيم",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "عَظِيمٍ",
-      "translation_bh": "",
+      "translation_bh": "velikog; strašnog",
       "translation_en": "great"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "عَظِيم",
       "occurrences": 17,
       "part_of_speech": "N",
       "text": "عَظِيمًۭا",
-      "translation_bh": "",
+      "translation_bh": "veliku; golemu",
       "translation_en": "great"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "عَظِيم",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "عَظِيمًا",
-      "translation_bh": "",
+      "translation_bh": "veliku; golemu",
       "translation_en": "tremendous"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "عَظِيم",
       "occurrences": 14,
       "part_of_speech": "N",
       "text": "عَظِيمٍۢ",
-      "translation_bh": "",
+      "translation_bh": "velikog; strašnog",
       "translation_en": "Mighty"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)\n6:146: loj pomiješan s kostima.",
       "lemma": "عَظْم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِعَظْمٍۢ ۚ",
-      "translation_bh": "",
+      "translation_bh": "s kosti",
       "translation_en": "with the bone"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ",
       "lemma": "أَعْظَم",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "أَعْظَمُ",
-      "translation_bh": "",
+      "translation_bh": "veći",
       "translation_en": "(are) greater"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "عَظِيم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْعَظِيمَ",
-      "translation_bh": "",
+      "translation_bh": "veličanstveni (veličanstvenog)",
       "translation_en": "Great"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "عِظام",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "عِظَـٰمًۭا",
-      "translation_bh": "",
+      "translation_bh": "kosti",
       "translation_en": "bones"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ\n19:4: وَهَنَ ٱلْعَظْمُ مِنِّى = „kosti su mi oslabile“.",
       "lemma": "عَظْم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْعَظْمُ",
-      "translation_bh": "",
+      "translation_bh": "kost (kosti)",
       "translation_en": "my bones"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)",
       "lemma": "يُعَظِّمْ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يُعَظِّمْ",
-      "translation_bh": "",
+      "translation_bh": "(ko) poštuje",
       "translation_en": "honors"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "عِظام",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْعِظَـٰمَ",
-      "translation_bh": "",
+      "translation_bh": "kosti",
       "translation_en": "the bones"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ, neodređeno (tanvin)",
       "lemma": "عِظام",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "وَعِظَـٰمًا",
-      "translation_bh": "",
+      "translation_bh": "i kosti",
       "translation_en": "and bones"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "عَظِيم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْعَظِيمِ ۩‏",
-      "translation_bh": "",
+      "translation_bh": "veličanstvenog",
       "translation_en": "the Great"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "عَظِيم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عَظِيمًۢا",
-      "translation_bh": "",
+      "translation_bh": "veliku; golemu",
       "translation_en": "great"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)",
       "lemma": "يُعْظِمْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيُعْظِمْ",
-      "translation_bh": "",
+      "translation_bh": "i uveća",
       "translation_en": "and make great"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ",
       "lemma": "أَعْظَم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَأَعْظَمَ",
-      "translation_bh": "",
+      "translation_bh": "i veće",
       "translation_en": "and greater"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
       "lemma": "عِظام",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عِظَامَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "njegove kosti",
       "translation_en": "his bones"
     }
   ]

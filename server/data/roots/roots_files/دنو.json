@@ -1,161 +1,161 @@
 {
-  "description_bh": "",
+  "description_bh": "Osnovno značenje: primaći se, biti blizak. Odatle: ٱلدُّنْيَا („najbliži, ovaj svijet“).",
   "id": 80,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "Komparativ / superlativ.",
       "lemma": "أَدْنَى",
-      "translation_bh": ""
+      "translation_bh": "bliži; niži; manji"
     },
     {
-      "description_bh": "",
+      "description_bh": "Ženski rod od أَدْنَى: „bliži (život)“.",
       "lemma": "دُنْيا",
-      "translation_bh": ""
+      "translation_bh": "ovaj svijet"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip, ženski rod.",
       "lemma": "دانِيَة",
-      "translation_bh": ""
+      "translation_bh": "nisko spušten; na dohvat"
     },
     {
-      "description_bh": "",
+      "description_bh": "IV oblik (أَدْنَى): „primaći, spustiti uza se“.",
       "lemma": "دَنا",
-      "translation_bh": ""
+      "translation_bh": "primaći se"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip.",
       "lemma": "دان",
-      "translation_bh": ""
+      "translation_bh": "blizu; na dohvat"
     }
   ],
   "root": "دنو",
-  "translation_bh": "",
+  "translation_bh": "biti blizu; niži",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "Komparativ.\n2:61: „(ono što je) gore, manje vrijedno“; 4:3: „bliže (da ne učinite nepravdu)“; 53:9: „ili bliže“.",
       "lemma": "أَدْنَى",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "أَدْنَىٰ",
-      "translation_bh": "",
+      "translation_bh": "niže; bliže; prikladnije",
       "translation_en": "(is) inferior"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nٱلْحَيَوٰةُ ٱلدُّنْيَا = „život na ovom svijetu“.",
       "lemma": "دُنْيا",
       "occurrences": 16,
       "part_of_speech": "N",
       "text": "ٱلدُّنْيَا ۖ",
-      "translation_bh": "",
+      "translation_bh": "ovog svijeta; ovaj svijet",
       "translation_en": "(of) the world"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nٱلْحَيَوٰةُ ٱلدُّنْيَا = „život na ovom svijetu“.",
       "lemma": "دُنْيا",
       "occurrences": 87,
       "part_of_speech": "N",
       "text": "ٱلدُّنْيَا",
-      "translation_bh": "",
+      "translation_bh": "ovog svijeta; ovaj svijet",
       "translation_en": "(of) the world"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\n2:282: „i da ne biste lahko posumnjali“ (bliže tome).",
       "lemma": "أَدْنَى",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَأَدْنَىٰٓ",
-      "translation_bh": "",
+      "translation_bh": "i bliže",
       "translation_en": "and nearer"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nٱلْحَيَوٰةُ ٱلدُّنْيَا = „život na ovom svijetu“.",
       "lemma": "دُنْيا",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "ٱلدُّنْيَآ",
-      "translation_bh": "",
+      "translation_bh": "ovog svijeta; ovaj svijet",
       "translation_en": "(of) the world"
     },
     {
-      "description_bh": "",
+      "description_bh": "Komparativ.\n2:61: „(ono što je) gore, manje vrijedno“; 4:3: „bliže (da ne učinite nepravdu)“; 53:9: „ili bliže“.",
       "lemma": "أَدْنَى",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "أَدْنَىٰٓ",
-      "translation_bh": "",
+      "translation_bh": "niže; bliže; prikladnije",
       "translation_en": "(is) more appropriate"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nٱلْحَيَوٰةُ ٱلدُّنْيَا = „život na ovom svijetu“.",
       "lemma": "دُنْيا",
       "occurrences": 7,
       "part_of_speech": "N",
       "text": "ٱلدُّنْيَا ۚ",
-      "translation_bh": "",
+      "translation_bh": "ovog svijeta; ovaj svijet",
       "translation_en": "(of) the world"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "دانِيَة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "دَانِيَةٌۭ",
-      "translation_bh": "",
+      "translation_bh": "koji su nisko (na dohvat)",
       "translation_en": "hanging low"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\n7:169: „ovog prolaznog svijeta“; 32:21: ٱلْعَذَابِ ٱلْأَدْنَىٰ = „bliža kazna“ (na ovom svijetu).",
       "lemma": "أَدْنَى",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْأَدْنَىٰ",
-      "translation_bh": "",
+      "translation_bh": "bližeg (ovog svijeta)",
       "translation_en": "the lower (life)"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv\n30:3: فِىٓ أَدْنَى ٱلْأَرْضِ = „u obližnjoj zemlji“.",
       "lemma": "أَدْنَى",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَدْنَى",
-      "translation_bh": "",
+      "translation_bh": "najbližem",
       "translation_en": "(the) nearest"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـنَ = nastavak ženske množine\nImperfekt (sadašnje / buduće vrijeme)\n33:59: „neka spuste ogrtače niza se“.",
       "lemma": "دَنا",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُدْنِينَ",
-      "translation_bh": "",
+      "translation_bh": "neka spuste (uza se)",
       "translation_en": "to draw"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)",
       "lemma": "دَنا",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "دَنَا",
-      "translation_bh": "",
+      "translation_bh": "primakao se",
       "translation_en": "he approached"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\nKrajnje ي je ispalo, ostao je kesratan.",
       "lemma": "دان",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "دَانٍۢ",
-      "translation_bh": "",
+      "translation_bh": "blizu; na dohvat ruke",
       "translation_en": "(is) near"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ, neodređeno (tanvin)\n76:14: „a hladovine njegove bit će im blizu“.",
       "lemma": "دانِيَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَدَانِيَةً",
-      "translation_bh": "",
+      "translation_bh": "i blizu (spuštene nad njima)",
       "translation_en": "And near"
     }
   ]

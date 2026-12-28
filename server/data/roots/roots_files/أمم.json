@@ -1,526 +1,526 @@
 {
-  "description_bh": "",
+  "description_bh": "Osnovno značenje: izvorište; ono čemu se teži. Odatle: أُمّ („majka“), أُمَّة („zajednica“), إِمَام („predvodnik“), أَمَام („ispred“) i أُمِّيّ („nepismen“).",
   "id": 98,
   "lemmas": [
     {
       "description_bh": "",
       "lemma": "أُمِّيّ",
-      "translation_bh": ""
+      "translation_bh": "nepismen; (koji nema Knjigu)"
     },
     {
-      "description_bh": "",
+      "description_bh": "Množina: أَئِمَّة.",
       "lemma": "إِمام",
-      "translation_bh": ""
+      "translation_bh": "predvodnik; uzor"
     },
     {
-      "description_bh": "",
+      "description_bh": "Množina: أُمَم.",
       "lemma": "أُمَّة",
-      "translation_bh": ""
+      "translation_bh": "zajednica; narod; (i) vrijeme"
     },
     {
-      "description_bh": "",
+      "description_bh": "Množina: أُمَّهَـٰت.",
       "lemma": "أُمّ",
-      "translation_bh": ""
+      "translation_bh": "majka; osnova"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip.",
       "lemma": "آمّ",
-      "translation_bh": ""
+      "translation_bh": "koji ide (ka nečemu)"
     },
     {
       "description_bh": "",
       "lemma": "أَمام",
-      "translation_bh": ""
+      "translation_bh": "ispred"
     }
   ],
   "root": "أمم",
-  "translation_bh": "",
+  "translation_bh": "majka; zajednica; predvodnik",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "ـُونَ = nastavak muške množine\nNominativ",
       "lemma": "أُمِّيّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أُمِّيُّونَ",
-      "translation_bh": "",
+      "translation_bh": "nepismeni",
       "translation_en": "(are) unlettered ones"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "إِمام",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "إِمَامًۭا ۖ",
-      "translation_bh": "",
+      "translation_bh": "predvodnikom; uzorom",
       "translation_en": "a leader"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n2:128: „zajednicu“; 16:120: Ibrahim je bio „uzor (predvodnik)“.",
       "lemma": "أُمَّة",
       "occurrences": 14,
       "part_of_speech": "N",
       "text": "أُمَّةًۭ",
-      "translation_bh": "",
+      "translation_bh": "zajednicu; uzor",
       "translation_en": "a community"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "أُمَّة",
       "occurrences": 9,
       "part_of_speech": "N",
       "text": "أُمَّةٌۭ",
-      "translation_bh": "",
+      "translation_bh": "zajednica",
       "translation_en": "(was) a community"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ\n3:7: أُمُّ ٱلْكِتَـٰبِ = „osnova Knjige“.",
       "lemma": "أُمّ",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "أُمُّ",
-      "translation_bh": "",
+      "translation_bh": "osnova (majka)",
       "translation_en": "the foundation"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv",
       "lemma": "أُمِّيّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلْأُمِّيِّـۧنَ",
-      "translation_bh": "",
+      "translation_bh": "i nepismenima (Arapima)",
       "translation_en": "and the unlettered people"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv",
       "lemma": "أُمِّيّ",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْأُمِّيِّـۧنَ",
-      "translation_bh": "",
+      "translation_bh": "nepismenih (Arapa)",
       "translation_en": "the unlettered people"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\n11:8: „do određenog vremena“; 12:45: „nakon dugo vremena“.",
       "lemma": "أُمَّة",
       "occurrences": 8,
       "part_of_speech": "N",
       "text": "أُمَّةٍ",
-      "translation_bh": "",
+      "translation_bh": "zajednice; vremena",
       "translation_en": "(of) people"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nلِ = prijedlog „za“, „radi“, „pripada“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "أُمّ",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "فَلِأُمِّهِ",
-      "translation_bh": "",
+      "translation_bh": "onda njegovoj majci",
       "translation_en": "then for his mother"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَات = ženski nastavak za množinu\nـكُمْ = zamjenica „vas“, „vaš“\nNominativ",
       "lemma": "أُمّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أُمَّهَـٰتُكُمْ",
-      "translation_bh": "",
+      "translation_bh": "vaše majke",
       "translation_en": "(are) your mothers"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـَات = ženski nastavak za množinu\nـكُمْ = zamjenica „vas“, „vaš“\nNominativ\n4:23: majke po mlijeku (dojilje).",
       "lemma": "أُمّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَأُمَّهَـٰتُكُمُ",
-      "translation_bh": "",
+      "translation_bh": "i vaše majke",
       "translation_en": "and (the) mothers"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـَات = ženski nastavak za množinu\nNominativ",
       "lemma": "أُمّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَأُمَّهَـٰتُ",
-      "translation_bh": "",
+      "translation_bh": "i majke",
       "translation_en": "and mothers"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\n11:8: „do određenog vremena“; 12:45: „nakon dugo vremena“.",
       "lemma": "أُمَّة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "أُمَّةٍۭ",
-      "translation_bh": "",
+      "translation_bh": "zajednice; vremena",
       "translation_en": "nation"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِينَ = muška množina (akuzativ / genitiv)\nAkuzativ\n5:2: oni koji idu ka Svetom hramu.",
       "lemma": "آمّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ءَآمِّينَ",
-      "translation_bh": "",
+      "translation_bh": "one koji idu (ka)",
       "translation_en": "(those) coming"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
       "lemma": "أُمّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَأُمَّهُۥ",
-      "translation_bh": "",
+      "translation_bh": "i majku njegovu",
       "translation_en": "and his mother"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ",
       "lemma": "أُمّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَأُمُّهُۥ",
-      "translation_bh": "",
+      "translation_bh": "a majka njegova",
       "translation_en": "And his mother"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـِى = zamjenica „moj“",
       "lemma": "أُمّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَأُمِّىَ",
-      "translation_bh": "",
+      "translation_bh": "i moju majku",
       "translation_en": "and my mother"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "أُمَّة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أُمَمٌ",
-      "translation_bh": "",
+      "translation_bh": "zajednice",
       "translation_en": "(are) communities"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "أُمَّة",
       "occurrences": 6,
       "part_of_speech": "N",
       "text": "أُمَمٍۢ",
-      "translation_bh": "",
+      "translation_bh": "zajednicama",
       "translation_en": "nations"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ\nأُمَّ ٱلْقُرَىٰ = Mekka.",
       "lemma": "أُمّ",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "أُمَّ",
-      "translation_bh": "",
+      "translation_bh": "Majku (gradova); osnovu",
       "translation_en": "(the) mother"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "أُمِّيّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْأُمِّىَّ",
-      "translation_bh": "",
+      "translation_bh": "nepismenog",
       "translation_en": "the unlettered"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "أُمِّيّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْأُمِّىِّ",
-      "translation_bh": "",
+      "translation_bh": "nepismenog",
       "translation_en": "the unlettered"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "أُمَّة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أُمَمًۭا ۚ",
-      "translation_bh": "",
+      "translation_bh": "(na) zajednice",
       "translation_en": "(as) communities"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "أُمَّة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أُمَمًۭا ۖ",
-      "translation_bh": "",
+      "translation_bh": "(na) zajednice",
       "translation_en": "(as) nations"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ",
       "lemma": "إِمام",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَئِمَّةَ",
-      "translation_bh": "",
+      "translation_bh": "vođe (predvodnike)",
       "translation_en": "the leaders"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\n11:8: „do određenog vremena“; 12:45: „nakon dugo vremena“.",
       "lemma": "أُمَّة",
       "occurrences": 14,
       "part_of_speech": "N",
       "text": "أُمَّةٍۢ",
-      "translation_bh": "",
+      "translation_bh": "zajednice; vremena",
       "translation_en": "nation"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "إِمام",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "إِمَامًۭا",
-      "translation_bh": "",
+      "translation_bh": "predvodnikom; uzorom",
       "translation_en": "(as) a guide"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nNominativ, neodređeno (tanvin)",
       "lemma": "أُمَّة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَأُمَمٌۭ",
-      "translation_bh": "",
+      "translation_bh": "a (neke) zajednice",
       "translation_en": "But (to other) nations"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "أُمَّة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "أُمَمٌۭ",
-      "translation_bh": "",
+      "translation_bh": "zajednice",
       "translation_en": "nations"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nبِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)\n15:79: إِمَام ovdje znači „put“.",
       "lemma": "إِمام",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لَبِإِمَامٍۢ",
-      "translation_bh": "",
+      "translation_bh": "doista na (jasnom) putu",
       "translation_en": "(were) on a highway"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَات = ženski nastavak za množinu\nـكُمْ = zamjenica „vas“, „vaš“\nGenitiv",
       "lemma": "أُمّ",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "أُمَّهَـٰتِكُمْ",
-      "translation_bh": "",
+      "translation_bh": "vaših majki",
       "translation_en": "(of) your mothers"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "أُمَّة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أُمَّةٌ",
-      "translation_bh": "",
+      "translation_bh": "zajednica",
       "translation_en": "a community"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\n11:8: „do određenog vremena“; 12:45: „nakon dugo vremena“.",
       "lemma": "أُمَّة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أُمَّةٍ ۚ",
-      "translation_bh": "",
+      "translation_bh": "zajednice; vremena",
       "translation_en": "(another) community"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv\n17:71: tumači se kao predvodnik ili knjiga djela.",
       "lemma": "إِمام",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِإِمَـٰمِهِمْ ۖ",
-      "translation_bh": "",
+      "translation_bh": "s njihovim predvodnikom (knjigom)",
       "translation_en": "with their record"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكِ = zamjenica „tebe“, „tvoj“ (ž. r.)\nNominativ",
       "lemma": "أُمّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أُمُّكِ",
-      "translation_bh": "",
+      "translation_bh": "majka tvoja (ženi)",
       "translation_en": "your mother"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nGenitiv",
       "lemma": "أُمّ",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "أُمِّكَ",
-      "translation_bh": "",
+      "translation_bh": "majci tvojoj",
       "translation_en": "your mother"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "إِمام",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "أَئِمَّةًۭ",
-      "translation_bh": "",
+      "translation_bh": "predvodnicima",
       "translation_en": "leaders"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nNominativ",
       "lemma": "أُمَّة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "أُمَّتُكُمْ",
-      "translation_bh": "",
+      "translation_bh": "vaša zajednica (vjera)",
       "translation_en": "(is) your religion "
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
       "lemma": "أُمّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَأُمَّهُۥٓ",
-      "translation_bh": "",
+      "translation_bh": "i majku njegovu",
       "translation_en": "and his mother"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "إِمام",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "إِمَامًا",
-      "translation_bh": "",
+      "translation_bh": "predvodnikom; uzorom",
       "translation_en": "a leader"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv\n28:7: „Musaovoj majci“; 43:4: أُمِّ ٱلْكِتَـٰبِ = „u glavnoj Knjizi“.",
       "lemma": "أُمّ",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "أُمِّ",
-      "translation_bh": "",
+      "translation_bh": "majci; Majci (Knjige)",
       "translation_en": "(the) mother"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "أُمّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أُمِّهِۦ",
-      "translation_bh": "",
+      "translation_bh": "majci njegovoj",
       "translation_en": "his mother"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nGenitiv\n28:59: „u njihovom središtu“.",
       "lemma": "أُمّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أُمِّهَا",
-      "translation_bh": "",
+      "translation_bh": "njihovom glavnom gradu",
       "translation_en": "their mother (town)"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ",
       "lemma": "أُمّ",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "أُمُّهُۥ",
-      "translation_bh": "",
+      "translation_bh": "njegova majka",
       "translation_en": "his mother"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَات = ženski nastavak za množinu\nـكُمْ = zamjenica „vas“, „vaš“\nGenitiv",
       "lemma": "أُمّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أُمَّهَـٰتِكُمْ ۚ",
-      "translation_bh": "",
+      "translation_bh": "vaših majki",
       "translation_en": "(as) your mothers"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَات = ženski nastavak za množinu\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ\n33:6: Poslanikove žene su „majke vjernika“.",
       "lemma": "أُمّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أُمَّهَـٰتُهُمْ ۗ",
-      "translation_bh": "",
+      "translation_bh": "njihove majke",
       "translation_en": "(are) their mothers"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "أُمَّة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْأُمَمِ ۖ",
-      "translation_bh": "",
+      "translation_bh": "naroda (zajednica)",
       "translation_en": "(of) the nations"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\n36:12: فِىٓ إِمَامٍ مُّبِينٍ = „u jasnoj Knjizi“.",
       "lemma": "إِمام",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "إِمَامٍۢ",
-      "translation_bh": "",
+      "translation_bh": "knjizi (upisniku)",
       "translation_en": "a Register"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَات = ženski nastavak za množinu\nـكُمْ = zamjenica „vas“, „vaš“\nGenitiv",
       "lemma": "أُمّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أُمَّهَـٰتِكُمْ ۖ",
-      "translation_bh": "",
+      "translation_bh": "vaših majki",
       "translation_en": "(of) your mothers"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَات = ženski nastavak za množinu\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ\nAkuzativ iza مَا („one nisu majke njihove“); ženska množina ima kesru.",
       "lemma": "أُمّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أُمَّهَـٰتِهِمْ ۖ",
-      "translation_bh": "",
+      "translation_bh": "njihove majke",
       "translation_en": "(are) their mothers"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَات = ženski nastavak za množinu\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ\n33:6: Poslanikove žene su „majke vjernika“.",
       "lemma": "أُمّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أُمَّهَـٰتُهُمْ",
-      "translation_bh": "",
+      "translation_bh": "njihove majke",
       "translation_en": "(are) their mothers"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ\n75:5: „želi griješiti i ubuduće“.",
       "lemma": "أَمام",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَمَامَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "pred sobom (ubuduće)",
       "translation_en": "(to) what is before him"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "أُمّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَأُمِّهِۦ",
-      "translation_bh": "",
+      "translation_bh": "i majke svoje",
       "translation_en": "And his mother"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ\n101:9: „boravište će mu biti bezdan“.",
       "lemma": "أُمّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "فَأُمُّهُۥ",
-      "translation_bh": "",
+      "translation_bh": "onda mu je utočište (majka)",
       "translation_en": "His abode"
     }
   ]

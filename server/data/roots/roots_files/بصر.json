@@ -1,645 +1,645 @@
 {
-  "description_bh": "",
+  "description_bh": "Osnovno značenje: vidjeti očima ili srcem, uvidjeti. Odatle: بَصِير („koji sve vidi“) i بَصِيرَة („uvid, jasan dokaz“).",
   "id": 74,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "Množina: أَبْصَار.",
       "lemma": "بَصَر",
-      "translation_bh": ""
+      "translation_bh": "vid; pogled"
     },
     {
-      "description_bh": "",
+      "description_bh": "IV glagolski oblik (أَفْعَلَ).",
       "lemma": "أَبْصَرَ",
-      "translation_bh": ""
+      "translation_bh": "vidjeti; progledati"
     },
     {
-      "description_bh": "",
+      "description_bh": "Intenzivni oblik. ٱلْبَصِير je jedno od Allahovih imena.",
       "lemma": "بَصِير",
-      "translation_bh": ""
+      "translation_bh": "koji (sve) vidi"
     },
     {
-      "description_bh": "",
+      "description_bh": "Množina: بَصَآئِر.",
       "lemma": "بَصِيرَة",
-      "translation_bh": ""
+      "translation_bh": "uvid; jasan dokaz"
     },
     {
-      "description_bh": "",
+      "description_bh": "Particip IV glagolskog oblika.",
       "lemma": "مُبْصِر",
-      "translation_bh": ""
+      "translation_bh": "koji vidi; vidan"
     },
     {
-      "description_bh": "",
+      "description_bh": "Ženski rod od مُبْصِر.",
       "lemma": "مُبْصِرَة",
-      "translation_bh": ""
+      "translation_bh": "vidljiv; jasan"
     },
     {
-      "description_bh": "",
+      "description_bh": "Glagol بَصُرَ (I glagolski oblik).",
       "lemma": "بَصُرَتْ",
-      "translation_bh": ""
+      "translation_bh": "ugledati; opaziti"
     },
     {
-      "description_bh": "",
+      "description_bh": "Particip X glagolskog oblika.",
       "lemma": "مُسْتَبْصِر",
-      "translation_bh": ""
+      "translation_bh": "razborit; koji može uvidjeti"
     },
     {
-      "description_bh": "",
+      "description_bh": "Glagolska imenica II oblika.",
       "lemma": "تَبْصِرَة",
-      "translation_bh": ""
+      "translation_bh": "pouka koja otvara oči"
     },
     {
-      "description_bh": "",
+      "description_bh": "II glagolski oblik.",
       "lemma": "يُبَصَّرُ",
-      "translation_bh": ""
+      "translation_bh": "dati da neko vidi; pokazati"
     }
   ],
   "root": "بصر",
-  "translation_bh": "",
+  "translation_bh": "vidjeti; vid",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
       "lemma": "بَصَر",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "أَبْصَـٰرِهِمْ",
-      "translation_bh": "",
+      "translation_bh": "njihovih očiju; njihov vid",
       "translation_en": "their vision"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَبْصَرَ",
       "occurrences": 11,
       "part_of_speech": "V",
       "text": "يُبْصِرُونَ",
-      "translation_bh": "",
+      "translation_bh": "vide",
       "translation_en": "(do) they see"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ",
       "lemma": "بَصَر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَبْصَـٰرَهُمْ ۖ",
-      "translation_bh": "",
+      "translation_bh": "njihov vid",
       "translation_en": "their sight"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv\n2:20: iza بِ („oduzeo bi im sluh i vid“).",
       "lemma": "بَصَر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَأَبْصَـٰرِهِمْ ۚ",
-      "translation_bh": "",
+      "translation_bh": "i njihov vid",
       "translation_en": "and their sight"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "بَصِير",
       "occurrences": 7,
       "part_of_speech": "N",
       "text": "بَصِيرٌۢ",
-      "translation_bh": "",
+      "translation_bh": "koji sve vidi",
       "translation_en": "(is) All-Seer"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "بَصِير",
       "occurrences": 13,
       "part_of_speech": "N",
       "text": "بَصِيرٌۭ",
-      "translation_bh": "",
+      "translation_bh": "koji sve vidi",
       "translation_en": "(is) All-Seer"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "بَصِير",
       "occurrences": 7,
       "part_of_speech": "N",
       "text": "بَصِيرٌ",
-      "translation_bh": "",
+      "translation_bh": "koji sve vidi",
       "translation_en": "(is) All-Seer"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\nأُو۟لِى ٱلْأَبْصَـٰرِ = „oni koji imaju uvid“.",
       "lemma": "بَصَر",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "ٱلْأَبْصَـٰرِ",
-      "translation_bh": "",
+      "translation_bh": "očiju; uvida",
       "translation_en": "(of) vision"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n12:96: فَٱرْتَدَّ بَصِيرًا = „i vid mu se povrati“.",
       "lemma": "بَصِير",
       "occurrences": 10,
       "part_of_speech": "N",
       "text": "بَصِيرًۭا",
-      "translation_bh": "",
+      "translation_bh": "koji (sve) vidi",
       "translation_en": "All-Seeing"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـكُمْ = zamjenica „vas“, „vaš“\nAkuzativ",
       "lemma": "بَصَر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَأَبْصَـٰرَكُمْ",
-      "translation_bh": "",
+      "translation_bh": "i vaš vid",
       "translation_en": "and your sight"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nNominativ",
       "lemma": "بَصِير",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلْبَصِيرُ ۚ",
-      "translation_bh": "",
+      "translation_bh": "i onaj koji vidi",
       "translation_en": "and the seeing one"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ\n6:103: „pogledi Ga ne mogu dokučiti“.",
       "lemma": "بَصَر",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "ٱلْأَبْصَـٰرُ",
-      "translation_bh": "",
+      "translation_bh": "pogledi",
       "translation_en": "the visions"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "بَصَر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْأَبْصَـٰرَ ۖ",
-      "translation_bh": "",
+      "translation_bh": "poglede",
       "translation_en": "(all) the vision"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ\nDiptota: ne prima tanvin.",
       "lemma": "بَصِيرَة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بَصَآئِرُ",
-      "translation_bh": "",
+      "translation_bh": "jasni dokazi",
       "translation_en": "enlightenment"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)\n6:104: فَمَنْ أَبْصَرَ = „ko progleda“.",
       "lemma": "أَبْصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَبْصَرَ",
-      "translation_bh": "",
+      "translation_bh": "progleda; uvidi",
       "translation_en": "sees"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ",
       "lemma": "بَصَر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَأَبْصَـٰرَهُمْ",
-      "translation_bh": "",
+      "translation_bh": "i njihove poglede",
       "translation_en": "and their sights"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
       "lemma": "بَصَر",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "أَبْصَـٰرُهُمْ",
-      "translation_bh": "",
+      "translation_bh": "njihovi pogledi",
       "translation_en": "their eyes"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nـُونَ = nastavak muške množine\nNominativ",
       "lemma": "مُبْصِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُّبْصِرُونَ",
-      "translation_bh": "",
+      "translation_bh": "vide (progledaju)",
       "translation_en": "(are) those who see (aright)"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nAkuzativ",
       "lemma": "بَصَر",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "وَٱلْأَبْصَـٰرَ",
-      "translation_bh": "",
+      "translation_bh": "i vid",
       "translation_en": "and the sight"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nAkuzativ, neodređeno (tanvin)\n10:67: وَٱلنَّهَارَ مُبْصِرًا = „a dan vidnim“.",
       "lemma": "مُبْصِر",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "مُبْصِرًا ۚ",
-      "translation_bh": "",
+      "translation_bh": "vidnim (da se vidi)",
       "translation_en": "giving visibility"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nGenitiv",
       "lemma": "بَصِير",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلْبَصِيرِ",
-      "translation_bh": "",
+      "translation_bh": "i onaj koji vidi",
       "translation_en": "and the seer"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n12:96: فَٱرْتَدَّ بَصِيرًا = „i vid mu se povrati“.",
       "lemma": "بَصِير",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَصِيرًۭا ۖ",
-      "translation_bh": "",
+      "translation_bh": "koji (sve) vidi",
       "translation_en": "then returned (his) sight"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\n12:108: عَلَىٰ بَصِيرَةٍ = „s jasnim uvidom“.",
       "lemma": "بَصِيرَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَصِيرَةٍ",
-      "translation_bh": "",
+      "translation_bh": "jasnom uvidu",
       "translation_en": "insight"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nNominativ",
       "lemma": "بَصِير",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "وَٱلْبَصِيرُ",
-      "translation_bh": "",
+      "translation_bh": "i onaj koji vidi",
       "translation_en": "and the seeing"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nNominativ",
       "lemma": "بَصَر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَبْصَـٰرُنَا",
-      "translation_bh": "",
+      "translation_bh": "naši pogledi",
       "translation_en": "our eyes"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\n16:77: كَلَمْحِ ٱلْبَصَرِ = „kao tren oka“.",
       "lemma": "بَصَر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْبَصَرِ",
-      "translation_bh": "",
+      "translation_bh": "oka; vida",
       "translation_en": "(of) the eye"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv\n2:20: iza بِ („oduzeo bi im sluh i vid“).",
       "lemma": "بَصَر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَأَبْصَـٰرِهِمْ ۖ",
-      "translation_bh": "",
+      "translation_bh": "i njihov vid",
       "translation_en": "and their sight"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "بَصِير",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "ٱلْبَصِيرُ",
-      "translation_bh": "",
+      "translation_bh": "Onaj koji sve vidi",
       "translation_en": "the All-Seer"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nAkuzativ, neodređeno (tanvin)\n17:59: devu kao „jasan dokaz“; 27:13: „jasni znakovi“.",
       "lemma": "مُبْصِرَة",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "مُبْصِرَةًۭ",
-      "translation_bh": "",
+      "translation_bh": "vidljiv; jasan",
       "translation_en": "visible"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nAkuzativ",
       "lemma": "بَصَر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلْبَصَرَ",
-      "translation_bh": "",
+      "translation_bh": "i vid",
       "translation_en": "and the sight"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ\nDiptota: ne prima tanvin.",
       "lemma": "بَصِيرَة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بَصَآئِرَ",
-      "translation_bh": "",
+      "translation_bh": "jasne dokaze",
       "translation_en": "(as) evidence"
     },
     {
-      "description_bh": "",
+      "description_bh": "Imperativ (zapovijed)\n18:26: أَبْصِرْ بِهِۦ = oblik čuđenja („kako On samo vidi!“).",
       "lemma": "أَبْصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَبْصِرْ",
-      "translation_bh": "",
+      "translation_bh": "kako On vidi!",
       "translation_en": "How clearly He sees"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)\n19:38: oblik čuđenja („kako će dobro vidjeti“); 37:179: „i posmatraj!“",
       "lemma": "أَبْصَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "وَأَبْصِرْ",
-      "translation_bh": "",
+      "translation_bh": "i gledaj! / i kako će vidjeti!",
       "translation_en": "and how (they will) see"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَبْصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُبْصِرُ",
-      "translation_bh": "",
+      "translation_bh": "vidi",
       "translation_en": "sees"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُ = „ja“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "بَصُرَتْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "بَصُرْتُ",
-      "translation_bh": "",
+      "translation_bh": "vidio sam (opazio)",
       "translation_en": "I perceived"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)\nUz لَمْ: prošlo vrijeme.",
       "lemma": "بَصُرَتْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَبْصُرُوا۟",
-      "translation_bh": "",
+      "translation_bh": "(nisu) vidjeli",
       "translation_en": "they perceive"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَبْصَرَ",
       "occurrences": 9,
       "part_of_speech": "V",
       "text": "تُبْصِرُونَ",
-      "translation_bh": "",
+      "translation_bh": "vidite",
       "translation_en": "see (it)"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ",
       "lemma": "بَصَر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَبْصَـٰرُ",
-      "translation_bh": "",
+      "translation_bh": "pogledi",
       "translation_en": "(the) eyes"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُنَّ = zamjenica „njih“, „njihov“ (ž. r.)\nGenitiv",
       "lemma": "بَصَر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَبْصَـٰرِهِنَّ",
-      "translation_bh": "",
+      "translation_bh": "svoje poglede (njihove)",
       "translation_en": "their gaze"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nNominativ",
       "lemma": "بَصَر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلْأَبْصَـٰرُ",
-      "translation_bh": "",
+      "translation_bh": "i pogledi",
       "translation_en": "and the eyes"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nGenitiv\n24:43: يَذْهَبُ بِٱلْأَبْصَـٰرِ = „da oduzme vid“.",
       "lemma": "بَصَر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِٱلْأَبْصَـٰرِ",
-      "translation_bh": "",
+      "translation_bh": "vid (poglede)",
       "translation_en": "the sight"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "بَصُرَتْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَبَصُرَتْ",
-      "translation_bh": "",
+      "translation_bh": "pa je posmatrala",
       "translation_en": "So she watched"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـِينَ = muška množina (akuzativ / genitiv)\nAkuzativ",
       "lemma": "مُسْتَبْصِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُسْتَبْصِرِينَ",
-      "translation_bh": "",
+      "translation_bh": "razboriti (mogli su razabrati)",
       "translation_en": "endowed with insight"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَبْصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَبْصَرْنَا",
-      "translation_bh": "",
+      "translation_bh": "vidjeli smo",
       "translation_en": "we have seen"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n12:96: فَٱرْتَدَّ بَصِيرًا = „i vid mu se povrati“.",
       "lemma": "بَصِير",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "بَصِيرًا",
-      "translation_bh": "",
+      "translation_bh": "koji (sve) vidi",
       "translation_en": "All-Seer"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n12:96: فَٱرْتَدَّ بَصِيرًا = „i vid mu se povrati“.",
       "lemma": "بَصِير",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَصِيرًۢا",
-      "translation_bh": "",
+      "translation_bh": "koji (sve) vidi",
       "translation_en": "All-Seer"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperativ (zapovijed)",
       "lemma": "أَبْصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَأَبْصِرْهُمْ",
-      "translation_bh": "",
+      "translation_bh": "i posmatraj ih!",
       "translation_en": "And see them"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nGenitiv\n38:45: أُو۟لِى ٱلْأَيْدِى وَٱلْأَبْصَـٰرِ = „snažni i razboriti“.",
       "lemma": "بَصَر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلْأَبْصَـٰرِ",
-      "translation_bh": "",
+      "translation_bh": "i uvida",
       "translation_en": "and vision"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
       "lemma": "بَصَر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَأَبْصَـٰرُهُمْ",
-      "translation_bh": "",
+      "translation_bh": "i njihov vid",
       "translation_en": "and their sight"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nNominativ",
       "lemma": "بَصَر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَبْصَـٰرُكُمْ",
-      "translation_bh": "",
+      "translation_bh": "vaše oči (vid)",
       "translation_en": "your sight"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ\nDiptota: ne prima tanvin.",
       "lemma": "بَصِيرَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَصَـٰٓئِرُ",
-      "translation_bh": "",
+      "translation_bh": "jasni dokazi",
       "translation_en": "(is) enlightenment"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "بَصَر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَصَرِهِۦ",
-      "translation_bh": "",
+      "translation_bh": "njegov vid",
       "translation_en": "his vision"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ, neodređeno (tanvin)",
       "lemma": "بَصَر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَأَبْصَـٰرًۭا",
-      "translation_bh": "",
+      "translation_bh": "i vid",
       "translation_en": "and vision"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ",
       "lemma": "بَصَر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَبْصَـٰرَهُمْ",
-      "translation_bh": "",
+      "translation_bh": "njihov vid",
       "translation_en": "their vision"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "تَبْصِرَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "تَبْصِرَةًۭ",
-      "translation_bh": "",
+      "translation_bh": "da otvori oči (kao pouku)",
       "translation_en": "Giving insight"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـكَ = zamjenica „tebe“, „tvoj“\nNominativ",
       "lemma": "بَصَر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "فَبَصَرُكَ",
-      "translation_bh": "",
+      "translation_bh": "pa je tvoj vid",
       "translation_en": "so your sight"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "بَصَر",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "ٱلْبَصَرُ",
-      "translation_bh": "",
+      "translation_bh": "pogled",
       "translation_en": "the sight"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nGenitiv\n54:50: كَلَمْحٍ بِٱلْبَصَرِ = „kao tren oka“.",
       "lemma": "بَصَر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِٱلْبَصَرِ",
-      "translation_bh": "",
+      "translation_bh": "oka",
       "translation_en": "(of) the eye"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "بَصَر",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْبَصَرَ",
-      "translation_bh": "",
+      "translation_bh": "pogled",
       "translation_en": "the vision"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nسَ = čestica budućeg vremena („će“)\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَبْصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَسَتُبْصِرُ",
-      "translation_bh": "",
+      "translation_bh": "pa ćeš vidjeti",
       "translation_en": "So you will see"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَبْصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيُبْصِرُونَ",
-      "translation_bh": "",
+      "translation_bh": "i vidjet će",
       "translation_en": "and they will see"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
       "lemma": "بَصَر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِأَبْصَـٰرِهِمْ",
-      "translation_bh": "",
+      "translation_bh": "pogledima svojim",
       "translation_en": "with their look"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يُبَصَّرُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُبَصَّرُونَهُمْ ۚ",
-      "translation_bh": "",
+      "translation_bh": "pokazat će im ih (vidjet će jedni druge)",
       "translation_en": "They will be made to see each other"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\n75:14: čovjek je sam protiv sebe svjedok.",
       "lemma": "بَصِيرَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَصِيرَةٌۭ",
-      "translation_bh": "",
+      "translation_bh": "svjedok (jasan dokaz)",
       "translation_en": "(will be) a witness"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nNominativ\nـهَا se odnosi na „srca“ (množina stvari).",
       "lemma": "بَصَر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَبْصَـٰرُهَا",
-      "translation_bh": "",
+      "translation_bh": "njihovi pogledi",
       "translation_en": "Their eyes"
     }
   ]

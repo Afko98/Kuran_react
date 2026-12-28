@@ -1,654 +1,654 @@
 {
-  "description_bh": "",
+  "description_bh": "Osnovno značenje: obećati dobro ili zlo. وَعْد je najčešće „obećanje“, a وَعِيد „prijetnja“.",
   "id": 73,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "III glagolski oblik (فَاعَلَ).",
       "lemma": "واعَدْ",
-      "translation_bh": ""
+      "translation_bh": "odrediti (ugovoriti) sastanak"
     },
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik.",
       "lemma": "وَعَدَ",
-      "translation_bh": ""
+      "translation_bh": "obećati; prijetiti"
     },
     {
       "description_bh": "",
       "lemma": "مِيعاد",
-      "translation_bh": ""
+      "translation_bh": "određeni (ugovoreni) rok"
     },
     {
-      "description_bh": "",
+      "description_bh": "Glagolska imenica (masdar).",
       "lemma": "وَعْد",
-      "translation_bh": ""
+      "translation_bh": "obećanje"
     },
     {
-      "description_bh": "",
+      "description_bh": "IV glagolski oblik (أَوْعَدَ).",
       "lemma": "تُوعِدُ",
-      "translation_bh": ""
+      "translation_bh": "prijetiti"
     },
     {
-      "description_bh": "",
+      "description_bh": "VI glagolski oblik (تَفَاعَلَ).",
       "lemma": "تَواعَد",
-      "translation_bh": ""
+      "translation_bh": "međusobno se dogovoriti"
     },
     {
       "description_bh": "",
       "lemma": "مَوْعِدَة",
-      "translation_bh": ""
+      "translation_bh": "obećanje"
     },
     {
       "description_bh": "",
       "lemma": "مَوْعِد",
-      "translation_bh": ""
+      "translation_bh": "određeni rok; obećano mjesto"
     },
     {
       "description_bh": "",
       "lemma": "وَعِيد",
-      "translation_bh": ""
+      "translation_bh": "prijetnja"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasivni particip.",
       "lemma": "مَوْعُود",
-      "translation_bh": ""
+      "translation_bh": "obećani"
     }
   ],
   "root": "وعد",
-  "translation_bh": "",
+  "translation_bh": "obećati; prijetiti",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "واعَدْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَٰعَدْنَا",
-      "translation_bh": "",
+      "translation_bh": "odredili smo (ugovorili)",
       "translation_en": "We appointed"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـهُنَّ = zamjenica „njih“, „njihov“ (ž. r.)\nJusiv (medžzum)\n2:235: uz لَا = „nemojte im tajno obećavati“.",
       "lemma": "واعَدْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُوَاعِدُوهُنَّ",
-      "translation_bh": "",
+      "translation_bh": "im dajite obećanje",
       "translation_en": "promise them (widows)"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nImperfekt (sadašnje / buduće vrijeme)\n2:268: يَعِدُكُمُ ٱلْفَقْرَ = „plaši vas neimaštinom“; 8:7: „obećava vam“.",
       "lemma": "وَعَدَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يَعِدُكُمُ",
-      "translation_bh": "",
+      "translation_bh": "obećava vam; plaši vas",
       "translation_en": "promises you"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "وَعَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَعِدُكُم",
-      "translation_bh": "",
+      "translation_bh": "obećava vam",
       "translation_en": "promises you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "مِيعاد",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "ٱلْمِيعَادَ",
-      "translation_bh": "",
+      "translation_bh": "obećanje",
       "translation_en": "the Promise"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
       "lemma": "وَعْد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَعْدَهُۥٓ",
-      "translation_bh": "",
+      "translation_bh": "svoje obećanje",
       "translation_en": "His promise"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتَ = „ti“ (m. r., perfekt)\nـنَا = zamjenica „nas“, „naš“\nPerfekt (prošlo vrijeme)\nKorijensko د stopljeno je s nastavkom تَ („ti“).",
       "lemma": "وَعَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَعَدتَّنَا",
-      "translation_bh": "",
+      "translation_bh": "obećao si nam",
       "translation_en": "You promised us"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)",
       "lemma": "وَعَدَ",
       "occurrences": 10,
       "part_of_speech": "V",
       "text": "وَعَدَ",
-      "translation_bh": "",
+      "translation_bh": "obećao je",
       "translation_en": "promised"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "وَعَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَعِدُهُمْ",
-      "translation_bh": "",
+      "translation_bh": "obećava im",
       "translation_en": "He promises them"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "وَعَدَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يَعِدُهُمُ",
-      "translation_bh": "",
+      "translation_bh": "obećava im",
       "translation_en": "promises them"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ",
       "lemma": "وَعْد",
       "occurrences": 17,
       "part_of_speech": "N",
       "text": "وَعْدَ",
-      "translation_bh": "",
+      "translation_bh": "obećanje",
       "translation_en": "A Promise"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "وَعَدَ",
       "occurrences": 12,
       "part_of_speech": "V",
       "text": "تُوعَدُونَ",
-      "translation_bh": "",
+      "translation_bh": "vam se obećava (prijeti)",
       "translation_en": "you are promised"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nPerfekt (prošlo vrijeme)",
       "lemma": "وَعَدَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "وَعَدَنَا",
-      "translation_bh": "",
+      "translation_bh": "obećao nam je",
       "translation_en": "(had) promised us"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـنَا = zamjenica „nas“, „naš“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "وَعَدَ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "تَعِدُنَآ",
-      "translation_bh": "",
+      "translation_bh": "nam prijetiš",
       "translation_en": "you promise us"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "تُوعِدُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُوعِدُونَ",
-      "translation_bh": "",
+      "translation_bh": "prijetite",
       "translation_en": "threatening"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "واعَدْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "۞ وَوَٰعَدْنَا",
-      "translation_bh": "",
+      "translation_bh": "i odredili smo",
       "translation_en": "And We appointed"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)\nKorijensko د stopljeno je s nastavkom تُمْ.\nIza لَوْ: „da ste se dogovorili“.",
       "lemma": "تَواعَد",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَوَاعَدتُّمْ",
-      "translation_bh": "",
+      "translation_bh": "da ste se dogovorili",
       "translation_en": "you (had) made an appointment"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "مِيعاد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْمِيعَـٰدِ ۙ",
-      "translation_bh": "",
+      "translation_bh": "ugovorenom roku",
       "translation_en": "the appointment"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
       "lemma": "وَعَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَعَدُوهُ",
-      "translation_bh": "",
+      "translation_bh": "obećali su Mu",
       "translation_en": "they had promised Him"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "وَعْد",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "وَعْدًا",
-      "translation_bh": "",
+      "translation_bh": "obećanje",
       "translation_en": "A promise"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "مَوْعِدَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَّوْعِدَةٍۢ",
-      "translation_bh": "",
+      "translation_bh": "obećanja",
       "translation_en": "(of) a promise"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)\n9:114: obećanje koje mu je dao; 22:72: vatra koju je Allah obećao (zaprijetio) nevjernicima.",
       "lemma": "وَعَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَعَدَهَآ",
-      "translation_bh": "",
+      "translation_bh": "obećao ju je",
       "translation_en": "he had promised it"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "وَعَدَ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "نَعِدُهُمْ",
-      "translation_bh": "",
+      "translation_bh": "im prijetimo (obećavamo)",
       "translation_en": "We promised them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "وَعْد",
       "occurrences": 7,
       "part_of_speech": "N",
       "text": "ٱلْوَعْدُ",
-      "translation_bh": "",
+      "translation_bh": "obećanje (prijetnja)",
       "translation_en": "the promise (be fulfilled)"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ",
       "lemma": "مَوْعِد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَوْعِدُهُۥ ۚ",
-      "translation_bh": "",
+      "translation_bh": "njegovo obećano mjesto",
       "translation_en": "(will be) his promised (meeting) place"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nAkuzativ",
       "lemma": "وَعْد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَعْدَكَ",
-      "translation_bh": "",
+      "translation_bh": "Tvoje obećanje",
       "translation_en": "Your promise"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "وَعْد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَعْدٌ",
-      "translation_bh": "",
+      "translation_bh": "obećanje (prijetnja)",
       "translation_en": "(is) a promise"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ",
       "lemma": "مَوْعِد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَوْعِدَهُمُ",
-      "translation_bh": "",
+      "translation_bh": "njihov određeni rok",
       "translation_en": "their appointed time"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ",
       "lemma": "وَعْد",
       "occurrences": 7,
       "part_of_speech": "N",
       "text": "وَعْدُ",
-      "translation_bh": "",
+      "translation_bh": "obećanje",
       "translation_en": "(the) promise"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasiv, perfekt (prošlo vrijeme)",
       "lemma": "وَعَدَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "وُعِدَ",
-      "translation_bh": "",
+      "translation_bh": "obećan je",
       "translation_en": "(is) promised"
     },
     {
-      "description_bh": "",
+      "description_bh": "Kesra na kraju je skraćena zamjenica ـِى („Moja“).\n14:14: „(boji se) Moje prijetnje“; 50:14: „(ispunila se) Moja prijetnja“.",
       "lemma": "وَعِيد",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "وَعِيدِ",
-      "translation_bh": "",
+      "translation_bh": "Moje prijetnje",
       "translation_en": "My Threat"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
       "lemma": "وَعَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَعَدَكُمْ",
-      "translation_bh": "",
+      "translation_bh": "obećao vam je",
       "translation_en": "promised you"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـتُ = „ja“ (perfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)\nKorijensko د stopljeno je s nastavkom تُ („ja“).",
       "lemma": "وَعَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَوَعَدتُّكُمْ",
-      "translation_bh": "",
+      "translation_bh": "a ja sam vam obećavao",
       "translation_en": "And I promised you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "وَعْد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَعْدِهِۦ",
-      "translation_bh": "",
+      "translation_bh": "svog obećanja",
       "translation_en": "(to) keep His Promise"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
       "lemma": "مَوْعِد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لَمَوْعِدُهُمْ",
-      "translation_bh": "",
+      "translation_bh": "doista im je obećano mjesto",
       "translation_en": "(is) surely the promised place for them"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "وَعْد",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَعْدًۭا",
-      "translation_bh": "",
+      "translation_bh": "obećanje",
       "translation_en": "a promise"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperativ (zapovijed)\nU imperativu ispada prvo korijensko slovo و.",
       "lemma": "وَعَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَعِدْهُمْ ۚ",
-      "translation_bh": "",
+      "translation_bh": "i daji im obećanja!",
       "translation_en": "and promise them"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "مَوْعِد",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "مَّوْعِدًۭا",
-      "translation_bh": "",
+      "translation_bh": "određeni rok",
       "translation_en": "an appointment"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "مَوْعِد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَّوْعِدٌۭ",
-      "translation_bh": "",
+      "translation_bh": "određeni rok",
       "translation_en": "(is) an appointment"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "وَعْد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْوَعْدِ",
-      "translation_bh": "",
+      "translation_bh": "obećanja",
       "translation_en": "(to his) promise"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ",
       "lemma": "وَعْد",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَعْدُهُۥ",
-      "translation_bh": "",
+      "translation_bh": "Njegovo obećanje",
       "translation_en": "His promise"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "وَعَدَ",
       "occurrences": 10,
       "part_of_speech": "V",
       "text": "يُوعَدُونَ",
-      "translation_bh": "",
+      "translation_bh": "im se obećava (prijeti)",
       "translation_en": "they were promised"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "مَوْعِد",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "مَوْعِدًۭا",
-      "translation_bh": "",
+      "translation_bh": "određeni rok",
       "translation_en": "an appointment"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nNominativ",
       "lemma": "مَوْعِد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَوْعِدُكُمْ",
-      "translation_bh": "",
+      "translation_bh": "vaš ugovoreni rok",
       "translation_en": "Your appointment"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
       "lemma": "واعَدْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَوَٰعَدْنَـٰكُمْ",
-      "translation_bh": "",
+      "translation_bh": "i odredili smo vam sastanak",
       "translation_en": "and We made a covenant with you"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nJusiv (medžzum)\n20:86: أَلَمْ يَعِدْكُمْ = „zar vam nije obećao“ (uz لَمْ prošlo vrijeme).",
       "lemma": "وَعَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَعِدْكُمْ",
-      "translation_bh": "",
+      "translation_bh": "vam obećao",
       "translation_en": "promise you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِى = zamjenica „moj“\nـِى: ovdje „obećanje meni“.",
       "lemma": "مَوْعِد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَّوْعِدِى",
-      "translation_bh": "",
+      "translation_bh": "obećanje dato meni",
       "translation_en": "(the) promise to me"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nAkuzativ",
       "lemma": "مَوْعِد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَوْعِدَكَ",
-      "translation_bh": "",
+      "translation_bh": "obećanje dato tebi",
       "translation_en": "promise to you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "وَعِيد",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْوَعِيدِ",
-      "translation_bh": "",
+      "translation_bh": "prijetnje",
       "translation_en": "the warnings"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "وَعْد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْوَعْدَ",
-      "translation_bh": "",
+      "translation_bh": "obećanje",
       "translation_en": "the promise"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
       "lemma": "وَعْد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَعْدَهُۥ ۚ",
-      "translation_bh": "",
+      "translation_bh": "svoje obećanje",
       "translation_en": "(in) His Promise"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)\n9:114: obećanje koje mu je dao; 22:72: vatra koju je Allah obećao (zaprijetio) nevjernicima.",
       "lemma": "وَعَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَعَدَهَا",
-      "translation_bh": "",
+      "translation_bh": "obećao ju je",
       "translation_en": "Allah (has) promised it"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "وَعَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَيَعِدُكُمْ",
-      "translation_bh": "",
+      "translation_bh": "zar vam on obećava",
       "translation_en": "Does he promise you "
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "وَعَدَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "وُعِدْنَا",
-      "translation_bh": "",
+      "translation_bh": "obećano nam je",
       "translation_en": "we have been promised"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
       "lemma": "وَعَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَعَدْنَـٰهُ",
-      "translation_bh": "",
+      "translation_bh": "obećali smo mu",
       "translation_en": "We have promised him"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
       "lemma": "وَعْد",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَعْدَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "svoje obećanje",
       "translation_en": "(in) His promise"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ",
       "lemma": "مِيعاد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مِّيعَادُ",
-      "translation_bh": "",
+      "translation_bh": "rok (sastanak)",
       "translation_en": "(is the) appointment"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "وَعَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَعِدُ",
-      "translation_bh": "",
+      "translation_bh": "obećava",
       "translation_en": "promise"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتَ = „ti“ (m. r., perfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)\nKorijensko د stopljeno je s nastavkom تَ („ti“).",
       "lemma": "وَعَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَعَدتَّهُمْ",
-      "translation_bh": "",
+      "translation_bh": "obećao si im",
       "translation_en": "You have promised them"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "وَعَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَعِدُكُمْ ۖ",
-      "translation_bh": "",
+      "translation_bh": "vam prijeti",
       "translation_en": "he threatens you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
       "lemma": "وَعَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَعَدْنَـٰهُمْ",
-      "translation_bh": "",
+      "translation_bh": "obećali smo im (zaprijetili)",
       "translation_en": "We have promised them"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـنِى = zamjenica „mene“, „me“\nImperfekt (sadašnje / buduće vrijeme)\nـَانِ = nastavak dvojine u imperfektu (sin se obraća roditeljima).",
       "lemma": "وَعَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَتَعِدَانِنِىٓ",
-      "translation_bh": "",
+      "translation_bh": "zar mi vas dvoje obećavate (prijetite)",
       "translation_en": "Do you promise me"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
       "lemma": "وَعَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَعَدَكُمُ",
-      "translation_bh": "",
+      "translation_bh": "obećao vam je",
       "translation_en": "Allah has promised you"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nGenitiv",
       "lemma": "وَعِيد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِٱلْوَعِيدِ",
-      "translation_bh": "",
+      "translation_bh": "prijetnju",
       "translation_en": "the Warning"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
       "lemma": "مَوْعِد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَوْعِدُهُمْ",
-      "translation_bh": "",
+      "translation_bh": "njihov obećani rok",
       "translation_en": "(is) their promised time"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nمَـ = prefiks pasivnog participa (مَفْعُول)\nGenitiv",
       "lemma": "مَوْعُود",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْمَوْعُودِ",
-      "translation_bh": "",
+      "translation_bh": "obećanog",
       "translation_en": "Promised"
     }
   ]

@@ -1,933 +1,933 @@
 {
-  "description_bh": "",
+  "description_bh": "Osnovno značenje: pomoći nekome protiv neprijatelja; pomoć i pobjeda. Odatle i „ensarije“ (medinski pomagači).",
   "id": 70,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik. U bosanskom ide uz dativ (pomoći nekome).",
       "lemma": "نَصَرَ",
-      "translation_bh": ""
+      "translation_bh": "pomoći"
     },
     {
-      "description_bh": "",
+      "description_bh": "Množina: ٱلنَّصَـٰرَىٰ („kršćani“).",
       "lemma": "نَصْرانِيّ",
-      "translation_bh": ""
+      "translation_bh": "kršćanin"
     },
     {
-      "description_bh": "",
+      "description_bh": "Intenzivni oblik. Množina: أَنصَار.",
       "lemma": "نَصِير",
-      "translation_bh": ""
+      "translation_bh": "pomagač"
     },
     {
-      "description_bh": "",
+      "description_bh": "Glagolska imenica (masdar).",
       "lemma": "نَصْر",
-      "translation_bh": ""
+      "translation_bh": "pomoć; pobjeda"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip.",
       "lemma": "ناصِر",
-      "translation_bh": ""
+      "translation_bh": "pomagač"
     },
     {
-      "description_bh": "",
+      "description_bh": "X glagolski oblik (ٱسْتَفْعَلَ).",
       "lemma": "اسْتَنصَرَ",
-      "translation_bh": ""
+      "translation_bh": "zatražiti pomoć"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasivni particip.",
       "lemma": "مَنصُور",
-      "translation_bh": ""
+      "translation_bh": "pomognut; pobjednik"
     },
     {
-      "description_bh": "",
+      "description_bh": "Particip VIII glagolskog oblika.",
       "lemma": "مُنتَصِر",
-      "translation_bh": ""
+      "translation_bh": "koji se brani; pobjednik"
     },
     {
-      "description_bh": "",
+      "description_bh": "VIII glagolski oblik (ٱفْتَعَلَ).",
       "lemma": "انتَصَرَ",
-      "translation_bh": ""
+      "translation_bh": "braniti se; uzvratiti"
     },
     {
-      "description_bh": "",
+      "description_bh": "VI glagolski oblik (تَفَاعَلَ): uzajamna radnja.",
       "lemma": "تَناصَرُ",
-      "translation_bh": ""
+      "translation_bh": "pomagati jedni druge"
     }
   ],
   "root": "نصر",
-  "translation_bh": "",
+  "translation_bh": "pomoć; pobjeda",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nPasiv, imperfekt (sadašnje / buduće vrijeme)\nUz لَا: „neće im niko pomoći“.",
       "lemma": "نَصَرَ",
       "occurrences": 11,
       "part_of_speech": "V",
       "text": "يُنصَرُونَ",
-      "translation_bh": "",
+      "translation_bh": "bit će im pomognuto",
       "translation_en": "will be helped"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nMnožina od نَصْرَانِيّ.",
       "lemma": "نَصْرانِيّ",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "وَٱلنَّصَـٰرَىٰ",
-      "translation_bh": "",
+      "translation_bh": "i kršćani",
       "translation_en": "and the Christians"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "نَصِير",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "نَصِيرٍ",
-      "translation_bh": "",
+      "translation_bh": "pomagača",
       "translation_en": "any helper"
     },
     {
-      "description_bh": "",
+      "description_bh": "Bez određenog člana (neodređeno).",
       "lemma": "نَصْرانِيّ",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "نَصَـٰرَىٰ ۗ",
-      "translation_bh": "",
+      "translation_bh": "kršćani",
       "translation_en": "(a) Christian[s]"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nMnožina od نَصْرَانِيّ.",
       "lemma": "نَصْرانِيّ",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "ٱلنَّصَـٰرَىٰ",
-      "translation_bh": "",
+      "translation_bh": "kršćani",
       "translation_en": "the Christians"
     },
     {
-      "description_bh": "",
+      "description_bh": "Bez određenog člana (neodređeno).",
       "lemma": "نَصْرانِيّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نَصَـٰرَىٰ",
-      "translation_bh": "",
+      "translation_bh": "kršćani",
       "translation_en": "Christians"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ",
       "lemma": "نَصْر",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "نَصْرُ",
-      "translation_bh": "",
+      "translation_bh": "pomoć",
       "translation_en": "[will] (the) help"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ",
       "lemma": "نَصْر",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "نَصْرَ",
-      "translation_bh": "",
+      "translation_bh": "pomoć",
       "translation_en": "help"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = zamjenica „nas“, „naš“\nImperativ (zapovijed)",
       "lemma": "نَصَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "وَٱنصُرْنَا",
-      "translation_bh": "",
+      "translation_bh": "i pomozi nam!",
       "translation_en": "and help us"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\nMnožina od نَصِير / نَاصِر.",
       "lemma": "نَصِير",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَنصَارٍ",
-      "translation_bh": "",
+      "translation_bh": "pomagača",
       "translation_en": "helpers"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = zamjenica „nas“, „naš“\nImperativ (zapovijed)",
       "lemma": "نَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَٱنصُرْنَا",
-      "translation_bh": "",
+      "translation_bh": "pa nam pomozi!",
       "translation_en": "so help us"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "نَصْر",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "بِنَصْرِهِۦ",
-      "translation_bh": "",
+      "translation_bh": "svojom pomoći",
       "translation_en": "with His help"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِينَ = muška množina (akuzativ / genitiv)\nGenitiv\nNeodređeno (bez člana).",
       "lemma": "ناصِر",
       "occurrences": 7,
       "part_of_speech": "N",
       "text": "نَّـٰصِرِينَ",
-      "translation_bh": "",
+      "translation_bh": "pomagača",
       "translation_en": "helpers"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِى = zamjenica „moj“\n3:52: مَنْ أَنصَارِىٓ إِلَى ٱللَّهِ = „ko će biti moji pomagači na Allahovom putu“.",
       "lemma": "نَصِير",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "أَنصَارِىٓ",
-      "translation_bh": "",
+      "translation_bh": "moji pomagači",
       "translation_en": "(will be) my helpers"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ",
       "lemma": "نَصِير",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "أَنصَارُ",
-      "translation_bh": "",
+      "translation_bh": "pomagači",
       "translation_en": "(will be the) helpers"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nAkuzativ kao dio imenskog predikata uz كَانَ.",
       "lemma": "نَصْرانِيّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نَصْرَانِيًّۭا",
-      "translation_bh": "",
+      "translation_bh": "kršćanin",
       "translation_en": "a Christian"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nلَ = čestica potvrde („zaista“, „sigurno“)\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـنَّ = nun potvrde („sigurno“, „nikako“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nNastavak množine ـُو ispao je ispred نَّ, a ostala je damma („vi“).",
       "lemma": "نَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَلَتَنصُرُنَّهُۥ ۚ",
-      "translation_bh": "",
+      "translation_bh": "i sigurno ćete mu pomoći!",
       "translation_en": "and you must help him"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
       "lemma": "نَصَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "نَصَرَكُمُ",
-      "translation_bh": "",
+      "translation_bh": "pomogao vam je",
       "translation_en": "helped you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "نَصْر",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "ٱلنَّصْرُ",
-      "translation_bh": "",
+      "translation_bh": "pomoć; pobjeda",
       "translation_en": "[the] victory"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv\n3:150: خَيْرُ ٱلنَّـٰصِرِينَ = „najbolji pomagač“.",
       "lemma": "ناصِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلنَّـٰصِرِينَ",
-      "translation_bh": "",
+      "translation_bh": "pomagača",
       "translation_en": "(of) the Helpers"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nJusiv (medžzum)",
       "lemma": "نَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَنصُرْكُمُ",
-      "translation_bh": "",
+      "translation_bh": "(ako) vam pomogne",
       "translation_en": "helps you"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "نَصَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يَنصُرُكُم",
-      "translation_bh": "",
+      "translation_bh": "vam može pomoći",
       "translation_en": "can help you"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\nMnožina od نَصِير / نَاصِر.",
       "lemma": "نَصِير",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "أَنصَارٍۢ",
-      "translation_bh": "",
+      "translation_bh": "pomagača",
       "translation_en": "helpers"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n4:45: وَكَفَىٰ بِٱللَّهِ نَصِيرًا = „a dovoljan je Allah kao pomagač“.",
       "lemma": "نَصِير",
       "occurrences": 7,
       "part_of_speech": "N",
       "text": "نَصِيرًۭا",
-      "translation_bh": "",
+      "translation_bh": "pomagača",
       "translation_en": "(as) a Helper"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n4:45: وَكَفَىٰ بِٱللَّهِ نَصِيرًا = „a dovoljan je Allah kao pomagač“.",
       "lemma": "نَصِير",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "نَصِيرًا",
-      "translation_bh": "",
+      "translation_bh": "pomagača",
       "translation_en": "(any) helper"
     },
     {
-      "description_bh": "",
+      "description_bh": "Bez određenog člana (neodređeno).",
       "lemma": "نَصْرانِيّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نَصَـٰرَىٰٓ",
-      "translation_bh": "",
+      "translation_bh": "kršćani",
       "translation_en": "(are) Christians"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nMnožina od نَصْرَانِيّ.",
       "lemma": "نَصْرانِيّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلنَّصَـٰرَىٰٓ",
-      "translation_bh": "",
+      "translation_bh": "i kršćani",
       "translation_en": "and the Christians"
     },
     {
-      "description_bh": "",
+      "description_bh": "Bez određenog člana (neodređeno).",
       "lemma": "نَصْرانِيّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نَصَـٰرَىٰ ۚ",
-      "translation_bh": "",
+      "translation_bh": "kršćani",
       "translation_en": "(are) Christians"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nNominativ",
       "lemma": "نَصْر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نَصْرُنَا ۚ",
-      "translation_bh": "",
+      "translation_bh": "naša pomoć",
       "translation_en": "Our help"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
       "lemma": "نَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَنَصَرُوهُ",
-      "translation_bh": "",
+      "translation_bh": "i pomognu mu",
       "translation_en": "and help him"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "نَصْر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نَصْرًۭا",
-      "translation_bh": "",
+      "translation_bh": "pomoć",
       "translation_en": "any help"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "نَصَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يَنصُرُونَ",
-      "translation_bh": "",
+      "translation_bh": "pomažu; mogu pomoći",
       "translation_en": "can they help"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nAkuzativ\n7:197: لَا يَسْتَطِيعُونَ نَصْرَكُمْ = „ne mogu vam pomoći“.",
       "lemma": "نَصْر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نَصْرَكُمْ",
-      "translation_bh": "",
+      "translation_bh": "pomoći vama",
       "translation_en": "(to) help you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "نَصِير",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلنَّصِيرُ",
-      "translation_bh": "",
+      "translation_bh": "pomagač",
       "translation_en": "(is) the Helper"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "نَصَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "وَّنَصَرُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "i pomogli",
       "translation_en": "and helped"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
       "lemma": "اسْتَنصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱسْتَنصَرُوكُمْ",
-      "translation_bh": "",
+      "translation_bh": "(ako) od vas zatraže pomoć",
       "translation_en": "they seek your help"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nJusiv (medžzum)",
       "lemma": "نَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيَنصُرْكُمْ",
-      "translation_bh": "",
+      "translation_bh": "i pomoći će vam",
       "translation_en": "and give you victory"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nMnožina od نَصْرَانِيّ.",
       "lemma": "نَصْرانِيّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلنَّصَـٰرَى",
-      "translation_bh": "",
+      "translation_bh": "kršćani",
       "translation_en": "the Christians"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nJusiv (medžzum)\n9:40: إِلَّا تَنصُرُوهُ = „ako mu vi ne pomognete“.",
       "lemma": "نَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَنصُرُوهُ",
-      "translation_bh": "",
+      "translation_bh": "mu pomognete",
       "translation_en": "you help him"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
       "lemma": "نَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَصَرَهُ",
-      "translation_bh": "",
+      "translation_bh": "pomogao mu je",
       "translation_en": "Allah helped him"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "نَصِير",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "نَصِيرٍۢ",
-      "translation_bh": "",
+      "translation_bh": "pomagača",
       "translation_en": "a helper"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nGenitiv\nMuslimani Medine koji su primili muhadžire.",
       "lemma": "نَصِير",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَٱلْأَنصَارِ",
-      "translation_bh": "",
+      "translation_bh": "i ensarije (pomagači)",
       "translation_en": "and the helpers"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـنِى = zamjenica „mene“, „me“\nImperfekt (sadašnje / buduće vrijeme)\n11:30: مَن يَنصُرُنِى مِنَ ٱللَّهِ = „ko bi me odbranio od Allaha“.",
       "lemma": "نَصَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يَنصُرُنِى",
-      "translation_bh": "",
+      "translation_bh": "bi me odbranio (pomogao mi)",
       "translation_en": "would help me"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "نَصَرَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "تُنصَرُونَ",
-      "translation_bh": "",
+      "translation_bh": "bit će vam pomognuto",
       "translation_en": "you will be helped"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nNominativ",
       "lemma": "نَصْر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نَصْرُنَا",
-      "translation_bh": "",
+      "translation_bh": "naša pomoć",
       "translation_en": "Our help"
     },
     {
-      "description_bh": "",
+      "description_bh": "مَـ = prefiks pasivnog participa (مَفْعُول)\nAkuzativ, neodređeno (tanvin)",
       "lemma": "مَنصُور",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَنصُورًۭا",
-      "translation_bh": "",
+      "translation_bh": "pomognut (ima podršku)",
       "translation_en": "helped"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n4:45: وَكَفَىٰ بِٱللَّهِ نَصِيرًا = „a dovoljan je Allah kao pomagač“.",
       "lemma": "نَصِير",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نَّصِيرًۭا",
-      "translation_bh": "",
+      "translation_bh": "pomagača",
       "translation_en": "helping"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "نَصَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يَنصُرُونَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "(koji bi) mu pomogli",
       "translation_en": "(to) help him"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nAkuzativ, neodređeno (tanvin)\nـتَـ = dodatak VIII glagolskog oblika.",
       "lemma": "مُنتَصِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُنتَصِرًا",
-      "translation_bh": "",
+      "translation_bh": "u stanju da se odbrani",
       "translation_en": "(he) supported"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)\n21:68: وَٱنصُرُوٓا۟ ءَالِهَتَكُمْ = „i pomozite (osvetite) svoje bogove“.",
       "lemma": "نَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَٱنصُرُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "i pomozite!",
       "translation_en": "and support"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)\n21:77: uz مِنَ ima smisao „zaštitili smo ga od“.",
       "lemma": "نَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَنَصَرْنَـٰهُ",
-      "translation_bh": "",
+      "translation_bh": "i pomogli smo mu",
       "translation_en": "And We helped him"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nKonjunktiv (mensub)\n22:15: uz لَن = „neće mu pomoći“.",
       "lemma": "نَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَنصُرَهُ",
-      "translation_bh": "",
+      "translation_bh": "će mu pomoći",
       "translation_en": "Allah will help him"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
       "lemma": "نَصْر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نَصْرِهِمْ",
-      "translation_bh": "",
+      "translation_bh": "da im pomogne (pomoći njima)",
       "translation_en": "their victory"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nلَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـنَّ = nun potvrde („sigurno“, „nikako“)",
       "lemma": "نَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَلَيَنصُرَنَّ",
-      "translation_bh": "",
+      "translation_bh": "i sigurno će pomoći",
       "translation_en": "And surely Allah will help"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperfekt (sadašnje / buduće vrijeme)\nMisli se: pomaže Allahovu vjeru.",
       "lemma": "نَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَنصُرُهُۥٓ ۗ",
-      "translation_bh": "",
+      "translation_bh": "Ga pomaže",
       "translation_en": "help Him"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـنَّ = nun potvrde („sigurno“, „nikako“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“",
       "lemma": "نَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَيَنصُرَنَّهُ",
-      "translation_bh": "",
+      "translation_bh": "sigurno će mu pomoći",
       "translation_en": "Allah will surely help him"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "نَصِير",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نَّصِيرٍۢ",
-      "translation_bh": "",
+      "translation_bh": "pomagača",
       "translation_en": "helper"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنِى = zamjenica „mene“, „me“\nImperativ (zapovijed)",
       "lemma": "نَصَرَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "ٱنصُرْنِى",
-      "translation_bh": "",
+      "translation_bh": "pomozi mi!",
       "translation_en": "Help me"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "نَصْر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نَصْرًۭا ۚ",
-      "translation_bh": "",
+      "translation_bh": "pomoć",
       "translation_en": "(to) help"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ, neodređeno (tanvin)",
       "lemma": "نَصِير",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَنَصِيرًۭا",
-      "translation_bh": "",
+      "translation_bh": "i pomagača",
       "translation_en": "and a Helper"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nـكُمْ = zamjenica „vas“, „vaš“\nImperfekt (sadašnje / buduće vrijeme)\nUpitna čestica هَلْ stoji ispred glagola.",
       "lemma": "نَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَنصُرُونَكُمْ",
-      "translation_bh": "",
+      "translation_bh": "mogu li vam pomoći",
       "translation_en": "they help you"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nـتَـ = dodatak VIII glagolskog oblika.\n26:93: „ili sami sebi pomoći“; 42:39: „brane se“ od nepravde.",
       "lemma": "انتَصَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يَنتَصِرُونَ",
-      "translation_bh": "",
+      "translation_bh": "brane se; mogu sebi pomoći",
       "translation_en": "help themselves"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nـتَـ = dodatak VIII glagolskog oblika.",
       "lemma": "انتَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَٱنتَصَرُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i odbranili se",
       "translation_en": "and defend themselves"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
       "lemma": "اسْتَنصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱسْتَنصَرَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "je od njega zatražio pomoć",
       "translation_en": "sought his help"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv\nـتَـ = dodatak VIII glagolskog oblika.",
       "lemma": "مُنتَصِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْمُنتَصِرِينَ",
-      "translation_bh": "",
+      "translation_bh": "onih koji se mogu odbraniti",
       "translation_en": "those who (could) defend themselves"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "نَصْر",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "نَصْرٌۭ",
-      "translation_bh": "",
+      "translation_bh": "pomoć; pobjeda",
       "translation_en": "victory"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv\n30:5: بِ ide uz يَفْرَحُ: „radovat će se Allahovoj pomoći“.",
       "lemma": "نَصْر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِنَصْرِ",
-      "translation_bh": "",
+      "translation_bh": "pomoći (Allahovoj)",
       "translation_en": "With (the) help"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "نَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَنصُرُ",
-      "translation_bh": "",
+      "translation_bh": "On pomaže",
       "translation_en": "He helps"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "نَصِير",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نَّصِيرٍ",
-      "translation_bh": "",
+      "translation_bh": "pomagača",
       "translation_en": "helper"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ",
       "lemma": "نَصْر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نَصْرَهُمْ",
-      "translation_bh": "",
+      "translation_bh": "da im pomognu (pomoć njima)",
       "translation_en": "to help them"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nJedno تَـ je izostavljeno (تَتَنَاصَرُونَ).",
       "lemma": "تَناصَرُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَنَاصَرُونَ",
-      "translation_bh": "",
+      "translation_bh": "pomažete jedni drugima",
       "translation_en": "you help one another"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
       "lemma": "نَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَنَصَرْنَـٰهُمْ",
-      "translation_bh": "",
+      "translation_bh": "i pomogli smo im",
       "translation_en": "And We helped them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nمَـ = prefiks pasivnog participa (مَفْعُول)\nـُونَ = nastavak muške množine\nNominativ",
       "lemma": "مَنصُور",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْمَنصُورُونَ",
-      "translation_bh": "",
+      "translation_bh": "(oni) kojima će se pomoći; pobjednici",
       "translation_en": "(would be) the victorious"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـنَا = zamjenica „nas“, „naš“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "نَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَنصُرُنَا",
-      "translation_bh": "",
+      "translation_bh": "će nam pomoći",
       "translation_en": "will help us"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "نَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَنَنصُرُ",
-      "translation_bh": "",
+      "translation_bh": "sigurno ćemo pomoći",
       "translation_en": "We will surely help"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)\nـتَـ = dodatak VIII glagolskog oblika.",
       "lemma": "انتَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱنتَصَرَ",
-      "translation_bh": "",
+      "translation_bh": "uzvrati; odbrani se",
       "translation_en": "defends himself"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "نَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَنصُرُونَهُم",
-      "translation_bh": "",
+      "translation_bh": "(koji) će im pomoći",
       "translation_en": "(who) will help them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)\nGlagol je u jednini jer stoji ispred subjekta u množini.",
       "lemma": "نَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَصَرَهُمُ",
-      "translation_bh": "",
+      "translation_bh": "im pomogli",
       "translation_en": "help them"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nPerfekt (prošlo vrijeme)\nـتَـ = dodatak VIII glagolskog oblika.\nUz مِنْهُمْ: „kaznio bi ih“.",
       "lemma": "انتَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَٱنتَصَرَ",
-      "translation_bh": "",
+      "translation_bh": "sigurno bi im (sam) uzvratio",
       "translation_en": "surely, He could have taken retribution"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)",
       "lemma": "نَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَنصُرُوا۟",
-      "translation_bh": "",
+      "translation_bh": "pomognete",
       "translation_en": "you help"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nJusiv (medžzum)",
       "lemma": "نَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَنصُرْكُمْ",
-      "translation_bh": "",
+      "translation_bh": "pomoći će vam",
       "translation_en": "He will help you"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ\nIza لَا koja potpuno niječe: akuzativ bez tanvina.",
       "lemma": "ناصِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نَاصِرَ",
-      "translation_bh": "",
+      "translation_bh": "pomagača",
       "translation_en": "helper"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـكَ = zamjenica „tebe“, „tvoj“\nKonjunktiv (mensub)",
       "lemma": "نَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيَنصُرَكَ",
-      "translation_bh": "",
+      "translation_bh": "i da ti pomogne",
       "translation_en": "And Allah may help you"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "نَصْر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نَصْرًا",
-      "translation_bh": "",
+      "translation_bh": "pomoć",
       "translation_en": "(with) a help"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)\nAkuzativ\nـتَـ = dodatak VIII glagolskog oblika.",
       "lemma": "مُنتَصِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُنتَصِرِينَ",
-      "translation_bh": "",
+      "translation_bh": "u stanju da se odbrane",
       "translation_en": "help themselves"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)\nـتَـ = dodatak VIII glagolskog oblika.",
       "lemma": "انتَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَٱنتَصِرْ",
-      "translation_bh": "",
+      "translation_bh": "pa mi pomozi (uzvrati)!",
       "translation_en": "so help"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nNominativ, neodređeno (tanvin)\nـتَـ = dodatak VIII glagolskog oblika.",
       "lemma": "مُنتَصِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُّنتَصِرٌۭ",
-      "translation_bh": "",
+      "translation_bh": "pobjednički; koji se brani",
       "translation_en": "helping (each other)"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nـَانِ = nastavak dvojine u imperfektu.\n55:35: uz لَا: „nećete se moći odbraniti“ (ljudi i džini).",
       "lemma": "انتَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَنتَصِرَانِ",
-      "translation_bh": "",
+      "translation_bh": "vas dvoje ćete se odbraniti",
       "translation_en": "you will (be able to) defend yourselves"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperfekt (sadašnje / buduće vrijeme)\nMisli se: pomaže Allahovu vjeru.",
       "lemma": "نَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَنصُرُهُۥ",
-      "translation_bh": "",
+      "translation_bh": "Ga pomaže",
       "translation_en": "helps Him"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "نَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيَنصُرُونَ",
-      "translation_bh": "",
+      "translation_bh": "i pomažu",
       "translation_en": "and helping"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـنَّ = nun potvrde („sigurno“, „nikako“)\nـكُمْ = zamjenica „vas“, „vaš“",
       "lemma": "نَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَنَنصُرَنَّكُمْ",
-      "translation_bh": "",
+      "translation_bh": "sigurno ćemo vam pomoći",
       "translation_en": "certainly we will help you"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperfekt (sadašnje / buduće vrijeme)\n59:12: uz لَا: „neće im pomoći“.",
       "lemma": "نَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَنصُرُونَهُمْ",
-      "translation_bh": "",
+      "translation_bh": "će im pomoći",
       "translation_en": "they will help them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
       "lemma": "نَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَّصَرُوهُمْ",
-      "translation_bh": "",
+      "translation_bh": "im pomognu",
       "translation_en": "they help them"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ\n61:14: akuzativ uz كُونُوا: „budite Allahovi pomagači“.",
       "lemma": "نَصِير",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَنصَارَ",
-      "translation_bh": "",
+      "translation_bh": "pomagači",
       "translation_en": "helpers"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "نَصِير",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَنصَارًۭا",
-      "translation_bh": "",
+      "translation_bh": "pomagače",
       "translation_en": "any helpers"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n72:24: أَضْعَفُ نَاصِرًا = „čiji su pomagači slabiji“.",
       "lemma": "ناصِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نَاصِرًۭا",
-      "translation_bh": "",
+      "translation_bh": "po pomagačima",
       "translation_en": "(in) helpers"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "ناصِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نَاصِرٍۢ",
-      "translation_bh": "",
+      "translation_bh": "pomagača",
       "translation_en": "any helper"
     }
   ]

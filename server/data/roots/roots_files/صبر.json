@@ -1,441 +1,441 @@
 {
-  "description_bh": "",
+  "description_bh": "Osnovno značenje: suzdržati se, izdržati. صَبْر = „strpljivost, sabur“.",
   "id": 110,
   "lemmas": [
     {
       "description_bh": "",
       "lemma": "صَبْر",
-      "translation_bh": ""
+      "translation_bh": "strpljivost; sabur"
     },
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik.",
       "lemma": "صَبَرَ",
-      "translation_bh": ""
+      "translation_bh": "strpjeti se; izdržati"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip.",
       "lemma": "صابِر",
-      "translation_bh": ""
+      "translation_bh": "strpljiv"
     },
     {
-      "description_bh": "",
+      "description_bh": "III glagolski oblik (فَاعَلَ).",
       "lemma": "صابِرُ",
-      "translation_bh": ""
+      "translation_bh": "nadmašiti u strpljivosti"
     },
     {
       "description_bh": "",
       "lemma": "صابِرَة",
-      "translation_bh": ""
+      "translation_bh": "strpljiva; izdržljiva"
     },
     {
-      "description_bh": "",
+      "description_bh": "Intenzivni oblik.",
       "lemma": "صَبّار",
-      "translation_bh": ""
+      "translation_bh": "vrlo strpljiv"
     },
     {
-      "description_bh": "",
+      "description_bh": "VIII glagolski oblik (ٱفْتَعَلَ).",
       "lemma": "اصْطَبِرْ",
-      "translation_bh": ""
+      "translation_bh": "ustrajati"
     }
   ],
   "root": "صبر",
-  "translation_bh": "",
+  "translation_bh": "strpljivost",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nGenitiv",
       "lemma": "صَبْر",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "بِٱلصَّبْرِ",
-      "translation_bh": "",
+      "translation_bh": "strpljivošću",
       "translation_en": "through patience"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nKonjunktiv (mensub)",
       "lemma": "صَبَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَّصْبِرَ",
-      "translation_bh": "",
+      "translation_bh": "strpimo se (podnesemo)",
       "translation_en": "we endure"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)",
       "lemma": "صابِر",
       "occurrences": 10,
       "part_of_speech": "N",
       "text": "ٱلصَّـٰبِرِينَ",
-      "translation_bh": "",
+      "translation_bh": "strpljive",
       "translation_en": "the patient ones"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nUzvik čuđenja: مَآ أَصْبَرَهُمْ = „kako su samo izdržljivi!“ (2:175).",
       "lemma": "صَبَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَصْبَرَهُمْ",
-      "translation_bh": "",
+      "translation_bh": "koliko su izdržljivi!",
       "translation_en": "their endurance"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)",
       "lemma": "صابِر",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "وَٱلصَّـٰبِرِينَ",
-      "translation_bh": "",
+      "translation_bh": "i strpljive",
       "translation_en": "and those who are patient"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "صَبْر",
       "occurrences": 7,
       "part_of_speech": "N",
       "text": "صَبْرًۭا",
-      "translation_bh": "",
+      "translation_bh": "strpljivost",
       "translation_en": "patience"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\n3:120: jusiv iza إِنْ („ako se strpite“).\n4:25: konjunktiv iza أَنْ („da se strpite“).",
       "lemma": "صَبَرَ",
       "occurrences": 5,
       "part_of_speech": "V",
       "text": "تَصْبِرُوا۟",
-      "translation_bh": "",
+      "translation_bh": "strpite se",
       "translation_en": "you are patient"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "صَبَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱصْبِرُوا۟",
-      "translation_bh": "",
+      "translation_bh": "strpite se!",
       "translation_en": "Be steadfast"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "صابِرُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَصَابِرُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i izdržite (nadmašite u strpljivosti)!",
       "translation_en": "and [be] patient"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "صَبَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَصَبَرُوا۟",
-      "translation_bh": "",
+      "translation_bh": "pa su se strpjeli",
       "translation_en": "but they were patient"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "صَبَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَٱصْبِرُوا۟",
-      "translation_bh": "",
+      "translation_bh": "pa se strpite!",
       "translation_en": "then be patient"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "صَبَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَٱصْبِرُوٓا۟ ۖ",
-      "translation_bh": "",
+      "translation_bh": "i strpite se!",
       "translation_en": "and be patient"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "صَبَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "صَبَرُوا۟ ۖ",
-      "translation_bh": "",
+      "translation_bh": "strpjeli su se",
       "translation_en": "they were patient"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "صَبَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَٱصْبِرُوٓا۟ ۚ",
-      "translation_bh": "",
+      "translation_bh": "i strpite se!",
       "translation_en": "and be patient"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُونَ = nastavak muške množine\nNominativ",
       "lemma": "صابِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "صَـٰبِرُونَ",
-      "translation_bh": "",
+      "translation_bh": "strpljivih",
       "translation_en": "steadfast"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\n8:66: „stotina izdržljivih“.",
       "lemma": "صابِرَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "صَابِرَةٌۭ",
-      "translation_bh": "",
+      "translation_bh": "strpljiva (izdržljivih)",
       "translation_en": "steadfast"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)",
       "lemma": "صَبَرَ",
       "occurrences": 7,
       "part_of_speech": "V",
       "text": "وَٱصْبِرْ",
-      "translation_bh": "",
+      "translation_bh": "i strpi se!",
       "translation_en": "and be patient"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "صَبَرَ",
       "occurrences": 9,
       "part_of_speech": "V",
       "text": "صَبَرُوا۟",
-      "translation_bh": "",
+      "translation_bh": "strpjeli su se",
       "translation_en": "(are) patient"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)",
       "lemma": "صَبَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَٱصْبِرْ ۖ",
-      "translation_bh": "",
+      "translation_bh": "pa se strpi!",
       "translation_en": "So be patient"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nNominativ, neodređeno (tanvin)",
       "lemma": "صَبْر",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "فَصَبْرٌۭ",
-      "translation_bh": "",
+      "translation_bh": "pa (lijepo) strpljenje",
       "translation_en": "so patience"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)",
       "lemma": "صَبَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيَصْبِرْ",
-      "translation_bh": "",
+      "translation_bh": "i strpi se",
       "translation_en": "and (is) patient"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)\n16:126: iza إِنْ „ako se strpite“.",
       "lemma": "صَبَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "صَبَرْتُمْ ۚ",
-      "translation_bh": "",
+      "translation_bh": "strpjeli ste se",
       "translation_en": "you patiently endured"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "صَبّار",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "صَبَّارٍۢ",
-      "translation_bh": "",
+      "translation_bh": "vrlo strpljivog",
       "translation_en": "patient"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nلَ = čestica potvrde („zaista“, „sigurno“)\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـنَّ = nun potvrde („sigurno“, „nikako“)",
       "lemma": "صَبَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَلَنَصْبِرَنَّ",
-      "translation_bh": "",
+      "translation_bh": "i sigurno ćemo strpljivo podnositi",
       "translation_en": "And surely we will bear with patience"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "صَبَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "صَبَرْنَا",
-      "translation_bh": "",
+      "translation_bh": "strpjeli smo se",
       "translation_en": "we are patient"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "صَبَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "صَبَرُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "strpjeli su se",
       "translation_en": "(are) patient"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "صَبَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَصَبَرُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "i strpjeli su se",
       "translation_en": "and were patient"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)\n16:126: iza إِنْ „ako se strpite“.",
       "lemma": "صَبَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "صَبَرْتُمْ",
-      "translation_bh": "",
+      "translation_bh": "strpjeli ste se",
       "translation_en": "you are patient"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv",
       "lemma": "صابِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لِّلصَّـٰبِرِينَ",
-      "translation_bh": "",
+      "translation_bh": "strpljivima (za strpljive)",
       "translation_en": "for those who are patient"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nNominativ",
       "lemma": "صَبْر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "صَبْرُكَ",
-      "translation_bh": "",
+      "translation_bh": "strpljenje tvoje",
       "translation_en": "(is) your patience"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "صَبَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَصْبِرُ",
-      "translation_bh": "",
+      "translation_bh": "strpiš se (izdržiš)",
       "translation_en": "you have patience"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "صابِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "صَابِرًۭا",
-      "translation_bh": "",
+      "translation_bh": "strpljivim",
       "translation_en": "patient"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "صَبْر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "صَبْرًا",
-      "translation_bh": "",
+      "translation_bh": "strpljivost",
       "translation_en": "(to have) patience"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)\nVIII oblik: ـتَـ se iza ص pretvara u ـطَـ.",
       "lemma": "اصْطَبِرْ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "وَٱصْطَبِرْ",
-      "translation_bh": "",
+      "translation_bh": "i ustraj!",
       "translation_en": "and be constant"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)",
       "lemma": "صَبَرَ",
       "occurrences": 10,
       "part_of_speech": "V",
       "text": "فَٱصْبِرْ",
-      "translation_bh": "",
+      "translation_bh": "pa se strpi!",
       "translation_en": "So be patient"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "صَبَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَتَصْبِرُونَ ۗ",
-      "translation_bh": "",
+      "translation_bh": "hoćete li se strpjeti?",
       "translation_en": "will you have patience"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak muške množine\nNominativ",
       "lemma": "صابِر",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلصَّـٰبِرُونَ",
-      "translation_bh": "",
+      "translation_bh": "strpljivi",
       "translation_en": "(to) the patient ones"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
       "lemma": "صابِرَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلصَّـٰبِرَٰتِ",
-      "translation_bh": "",
+      "translation_bh": "i strpljive (žene)",
       "translation_en": "and the patient women"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "صَبَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَٱصْبِرُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i strpite se!",
       "translation_en": "and be patient"
     },
     {
-      "description_bh": "",
+      "description_bh": "Imperativ (zapovijed)",
       "lemma": "صَبَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱصْبِرْ",
-      "translation_bh": "",
+      "translation_bh": "strpi se!",
       "translation_en": "Be patient"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "صابِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "صَابِرًۭا ۚ",
-      "translation_bh": "",
+      "translation_bh": "strpljivim",
       "translation_en": "patient"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)",
       "lemma": "صَبَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَصْبِرُوا۟",
-      "translation_bh": "",
+      "translation_bh": "strpe se",
       "translation_en": "they endure"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)",
       "lemma": "صَبَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "صَبَرَ",
-      "translation_bh": "",
+      "translation_bh": "strpio se",
       "translation_en": "(is) patient"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "صَبَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَٱصْبِرُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "pa se strpite!",
       "translation_en": "then be patient"
     }
   ]

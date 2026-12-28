@@ -1,481 +1,481 @@
 {
-  "description_bh": "",
+  "description_bh": "Osnovno značenje: jesti. Preneseno: bespravno prisvajati (tuđi imetak).",
   "id": 102,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik.",
       "lemma": "أَكَلَ",
-      "translation_bh": ""
+      "translation_bh": "jesti"
     },
     {
       "description_bh": "",
       "lemma": "أُكُل",
-      "translation_bh": ""
+      "translation_bh": "plod; hrana"
     },
     {
       "description_bh": "",
       "lemma": "أَكْل",
-      "translation_bh": ""
+      "translation_bh": "jedenje; proždiranje"
     },
     {
-      "description_bh": "",
+      "description_bh": "Intenzivni oblik.",
       "lemma": "أَكّال",
-      "translation_bh": ""
+      "translation_bh": "koji mnogo jede; proždrljivac"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip.",
       "lemma": "آكِل",
-      "translation_bh": ""
+      "translation_bh": "koji jede"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasivni particip.",
       "lemma": "مَأْكُول",
-      "translation_bh": ""
+      "translation_bh": "pojeden"
     }
   ],
   "root": "أكل",
-  "translation_bh": "",
+  "translation_bh": "jesti; hrana",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـَا = nastavak dvojine („njih dvojica“ / „vas dvojica“)\nImperativ (zapovijed)\nHemze iz korijena ispada u ovom obliku imperativa.",
       "lemma": "أَكَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَكُلَا",
-      "translation_bh": "",
+      "translation_bh": "i jedite! (vas dvoje)",
       "translation_en": "and [you both] eat"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)\nHemze iz korijena ispada u imperativu.",
       "lemma": "أَكَلَ",
       "occurrences": 15,
       "part_of_speech": "V",
       "text": "كُلُوا۟",
-      "translation_bh": "",
+      "translation_bh": "jedite!",
       "translation_en": "Eat"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "أَكَلَ",
       "occurrences": 7,
       "part_of_speech": "V",
       "text": "فَكُلُوا۟",
-      "translation_bh": "",
+      "translation_bh": "pa jedite!",
       "translation_en": "then eat"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَكَلَ",
       "occurrences": 7,
       "part_of_speech": "V",
       "text": "يَأْكُلُونَ",
-      "translation_bh": "",
+      "translation_bh": "jedu",
       "translation_en": "they eat"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "أَكَلَ",
       "occurrences": 5,
       "part_of_speech": "V",
       "text": "وَكُلُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i jedite!",
       "translation_en": "And eat"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)\n2:188: uz لَا: „ne prisvajajte imetak jedni drugih“.",
       "lemma": "أَكَلَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "تَأْكُلُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "(ne) jedite (prisvajajte)",
       "translation_en": "eat"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)",
       "lemma": "أَكَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "لِتَأْكُلُوا۟",
-      "translation_bh": "",
+      "translation_bh": "da jedete (prisvojite)",
       "translation_en": "so that you may eat"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nAkuzativ",
       "lemma": "أُكُل",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "أُكُلَهَا",
-      "translation_bh": "",
+      "translation_bh": "svoj plod",
       "translation_en": "its harvest"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَكَلَ",
       "occurrences": 11,
       "part_of_speech": "V",
       "text": "تَأْكُلُونَ",
-      "translation_bh": "",
+      "translation_bh": "jedete",
       "translation_en": "you eat"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)\n2:188: uz لَا: „ne prisvajajte imetak jedni drugih“.",
       "lemma": "أَكَلَ",
       "occurrences": 5,
       "part_of_speech": "V",
       "text": "تَأْكُلُوا۟",
-      "translation_bh": "",
+      "translation_bh": "(ne) jedite (prisvajajte)",
       "translation_en": "eat"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperfekt (sadašnje / buduće vrijeme)\n3:183: vatra koja proguta žrtvu.",
       "lemma": "أَكَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَأْكُلُهُ",
-      "translation_bh": "",
+      "translation_bh": "(koju) proguta",
       "translation_en": "consumes it"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperativ (zapovijed)",
       "lemma": "أَكَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَكُلُوهُ",
-      "translation_bh": "",
+      "translation_bh": "pa ga jedite!",
       "translation_en": "then eat it"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nJusiv (medžzum)\n4:6: ـهَا se odnosi na imetak siročadi.",
       "lemma": "أَكَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَأْكُلُوهَآ",
-      "translation_bh": "",
+      "translation_bh": "(ne) jedite ga",
       "translation_en": "eat it"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)",
       "lemma": "أَكَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَلْيَأْكُلْ",
-      "translation_bh": "",
+      "translation_bh": "neka jede",
       "translation_en": "then let him eat (of it)"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
       "lemma": "أَكْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَأَكْلِهِمْ",
-      "translation_bh": "",
+      "translation_bh": "i njihovog jedenja",
       "translation_en": "and (for) their consuming"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)",
       "lemma": "أَكَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَكَلَ",
-      "translation_bh": "",
+      "translation_bh": "je pojela (zvijer)",
       "translation_en": "ate (it)"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُونَ = nastavak muške množine\nNominativ",
       "lemma": "أَكّال",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَكَّـٰلُونَ",
-      "translation_bh": "",
+      "translation_bh": "proždrljivci (koji jedu)",
       "translation_en": "devourers"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
       "lemma": "أَكْل",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَأَكْلِهِمُ",
-      "translation_bh": "",
+      "translation_bh": "i njihovom jedenju",
       "translation_en": "and eating"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَكَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَأَكَلُوا۟",
-      "translation_bh": "",
+      "translation_bh": "sigurno bi jeli",
       "translation_en": "surely they (would have) eaten"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nـَانِ = nastavak dvojine u imperfektu.\nUz كَانَا: prošlo trajno vrijeme.",
       "lemma": "أَكَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَأْكُلَانِ",
-      "translation_bh": "",
+      "translation_bh": "(njih dvoje su) jeli",
       "translation_en": "eat"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nKonjunktiv (mensub)",
       "lemma": "أَكَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَّأْكُلَ",
-      "translation_bh": "",
+      "translation_bh": "da jedemo",
       "translation_en": "we eat"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ",
       "lemma": "أُكُل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أُكُلُهُۥ",
-      "translation_bh": "",
+      "translation_bh": "plodovi njegovi (okusi)",
       "translation_en": "(are) its taste"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـَا = nastavak dvojine („njih dvojica“ / „vas dvojica“)\nImperativ (zapovijed)",
       "lemma": "أَكَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَكُلَا",
-      "translation_bh": "",
+      "translation_bh": "pa jedite! (vas dvoje)",
       "translation_en": "and you both eat"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nJusiv (medžzum)\nOdnosi se na Salihovu devu.",
       "lemma": "أَكَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "تَأْكُلْ",
-      "translation_bh": "",
+      "translation_bh": "(neka) pase (jede)",
       "translation_en": "(to) eat"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَكَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "لَيَأْكُلُونَ",
-      "translation_bh": "",
+      "translation_bh": "doista jedu (prisvajaju)",
       "translation_en": "surely eat"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَكَلَ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "يَأْكُلُ",
-      "translation_bh": "",
+      "translation_bh": "jede",
       "translation_en": "eat"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nKonjunktiv (mensub)",
       "lemma": "أَكَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَأْكُلَهُ",
-      "translation_bh": "",
+      "translation_bh": "da ga pojede",
       "translation_en": "would eat him"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
       "lemma": "أَكَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَكَلَهُ",
-      "translation_bh": "",
+      "translation_bh": "pojede ga",
       "translation_en": "eats him"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
       "lemma": "أَكَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَأَكَلَهُ",
-      "translation_bh": "",
+      "translation_bh": "pa ga je pojeo",
       "translation_en": "and ate him"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَكَلَ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "تَأْكُلُ",
-      "translation_bh": "",
+      "translation_bh": "jedu (ptice)",
       "translation_en": "(were) eating"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nتَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَكَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَتَأْكُلُ",
-      "translation_bh": "",
+      "translation_bh": "pa će jesti",
       "translation_en": "and will eat"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُنَّ = zamjenica „njih“, „njihov“ (ž. r.)\nImperfekt (sadašnje / buduće vrijeme)\n12:43: sedam mršavih krava jede sedam debelih.",
       "lemma": "أَكَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يَأْكُلُهُنَّ",
-      "translation_bh": "",
+      "translation_bh": "(koje) jede",
       "translation_en": "eating them"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـنَ = nastavak ženske množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَكَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَأْكُلْنَ",
-      "translation_bh": "",
+      "translation_bh": "(koje će) pojesti",
       "translation_en": "(which will) consume"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "أُكُل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْأُكُلِ ۚ",
-      "translation_bh": "",
+      "translation_bh": "plodu (okusu)",
       "translation_en": "the fruit"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nNominativ",
       "lemma": "أُكُل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أُكُلُهَا",
-      "translation_bh": "",
+      "translation_bh": "plod njen",
       "translation_en": "Its food"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)",
       "lemma": "أَكَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَأْكُلُوا۟",
-      "translation_bh": "",
+      "translation_bh": "(neka) jedu",
       "translation_en": "(to) eat"
     },
     {
-      "description_bh": "",
+      "description_bh": "Imperativ (zapovijed)\nـِى = nastavak ženskog roda u imperativu.",
       "lemma": "أَكَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "كُلِى",
-      "translation_bh": "",
+      "translation_bh": "jedi! (pčeli)",
       "translation_en": "eat"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)\nـِى = nastavak ženskog roda u imperativu (Merjemi).",
       "lemma": "أَكَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَكُلِى",
-      "translation_bh": "",
+      "translation_bh": "pa jedi!",
       "translation_en": "So eat"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـَا = nastavak dvojine („njih dvojica“ / „vas dvojica“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَكَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَأَكَلَا",
-      "translation_bh": "",
+      "translation_bh": "pa su njih dvoje pojeli",
       "translation_en": "Then they both ate"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv",
       "lemma": "آكِل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لِّلْـَٔاكِلِينَ",
-      "translation_bh": "",
+      "translation_bh": "onima koji jedu",
       "translation_en": "for those who eat"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "أُكُل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أُكُلٍ",
-      "translation_bh": "",
+      "translation_bh": "plodom",
       "translation_en": "producing fruit"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)",
       "lemma": "أَكَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِيَأْكُلُوا۟",
-      "translation_bh": "",
+      "translation_bh": "da jedu",
       "translation_en": "That they may eat"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـُونَ = nastavak muške množine\nNominativ",
       "lemma": "آكِل",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "لَـَٔاكِلُونَ",
-      "translation_bh": "",
+      "translation_bh": "sigurno će jesti",
       "translation_en": "(will) surely eat"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَكَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيَأْكُلُونَ",
-      "translation_bh": "",
+      "translation_bh": "i jedu",
       "translation_en": "and eat"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)",
       "lemma": "أَكَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَأْكُلَ",
-      "translation_bh": "",
+      "translation_bh": "da jede",
       "translation_en": "eat"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperfekt (sadašnje / buduće vrijeme)\n69:37: uz لَا: „jedu ga samo grješnici“.",
       "lemma": "أَكَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَأْكُلُهُۥٓ",
-      "translation_bh": "",
+      "translation_bh": "jede ga",
       "translation_en": "will eat it"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَكَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَتَأْكُلُونَ",
-      "translation_bh": "",
+      "translation_bh": "i proždirete",
       "translation_en": "And you consume"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nMasdar koji pojačava glagol.",
       "lemma": "أَكْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَكْلًۭا",
-      "translation_bh": "",
+      "translation_bh": "proždiranjem",
       "translation_en": "devouring"
     },
     {
-      "description_bh": "",
+      "description_bh": "مَـ = prefiks pasivnog participa (مَفْعُول)\nGenitiv, neodređeno (tanvin)",
       "lemma": "مَأْكُول",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَّأْكُولٍۭ",
-      "translation_bh": "",
+      "translation_bh": "izjedeno (pojedeno)",
       "translation_en": "eaten up"
     }
   ]

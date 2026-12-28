@@ -1,679 +1,679 @@
 {
-  "description_bh": "",
+  "description_bh": "Osnovno značenje: pitati, moliti, tražiti (i prositi).",
   "id": 85,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik.",
       "lemma": "سَأَلَ",
-      "translation_bh": ""
+      "translation_bh": "pitati; tražiti"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip.",
       "lemma": "سائِل",
-      "translation_bh": ""
+      "translation_bh": "koji pita; prosjak"
     },
     {
-      "description_bh": "",
+      "description_bh": "VI glagolski oblik (تَفَاعَلَ).",
       "lemma": "يَتَساءَلُ",
-      "translation_bh": ""
+      "translation_bh": "pitati jedni druge"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasivni particip.",
       "lemma": "مَسْئُول",
-      "translation_bh": ""
+      "translation_bh": "za koje se odgovara; koji će biti pitan"
     },
     {
       "description_bh": "",
       "lemma": "سُؤْل",
-      "translation_bh": ""
+      "translation_bh": "ono što se traži (molba)"
     },
     {
       "description_bh": "",
       "lemma": "سُؤال",
-      "translation_bh": ""
+      "translation_bh": "traženje; pitanje"
     }
   ],
   "root": "سأل",
-  "translation_bh": "",
+  "translation_bh": "pitati; tražiti",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "سَأَلْتُمْ ۗ",
-      "translation_bh": "",
+      "translation_bh": "tražili ste",
       "translation_en": "you have asked (for)"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\n2:108: „da tražite“; 5:101: uz لَا: „ne pitajte“.",
       "lemma": "سَأَلَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "تَسْـَٔلُوا۟",
-      "translation_bh": "",
+      "translation_bh": "tražite; pitate",
       "translation_en": "you ask"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasiv, perfekt (prošlo vrijeme)\n2:108: „kao što je od Musaa traženo“.",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "سُئِلَ",
-      "translation_bh": "",
+      "translation_bh": "bilo traženo (bio pitan)",
       "translation_en": "was asked"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُسْـَٔلُ",
-      "translation_bh": "",
+      "translation_bh": "bit ćeš pitan",
       "translation_en": "you will be asked"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "سَأَلَ",
       "occurrences": 5,
       "part_of_speech": "V",
       "text": "تُسْـَٔلُونَ",
-      "translation_bh": "",
+      "translation_bh": "bit ćete pitani",
       "translation_en": "you will be asked"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nAkuzativ",
       "lemma": "سائِل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلسَّآئِلِينَ",
-      "translation_bh": "",
+      "translation_bh": "i prosjacima (onima koji traže)",
       "translation_en": "and those who ask"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nPerfekt (prošlo vrijeme)",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "سَأَلَكَ",
-      "translation_bh": "",
+      "translation_bh": "upita te",
       "translation_en": "ask you"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nـكَ = zamjenica „tebe“, „tvoj“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "سَأَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "۞ يَسْـَٔلُونَكَ",
-      "translation_bh": "",
+      "translation_bh": "pitaju te",
       "translation_en": "They ask you"
     },
     {
-      "description_bh": "",
+      "description_bh": "Imperativ (zapovijed)\nHemze iz korijena ispada u ovom obliku imperativa.",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "سَلْ",
-      "translation_bh": "",
+      "translation_bh": "pitaj!",
       "translation_en": "Ask"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nـكَ = zamjenica „tebe“, „tvoj“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "سَأَلَ",
       "occurrences": 7,
       "part_of_speech": "V",
       "text": "يَسْـَٔلُونَكَ",
-      "translation_bh": "",
+      "translation_bh": "pitaju te",
       "translation_en": "They ask you"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nـكَ = zamjenica „tebe“, „tvoj“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "سَأَلَ",
       "occurrences": 6,
       "part_of_speech": "V",
       "text": "وَيَسْـَٔلُونَكَ",
-      "translation_bh": "",
+      "translation_bh": "i pitaju te",
       "translation_en": "And they ask you"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\n2:273: لَا يَسْـَٔلُونَ ٱلنَّاسَ = „ne prose od ljudi“.",
       "lemma": "سَأَلَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "يَسْـَٔلُونَ",
-      "translation_bh": "",
+      "translation_bh": "pitaju; traže",
       "translation_en": "(do) they ask"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nJedno تَـ je izostavljeno (تَتَسَاءَلُونَ).\n4:1: „u čije ime jedni druge molite“.",
       "lemma": "يَتَساءَلُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَسَآءَلُونَ",
-      "translation_bh": "",
+      "translation_bh": "jedni druge molite",
       "translation_en": "you ask"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "سَأَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "وَسْـَٔلُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i tražite (molite)!",
       "translation_en": "And ask"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـكَ = zamjenica „tebe“, „tvoj“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "سَأَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يَسْـَٔلُكَ",
-      "translation_bh": "",
+      "translation_bh": "traži od tebe; pita te",
       "translation_en": "Ask you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "سَأَلُوا۟",
-      "translation_bh": "",
+      "translation_bh": "tražili su",
       "translation_en": "they (had) asked"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)\nGlagol je u jednini jer stoji ispred subjekta (narod).",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "سَأَلَهَا",
-      "translation_bh": "",
+      "translation_bh": "pitali su o tome",
       "translation_en": "asked them"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nـكُمْ = zamjenica „vas“, „vaš“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "سَأَلَ",
       "occurrences": 11,
       "part_of_speech": "V",
       "text": "أَسْـَٔلُكُمْ",
-      "translation_bh": "",
+      "translation_bh": "tražim od vas",
       "translation_en": "I ask you"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nلَ = čestica potvrde („zaista“, „sigurno“)\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـنَّ = nun potvrde („sigurno“, „nikako“)",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَلَنَسْـَٔلَنَّ",
-      "translation_bh": "",
+      "translation_bh": "pa sigurno ćemo pitati",
       "translation_en": "Then surely We will question"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nلَ = čestica potvrde („zaista“, „sigurno“)\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـنَّ = nun potvrde („sigurno“, „nikako“)",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَلَنَسْـَٔلَنَّ",
-      "translation_bh": "",
+      "translation_bh": "i sigurno ćemo pitati",
       "translation_en": "and surely We will question"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperativ (zapovijed)",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَسْـَٔلْهُمْ",
-      "translation_bh": "",
+      "translation_bh": "i pitaj ih!",
       "translation_en": "And ask them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتَ = „ti“ (m. r., perfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)\nIza إِنْ / لَئِنْ perfekt ima buduće značenje.",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "سَأَلْتَهُمْ",
-      "translation_bh": "",
+      "translation_bh": "upitaš li ih",
       "translation_en": "you ask them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُ = „ja“ (perfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
       "lemma": "سَأَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "سَأَلْتُكُم",
-      "translation_bh": "",
+      "translation_bh": "tražio sam od vas",
       "translation_en": "I have asked you"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)\nKesra na kraju je samo veza s narednim ٱ.",
       "lemma": "سَأَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "فَسْـَٔلِ",
-      "translation_bh": "",
+      "translation_bh": "pa pitaj!",
       "translation_en": "then ask"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nJusiv (medžzum)\nـِ na kraju je skraćena zamjenica ـِى („Me“).",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَسْـَٔلْنِ",
-      "translation_bh": "",
+      "translation_bh": "(ne) pitaj Me!",
       "translation_en": "ask Me"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nـكَ = zamjenica „tebe“, „tvoj“\nKonjunktiv (mensub)",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَسْـَٔلَكَ",
-      "translation_bh": "",
+      "translation_bh": "da Te pitam (tražim od Tebe)",
       "translation_en": "I (should) ask You"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv",
       "lemma": "سائِل",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "لِّلسَّآئِلِينَ",
-      "translation_bh": "",
+      "translation_bh": "za one koji pitaju",
       "translation_en": "for those who ask"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperativ (zapovijed)",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَسْـَٔلْهُ",
-      "translation_bh": "",
+      "translation_bh": "pa ga upitaj!",
       "translation_en": "and ask him"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)\nKesra na kraju je samo veza s narednim ٱ.",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَسْـَٔلِ",
-      "translation_bh": "",
+      "translation_bh": "i pitaj!",
       "translation_en": "And ask"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "سَأَلَ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "تَسْـَٔلُهُمْ",
-      "translation_bh": "",
+      "translation_bh": "tražiš od njih",
       "translation_en": "you ask them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = „vi“ (perfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)\nIspred zamjenice dodaje se و (تُمُو).",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "سَأَلْتُمُوهُ ۚ",
-      "translation_bh": "",
+      "translation_bh": "ste tražili od Njega",
       "translation_en": "you asked of Him"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـنَّ = nun potvrde („sigurno“, „nikako“)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَنَسْـَٔلَنَّهُمْ",
-      "translation_bh": "",
+      "translation_bh": "sigurno ćemo ih pitati",
       "translation_en": "surely We will question them"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "سَأَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "فَسْـَٔلُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "pa pitajte!",
       "translation_en": "so ask"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـنَّ = nun potvrde („sigurno“, „nikako“)\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "سَأَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "لَتُسْـَٔلُنَّ",
-      "translation_bh": "",
+      "translation_bh": "sigurno ćete biti pitani",
       "translation_en": "surely you will be asked"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nلَ = čestica potvrde („zaista“, „sigurno“)\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـنَّ = nun potvrde („sigurno“, „nikako“)\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَلَتُسْـَٔلُنَّ",
-      "translation_bh": "",
+      "translation_bh": "i sigurno ćete biti pitani",
       "translation_en": "And surely you will be questioned"
     },
     {
-      "description_bh": "",
+      "description_bh": "مَـ = prefiks pasivnog participa (مَفْعُول)\nAkuzativ, neodređeno (tanvin)\n17:34: „za obavezu se odgovara“; 25:16: „obećanje koje se moli“.",
       "lemma": "مَسْئُول",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "مَسْـُٔولًۭا",
-      "translation_bh": "",
+      "translation_bh": "za koje se odgovara; koje se traži",
       "translation_en": "questioned"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)",
       "lemma": "سَأَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "فَسْـَٔلْ",
-      "translation_bh": "",
+      "translation_bh": "pa pitaj!",
       "translation_en": "so ask"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)",
       "lemma": "يَتَساءَلُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِيَتَسَآءَلُوا۟",
-      "translation_bh": "",
+      "translation_bh": "da jedni druge pitaju",
       "translation_en": "that they might question"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـنِى = zamjenica „mene“, „me“\nJusiv (medžzum)",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَسْـَٔلْنِى",
-      "translation_bh": "",
+      "translation_bh": "(ne) pitaj me!",
       "translation_en": "ask me"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُ = „ja“ (perfekt)\nـكَ = zamjenica „tebe“, „tvoj“\nPerfekt (prošlo vrijeme)",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "سَأَلْتُكَ",
-      "translation_bh": "",
+      "translation_bh": "upitam te",
       "translation_en": "I ask you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nAkuzativ",
       "lemma": "سُؤْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "سُؤْلَكَ",
-      "translation_bh": "",
+      "translation_bh": "tvoja molba (ono što tražiš)",
       "translation_en": "your request"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـكَ = zamjenica „tebe“, „tvoj“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَسْـَٔلُكَ",
-      "translation_bh": "",
+      "translation_bh": "tražimo od tebe",
       "translation_en": "We ask you"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nPasiv, imperfekt (sadašnje / buduće vrijeme)\n21:23: uz لَا: „On neće biti pitan“.",
       "lemma": "سَأَلَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "يُسْـَٔلُ",
-      "translation_bh": "",
+      "translation_bh": "(On) se pita",
       "translation_en": "He (can) be questioned"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُسْـَٔلُونَ",
-      "translation_bh": "",
+      "translation_bh": "bit će pitani",
       "translation_en": "will be questioned"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperativ (zapovijed)",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَسْـَٔلُوهُمْ",
-      "translation_bh": "",
+      "translation_bh": "pa ih pitajte!",
       "translation_en": "So ask them"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يَتَساءَلُ",
       "occurrences": 7,
       "part_of_speech": "V",
       "text": "يَتَسَآءَلُونَ",
-      "translation_bh": "",
+      "translation_bh": "pitaju jedni druge",
       "translation_en": "will they ask each other"
     },
     {
-      "description_bh": "",
+      "description_bh": "مَـ = prefiks pasivnog participa (مَفْعُول)\nAkuzativ, neodređeno (tanvin)\n17:34: „za obavezu se odgovara“; 25:16: „obećanje koje se moli“.",
       "lemma": "مَسْئُول",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَّسْـُٔولًۭا",
-      "translation_bh": "",
+      "translation_bh": "za koje se odgovara; koje se traži",
       "translation_en": "requested"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nلَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـنَّ = nun potvrde („sigurno“, „nikako“)\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَلَيُسْـَٔلُنَّ",
-      "translation_bh": "",
+      "translation_bh": "i sigurno će biti pitani",
       "translation_en": "and surely they will be questioned"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتَ = „ti“ (m. r., perfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
       "lemma": "سَأَلَ",
       "occurrences": 6,
       "part_of_speech": "V",
       "text": "سَأَلْتَهُم",
-      "translation_bh": "",
+      "translation_bh": "upitaš li ih",
       "translation_en": "you ask them"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِّيَسْـَٔلَ",
-      "translation_bh": "",
+      "translation_bh": "da bi pitao",
       "translation_en": "That He may ask"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "سُئِلُوا۟",
-      "translation_bh": "",
+      "translation_bh": "(da se) od njih zatraži",
       "translation_en": "they had been asked"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = „vi“ (perfekt)\nـهُنَّ = zamjenica „njih“, „njihov“ (ž. r.)\nPerfekt (prošlo vrijeme)\nIspred zamjenice dodaje se و (تُمُو).",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "سَأَلْتُمُوهُنَّ",
-      "translation_bh": "",
+      "translation_bh": "tražite od njih (žena)",
       "translation_en": "you ask them"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـهُنَّ = zamjenica „njih“, „njihov“ (ž. r.)\nImperativ (zapovijed)",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَسْـَٔلُوهُنَّ",
-      "translation_bh": "",
+      "translation_bh": "onda tražite od njih (žena)",
       "translation_en": "then ask them"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nPasiv, imperfekt (sadašnje / buduće vrijeme)\n34:25: uz لَا: „nećemo biti pitani“ (za ono što vi radite).",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نُسْـَٔلُ",
-      "translation_bh": "",
+      "translation_bh": "bit ćemo pitani",
       "translation_en": "we will be asked"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَسْـَٔلُكُمْ",
-      "translation_bh": "",
+      "translation_bh": "traži od vas",
       "translation_en": "ask (of) you"
     },
     {
-      "description_bh": "",
+      "description_bh": "مَـ = prefiks pasivnog participa (مَفْعُول)\nـُونَ = nastavak muške množine\nNominativ",
       "lemma": "مَسْئُول",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَّسْـُٔولُونَ",
-      "translation_bh": "",
+      "translation_bh": "(oni) će biti pitani",
       "translation_en": "(are) to be questioned"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv\n38:24: „tražeći tvoju ovcu“.",
       "lemma": "سُؤال",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِسُؤَالِ",
-      "translation_bh": "",
+      "translation_bh": "traženjem",
       "translation_en": "by demanding"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيُسْـَٔلُونَ",
-      "translation_bh": "",
+      "translation_bh": "i bit će pitani",
       "translation_en": "and they will be questioned"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَسْـَٔلْ",
-      "translation_bh": "",
+      "translation_bh": "i pitaj!",
       "translation_en": "And ask"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nJusiv (medžzum)",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَسْـَٔلْكُمْ",
-      "translation_bh": "",
+      "translation_bh": "zatraži od vas",
       "translation_en": "will ask you"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nJusiv (medžzum)\nIzmeđu dvije zamjenice dodaje se و (كُمُوهَا).",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَسْـَٔلْكُمُوهَا",
-      "translation_bh": "",
+      "translation_bh": "zatraži li ga od vas",
       "translation_en": "He were to ask you for it"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nGenitiv",
       "lemma": "سائِل",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "لِّلسَّآئِلِ",
-      "translation_bh": "",
+      "translation_bh": "prosjaku (onome koji traži)",
       "translation_en": "(of) those who asked"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَسْـَٔلُهُۥ",
-      "translation_bh": "",
+      "translation_bh": "moli Ga",
       "translation_en": "Asks Him"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَلْيَسْـَٔلُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i neka zatraže",
       "translation_en": "and let them ask"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)\nPerfekt za siguran budući događaj.",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "سَأَلَهُمْ",
-      "translation_bh": "",
+      "translation_bh": "upitat će ih",
       "translation_en": "(will) ask them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperativ (zapovijed)",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "سَلْهُمْ",
-      "translation_bh": "",
+      "translation_bh": "pitaj ih!",
       "translation_en": "Ask them"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "سَأَلَ",
-      "translation_bh": "",
+      "translation_bh": "zatražio je",
       "translation_en": "Asked"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "سائِل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "سَآئِلٌۢ",
-      "translation_bh": "",
+      "translation_bh": "neko ko traži (pita)",
       "translation_en": "a questioner"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "سَأَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يَسْـَٔلُ",
-      "translation_bh": "",
+      "translation_bh": "pita",
       "translation_en": "will ask"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "سُئِلَتْ",
-      "translation_bh": "",
+      "translation_bh": "bude upitana",
       "translation_en": "is asked"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "سائِل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلسَّآئِلَ",
-      "translation_bh": "",
+      "translation_bh": "prosjaka (onoga koji traži)",
       "translation_en": "one who asks"
     }
   ]

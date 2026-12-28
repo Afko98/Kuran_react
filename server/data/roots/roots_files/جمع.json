@@ -1,533 +1,533 @@
 {
-  "description_bh": "",
+  "description_bh": "Osnovno značenje: sakupiti, spojiti na jedno mjesto. Odatle: جَمِيع („svi, zajedno“), يَوْمُ ٱلْجَمْعِ („Dan sabiranja“) i ٱلْجُمُعَة („petak, dan skupa“).",
   "id": 83,
   "lemmas": [
     {
       "description_bh": "",
       "lemma": "جَمِيع",
-      "translation_bh": ""
+      "translation_bh": "svi; zajedno"
     },
     {
-      "description_bh": "",
+      "description_bh": "Služi za pojačavanje: أَجْمَعِينَ / أَجْمَعُونَ.",
       "lemma": "أَجْمَع",
-      "translation_bh": ""
+      "translation_bh": "svi (do jednog)"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip.",
       "lemma": "جامِع",
-      "translation_bh": ""
+      "translation_bh": "koji sakuplja; zajednički"
     },
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik.",
       "lemma": "جَمَعَ",
-      "translation_bh": ""
+      "translation_bh": "sakupiti; gomilati"
     },
     {
       "description_bh": "",
       "lemma": "جَمْع",
-      "translation_bh": ""
+      "translation_bh": "skup; skupina; sakupljanje"
     },
     {
-      "description_bh": "",
+      "description_bh": "IV glagolski oblik (أَفْعَلَ).",
       "lemma": "أَجْمَعُ",
-      "translation_bh": ""
+      "translation_bh": "složiti se; odlučiti"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasivni particip.",
       "lemma": "مَجْمُوع",
-      "translation_bh": ""
+      "translation_bh": "sakupljen"
     },
     {
-      "description_bh": "",
+      "description_bh": "VIII glagolski oblik (ٱفْتَعَلَ).",
       "lemma": "اجْتَمَعُ",
-      "translation_bh": ""
+      "translation_bh": "sakupiti se"
     },
     {
-      "description_bh": "",
+      "description_bh": "Imenica mjesta.",
       "lemma": "مَجْمَع",
-      "translation_bh": ""
+      "translation_bh": "sastavište (mjesto spajanja)"
     },
     {
-      "description_bh": "",
+      "description_bh": "Particip VIII glagolskog oblika.",
       "lemma": "مُجْتَمِع",
-      "translation_bh": ""
+      "translation_bh": "okupljen"
     },
     {
       "description_bh": "",
       "lemma": "جُمُعَة",
-      "translation_bh": ""
+      "translation_bh": "petak (džuma)"
     }
   ],
   "root": "جمع",
-  "translation_bh": "",
+  "translation_bh": "sakupiti; svi",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n2:29: „sve“; 3:103: „svi zajedno“.",
       "lemma": "جَمِيع",
       "occurrences": 29,
       "part_of_speech": "N",
       "text": "جَمِيعًۭا",
-      "translation_bh": "",
+      "translation_bh": "svi; zajedno; sve",
       "translation_en": "all"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n2:29: „sve“; 3:103: „svi zajedno“.",
       "lemma": "جَمِيع",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "جَمِيعًۭا ۖ",
-      "translation_bh": "",
+      "translation_bh": "svi; zajedno; sve",
       "translation_en": "all (of you)"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n2:29: „sve“; 3:103: „svi zajedno“.",
       "lemma": "جَمِيع",
       "occurrences": 6,
       "part_of_speech": "N",
       "text": "جَمِيعًا ۚ",
-      "translation_bh": "",
+      "translation_bh": "svi; zajedno; sve",
       "translation_en": "together"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِينَ = muška množina (akuzativ / genitiv)\nPojačava: „sve bez izuzetka“.",
       "lemma": "أَجْمَع",
       "occurrences": 23,
       "part_of_speech": "N",
       "text": "أَجْمَعِينَ",
-      "translation_bh": "",
+      "translation_bh": "svih (do jednog)",
       "translation_en": "all together"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ",
       "lemma": "جامِع",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "جَامِعُ",
-      "translation_bh": "",
+      "translation_bh": "onaj koji će sakupiti",
       "translation_en": "will gather"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)\nIza إِذَا perfekt ima buduće značenje.",
       "lemma": "جَمَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "جَمَعْنَـٰهُمْ",
-      "translation_bh": "",
+      "translation_bh": "(kad) ih sakupimo",
       "translation_en": "We will gather them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـَانِ = dvojina (nominativ)",
       "lemma": "جَمْع",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "ٱلْجَمْعَانِ",
-      "translation_bh": "",
+      "translation_bh": "dvije vojske (skupine)",
       "translation_en": "the two hosts "
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "جَمَعَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "يَجْمَعُونَ",
-      "translation_bh": "",
+      "translation_bh": "gomilaju",
       "translation_en": "they accumulate"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\n3:173: „ljudi se okupljaju protiv vas“.",
       "lemma": "جَمَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "جَمَعُوا۟",
-      "translation_bh": "",
+      "translation_bh": "sakupili su (vojsku)",
       "translation_en": "gathered"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)\n4:23: uzeti dvije sestre istovremeno za žene.",
       "lemma": "جَمَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَجْمَعُوا۟",
-      "translation_bh": "",
+      "translation_bh": "(da) spojite",
       "translation_en": "you gather together"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـنَّ = nun potvrde („sigurno“, „nikako“)\nـكُمْ = zamjenica „vas“, „vaš“",
       "lemma": "جَمَعَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "لَيَجْمَعَنَّكُمْ",
-      "translation_bh": "",
+      "translation_bh": "On će vas sigurno sakupiti",
       "translation_en": "surely He will gather you"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n2:29: „sve“; 3:103: „svi zajedno“.",
       "lemma": "جَمِيع",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "جَمِيعًا",
-      "translation_bh": "",
+      "translation_bh": "svi; zajedno; sve",
       "translation_en": "all together"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n2:29: „sve“; 3:103: „svi zajedno“.",
       "lemma": "جَمِيع",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "جَمِيعًۭا ۗ",
-      "translation_bh": "",
+      "translation_bh": "svi; zajedno; sve",
       "translation_en": "all"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n2:29: „sve“; 3:103: „svi zajedno“.",
       "lemma": "جَمِيع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "جَمِيعًۭا ۚ",
-      "translation_bh": "",
+      "translation_bh": "svi; zajedno; sve",
       "translation_en": "all"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "جَمَعَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "يَجْمَعُ",
-      "translation_bh": "",
+      "translation_bh": "sakupi; sakupit će",
       "translation_en": "will (be) gathered"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
       "lemma": "جَمَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَجَمَعَهُمْ",
-      "translation_bh": "",
+      "translation_bh": "sigurno bi ih sakupio",
       "translation_en": "surely He (would) have gathered them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nNominativ",
       "lemma": "جَمْع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "جَمْعُكُمْ",
-      "translation_bh": "",
+      "translation_bh": "vaše gomilanje (vaš skup)",
       "translation_en": "your gathering"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـَانِ = dvojina (nominativ)",
       "lemma": "جَمْع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْجَمْعَانِ ۗ",
-      "translation_bh": "",
+      "translation_bh": "dvije vojske (skupine)",
       "translation_en": "the two forces"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)\n10:71: „odlučite šta ćete“; 20:64: „prikupite (svoje lukavstvo)“.",
       "lemma": "أَجْمَعُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَأَجْمِعُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "pa odlučite; pa sakupite!",
       "translation_en": "So you all resolve"
     },
     {
-      "description_bh": "",
+      "description_bh": "مَـ = prefiks pasivnog participa (مَفْعُول)\nNominativ, neodređeno (tanvin)\n11:103: Dan za koji će ljudi biti sakupljeni.",
       "lemma": "مَجْمُوع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَّجْمُوعٌۭ",
-      "translation_bh": "",
+      "translation_bh": "sakupljen",
       "translation_en": "(will) be gathered"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَجْمَعُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَأَجْمَعُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "i složili se",
       "translation_en": "and agreed"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَجْمَعُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَجْمَعُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "složili su se",
       "translation_en": "they put together"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n2:29: „sve“; 3:103: „svi zajedno“.",
       "lemma": "جَمِيع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "جَمِيعًا ۗ",
-      "translation_bh": "",
+      "translation_bh": "svi; zajedno; sve",
       "translation_en": "all"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُونَ = nastavak muške množine\nNominativ",
       "lemma": "أَجْمَع",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "أَجْمَعُونَ",
-      "translation_bh": "",
+      "translation_bh": "svi (do jednog)",
       "translation_en": "together"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)\nـتَـ = dodatak VIII glagolskog oblika.\nـِ na kraju je samo veza s narednim ٱ.",
       "lemma": "اجْتَمَعُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱجْتَمَعَتِ",
-      "translation_bh": "",
+      "translation_bh": "(kad bi se) sakupili",
       "translation_en": "gathered"
     },
     {
-      "description_bh": "",
+      "description_bh": "مَـ = prefiks imenice mjesta / načina\nAkuzativ\n18:60: مَجْمَعَ ٱلْبَحْرَيْنِ = „sastav dvaju mora“.",
       "lemma": "مَجْمَع",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "مَجْمَعَ",
-      "translation_bh": "",
+      "translation_bh": "sastavištu",
       "translation_en": "the junction"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = „mi“ (perfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)\nPerfekt za siguran budući događaj.",
       "lemma": "جَمَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَجَمَعْنَـٰهُمْ",
-      "translation_bh": "",
+      "translation_bh": "pa ćemo ih sakupiti",
       "translation_en": "then We (will) gather them"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n18:99: masdar koji pojačava; 28:78: „veće pristalice (ili bogatstvo)“; 100:5: „usred skupine“.",
       "lemma": "جَمْع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "جَمْعًۭا",
-      "translation_bh": "",
+      "translation_bh": "sakupljanjem; skupinom",
       "translation_en": "all together"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme)",
       "lemma": "جَمَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَجَمَعَ",
-      "translation_bh": "",
+      "translation_bh": "pa je sakupio",
       "translation_en": "and put together"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)\n10:71: „odlučite šta ćete“; 20:64: „prikupite (svoje lukavstvo)“.",
       "lemma": "أَجْمَعُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَأَجْمِعُوا۟",
-      "translation_bh": "",
+      "translation_bh": "pa odlučite; pa sakupite!",
       "translation_en": "So put together"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n2:29: „sve“; 3:103: „svi zajedno“.",
       "lemma": "جَمِيع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "جَمِيعًۢا ۖ",
-      "translation_bh": "",
+      "translation_bh": "svi; zajedno; sve",
       "translation_en": "all"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nـتَـ = dodatak VIII glagolskog oblika.",
       "lemma": "اجْتَمَعُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱجْتَمَعُوا۟",
-      "translation_bh": "",
+      "translation_bh": "(i kad bi se) sakupili",
       "translation_en": "they gathered together"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "جامِع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "جَامِعٍۢ",
-      "translation_bh": "",
+      "translation_bh": "zajedničkom (poslu)",
       "translation_en": "(of) collective action"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "جَمَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَجُمِعَ",
-      "translation_bh": "",
+      "translation_bh": "pa su sakupljeni",
       "translation_en": "So were assembled"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nـُونَ = nastavak muške množine\nNominativ\nـتَـ = dodatak VIII glagolskog oblika.",
       "lemma": "مُجْتَمِع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُّجْتَمِعُونَ",
-      "translation_bh": "",
+      "translation_bh": "(hoćete li se) okupiti",
       "translation_en": "assemble"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nNominativ, neodređeno (tanvin)",
       "lemma": "جَمِيع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لَجَمِيعٌ",
-      "translation_bh": "",
+      "translation_bh": "doista svi (zajedno)",
       "translation_en": "(are) surely a multitude"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n18:99: masdar koji pojačava; 28:78: „veće pristalice (ili bogatstvo)“; 100:5: „usred skupine“.",
       "lemma": "جَمْع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "جَمْعًۭا ۚ",
-      "translation_bh": "",
+      "translation_bh": "sakupljanjem; skupinom",
       "translation_en": "(in) accumulation"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "جَمِيع",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "جَمِيعٌۭ",
-      "translation_bh": "",
+      "translation_bh": "svi zajedno",
       "translation_en": "together"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\nيَوْمَ ٱلْجَمْعِ = „Dan sabiranja“.",
       "lemma": "جَمْع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْجَمْعِ",
-      "translation_bh": "",
+      "translation_bh": "sabiranja",
       "translation_en": "(of) Assembly"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
       "lemma": "جَمْع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "جَمْعِهِمْ",
-      "translation_bh": "",
+      "translation_bh": "njihovom sakupljanju",
       "translation_en": "their gathering"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "جَمَعَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يَجْمَعُكُمْ",
-      "translation_bh": "",
+      "translation_bh": "sakupit će vas",
       "translation_en": "He will gather you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "جَمْع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْجَمْعُ",
-      "translation_bh": "",
+      "translation_bh": "skupina (vojska)",
       "translation_en": "(their) assembly"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nمَـ = prefiks pasivnog participa (مَفْعُول)\nـُونَ = nastavak muške množine\nNominativ",
       "lemma": "مَجْمُوع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لَمَجْمُوعُونَ",
-      "translation_bh": "",
+      "translation_bh": "sigurno će biti sakupljeni",
       "translation_en": "Surely, will be gathered"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "جُمُعَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْجُمُعَةِ",
-      "translation_bh": "",
+      "translation_bh": "petka (džume)",
       "translation_en": "(of) Friday"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\nيَوْمَ ٱلْجَمْعِ = „Dan sabiranja“.",
       "lemma": "جَمْع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْجَمْعِ ۖ",
-      "translation_bh": "",
+      "translation_bh": "sabiranja",
       "translation_en": "(of) the Assembly"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)",
       "lemma": "جَمَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَجَمَعَ",
-      "translation_bh": "",
+      "translation_bh": "i gomilao",
       "translation_en": "And collected"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nKonjunktiv (mensub)\n75:3: uz أَلَّن: „da nećemo sakupiti“.",
       "lemma": "جَمَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَّجْمَعَ",
-      "translation_bh": "",
+      "translation_bh": "(nećemo) sakupiti",
       "translation_en": "We will assemble"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "جَمَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَجُمِعَ",
-      "translation_bh": "",
+      "translation_bh": "i budu spojeni",
       "translation_en": "And are joined"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
       "lemma": "جَمْع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "جَمْعَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "njegovo sakupljanje",
       "translation_en": "(is) its collection"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
       "lemma": "جَمَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "جَمَعْنَـٰكُمْ",
-      "translation_bh": "",
+      "translation_bh": "sakupili smo vas",
       "translation_en": "We have gathered you"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n18:99: masdar koji pojačava; 28:78: „veće pristalice (ili bogatstvo)“; 100:5: „usred skupine“.",
       "lemma": "جَمْع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "جَمْعًا",
-      "translation_bh": "",
+      "translation_bh": "sakupljanjem; skupinom",
       "translation_en": "collectively"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)",
       "lemma": "جَمَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "جَمَعَ",
-      "translation_bh": "",
+      "translation_bh": "sakupio; gomilao",
       "translation_en": "collects"
     }
   ]

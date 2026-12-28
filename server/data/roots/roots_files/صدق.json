@@ -1,757 +1,757 @@
 {
-  "description_bh": "",
+  "description_bh": "Osnovno značenje: govoriti istinu, biti iskren. Odatle: potvrditi (صَدَّقَ), sadaka (صَدَقَة, dokaz iskrenosti), prijatelj (صَدِيق) i mehr (صَدُقَة).",
   "id": 71,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip.",
       "lemma": "صادِق",
-      "translation_bh": ""
+      "translation_bh": "istinoljubiv; koji govori istinu"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip II glagolskog oblika.",
       "lemma": "مُصَدِّق",
-      "translation_bh": ""
+      "translation_bh": "koji potvrđuje"
     },
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik.",
       "lemma": "صَدَقَ",
-      "translation_bh": ""
+      "translation_bh": "govoriti istinu; ispuniti (obećanje)"
     },
     {
-      "description_bh": "",
+      "description_bh": "Množina: صَدَقَـٰت.",
       "lemma": "صَدَقَة",
-      "translation_bh": ""
+      "translation_bh": "sadaka (milostinja)"
     },
     {
-      "description_bh": "",
+      "description_bh": "V glagolski oblik (تَفَعَّلَ).",
       "lemma": "تَصَدَّقَ",
-      "translation_bh": ""
+      "translation_bh": "dati sadaku; oprostiti kao sadaku"
     },
     {
-      "description_bh": "",
+      "description_bh": "Množina: صَدُقَـٰت.",
       "lemma": "صَدُقَة",
-      "translation_bh": ""
+      "translation_bh": "mehr (vjenčani dar)"
     },
     {
-      "description_bh": "",
+      "description_bh": "Intenzivni oblik.",
       "lemma": "صِدِّيق",
-      "translation_bh": ""
+      "translation_bh": "veoma istinoljubiv"
     },
     {
-      "description_bh": "",
+      "description_bh": "Komparativ.",
       "lemma": "أَصْدَق",
-      "translation_bh": ""
+      "translation_bh": "istinitiji"
     },
     {
-      "description_bh": "",
+      "description_bh": "Ženski rod od صِدِّيق.",
       "lemma": "صِدِّيقَة",
-      "translation_bh": ""
+      "translation_bh": "veoma istinoljubiva"
     },
     {
       "description_bh": "",
       "lemma": "صِدْق",
-      "translation_bh": ""
+      "translation_bh": "istina; iskrenost"
     },
     {
-      "description_bh": "",
+      "description_bh": "Glagolska imenica II oblika.",
       "lemma": "تَصْدِيق",
-      "translation_bh": ""
+      "translation_bh": "potvrda"
     },
     {
-      "description_bh": "",
+      "description_bh": "Particip V glagolskog oblika.",
       "lemma": "مُتَصَدِّق",
-      "translation_bh": ""
+      "translation_bh": "onaj koji daje sadaku"
     },
     {
       "description_bh": "",
       "lemma": "صَدِيق",
-      "translation_bh": ""
+      "translation_bh": "prijatelj"
     },
     {
-      "description_bh": "",
+      "description_bh": "II glagolski oblik.",
       "lemma": "صَدَّقَ",
-      "translation_bh": ""
+      "translation_bh": "potvrditi; povjerovati"
     },
     {
       "description_bh": "",
       "lemma": "صادِقَة",
-      "translation_bh": ""
+      "translation_bh": "istinoljubiva žena"
     },
     {
       "description_bh": "",
       "lemma": "مُتَصَدِّقَة",
-      "translation_bh": ""
+      "translation_bh": "žena koja daje sadaku"
     },
     {
-      "description_bh": "",
+      "description_bh": "Od مُتَصَدِّق: تَ je stopljeno sa ص.",
       "lemma": "مُصَّدِّق",
-      "translation_bh": ""
+      "translation_bh": "onaj koji daje sadaku"
     },
     {
-      "description_bh": "",
+      "description_bh": "Od مُتَصَدِّقَة: تَ je stopljeno sa ص.",
       "lemma": "مُصَّدِّقَة",
-      "translation_bh": ""
+      "translation_bh": "žena koja daje sadaku"
     }
   ],
   "root": "صدق",
-  "translation_bh": "",
+  "translation_bh": "istina; iskrenost",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "ـِينَ = muška množina (akuzativ / genitiv)\nإِن كُنتُمْ صَـٰدِقِينَ = „ako istinu govorite“.",
       "lemma": "صادِق",
       "occurrences": 31,
       "part_of_speech": "N",
       "text": "صَـٰدِقِينَ",
-      "translation_bh": "",
+      "translation_bh": "istinoljubivi (oni koji govore istinu)",
       "translation_en": "truthful"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nAkuzativ, neodređeno (tanvin)",
       "lemma": "مُصَدِّق",
       "occurrences": 9,
       "part_of_speech": "N",
       "text": "مُصَدِّقًۭا",
-      "translation_bh": "",
+      "translation_bh": "potvrđujući",
       "translation_en": "confirming"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nNominativ, neodređeno (tanvin)",
       "lemma": "مُصَدِّق",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "مُصَدِّقٌۭ",
-      "translation_bh": "",
+      "translation_bh": "koji potvrđuje",
       "translation_en": "confirming"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "صَدَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "صَدَقُوا۟ ۖ",
-      "translation_bh": "",
+      "translation_bh": "bili su iskreni (govorili istinu)",
       "translation_en": "are true"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "صَدَقَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "صَدَقَةٍ",
-      "translation_bh": "",
+      "translation_bh": "sadake",
       "translation_en": "charity"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "صَدَقَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "صَدَقَةٍۢ",
-      "translation_bh": "",
+      "translation_bh": "sadake",
       "translation_en": "a charity"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَات = ženski nastavak za množinu\nـكُمْ = zamjenica „vas“, „vaš“\nAkuzativ\nŽenska pravilna množina u akuzativu ima kesru.",
       "lemma": "صَدَقَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "صَدَقَـٰتِكُم",
-      "translation_bh": "",
+      "translation_bh": "svoje sadake",
       "translation_en": "your charities"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)\n9:58: zekat, milostinja.",
       "lemma": "صَدَقَة",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "ٱلصَّدَقَـٰتِ",
-      "translation_bh": "",
+      "translation_bh": "sadake",
       "translation_en": "the charities"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)\n9:58: zekat, milostinja.",
       "lemma": "صَدَقَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلصَّدَقَـٰتِ ۗ",
-      "translation_bh": "",
+      "translation_bh": "sadake",
       "translation_en": "(for) the charities"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)\nJedno تَـ je izostavljeno (تَتَصَدَّقُوا).",
       "lemma": "تَصَدَّقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَصَدَّقُوا۟",
-      "translation_bh": "",
+      "translation_bh": "(da dug) poklonite kao sadaku",
       "translation_en": "you remit as charity"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)",
       "lemma": "صادِق",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَٱلصَّـٰدِقِينَ",
-      "translation_bh": "",
+      "translation_bh": "i iskrene",
       "translation_en": "and the truthful"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nAkuzativ, neodređeno (tanvin)",
       "lemma": "مُصَدِّق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُصَدِّقًۢا",
-      "translation_bh": "",
+      "translation_bh": "potvrđujući",
       "translation_en": "confirming"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nمُـ = prefiks participa\nAkuzativ, neodređeno (tanvin)",
       "lemma": "مُصَدِّق",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَمُصَدِّقًۭا",
-      "translation_bh": "",
+      "translation_bh": "i potvrđujući",
       "translation_en": "And confirming"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nNominativ, neodređeno (tanvin)",
       "lemma": "مُصَدِّق",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "مُّصَدِّقٌۭ",
-      "translation_bh": "",
+      "translation_bh": "koji potvrđuje",
       "translation_en": "confirming"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)\n48:27: صَدَقَ ٱللَّهُ رَسُولَهُ ٱلرُّءْيَا = „Allah je Svome Poslaniku obistinio san“.",
       "lemma": "صَدَقَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "صَدَقَ",
-      "translation_bh": "",
+      "translation_bh": "istinu je rekao",
       "translation_en": "(has) spoken the truth"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
       "lemma": "صَدَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "صَدَقَكُمُ",
-      "translation_bh": "",
+      "translation_bh": "ispunio vam je",
       "translation_en": "fulfilled to you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَات = ženski nastavak za množinu\nـهُنَّ = zamjenica „njih“, „njihov“ (ž. r.)\nAkuzativ\nŽenska pravilna množina u akuzativu ima kesru.",
       "lemma": "صَدُقَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "صَدُقَـٰتِهِنَّ",
-      "translation_bh": "",
+      "translation_bh": "njihove mehrove",
       "translation_en": "their dower"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv",
       "lemma": "صِدِّيق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلصِّدِّيقِينَ",
-      "translation_bh": "",
+      "translation_bh": "i siddika (veoma iskrenih)",
       "translation_en": "and the truthful"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ\n4:87: „a ko istinitije govori od Allaha“.",
       "lemma": "أَصْدَق",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "أَصْدَقُ",
-      "translation_bh": "",
+      "translation_bh": "istinitiji",
       "translation_en": "(is) more truthful"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)\nتَ je stopljeno sa ص (يَتَصَدَّقُوا).",
       "lemma": "تَصَدَّقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَصَّدَّقُوا۟ ۚ",
-      "translation_bh": "",
+      "translation_bh": "(da) oproste kao sadaku",
       "translation_en": "they remit (as) charity"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)\nبِ ide uz glagol أَمَرَ („naređivati nešto“).",
       "lemma": "صَدَقَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِصَدَقَةٍ",
-      "translation_bh": "",
+      "translation_bh": "sadaku",
       "translation_en": "charity"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)\n5:45: ko odustane od odmazde. Iza مَن perfekt ima uvjetno značenje.",
       "lemma": "تَصَدَّقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَصَدَّقَ",
-      "translation_bh": "",
+      "translation_bh": "oprosti kao sadaku",
       "translation_en": "gives charity"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "صِدِّيقَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "صِدِّيقَةٌۭ ۖ",
-      "translation_bh": "",
+      "translation_bh": "istinoljubiva",
       "translation_en": "(was) truthful"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتَ = „ti“ (m. r., perfekt)\nـنَا = zamjenica „nas“, „naš“\nPerfekt (prošlo vrijeme)",
       "lemma": "صَدَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "صَدَقْتَنَا",
-      "translation_bh": "",
+      "translation_bh": "rekao si nam istinu",
       "translation_en": "you have spoken the truth to us"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)",
       "lemma": "صادِق",
       "occurrences": 17,
       "part_of_speech": "N",
       "text": "ٱلصَّـٰدِقِينَ",
-      "translation_bh": "",
+      "translation_bh": "one koji govore istinu; iskrene",
       "translation_en": "the truthful"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
       "lemma": "صِدْق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "صِدْقُهُمْ ۚ",
-      "translation_bh": "",
+      "translation_bh": "njihova iskrenost",
       "translation_en": "their truthfulness"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nNominativ",
       "lemma": "مُصَدِّق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُّصَدِّقُ",
-      "translation_bh": "",
+      "translation_bh": "koji potvrđuje",
       "translation_en": "confirming"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "صِدْق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "صِدْقًۭا",
-      "translation_bh": "",
+      "translation_bh": "u istini",
       "translation_en": "(in) truth"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـُونَ = nastavak muške množine\nNominativ",
       "lemma": "صادِق",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "لَصَـٰدِقُونَ",
-      "translation_bh": "",
+      "translation_bh": "doista govorimo istinu; iskreni",
       "translation_en": "[surely] are truthful"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "صَدَقَ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "صَدَقُوا۟",
-      "translation_bh": "",
+      "translation_bh": "bili su iskreni (govorili istinu)",
       "translation_en": "were truthful"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـَات = ženski nastavak za množinu\nNominativ",
       "lemma": "صَدَقَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلصَّدَقَـٰتُ",
-      "translation_bh": "",
+      "translation_bh": "sadake (zekat)",
       "translation_en": "the charities"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـنَّ = nun potvrde („sigurno“, „nikako“)\nتَ je stopljeno sa ص (نَتَصَدَّقَنَّ).",
       "lemma": "تَصَدَّقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَنَصَّدَّقَنَّ",
-      "translation_bh": "",
+      "translation_bh": "sigurno ćemo davati sadaku",
       "translation_en": "surely we will give charity"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "صَدَقَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "صَدَقَةًۭ",
-      "translation_bh": "",
+      "translation_bh": "sadaku",
       "translation_en": "a charity"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\n10:2: قَدَمَ صِدْقٍ = „visok stepen“; 10:93: „lijepo prebivalište“; 54:55: مَقْعَدِ صِدْقٍ = „časno mjesto“.",
       "lemma": "صِدْق",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "صِدْقٍ",
-      "translation_bh": "",
+      "translation_bh": "istine (pravi, častan)",
       "translation_en": "(will be) a respectable position"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ\nAkuzativ iza لَـٰكِن: „nego (je) potvrda“.",
       "lemma": "تَصْدِيق",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "تَصْدِيقَ",
-      "translation_bh": "",
+      "translation_bh": "potvrda",
       "translation_en": "(it is) a confirmation"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\n10:2: قَدَمَ صِدْقٍ = „visok stepen“; 10:93: „lijepo prebivalište“; 54:55: مَقْعَدِ صِدْقٍ = „časno mjesto“.",
       "lemma": "صِدْق",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "صِدْقٍۢ",
-      "translation_bh": "",
+      "translation_bh": "istine (pravi, častan)",
       "translation_en": "honorable"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "صَدَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَصَدَقَتْ",
-      "translation_bh": "",
+      "translation_bh": "onda ona govori istinu",
       "translation_en": "then she has spoken the truth"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ\nObraćanje Jusufu iza أَيُّهَا.",
       "lemma": "صِدِّيق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلصِّدِّيقُ",
-      "translation_bh": "",
+      "translation_bh": "iskreni (veoma istinoljubivi)",
       "translation_en": "the truthful one"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)",
       "lemma": "تَصَدَّقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَتَصَدَّقْ",
-      "translation_bh": "",
+      "translation_bh": "i udijeli (nam)!",
       "translation_en": "and be charitable"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)",
       "lemma": "مُتَصَدِّق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْمُتَصَدِّقِينَ",
-      "translation_bh": "",
+      "translation_bh": "one koji udjeljuju sadaku",
       "translation_en": "the charitable"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "صِدِّيق",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "صِدِّيقًۭا",
-      "translation_bh": "",
+      "translation_bh": "veoma istinoljubiv",
       "translation_en": "a man of truth"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ\n19:54: صَادِقَ ٱلْوَعْدِ = „vjeran obećanju“.",
       "lemma": "صادِق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "صَادِقَ",
-      "translation_bh": "",
+      "translation_bh": "koji ispunjava (obećanje)",
       "translation_en": "true"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
       "lemma": "صَدَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "صَدَقْنَـٰهُمُ",
-      "translation_bh": "",
+      "translation_bh": "ispunili smo im",
       "translation_en": "We fulfilled (for) them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nGenitiv",
       "lemma": "صَدِيق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "صَدِيقِكُمْ ۚ",
-      "translation_bh": "",
+      "translation_bh": "vašeg prijatelja",
       "translation_en": "your friend"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "صَدِيق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "صَدِيقٍ",
-      "translation_bh": "",
+      "translation_bh": "prijatelja",
       "translation_en": "a friend"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nـتَ = „ti“ (m. r., perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "صَدَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَصَدَقْتَ",
-      "translation_bh": "",
+      "translation_bh": "da li si istinu rekao",
       "translation_en": "whether you speak (the) truth"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـنِى = zamjenica „mene“, „me“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "صَدَّقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُصَدِّقُنِىٓ ۖ",
-      "translation_bh": "",
+      "translation_bh": "da me potvrdi",
       "translation_en": "who will confirm me"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
       "lemma": "صِدْق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "صِدْقِهِمْ ۚ",
-      "translation_bh": "",
+      "translation_bh": "njihovoj iskrenosti",
       "translation_en": "their truth"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)\nGlagol u jednini ispred dva subjekta ili množine prevodi se množinom („i istinu su rekli“).",
       "lemma": "صَدَقَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "وَصَدَقَ",
-      "translation_bh": "",
+      "translation_bh": "i istinu je rekao",
       "translation_en": "and Allah spoke the truth"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
       "lemma": "صِدْق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِصِدْقِهِمْ",
-      "translation_bh": "",
+      "translation_bh": "za njihovu iskrenost",
       "translation_en": "for their truth"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
       "lemma": "صادِقَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلصَّـٰدِقَـٰتِ",
-      "translation_bh": "",
+      "translation_bh": "i iskrene žene",
       "translation_en": "and the truthful women"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)\nAkuzativ",
       "lemma": "مُتَصَدِّق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلْمُتَصَدِّقِينَ",
-      "translation_bh": "",
+      "translation_bh": "i muškarce koji udjeljuju sadaku",
       "translation_en": "and the men who give charity"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nمُـ = prefiks participa\nـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
       "lemma": "مُتَصَدِّقَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلْمُتَصَدِّقَـٰتِ",
-      "translation_bh": "",
+      "translation_bh": "i žene koje udjeljuju sadaku",
       "translation_en": "and the women who give charity"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)\n34:20: „Iblis je obistinio svoju pretpostavku“; 75:31: فَلَا صَدَّقَ = „nije povjerovao“.",
       "lemma": "صَدَّقَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "صَدَّقَ",
-      "translation_bh": "",
+      "translation_bh": "obistinio je; potvrdio je",
       "translation_en": "found true"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)",
       "lemma": "صَدَّقَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "وَصَدَّقَ",
-      "translation_bh": "",
+      "translation_bh": "i potvrdio; i povjerovao",
       "translation_en": "and confirmed"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv",
       "lemma": "مُصَدِّق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْمُصَدِّقِينَ",
-      "translation_bh": "",
+      "translation_bh": "onih koji vjeruju (potvrđuju)",
       "translation_en": "those who believe"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتَ = „ti“ (m. r., perfekt)\nPerfekt (prošlo vrijeme)\n37:105: قَدْ صَدَّقْتَ ٱلرُّءْيَآ = „ti si se snu odazvao“.",
       "lemma": "صَدَّقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "صَدَّقْتَ",
-      "translation_bh": "",
+      "translation_bh": "ispunio si (obistinio)",
       "translation_en": "you have fulfilled"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nGenitiv\n39:32: كَذَّبَ بِٱلصِّدْقِ = „poriče istinu“; 39:33: جَآءَ بِٱلصِّدْقِ = „donio istinu“.",
       "lemma": "صِدْق",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بِٱلصِّدْقِ",
-      "translation_bh": "",
+      "translation_bh": "istinu",
       "translation_en": "the truth"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nPerfekt (prošlo vrijeme)",
       "lemma": "صَدَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "صَدَقَنَا",
-      "translation_bh": "",
+      "translation_bh": "ispunio nam je",
       "translation_en": "has fulfilled for us"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "صادِق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "صَادِقًۭا",
-      "translation_bh": "",
+      "translation_bh": "istinit (govori istinu)",
       "translation_en": "truthful"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\n46:16: وَعْدَ ٱلصِّدْقِ = „istinito obećanje“.",
       "lemma": "صِدْق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلصِّدْقِ",
-      "translation_bh": "",
+      "translation_bh": "istine (istinito)",
       "translation_en": "true"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak muške množine\nNominativ",
       "lemma": "صادِق",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلصَّـٰدِقُونَ",
-      "translation_bh": "",
+      "translation_bh": "iskreni (koji govore istinu)",
       "translation_en": "(are) the truthful"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nNominativ, neodređeno (tanvin)",
       "lemma": "صادِق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لَصَادِقٌۭ",
-      "translation_bh": "",
+      "translation_bh": "doista istina",
       "translation_en": "(is) surely true"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "صَدَّقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُصَدِّقُونَ",
-      "translation_bh": "",
+      "translation_bh": "povjerujete (priznate istinu)",
       "translation_en": "you admit the truth"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)\nAkuzativ\nتَ je stopljeno sa ص (ٱلْمُتَصَدِّقِينَ).",
       "lemma": "مُصَّدِّق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْمُصَّدِّقِينَ",
-      "translation_bh": "",
+      "translation_bh": "one koji udjeljuju sadaku",
       "translation_en": "the men who give charity"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nمُـ = prefiks participa\nـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)\nتَ je stopljeno sa ص.",
       "lemma": "مُصَّدِّقَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلْمُصَّدِّقَـٰتِ",
-      "translation_bh": "",
+      "translation_bh": "i one koje udjeljuju sadaku",
       "translation_en": "and the women who give charity"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak muške množine\nNominativ",
       "lemma": "صِدِّيق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلصِّدِّيقُونَ ۖ",
-      "translation_bh": "",
+      "translation_bh": "siddici (veoma iskreni)",
       "translation_en": "(are) the truthful"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "صَدَقَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "صَدَقَةًۭ ۚ",
-      "translation_bh": "",
+      "translation_bh": "sadaku",
       "translation_en": "charity"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru), neodređeno (tanvin)",
       "lemma": "صَدَقَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "صَدَقَـٰتٍۢ ۚ",
-      "translation_bh": "",
+      "translation_bh": "sadake",
       "translation_en": "charities"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nAkuzativ, neodređeno (tanvin)",
       "lemma": "مُصَدِّق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُّصَدِّقًۭا",
-      "translation_bh": "",
+      "translation_bh": "potvrđujući",
       "translation_en": "confirming"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nأَ / أُ = prefiks 1. lica jednine („ja“)\nKonjunktiv (mensub)\nتَ je stopljeno sa ص (أَتَصَدَّقَ).",
       "lemma": "تَصَدَّقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَأَصَّدَّقَ",
-      "translation_bh": "",
+      "translation_bh": "pa da udijelim sadaku",
       "translation_en": "so I would give charity"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "صَدَّقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَصَدَّقَتْ",
-      "translation_bh": "",
+      "translation_bh": "i povjerovala je",
       "translation_en": "And she believed"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "صَدَّقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُصَدِّقُونَ",
-      "translation_bh": "",
+      "translation_bh": "vjeruju (potvrđuju)",
       "translation_en": "accept (the) truth"
     }
   ]

@@ -1,614 +1,614 @@
 {
-  "description_bh": "",
+  "description_bh": "Osnovno značenje: mjera i moć – odmjeriti, odrediti, moći. Odatle: قَدِير („svemoćan“), قَدَر („odredba“) i قَدْر („vrijednost“).",
   "id": 81,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "Intenzivni oblik.",
       "lemma": "قَدِير",
-      "translation_bh": ""
+      "translation_bh": "svemoćan (sve može)"
     },
     {
       "description_bh": "",
       "lemma": "قَدَر",
-      "translation_bh": ""
+      "translation_bh": "mjera; odredba; mogućnost"
     },
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik. قَدَرَ عَلَيْهِ رِزْقَهُ = „uskratiti mu opskrbu“.",
       "lemma": "قَدَرَ",
-      "translation_bh": ""
+      "translation_bh": "moći; odmjeriti; uskratiti"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip.",
       "lemma": "قادِر",
-      "translation_bh": ""
+      "translation_bh": "koji može; kadar"
     },
     {
       "description_bh": "",
       "lemma": "قَدْر",
-      "translation_bh": ""
+      "translation_bh": "vrijednost; mjera"
     },
     {
-      "description_bh": "",
+      "description_bh": "Glagolska imenica II oblika.",
       "lemma": "تَقْدِير",
-      "translation_bh": ""
+      "translation_bh": "određivanje; odredba"
     },
     {
-      "description_bh": "",
+      "description_bh": "II glagolski oblik (فَعَّلَ).",
       "lemma": "قَدَّرَ",
-      "translation_bh": ""
+      "translation_bh": "odrediti; odmjeriti"
     },
     {
       "description_bh": "",
       "lemma": "مِقْدار",
-      "translation_bh": ""
+      "translation_bh": "mjera; količina"
     },
     {
-      "description_bh": "",
+      "description_bh": "Particip VIII glagolskog oblika.",
       "lemma": "مُقْتَدِر",
-      "translation_bh": ""
+      "translation_bh": "svemoćan"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasivni particip.",
       "lemma": "مَقْدُور",
-      "translation_bh": ""
+      "translation_bh": "određen"
     },
     {
-      "description_bh": "",
+      "description_bh": "Množina od قِدْر.",
       "lemma": "قُدُور",
-      "translation_bh": ""
+      "translation_bh": "kazani (lonci)"
     }
   ],
   "root": "قدر",
-  "translation_bh": "",
+  "translation_bh": "moći; odrediti; mjera",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "قَدِير",
       "occurrences": 25,
       "part_of_speech": "N",
       "text": "قَدِيرٌۭ",
-      "translation_bh": "",
+      "translation_bh": "svemoćan; sve može",
       "translation_en": "All-Powerful"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "قَدِير",
       "occurrences": 10,
       "part_of_speech": "N",
       "text": "قَدِيرٌ",
-      "translation_bh": "",
+      "translation_bh": "svemoćan; sve može",
       "translation_en": "(is) All-Powerful"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ\n2:236: „prema svojim mogućnostima“.",
       "lemma": "قَدَر",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "قَدَرُهُۥ",
-      "translation_bh": "",
+      "translation_bh": "njegova mogućnost",
       "translation_en": "according to his means"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "قَدَرَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "يَقْدِرُونَ",
-      "translation_bh": "",
+      "translation_bh": "mogu; imaju moć",
       "translation_en": "they have control"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "قَدِير",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "قَدِيرًۭا",
-      "translation_bh": "",
+      "translation_bh": "svemoćan",
       "translation_en": "All-Powerful"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "قَدِير",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَدِيرًا",
-      "translation_bh": "",
+      "translation_bh": "svemoćan",
       "translation_en": "All-Powerful"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\n5:34: „prije nego što ih se domognete“; 48:21: uz لَمْ: „(niste) mogli“.",
       "lemma": "قَدَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "تَقْدِرُوا۟",
-      "translation_bh": "",
+      "translation_bh": "budete u moći; domognete se",
       "translation_en": "you overpower"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "قَدِير",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَدِيرٌۢ",
-      "translation_bh": "",
+      "translation_bh": "svemoćan; sve može",
       "translation_en": "All-Powerful"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ",
       "lemma": "قادِر",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "قَادِرٌ",
-      "translation_bh": "",
+      "translation_bh": "kadar (moćan)",
       "translation_en": "(is) Able"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "قادِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْقَادِرُ",
-      "translation_bh": "",
+      "translation_bh": "Onaj koji može (kadar)",
       "translation_en": "(is) All-Capable"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\n6:91: وَمَا قَدَرُوا۟ ٱللَّهَ = „nisu cijenili Allaha (kako treba)“.",
       "lemma": "قَدَرَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "قَدَرُوا۟",
-      "translation_bh": "",
+      "translation_bh": "cijenili su",
       "translation_en": "they appraised"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "قَدْر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَدْرِهِۦٓ",
-      "translation_bh": "",
+      "translation_bh": "Njegove veličine (vrijednosti)",
       "translation_en": "[of his] appraisal"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ",
       "lemma": "تَقْدِير",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "تَقْدِيرُ",
-      "translation_bh": "",
+      "translation_bh": "odredba",
       "translation_en": "(is the) ordaining"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)\n10:5: Mjesecu je odredio mijene (faze).",
       "lemma": "قَدَّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَقَدَّرَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "i odredio mu",
       "translation_en": "and determined for it"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُونَ = nastavak muške množine\nNominativ\n10:24: „misle da njome raspolažu“.",
       "lemma": "قادِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَـٰدِرُونَ",
-      "translation_bh": "",
+      "translation_bh": "u stanju; imaju moć",
       "translation_en": "have the power"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)",
       "lemma": "مِقْدار",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِمِقْدَارٍ",
-      "translation_bh": "",
+      "translation_bh": "s mjerom",
       "translation_en": "(is) in due proportion"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nGenitiv",
       "lemma": "قَدَر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِقَدَرِهَا",
-      "translation_bh": "",
+      "translation_bh": "prema svojoj mjeri",
       "translation_en": "according to their measure"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nSuprotno od يَبْسُطُ („daje obilno“).",
       "lemma": "قَدَرَ",
       "occurrences": 5,
       "part_of_speech": "V",
       "text": "وَيَقْدِرُ ۚ",
-      "translation_bh": "",
+      "translation_bh": "i uskraćuje (daje s mjerom)",
       "translation_en": "and restricts"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)\n54:49: „s odredbom“.",
       "lemma": "قَدَر",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "بِقَدَرٍۢ",
-      "translation_bh": "",
+      "translation_bh": "s mjerom",
       "translation_en": "in a measure"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "قَدَّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "قَدَّرْنَآ ۙ",
-      "translation_bh": "",
+      "translation_bh": "odredili smo",
       "translation_en": "We have decreed"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\n16:75: uz لَا: „ništa nije u stanju“.",
       "lemma": "قَدَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يَقْدِرُ",
-      "translation_bh": "",
+      "translation_bh": "može; ima moć",
       "translation_en": "he has power"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nAkuzativ, neodređeno (tanvin)\nـتَـ = dodatak VIII glagolskog oblika.",
       "lemma": "مُقْتَدِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُّقْتَدِرًا",
-      "translation_bh": "",
+      "translation_bh": "moćan (nad svim)",
       "translation_en": "(is) All Able"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\n20:40: „u određeno vrijeme“; 77:22: „do određenog roka“.",
       "lemma": "قَدَر",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "قَدَرٍۢ",
-      "translation_bh": "",
+      "translation_bh": "određenom vremenu (roku)",
       "translation_en": "the decreed (time)"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nKonjunktiv (mensub)\n21:87: قَدَرَ عَلَيْهِ ovdje znači „stegnuti, kazniti“, a ne „moći“.",
       "lemma": "قَدَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَّقْدِرَ",
-      "translation_bh": "",
+      "translation_bh": "(nećemo ga) pritijesniti",
       "translation_en": "We would decree"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nNominativ, neodređeno (tanvin)",
       "lemma": "قَدِير",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لَقَدِيرٌ",
-      "translation_bh": "",
+      "translation_bh": "doista moćan",
       "translation_en": "(is) surely Able"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "قَدْر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَدْرِهِۦٓ ۗ",
-      "translation_bh": "",
+      "translation_bh": "Njegove veličine (vrijednosti)",
       "translation_en": "[His] estimation"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـُونَ = nastavak muške množine\nNominativ",
       "lemma": "قادِر",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "لَقَـٰدِرُونَ",
-      "translation_bh": "",
+      "translation_bh": "doista kadri (možemo)",
       "translation_en": "surely (are) Able"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
       "lemma": "قَدَّرَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "فَقَدَّرَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "pa ga odmjerio",
       "translation_en": "and determined it"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nMasdar koji pojačava glagol.",
       "lemma": "تَقْدِير",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "تَقْدِيرًۭا",
-      "translation_bh": "",
+      "translation_bh": "tačnom mjerom",
       "translation_en": "(with) determination"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)\n27:57: „odredili smo da ona ostane (među kažnjenima)“.",
       "lemma": "قَدَّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "قَدَّرْنَـٰهَا",
-      "translation_bh": "",
+      "translation_bh": "odredili smo za nju",
       "translation_en": "We destined her"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nSuprotno od يَبْسُطُ („daje obilno“).",
       "lemma": "قَدَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيَقْدِرُ ۖ",
-      "translation_bh": "",
+      "translation_bh": "i uskraćuje (daje s mjerom)",
       "translation_en": "and restricts it"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nSuprotno od يَبْسُطُ („daje obilno“).",
       "lemma": "قَدَرَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "وَيَقْدِرُ",
-      "translation_bh": "",
+      "translation_bh": "i uskraćuje (daje s mjerom)",
       "translation_en": "and restricts"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "قَدِير",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْقَدِيرُ",
-      "translation_bh": "",
+      "translation_bh": "Svemoćni",
       "translation_en": "the All-Powerful"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ",
       "lemma": "مِقْدار",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مِقْدَارُهُۥٓ",
-      "translation_bh": "",
+      "translation_bh": "čija je mjera (trajanje)",
       "translation_en": "(the) measure of which is"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "قَدَر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَدَرًۭا",
-      "translation_bh": "",
+      "translation_bh": "odredba",
       "translation_en": "a decree"
     },
     {
-      "description_bh": "",
+      "description_bh": "مَـ = prefiks pasivnog participa (مَفْعُول)\nAkuzativ, neodređeno (tanvin)",
       "lemma": "مَقْدُور",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَّقْدُورًا",
-      "translation_bh": "",
+      "translation_bh": "određena (sudbinom)",
       "translation_en": "destined"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)\n34:11: „i odmjeri pri spajanju karika“ (oklopa).",
       "lemma": "قَدَّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَقَدِّرْ",
-      "translation_bh": "",
+      "translation_bh": "i odmjeri!",
       "translation_en": "and measure precisely"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nGenitiv, neodređeno (tanvin)",
       "lemma": "قُدُور",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَقُدُورٍۢ",
-      "translation_bh": "",
+      "translation_bh": "i kazane",
       "translation_en": "and cooking-pots"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "قَدَّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَقَدَّرْنَا",
-      "translation_bh": "",
+      "translation_bh": "i odredili smo",
       "translation_en": "And We determined"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
       "lemma": "قَدَّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "قَدَّرْنَـٰهُ",
-      "translation_bh": "",
+      "translation_bh": "odredili smo mu",
       "translation_en": "We have ordained for it"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)\nبِ iza negacije pojačava: „zar (On) nije kadar“.",
       "lemma": "قادِر",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "بِقَـٰدِرٍ",
-      "translation_bh": "",
+      "translation_bh": "kadar (moćan)",
       "translation_en": "Able"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "قَدْر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَدْرِهِۦ",
-      "translation_bh": "",
+      "translation_bh": "Njegove veličine (vrijednosti)",
       "translation_en": "appraisal"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)\n41:10: „i odredio (hranu)“; 74:18: „i smišljao je“.",
       "lemma": "قَدَّرَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "وَقَدَّرَ",
-      "translation_bh": "",
+      "translation_bh": "i odredio; i smišljao",
       "translation_en": "and determined"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nـُونَ = nastavak muške množine\nNominativ\nـتَـ = dodatak VIII glagolskog oblika.",
       "lemma": "مُقْتَدِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُّقْتَدِرُونَ",
-      "translation_bh": "",
+      "translation_bh": "imamo moć (nad njima)",
       "translation_en": "have full power"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasiv, perfekt (prošlo vrijeme)\n54:12: „(stvar) već određena“; 65:7: „kome je opskrba oskudna“.",
       "lemma": "قَدَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "قُدِرَ",
-      "translation_bh": "",
+      "translation_bh": "određeno; uskraćeno",
       "translation_en": "predestined"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nGenitiv, neodređeno (tanvin)\nـتَـ = dodatak VIII glagolskog oblika.",
       "lemma": "مُقْتَدِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُّقْتَدِرٍ",
-      "translation_bh": "",
+      "translation_bh": "Moćnoga (svemoćnog)",
       "translation_en": "(the) Powerful One"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nGenitiv, neodređeno (tanvin)\nـتَـ = dodatak VIII glagolskog oblika.",
       "lemma": "مُقْتَدِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُّقْتَدِرٍۭ",
-      "translation_bh": "",
+      "translation_bh": "Moćnoga (svemoćnog)",
       "translation_en": "Most Powerful"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "قَدَّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "قَدَّرْنَا",
-      "translation_bh": "",
+      "translation_bh": "odredili smo",
       "translation_en": "[We] have decreed"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "قَدِير",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَدِيرٌۭ ۚ",
-      "translation_bh": "",
+      "translation_bh": "svemoćan; sve može",
       "translation_en": "(is) All-Powerful"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "قَدْر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَدْرًۭا",
-      "translation_bh": "",
+      "translation_bh": "mjeru (rok)",
       "translation_en": "a measure"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِينَ = muška množina (akuzativ / genitiv)\nAkuzativ\n68:25: „uvjereni da to mogu“; 75:4: „(Mi) smo kadri“.",
       "lemma": "قادِر",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "قَـٰدِرِينَ",
-      "translation_bh": "",
+      "translation_bh": "kadri; uvjereni da mogu",
       "translation_en": "able"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ",
       "lemma": "مِقْدار",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مِقْدَارُهُۥ",
-      "translation_bh": "",
+      "translation_bh": "čija je mjera (trajanje)",
       "translation_en": "its measure"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "قَدَّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُقَدِّرُ",
-      "translation_bh": "",
+      "translation_bh": "određuje (mjeri)",
       "translation_en": "determines"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)\n74:19: „kako je smislio“; 87:3: „koji je odredio“.",
       "lemma": "قَدَّرَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "قَدَّرَ",
-      "translation_bh": "",
+      "translation_bh": "smislio je; odredio je",
       "translation_en": "he plotted"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)\n76:16: čaše odmjerene tačno po mjeri.",
       "lemma": "قَدَّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "قَدَّرُوهَا",
-      "translation_bh": "",
+      "translation_bh": "odmjerili su ih",
       "translation_en": "They will determine its"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "قَدَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَقَدَرْنَا",
-      "translation_bh": "",
+      "translation_bh": "pa smo odredili (s mjerom)",
       "translation_en": "So We measured"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak muške množine\nNominativ",
       "lemma": "قادِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْقَـٰدِرُونَ",
-      "translation_bh": "",
+      "translation_bh": "(Mi) koji određujemo; moćni",
       "translation_en": "(are We to) measure"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nNominativ, neodređeno (tanvin)",
       "lemma": "قادِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لَقَادِرٌۭ",
-      "translation_bh": "",
+      "translation_bh": "doista kadar",
       "translation_en": "(is) Able"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme)\n89:16: „pa mu uskrati opskrbu“.",
       "lemma": "قَدَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَقَدَرَ",
-      "translation_bh": "",
+      "translation_bh": "pa uskrati",
       "translation_en": "and restricts"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)\n90:5: uz لَن: „da mu niko neće moći ništa“.",
       "lemma": "قَدَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَقْدِرَ",
-      "translation_bh": "",
+      "translation_bh": "će moći",
       "translation_en": "has power"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\n97:1: لَيْلَةِ ٱلْقَدْرِ = „Noć kadr“.",
       "lemma": "قَدْر",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "ٱلْقَدْرِ",
-      "translation_bh": "",
+      "translation_bh": "Kadr (odredbe; vrijednosti)",
       "translation_en": "(of) Power"
     }
   ]

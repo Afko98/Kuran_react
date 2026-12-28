@@ -1,606 +1,606 @@
 {
-  "description_bh": "",
+  "description_bh": "Osnovno značenje: prijeći, prekoračiti. Odatle: ٱعْتَدَى („prijeći granicu, napasti“), عَدُوّ („neprijatelj“) i عَدَاوَة („neprijateljstvo“).",
   "id": 107,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "Množina: أَعْدَآء. Može značiti i više neprijatelja.",
       "lemma": "عَدُوّ",
-      "translation_bh": ""
+      "translation_bh": "neprijatelj"
     },
     {
-      "description_bh": "",
+      "description_bh": "VIII glagolski oblik (ٱفْتَعَلَ).",
       "lemma": "اعْتَدَى",
-      "translation_bh": ""
+      "translation_bh": "prijeći granicu; napasti"
     },
     {
       "description_bh": "",
       "lemma": "عُدْوان",
-      "translation_bh": ""
+      "translation_bh": "neprijateljstvo; nasilje"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip I oblika.",
       "lemma": "عاد",
-      "translation_bh": ""
+      "translation_bh": "koji prelazi granicu"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip VIII oblika.",
       "lemma": "مُعْتَدي",
-      "translation_bh": ""
+      "translation_bh": "prijestupnik; koji prelazi granicu"
     },
     {
-      "description_bh": "",
+      "description_bh": "V glagolski oblik (تَفَعَّلَ).",
       "lemma": "يَتَعَدَّ",
-      "translation_bh": ""
+      "translation_bh": "prekoračiti"
     },
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik.",
       "lemma": "يَعْدُ",
-      "translation_bh": ""
+      "translation_bh": "prekršiti; skrenuti"
     },
     {
       "description_bh": "",
       "lemma": "عَداوَة",
-      "translation_bh": ""
+      "translation_bh": "neprijateljstvo"
     },
     {
       "description_bh": "",
       "lemma": "عَدْو",
-      "translation_bh": ""
+      "translation_bh": "neprijateljstvo; nasilje"
     },
     {
       "description_bh": "",
       "lemma": "عُدْوَة",
-      "translation_bh": ""
+      "translation_bh": "strana (obala) doline"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip VIII oblika.",
       "lemma": "مُعْتَد",
-      "translation_bh": ""
+      "translation_bh": "prijestupnik"
     },
     {
-      "description_bh": "",
+      "description_bh": "III glagolski oblik (فَاعَلَ).",
       "lemma": "عادَيْ",
-      "translation_bh": ""
+      "translation_bh": "biti u neprijateljstvu"
     },
     {
       "description_bh": "",
       "lemma": "عادِيَة",
-      "translation_bh": ""
+      "translation_bh": "koji jure (konji)"
     }
   ],
   "root": "عدو",
-  "translation_bh": "",
+  "translation_bh": "neprijatelj; prelaziti granicu",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "عَدُوّ",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "عَدُوٌّۭ ۖ",
-      "translation_bh": "",
+      "translation_bh": "neprijatelj",
       "translation_en": "(as) enemy"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nUz كَانُوا: „prelazili su granicu“.",
       "lemma": "اعْتَدَى",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "يَعْتَدُونَ",
-      "translation_bh": "",
+      "translation_bh": "prelaze granicu",
       "translation_en": "transgressing"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)\nـَوْا = nastavak muške množine („oni“) kod glagola sa slabim zadnjim slovom.",
       "lemma": "اعْتَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱعْتَدَوْا۟",
-      "translation_bh": "",
+      "translation_bh": "prekršili su (prešli su granicu)",
       "translation_en": "transgressed"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nGenitiv",
       "lemma": "عُدْوان",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "وَٱلْعُدْوَٰنِ",
-      "translation_bh": "",
+      "translation_bh": "i neprijateljstvu (nasilju)",
       "translation_en": "and [the] transgression"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "عَدُوّ",
       "occurrences": 8,
       "part_of_speech": "N",
       "text": "عَدُوًّۭا",
-      "translation_bh": "",
+      "translation_bh": "neprijatelj(a)",
       "translation_en": "an enemy"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "عَدُوّ",
       "occurrences": 15,
       "part_of_speech": "N",
       "text": "عَدُوٌّۭ",
-      "translation_bh": "",
+      "translation_bh": "neprijatelj",
       "translation_en": "(is) an enemy"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\nIspala je slaba završna ـِى (nepotpuna imenica).",
       "lemma": "عاد",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "عَادٍۢ",
-      "translation_bh": "",
+      "translation_bh": "koji prelazi granicu",
       "translation_en": "transgressor"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)\nIza مَنْ perfekt ima uvjetno značenje.",
       "lemma": "اعْتَدَى",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "ٱعْتَدَىٰ",
-      "translation_bh": "",
+      "translation_bh": "prijeđe granicu; napadne",
       "translation_en": "transgresses"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)\n5:2: أَن تَعْتَدُوا = „da prelazite granicu“ (konjunktiv).",
       "lemma": "اعْتَدَى",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "تَعْتَدُوٓا۟ ۚ",
-      "translation_bh": "",
+      "translation_bh": "(ne) prelazite granicu",
       "translation_en": "transgress"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)\nAkuzativ",
       "lemma": "مُعْتَدي",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "ٱلْمُعْتَدِينَ",
-      "translation_bh": "",
+      "translation_bh": "prijestupnike (one koji prelaze granicu)",
       "translation_en": "the transgressors"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ\n2:193: فَلَا عُدْوَانَ = „nema (više) neprijateljstva“.",
       "lemma": "عُدْوان",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "عُدْوَٰنَ",
-      "translation_bh": "",
+      "translation_bh": "neprijateljstva",
       "translation_en": "hostility"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)\n2:194: uzvratiti istom mjerom.",
       "lemma": "اعْتَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَٱعْتَدُوا۟",
-      "translation_bh": "",
+      "translation_bh": "onda uzvratite (napadnite)!",
       "translation_en": "then you transgress"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nJusiv (medžzum)\nـهَا se odnosi na Allahove granice.",
       "lemma": "اعْتَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَعْتَدُوهَا ۚ",
-      "translation_bh": "",
+      "translation_bh": "(ne) prekoračujte ih",
       "translation_en": "transgress them"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)\nJusiv iza مَنْ: završno ـَى ispada.",
       "lemma": "يَتَعَدَّ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يَتَعَدَّ",
-      "translation_bh": "",
+      "translation_bh": "prekorači",
       "translation_en": "transgresses"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)",
       "lemma": "اعْتَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِّتَعْتَدُوا۟ ۚ",
-      "translation_bh": "",
+      "translation_bh": "da biste činili nasilje",
       "translation_en": "so that you transgress"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nAkuzativ uz كَانَ.",
       "lemma": "عَدُوّ",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "أَعْدَآءًۭ",
-      "translation_bh": "",
+      "translation_bh": "neprijatelji",
       "translation_en": "enemies"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)\nJusiv iza مَنْ: završno ـَى ispada.",
       "lemma": "يَتَعَدَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيَتَعَدَّ",
-      "translation_bh": "",
+      "translation_bh": "i prekorači",
       "translation_en": "and transgresses"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "عُدْوان",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عُدْوَٰنًۭا",
-      "translation_bh": "",
+      "translation_bh": "neprijateljski (nasilno)",
       "translation_en": "(in) aggression"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـكُمْ = zamjenica „vas“, „vaš“\nGenitiv\nبِ dolazi uz أَعْلَمُ („bolje zna“).",
       "lemma": "عَدُوّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِأَعْدَآئِكُمْ ۚ",
-      "translation_bh": "",
+      "translation_bh": "vaše neprijatelje",
       "translation_en": "about your enemies"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "عَدُوّ",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "عَدُوٍّۢ",
-      "translation_bh": "",
+      "translation_bh": "neprijateljskom; neprijatelja",
       "translation_en": "hostile"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)",
       "lemma": "يَعْدُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَعْدُوا۟",
-      "translation_bh": "",
+      "translation_bh": "(ne) kršite (subotu)",
       "translation_en": "transgress"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)\n5:2: أَن تَعْتَدُوا = „da prelazite granicu“ (konjunktiv).",
       "lemma": "اعْتَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَعْتَدُوا۟ ۘ",
-      "translation_bh": "",
+      "translation_bh": "(ne) prelazite granicu",
       "translation_en": "you commit transgression"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nGenitiv",
       "lemma": "عُدْوان",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلْعُدْوَٰنِ ۚ",
-      "translation_bh": "",
+      "translation_bh": "i neprijateljstvu (nasilju)",
       "translation_en": "and [the] transgression"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "عَداوَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْعَدَاوَةَ",
-      "translation_bh": "",
+      "translation_bh": "neprijateljstvo",
       "translation_en": "[the] enmity"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "عَداوَة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْعَدَٰوَةَ",
-      "translation_bh": "",
+      "translation_bh": "neprijateljstvo",
       "translation_en": "[the] enmity"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n5:82: أَشَدَّ ... عَدَاوَةً = „najveći neprijatelji“.",
       "lemma": "عَداوَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عَدَٰوَةًۭ",
-      "translation_bh": "",
+      "translation_bh": "neprijateljstvu (po neprijateljstvu)",
       "translation_en": "(in) enmity"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "اعْتَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱعْتَدَيْنَآ",
-      "translation_bh": "",
+      "translation_bh": "prešli smo granicu",
       "translation_en": "we have transgressed"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "عَدْو",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عَدْوًۢا",
-      "translation_bh": "",
+      "translation_bh": "iz neprijateljstva",
       "translation_en": "(in) enmity"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv\nبِ dolazi uz أَعْلَمُ („dobro zna“).",
       "lemma": "مُعْتَدي",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِٱلْمُعْتَدِينَ",
-      "translation_bh": "",
+      "translation_bh": "prijestupnike",
       "translation_en": "of the transgressors"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nAkuzativ",
       "lemma": "عَدُوّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عَدُوَّكُمْ",
-      "translation_bh": "",
+      "translation_bh": "neprijatelja vašeg",
       "translation_en": "your enemy"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "عَدُوّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْأَعْدَآءَ",
-      "translation_bh": "",
+      "translation_bh": "neprijatelje",
       "translation_en": "the enemies"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يَعْدُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَعْدُونَ",
-      "translation_bh": "",
+      "translation_bh": "krše (kršili su)",
       "translation_en": "they transgressed"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nGenitiv",
       "lemma": "عُدْوَة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بِٱلْعُدْوَةِ",
-      "translation_bh": "",
+      "translation_bh": "na strani (doline)",
       "translation_en": "on side of the valley"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ",
       "lemma": "عَدُوّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عَدُوَّ",
-      "translation_bh": "",
+      "translation_bh": "neprijatelja",
       "translation_en": "(the) enemy"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـكُمْ = zamjenica „vas“, „vaš“\nAkuzativ",
       "lemma": "عَدُوّ",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَعَدُوَّكُمْ",
-      "translation_bh": "",
+      "translation_bh": "i neprijatelja vašeg",
       "translation_en": "and your enemy"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nـُونَ = nastavak muške množine\nNominativ",
       "lemma": "مُعْتَدي",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْمُعْتَدُونَ",
-      "translation_bh": "",
+      "translation_bh": "prijestupnici",
       "translation_en": "(are) the transgressors"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "عَدُوّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عَدُوًّا ۖ",
-      "translation_bh": "",
+      "translation_bh": "neprijatelj(a)",
       "translation_en": "any enemy"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ, neodređeno (tanvin)",
       "lemma": "عَدْو",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَعَدْوًا ۖ",
-      "translation_bh": "",
+      "translation_bh": "i neprijateljski",
       "translation_en": "and enmity"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nJusiv (medžzum)\n18:28: „neka tvoje oči ne skreću s njih“. Završno و ispada.",
       "lemma": "يَعْدُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَعْدُ",
-      "translation_bh": "",
+      "translation_bh": "(neka ne) skreću",
       "translation_en": "pass beyond"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "عَدُوّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عَدُوٌّۢ ۚ",
-      "translation_bh": "",
+      "translation_bh": "neprijatelj",
       "translation_en": "enemies"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nNominativ, neodređeno (tanvin)",
       "lemma": "عَدُوّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَعَدُوٌّۭ",
-      "translation_bh": "",
+      "translation_bh": "i neprijatelj",
       "translation_en": "and an enemy"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nGenitiv",
       "lemma": "عَدُوّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عَدُوِّكُمْ",
-      "translation_bh": "",
+      "translation_bh": "neprijatelja vašeg",
       "translation_en": "your enemy"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak muške množine\nNominativ",
       "lemma": "عاد",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْعَادُونَ",
-      "translation_bh": "",
+      "translation_bh": "prijestupnici (koji prelaze granicu)",
       "translation_en": "(are) the transgressors"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُونَ = nastavak muške množine\nNominativ",
       "lemma": "عاد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عَادُونَ",
-      "translation_bh": "",
+      "translation_bh": "koji prelazite granicu",
       "translation_en": "transgressing"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "عَدُوّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عَدُوِّهِۦ ۖ",
-      "translation_bh": "",
+      "translation_bh": "neprijatelja njegovog",
       "translation_en": "his enemy"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "عَدُوّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عَدُوِّهِۦ",
-      "translation_bh": "",
+      "translation_bh": "neprijatelja njegovog",
       "translation_en": "his enemy"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "عَدُوّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عَدُوًّا ۚ",
-      "translation_bh": "",
+      "translation_bh": "neprijatelj(a)",
       "translation_en": "(as) an enemy"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ",
       "lemma": "عَدُوّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَعْدَآءُ",
-      "translation_bh": "",
+      "translation_bh": "neprijatelji",
       "translation_en": "(the) enemies"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv",
       "lemma": "عَدُوّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَعْدَآءِ",
-      "translation_bh": "",
+      "translation_bh": "neprijatelja",
       "translation_en": "(of the) enemies"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "عَداوَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عَدَٰوَةٌۭ",
-      "translation_bh": "",
+      "translation_bh": "neprijateljstvo",
       "translation_en": "(was) enmity"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "عَدُوّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عَدُوٌّ",
-      "translation_bh": "",
+      "translation_bh": "neprijatelj",
       "translation_en": "(will be) enemies"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nGenitiv, neodređeno (tanvin)",
       "lemma": "مُعْتَد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُعْتَدٍۢ",
-      "translation_bh": "",
+      "translation_bh": "prijestupnik",
       "translation_en": "transgressor"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِى = zamjenica „moj“",
       "lemma": "عَدُوّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عَدُوِّى",
-      "translation_bh": "",
+      "translation_bh": "neprijatelja Moga",
       "translation_en": "My enemies"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "عَداوَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْعَدَٰوَةُ",
-      "translation_bh": "",
+      "translation_bh": "neprijateljstvo",
       "translation_en": "enmity"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)\n60:7: „oni s kojima ste u neprijateljstvu“.",
       "lemma": "عادَيْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "عَادَيْتُم",
-      "translation_bh": "",
+      "translation_bh": "bili ste u neprijateljstvu",
       "translation_en": "you have been enemies"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
       "lemma": "عَدُوّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عَدُوِّهِمْ",
-      "translation_bh": "",
+      "translation_bh": "neprijatelja njihovog",
       "translation_en": "their enemy"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ\n63:4: „oni su (pravi) neprijatelj“.",
       "lemma": "عَدُوّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْعَدُوُّ",
-      "translation_bh": "",
+      "translation_bh": "neprijatelj",
       "translation_en": "(are) the enemy"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nGenitiv, neodređeno (tanvin)",
       "lemma": "مُعْتَد",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "مُعْتَدٍ",
-      "translation_bh": "",
+      "translation_bh": "prijestupnik",
       "translation_en": "transgressor"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = čestica zakletve („tako mi“)\nٱلْ = određeni član\nـَات = ženski nastavak za množinu\nGenitiv",
       "lemma": "عادِيَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلْعَـٰدِيَـٰتِ",
-      "translation_bh": "",
+      "translation_bh": "tako mi onih koji jure (konja)",
       "translation_en": "By the racers"
     }
   ]

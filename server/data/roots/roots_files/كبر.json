@@ -1,784 +1,784 @@
 {
-  "description_bh": "",
+  "description_bh": "Od veličine: velik, veći, veličati; u V i X obliku „oholiti se“.",
   "id": 66,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "X glagolski oblik (ٱسْتَفْعَلَ): smatrati sebe velikim.",
       "lemma": "اسْتَكْبَرَ",
-      "translation_bh": ""
+      "translation_bh": "uzoholiti se"
     },
     {
       "description_bh": "",
       "lemma": "كَبِيرَة",
-      "translation_bh": ""
+      "translation_bh": "veliki (grijeh); teško"
     },
     {
-      "description_bh": "",
+      "description_bh": "II glagolski oblik.",
       "lemma": "كَبِّرْ",
-      "translation_bh": ""
+      "translation_bh": "veličati"
     },
     {
       "description_bh": "",
       "lemma": "كَبِير",
-      "translation_bh": ""
+      "translation_bh": "veliki"
     },
     {
-      "description_bh": "",
+      "description_bh": "Komparativ / superlativ (أَفْعَلُ).",
       "lemma": "أَكْبَر",
-      "translation_bh": ""
+      "translation_bh": "veći, najveći"
     },
     {
       "description_bh": "",
       "lemma": "كِبَر",
-      "translation_bh": ""
+      "translation_bh": "starost"
     },
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik.",
       "lemma": "كَبُرَ",
-      "translation_bh": ""
+      "translation_bh": "biti velik, težak; odrasti"
     },
     {
-      "description_bh": "",
+      "description_bh": "V glagolski oblik.",
       "lemma": "يَتَكَبَّرُ",
-      "translation_bh": ""
+      "translation_bh": "oholiti se"
     },
     {
       "description_bh": "",
       "lemma": "كِبْرِياء",
-      "translation_bh": ""
+      "translation_bh": "veličina, vlast"
     },
     {
-      "description_bh": "",
+      "description_bh": "IV glagolski oblik.",
       "lemma": "أَكْبَرْ",
-      "translation_bh": ""
+      "translation_bh": "zadiviti se"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip X oblika.",
       "lemma": "مُسْتَكْبِر",
-      "translation_bh": ""
+      "translation_bh": "ohol"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip V oblika; za Allaha: Veličanstveni.",
       "lemma": "مُتَكَبِّر",
-      "translation_bh": ""
+      "translation_bh": "ohol; Veličanstveni"
     },
     {
-      "description_bh": "",
+      "description_bh": "Glagolska imenica II oblika.",
       "lemma": "تَكْبِير",
-      "translation_bh": ""
+      "translation_bh": "veličanje"
     },
     {
-      "description_bh": "",
+      "description_bh": "Superlativ ženskog roda.",
       "lemma": "كُبْرَى",
-      "translation_bh": ""
+      "translation_bh": "najveća"
     },
     {
       "description_bh": "",
       "lemma": "كِبْر",
-      "translation_bh": ""
+      "translation_bh": "oholost; najveći dio"
     },
     {
-      "description_bh": "",
+      "description_bh": "Množina od كَبِير.",
       "lemma": "كُبَراء",
-      "translation_bh": ""
+      "translation_bh": "velikaši"
     },
     {
-      "description_bh": "",
+      "description_bh": "Glagolska imenica X oblika.",
       "lemma": "اسْتِكْبار",
-      "translation_bh": ""
+      "translation_bh": "oholost"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pojačani oblik.",
       "lemma": "كُبّار",
-      "translation_bh": ""
+      "translation_bh": "ogroman"
     }
   ],
   "root": "كبر",
-  "translation_bh": "",
+  "translation_bh": "veličina; biti velik",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nPerfekt (prošlo vrijeme)",
       "lemma": "اسْتَكْبَرَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "وَٱسْتَكْبَرَ",
-      "translation_bh": "",
+      "translation_bh": "i uzoholio se",
       "translation_en": "and was arrogant"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nNominativ, neodređeno (tanvin)",
       "lemma": "كَبِيرَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لَكَبِيرَةٌ",
-      "translation_bh": "",
+      "translation_bh": "doista teško",
       "translation_en": "(is) surely difficult"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "اسْتَكْبَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱسْتَكْبَرْتُمْ",
-      "translation_bh": "",
+      "translation_bh": "uzoholili ste se",
       "translation_en": "you acted arrogantly"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nAkuzativ, neodređeno (tanvin)",
       "lemma": "كَبِيرَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لَكَبِيرَةً",
-      "translation_bh": "",
+      "translation_bh": "doista teško",
       "translation_en": "certainly a great (test)"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nلِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)",
       "lemma": "كَبِّرْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَلِتُكَبِّرُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i da veličate",
       "translation_en": "and that you magnify"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "كَبِير",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كَبِيرٌۭ ۖ",
-      "translation_bh": "",
+      "translation_bh": "veliki (grijeh)",
       "translation_en": "(is) a great (sin)"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ",
       "lemma": "أَكْبَر",
       "occurrences": 9,
       "part_of_speech": "N",
       "text": "أَكْبَرُ",
-      "translation_bh": "",
+      "translation_bh": "veći, najveći",
       "translation_en": "(is) greater (sin)"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "كَبِير",
       "occurrences": 6,
       "part_of_speech": "N",
       "text": "كَبِيرٌۭ",
-      "translation_bh": "",
+      "translation_bh": "veliki (grijeh)",
       "translation_en": "great"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "كِبَر",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "ٱلْكِبَرُ",
-      "translation_bh": "",
+      "translation_bh": "starost",
       "translation_en": "[the] old age"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "كَبِير",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "كَبِيرًا",
-      "translation_bh": "",
+      "translation_bh": "veliki",
       "translation_en": "large"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ",
       "lemma": "أَكْبَر",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "أَكْبَرُ ۚ",
-      "translation_bh": "",
+      "translation_bh": "veći, najveći",
       "translation_en": "(is) greater"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "كَبِير",
       "occurrences": 15,
       "part_of_speech": "N",
       "text": "كَبِيرًۭا",
-      "translation_bh": "",
+      "translation_bh": "veliki",
       "translation_en": "great"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)",
       "lemma": "كَبُرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَكْبَرُوا۟ ۚ",
-      "translation_bh": "",
+      "translation_bh": "(da) odrastu",
       "translation_en": "they will grow up"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ",
       "lemma": "كَبِيرَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كَبَآئِرَ",
-      "translation_bh": "",
+      "translation_bh": "velike (grijehe)",
       "translation_en": "great (sins)"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ",
       "lemma": "أَكْبَر",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "أَكْبَرَ",
-      "translation_bh": "",
+      "translation_bh": "veće",
       "translation_en": "greater"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nJusiv (medžzum)",
       "lemma": "اسْتَكْبَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيَسْتَكْبِرْ",
-      "translation_bh": "",
+      "translation_bh": "i (ko) se oholi",
       "translation_en": "and is arrogant"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "اسْتَكْبَرَ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "وَٱسْتَكْبَرُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i uzoholili se",
       "translation_en": "and were arrogant"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "اسْتَكْبَرَ",
       "occurrences": 6,
       "part_of_speech": "V",
       "text": "يَسْتَكْبِرُونَ",
-      "translation_bh": "",
+      "translation_bh": "ohole se",
       "translation_en": "arrogant"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)",
       "lemma": "كَبُرَ",
       "occurrences": 5,
       "part_of_speech": "V",
       "text": "كَبُرَ",
-      "translation_bh": "",
+      "translation_bh": "teško (pada)",
       "translation_en": "difficult"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ",
       "lemma": "أَكْبَر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَكْبَرُ ۖ",
-      "translation_bh": "",
+      "translation_bh": "veći, najveći",
       "translation_en": "greater"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "اسْتَكْبَرَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "تَسْتَكْبِرُونَ",
-      "translation_bh": "",
+      "translation_bh": "oholite se",
       "translation_en": "being arrogant"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ",
       "lemma": "أَكْبَر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَكَـٰبِرَ",
-      "translation_bh": "",
+      "translation_bh": "velikaše",
       "translation_en": "greatest"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nKonjunktiv (mensub)",
       "lemma": "يَتَكَبَّرُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَتَكَبَّرَ",
-      "translation_bh": "",
+      "translation_bh": "(da) se oholiš",
       "translation_en": "you be arrogant"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "اسْتَكْبَرَ",
       "occurrences": 7,
       "part_of_speech": "V",
       "text": "ٱسْتَكْبَرُوا۟",
-      "translation_bh": "",
+      "translation_bh": "(koji su se) uzoholili",
       "translation_en": "(who) were arrogant"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "اسْتَكْبَرَ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "ٱسْتَكْبَرُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "(koji su se) uzoholili",
       "translation_en": "were arrogant"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "اسْتَكْبَرَ",
       "occurrences": 5,
       "part_of_speech": "V",
       "text": "فَٱسْتَكْبَرُوا۟",
-      "translation_bh": "",
+      "translation_bh": "pa su se uzoholili",
       "translation_en": "but they showed arrogance"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يَتَكَبَّرُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَتَكَبَّرُونَ",
-      "translation_bh": "",
+      "translation_bh": "ohole se",
       "translation_en": "are arrogant"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\nيَوْمَ ٱلْحَجِّ ٱلْأَكْبَرِ = „dan velikog hadža“.",
       "lemma": "أَكْبَر",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْأَكْبَرِ",
-      "translation_bh": "",
+      "translation_bh": "velikog",
       "translation_en": "(of) the greater Pilgrimage"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "كَبِيرَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كَبِيرَةًۭ",
-      "translation_bh": "",
+      "translation_bh": "veliki (izdatak)",
       "translation_en": "big"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "كِبْرِياء",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْكِبْرِيَآءُ",
-      "translation_bh": "",
+      "translation_bh": "veličina, vlast",
       "translation_en": "the greatness"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "كَبِير",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كَبِيرٍ",
-      "translation_bh": "",
+      "translation_bh": "velikog",
       "translation_en": "(of) a Great Day"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَ = nastavak ženske množine\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
       "lemma": "أَكْبَرْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَكْبَرْنَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "zadivile su mu se",
       "translation_en": "they greatly admired him"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ\n12:80 = „najstariji“; 21:63 = „najveći (kip)“.",
       "lemma": "كَبِير",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "كَبِيرُهُمْ",
-      "translation_bh": "",
+      "translation_bh": "najstariji (najveći) među njima",
       "translation_en": "the eldest among them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "كَبِير",
       "occurrences": 7,
       "part_of_speech": "N",
       "text": "ٱلْكَبِيرُ",
-      "translation_bh": "",
+      "translation_bh": "Veliki",
       "translation_en": "the Most Great"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "كِبَر",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْكِبَرِ",
-      "translation_bh": "",
+      "translation_bh": "starosti",
       "translation_en": "the old age"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُونَ = nastavak muške množine\nNominativ",
       "lemma": "مُسْتَكْبِر",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "مُّسْتَكْبِرُونَ",
-      "translation_bh": "",
+      "translation_bh": "oholi su",
       "translation_en": "(are) arrogant"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـِينَ = muška množina (akuzativ / genitiv)\nAkuzativ",
       "lemma": "مُسْتَكْبِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْمُسْتَكْبِرِينَ",
-      "translation_bh": "",
+      "translation_bh": "ohole",
       "translation_en": "the arrogant ones"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv",
       "lemma": "مُتَكَبِّر",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "ٱلْمُتَكَبِّرِينَ",
-      "translation_bh": "",
+      "translation_bh": "oholih",
       "translation_en": "(of) the arrogant"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nNominativ",
       "lemma": "أَكْبَر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَأَكْبَرُ",
-      "translation_bh": "",
+      "translation_bh": "i veći",
       "translation_en": "and greater"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "كِبَر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْكِبَرَ",
-      "translation_bh": "",
+      "translation_bh": "starost",
       "translation_en": "the old age"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "كَبُرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَكْبُرُ",
-      "translation_bh": "",
+      "translation_bh": "čini se velikim",
       "translation_en": "(is) great"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperativ (zapovijed)",
       "lemma": "كَبِّرْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَكَبِّرْهُ",
-      "translation_bh": "",
+      "translation_bh": "i veličaj Ga!",
       "translation_en": "And magnify Him"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nApsolutni objekt: pojačava glagol.",
       "lemma": "تَكْبِير",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "تَكْبِيرًۢا",
-      "translation_bh": "",
+      "translation_bh": "veličanjem (dostojnim)",
       "translation_en": "(with all) magnificence"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)\n18:5: كَبُرَتْ كَلِمَةً = „strašna li je to riječ“.",
       "lemma": "كَبُرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "كَبُرَتْ",
-      "translation_bh": "",
+      "translation_bh": "strašna li je",
       "translation_en": "Grave (is)"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "كَبِيرَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كَبِيرَةً",
-      "translation_bh": "",
+      "translation_bh": "veliki (izdatak)",
       "translation_en": "a great"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član",
       "lemma": "كُبْرَى",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْكُبْرَى",
-      "translation_bh": "",
+      "translation_bh": "najveća",
       "translation_en": "the Greatest"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـكُمْ = zamjenica „vas“, „vaš“\nNominativ",
       "lemma": "كَبِير",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "لَكَبِيرُكُمُ",
-      "translation_bh": "",
+      "translation_bh": "doista je vaš učitelj (najveći među vama)",
       "translation_en": "(is) your chief"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "أَكْبَر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْأَكْبَرُ",
-      "translation_bh": "",
+      "translation_bh": "najveći",
       "translation_en": "[the] greatest"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)",
       "lemma": "كَبِّرْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِتُكَبِّرُوا۟",
-      "translation_bh": "",
+      "translation_bh": "da veličate",
       "translation_en": "so that you may magnify"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـِينَ = muška množina (akuzativ / genitiv)\nAkuzativ, neodređeno (tanvin)",
       "lemma": "مُسْتَكْبِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُسْتَكْبِرِينَ",
-      "translation_bh": "",
+      "translation_bh": "oholeći se",
       "translation_en": "(Being) arrogant"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ\n24:11: تَوَلَّىٰ كِبْرَهُۥ = „preuzeo je najveći dio“.",
       "lemma": "كِبْر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كِبْرَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "najveći dio u tome",
       "translation_en": "took upon himself a greater share of it"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ",
       "lemma": "أَكْبَر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَكْبَرُ ۗ",
-      "translation_bh": "",
+      "translation_bh": "veći, najveći",
       "translation_en": "(is) greatest"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nAkuzativ, neodređeno (tanvin)",
       "lemma": "مُسْتَكْبِر",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "مُسْتَكْبِرًۭا",
-      "translation_bh": "",
+      "translation_bh": "oholo",
       "translation_en": "arrogantly"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "اسْتَكْبَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَسْتَكْبِرُونَ ۩",
-      "translation_bh": "",
+      "translation_bh": "ohole se",
       "translation_en": "are not arrogant"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = zamjenica „nas“, „naš“\nAkuzativ",
       "lemma": "كُبَراء",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَكُبَرَآءَنَا",
-      "translation_bh": "",
+      "translation_bh": "i velikaše naše",
       "translation_en": "and our great men"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "كَبِير",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كَبِيرٌ",
-      "translation_bh": "",
+      "translation_bh": "veliki (grijeh)",
       "translation_en": "great"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nAkuzativ, neodređeno (tanvin)",
       "lemma": "اسْتِكْبار",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱسْتِكْبَارًۭا",
-      "translation_bh": "",
+      "translation_bh": "iz oholosti",
       "translation_en": "(Due to) arrogance"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nPerfekt (prošlo vrijeme)",
       "lemma": "اسْتَكْبَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱسْتَكْبَرَ",
-      "translation_bh": "",
+      "translation_bh": "uzoholio se",
       "translation_en": "he was arrogant"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـتَ = „ti“ (m. r., perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "اسْتَكْبَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَسْتَكْبَرْتَ",
-      "translation_bh": "",
+      "translation_bh": "zar si se uzoholio",
       "translation_en": "Are you arrogant"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـتَ = „ti“ (m. r., perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "اسْتَكْبَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَٱسْتَكْبَرْتَ",
-      "translation_bh": "",
+      "translation_bh": "i uzoholio si se",
       "translation_en": "and were arrogant"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv",
       "lemma": "مُتَكَبِّر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لِّلْمُتَكَبِّرِينَ",
-      "translation_bh": "",
+      "translation_bh": "za ohole",
       "translation_en": "for the arrogant"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "كَبِير",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْكَبِيرِ",
-      "translation_bh": "",
+      "translation_bh": "Velikog",
       "translation_en": "the Most Great"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nGenitiv, neodređeno (tanvin)",
       "lemma": "مُتَكَبِّر",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "مُتَكَبِّرٍۢ",
-      "translation_bh": "",
+      "translation_bh": "oholog",
       "translation_en": "arrogant one"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "كِبْر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كِبْرٌۭ",
-      "translation_bh": "",
+      "translation_bh": "oholost",
       "translation_en": "greatness"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ",
       "lemma": "كَبِيرَة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "كَبَـٰٓئِرَ",
-      "translation_bh": "",
+      "translation_bh": "velike (grijehe)",
       "translation_en": "(the) greater"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član",
       "lemma": "كُبْرَى",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْكُبْرَىٰٓ",
-      "translation_bh": "",
+      "translation_bh": "najveća (znamenja)",
       "translation_en": "the greatest"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "اسْتَكْبَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَٱسْتَكْبَرْتُمْ",
-      "translation_bh": "",
+      "translation_bh": "pa ste se uzoholili",
       "translation_en": "but you were proud"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik stanja („a“, „dok“)\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "اسْتَكْبَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَٱسْتَكْبَرْتُمْ ۖ",
-      "translation_bh": "",
+      "translation_bh": "a vi ste se oholili",
       "translation_en": "while you are arrogant"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nGenitiv, neodređeno (tanvin)",
       "lemma": "كَبِير",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَكَبِيرٍۢ",
-      "translation_bh": "",
+      "translation_bh": "i veliko",
       "translation_en": "and big"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nNominativ",
       "lemma": "مُتَكَبِّر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْمُتَكَبِّرُ ۚ",
-      "translation_bh": "",
+      "translation_bh": "Veličanstveni",
       "translation_en": "the Supreme"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "كَبِير",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كَبِيرٍۢ",
-      "translation_bh": "",
+      "translation_bh": "velikog",
       "translation_en": "great"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "كُبّار",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كُبَّارًۭا",
-      "translation_bh": "",
+      "translation_bh": "ogromnu",
       "translation_en": "great"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)",
       "lemma": "كَبِّرْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَكَبِّرْ",
-      "translation_bh": "",
+      "translation_bh": "i veličaj!",
       "translation_en": "magnify"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "كُبْرَى",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْكُبَرِ",
-      "translation_bh": "",
+      "translation_bh": "najvećih (nevolja)",
       "translation_en": "(of) the greatest"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član",
       "lemma": "كُبْرَى",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "ٱلْكُبْرَىٰ",
-      "translation_bh": "",
+      "translation_bh": "najveća (znamenja)",
       "translation_en": "the great"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "أَكْبَر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْأَكْبَرَ",
-      "translation_bh": "",
+      "translation_bh": "najveću",
       "translation_en": "greatest"
     }
   ]

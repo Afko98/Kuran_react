@@ -1,504 +1,504 @@
 {
-  "description_bh": "",
+  "description_bh": "Osnovno značenje: bojati se onoga što dolazi.",
   "id": 92,
   "lemmas": [
     {
       "description_bh": "",
       "lemma": "خَوْف",
-      "translation_bh": ""
+      "translation_bh": "strah"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip.",
       "lemma": "خائِف",
-      "translation_bh": ""
+      "translation_bh": "koji se boji"
     },
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik.",
       "lemma": "خافَ",
-      "translation_bh": ""
+      "translation_bh": "bojati se"
     },
     {
-      "description_bh": "",
+      "description_bh": "II glagolski oblik (فَعَّلَ).",
       "lemma": "يُخَوِّفُ",
-      "translation_bh": ""
+      "translation_bh": "plašiti; zastrašivati"
     },
     {
       "description_bh": "",
       "lemma": "خِيفَة",
-      "translation_bh": ""
+      "translation_bh": "strah; zebnja"
     },
     {
-      "description_bh": "",
+      "description_bh": "Glagolska imenica V oblika.",
       "lemma": "تَخَوُّف",
-      "translation_bh": ""
+      "translation_bh": "strahovanje; postepeno umanjivanje"
     },
     {
-      "description_bh": "",
+      "description_bh": "Glagolska imenica II oblika.",
       "lemma": "تَخْوِيف",
-      "translation_bh": ""
+      "translation_bh": "zastrašivanje; upozorenje"
     }
   ],
   "root": "خوف",
-  "translation_bh": "",
+  "translation_bh": "strah",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\n2:38: فَلَا خَوْفٌ عَلَيْهِمْ = „nema straha za njih“.",
       "lemma": "خَوْف",
       "occurrences": 14,
       "part_of_speech": "N",
       "text": "خَوْفٌ",
-      "translation_bh": "",
+      "translation_bh": "straha",
       "translation_en": "fear"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِينَ = muška množina (akuzativ / genitiv)\nAkuzativ",
       "lemma": "خائِف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "خَآئِفِينَ ۚ",
-      "translation_bh": "",
+      "translation_bh": "u strahu (plašeći se)",
       "translation_en": "(like) those in fear"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "خَوْف",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْخَوْفِ",
-      "translation_bh": "",
+      "translation_bh": "straha",
       "translation_en": "[the] fear"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)",
       "lemma": "خافَ",
       "occurrences": 5,
       "part_of_speech": "V",
       "text": "خَافَ",
-      "translation_bh": "",
+      "translation_bh": "(ko) se poboji",
       "translation_en": "fears"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـَا = nastavak dvojine („njih dvojica“ / „vas dvojica“)\nKonjunktiv (mensub)",
       "lemma": "خافَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَخَافَآ",
-      "translation_bh": "",
+      "translation_bh": "njih dvoje se boje",
       "translation_en": "both fear"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)\nDugo a iz korijena ispada ispred nastavka.",
       "lemma": "خافَ",
       "occurrences": 7,
       "part_of_speech": "V",
       "text": "خِفْتُمْ",
-      "translation_bh": "",
+      "translation_bh": "se bojite",
       "translation_en": "you fear"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\n3:175: „plaši (vas) svojim pristalicama“.",
       "lemma": "يُخَوِّفُ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يُخَوِّفُ",
-      "translation_bh": "",
+      "translation_bh": "plaši",
       "translation_en": "frightens (you)"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nJusiv (medžzum)",
       "lemma": "خافَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَخَافُوهُمْ",
-      "translation_bh": "",
+      "translation_bh": "(ne) bojte ih se",
       "translation_en": "fear them"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nImperativ (zapovijed)\nـنِ na kraju je skraćena zamjenica ـنِى („Mene“).",
       "lemma": "خافَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَخَافُونِ",
-      "translation_bh": "",
+      "translation_bh": "a Mene se bojte!",
       "translation_en": "but fear Me"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
       "lemma": "خافَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "خَافُوا۟",
-      "translation_bh": "",
+      "translation_bh": "bojali bi se",
       "translation_en": "(and) they would have feared"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "خافَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "تَخَافُونَ",
-      "translation_bh": "",
+      "translation_bh": "se bojite",
       "translation_en": "you fear"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "خافَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "خَافَتْ",
-      "translation_bh": "",
+      "translation_bh": "se poboji (žena)",
       "translation_en": "fears"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "خافَ",
       "occurrences": 8,
       "part_of_speech": "V",
       "text": "يَخَافُونَ",
-      "translation_bh": "",
+      "translation_bh": "se boje",
       "translation_en": "feared (Allah)"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "خافَ",
       "occurrences": 20,
       "part_of_speech": "V",
       "text": "أَخَافُ",
-      "translation_bh": "",
+      "translation_bh": "bojim se",
       "translation_en": "fear"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "خافَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَخَافُهُۥ",
-      "translation_bh": "",
+      "translation_bh": "Ga se boji",
       "translation_en": "fears Him"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)",
       "lemma": "خافَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَخَافُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "(ili da) se boje",
       "translation_en": "they would fear"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "خَوْف",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "خَوْفًۭا",
-      "translation_bh": "",
+      "translation_bh": "sa strahom; iz straha",
       "translation_en": "(in) fear"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ, neodređeno (tanvin)",
       "lemma": "خِيفَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَخِيفَةًۭ",
-      "translation_bh": "",
+      "translation_bh": "i sa strahom",
       "translation_en": "and (in) fear"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـنَّ = nun potvrde („sigurno“, „nikako“)",
       "lemma": "خافَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَخَافَنَّ",
-      "translation_bh": "",
+      "translation_bh": "se pobojiš",
       "translation_en": "you fear"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "خَوْف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "خَوْفٍۢ",
-      "translation_bh": "",
+      "translation_bh": "straha",
       "translation_en": "fear"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "خِيفَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "خِيفَةًۭ ۚ",
-      "translation_bh": "",
+      "translation_bh": "zebnju (strah)",
       "translation_en": "[a fear]"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nJusiv (medžzum)\nU jusivu ispada dugo a.",
       "lemma": "خافَ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "تَخَفْ",
-      "translation_bh": "",
+      "translation_bh": "(ne) boj se!",
       "translation_en": "fear"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nأَ / أُ = prefiks 1. lica jednine („ja“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "خافَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَأَخَافُ",
-      "translation_bh": "",
+      "translation_bh": "a bojim se",
       "translation_en": "and I fear"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
       "lemma": "خِيفَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "خِيفَتِهِۦ",
-      "translation_bh": "",
+      "translation_bh": "straha pred Njim",
       "translation_en": "fear of Him"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "خافَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "وَيَخَافُونَ",
-      "translation_bh": "",
+      "translation_bh": "i boje se",
       "translation_en": "and are afraid"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)",
       "lemma": "خافَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَخَافَ",
-      "translation_bh": "",
+      "translation_bh": "i boji se",
       "translation_en": "and fears"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\n16:47: „da ih kazni malo-pomalo“ (ili: dok strahuju).",
       "lemma": "تَخَوُّف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "تَخَوُّفٍۢ",
-      "translation_bh": "",
+      "translation_bh": "strahovanju (postepenom umanjivanju)",
       "translation_en": "a gradual wasting"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nGenitiv",
       "lemma": "خَوْف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلْخَوْفِ",
-      "translation_bh": "",
+      "translation_bh": "i straha",
       "translation_en": "and the fear"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "تَخْوِيف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "تَخْوِيفًۭا",
-      "translation_bh": "",
+      "translation_bh": "(radi) zastrašivanja",
       "translation_en": "(as) a warning"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يُخَوِّفُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَنُخَوِّفُهُمْ",
-      "translation_bh": "",
+      "translation_bh": "i plašimo ih",
       "translation_en": "And We threaten them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُ = „ja“ (perfekt)\nPerfekt (prošlo vrijeme)\n19:5: perfekt sa sadašnjim značenjem.",
       "lemma": "خافَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "خِفْتُ",
-      "translation_bh": "",
+      "translation_bh": "bojim se",
       "translation_en": "[I] fear"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nJusiv (medžzum)\nU jusivu ispada dugo a.",
       "lemma": "خافَ",
       "occurrences": 5,
       "part_of_speech": "V",
       "text": "تَخَفْ ۖ",
-      "translation_bh": "",
+      "translation_bh": "(ne) boj se!",
       "translation_en": "fear"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "خافَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "نَخَافُ",
-      "translation_bh": "",
+      "translation_bh": "bojimo se",
       "translation_en": "fear"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـَا = nastavak dvojine („njih dvojica“ / „vas dvojica“)\nJusiv (medžzum)",
       "lemma": "خافَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَخَافَآ ۖ",
-      "translation_bh": "",
+      "translation_bh": "(ne) bojte se! (vas dvojica)",
       "translation_en": "fear"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "خِيفَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "خِيفَةًۭ",
-      "translation_bh": "",
+      "translation_bh": "zebnju (strah)",
       "translation_en": "a fear"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\n20:77: uz لَا: „ne bojeći se“.",
       "lemma": "خافَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَخَـٰفُ",
-      "translation_bh": "",
+      "translation_bh": "(ne) bojeći se",
       "translation_en": "fearing"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\n20:112: uz لَا: „neće se bojati“.",
       "lemma": "خافَ",
       "occurrences": 5,
       "part_of_speech": "V",
       "text": "يَخَافُ",
-      "translation_bh": "",
+      "translation_bh": "se boji; bojat će se",
       "translation_en": "he will fear"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
       "lemma": "خَوْف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "خَوْفِهِمْ",
-      "translation_bh": "",
+      "translation_bh": "njihovog straha",
       "translation_en": "their fear"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nأَ / أُ = prefiks 1. lica jednine („ja“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "خافَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "فَأَخَافُ",
-      "translation_bh": "",
+      "translation_bh": "pa se bojim",
       "translation_en": "so I fear"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُ = „ja“ (perfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
       "lemma": "خافَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "خِفْتُكُمْ",
-      "translation_bh": "",
+      "translation_bh": "sam se vas pobojao",
       "translation_en": "I feared you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتِ = „ti“ (ž. r., perfekt)\nPerfekt (prošlo vrijeme)",
       "lemma": "خافَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "خِفْتِ",
-      "translation_bh": "",
+      "translation_bh": "se pobojiš (ženi)",
       "translation_en": "you fear"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nJusiv (medžzum)\nـِى = nastavak 2. lica ženskog roda.",
       "lemma": "خافَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَخَافِى",
-      "translation_bh": "",
+      "translation_bh": "(ne) boj se! (ženi)",
       "translation_en": "fear"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "خائِف",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "خَآئِفًۭا",
-      "translation_bh": "",
+      "translation_bh": "u strahu",
       "translation_en": "fearful"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "خافَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَخَافُونَهُمْ",
-      "translation_bh": "",
+      "translation_bh": "bojite ih se",
       "translation_en": "you fear them"
     },
     {
-      "description_bh": "",
+      "description_bh": "كَ = prijedlog „kao“, „poput“\nـكُمْ = zamjenica „vas“, „vaš“\nGenitiv",
       "lemma": "خِيفَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كَخِيفَتِكُمْ",
-      "translation_bh": "",
+      "translation_bh": "kao što se bojite",
       "translation_en": "as you fear"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "خَوْف",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْخَوْفُ",
-      "translation_bh": "",
+      "translation_bh": "strah",
       "translation_en": "the fear"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nـكَ = zamjenica „tebe“, „tvoj“\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يُخَوِّفُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيُخَوِّفُونَكَ",
-      "translation_bh": "",
+      "translation_bh": "i plaše te",
       "translation_en": "And they threaten you"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)",
       "lemma": "خافَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَخَافُوا۟",
-      "translation_bh": "",
+      "translation_bh": "(da se ne) bojite",
       "translation_en": "fear"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "خافَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَخَافُونَ ۖ",
-      "translation_bh": "",
+      "translation_bh": "se bojite",
       "translation_en": "fearing"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "خِيفَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "خِيفَةًۭ ۖ",
-      "translation_bh": "",
+      "translation_bh": "zebnju (strah)",
       "translation_en": "a fear"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "خَوْف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "خَوْفٍۭ",
-      "translation_bh": "",
+      "translation_bh": "straha",
       "translation_en": "fear"
     }
   ]

@@ -1,372 +1,372 @@
 {
-  "description_bh": "",
+  "description_bh": "صَلَاة = „namaz; molitva; blagoslov“.",
   "id": 115,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "Množina: صَلَوَات.",
       "lemma": "صَلاة",
-      "translation_bh": ""
+      "translation_bh": "namaz; molitva; blagoslov"
     },
     {
       "description_bh": "",
       "lemma": "مُصَلًّى",
-      "translation_bh": ""
+      "translation_bh": "mjesto za namaz"
     },
     {
-      "description_bh": "",
+      "description_bh": "II glagolski oblik (فَعَّلَ). صَلَّى عَلَى = „moliti za koga, blagosiljati“.",
       "lemma": "صَلَّى",
-      "translation_bh": ""
+      "translation_bh": "klanjati; blagosiljati"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip II oblika.",
       "lemma": "مُصَلّي",
-      "translation_bh": ""
+      "translation_bh": "klanjač"
     }
   ],
   "root": "صلو",
-  "translation_bh": "",
+  "translation_bh": "namaz; molitva",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "صَلاة",
       "occurrences": 42,
       "part_of_speech": "N",
       "text": "ٱلصَّلَوٰةَ",
-      "translation_bh": "",
+      "translation_bh": "namaz",
       "translation_en": "the prayer"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nGenitiv",
       "lemma": "صَلاة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَٱلصَّلَوٰةِ ۚ",
-      "translation_bh": "",
+      "translation_bh": "i molitvom (namazom)",
       "translation_en": "and the prayer"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "مُصَلًّى",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُصَلًّۭى ۖ",
-      "translation_bh": "",
+      "translation_bh": "mjestom za namaz",
       "translation_en": "(as) a place of prayer"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَات = ženski nastavak za množinu\nNominativ, neodređeno (tanvin)",
       "lemma": "صَلاة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "صَلَوَٰتٌۭ",
-      "translation_bh": "",
+      "translation_bh": "blagoslovi",
       "translation_en": "(are) blessings"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـَات = ženski nastavak za množinu\nGenitiv",
       "lemma": "صَلاة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلصَّلَوَٰتِ",
-      "translation_bh": "",
+      "translation_bh": "namaze",
       "translation_en": "the prayers"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nGenitiv",
       "lemma": "صَلاة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلصَّلَوٰةِ",
-      "translation_bh": "",
+      "translation_bh": "i molitvom (namazom)",
       "translation_en": "and the prayer "
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "صَلَّى",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يُصَلِّى",
-      "translation_bh": "",
+      "translation_bh": "klanja",
       "translation_en": "praying"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "صَلاة",
       "occurrences": 9,
       "part_of_speech": "N",
       "text": "ٱلصَّلَوٰةِ",
-      "translation_bh": "",
+      "translation_bh": "namaza",
       "translation_en": "the prayer"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)\nUz لَمْ: prošlo vrijeme.",
       "lemma": "صَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُصَلُّوا۟",
-      "translation_bh": "",
+      "translation_bh": "(nisu) klanjali",
       "translation_en": "prayed"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)",
       "lemma": "صَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَلْيُصَلُّوا۟",
-      "translation_bh": "",
+      "translation_bh": "neka klanjaju",
       "translation_en": "and let them pray"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "صَلاة",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "ٱلصَّلَوٰةَ ۚ",
-      "translation_bh": "",
+      "translation_bh": "namaz",
       "translation_en": "the (regular) prayer"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "صَلاة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلصَّلَوٰةِ ۖ",
-      "translation_bh": "",
+      "translation_bh": "namaza",
       "translation_en": "the prayer"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
       "lemma": "صَلاة",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "صَلَاتِهِمْ",
-      "translation_bh": "",
+      "translation_bh": "namaza svoga",
       "translation_en": "their prayers"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِى = zamjenica „moj“",
       "lemma": "صَلاة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "صَلَاتِى",
-      "translation_bh": "",
+      "translation_bh": "namaz moj",
       "translation_en": "my prayer"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
       "lemma": "صَلاة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "صَلَاتُهُمْ",
-      "translation_bh": "",
+      "translation_bh": "molitva njihova",
       "translation_en": "their prayer"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nJusiv (medžzum)\n9:84. Jusiv: završno ـِى ispada.",
       "lemma": "صَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُصَلِّ",
-      "translation_bh": "",
+      "translation_bh": "(ne) klanjaj (dženazu)",
       "translation_en": "you pray"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)\n9:99: „i molitve Poslanikove“.",
       "lemma": "صَلاة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَصَلَوَٰتِ",
-      "translation_bh": "",
+      "translation_bh": "i molitve",
       "translation_en": "and blessings"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)",
       "lemma": "صَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَصَلِّ",
-      "translation_bh": "",
+      "translation_bh": "i pomoli se (za njih)!",
       "translation_en": "and bless"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nAkuzativ\nAkuzativ iza إِنَّ.",
       "lemma": "صَلاة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "صَلَوٰتَكَ",
-      "translation_bh": "",
+      "translation_bh": "molitva tvoja",
       "translation_en": "your blessings"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "صَلاة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلصَّلَوٰةَ ۗ",
-      "translation_bh": "",
+      "translation_bh": "namaz",
       "translation_en": "the prayer"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nـكَ = zamjenica „tebe“, „tvoj“\nNominativ",
       "lemma": "صَلاة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَصَلَوٰتُكَ",
-      "translation_bh": "",
+      "translation_bh": "zar ti namaz tvoj",
       "translation_en": "Does your prayer"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـكَ = zamjenica „tebe“, „tvoj“\nGenitiv",
       "lemma": "صَلاة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِصَلَاتِكَ",
-      "translation_bh": "",
+      "translation_bh": "u namazu svome",
       "translation_en": "in your prayers"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nGenitiv\nUz أَمَرَ / أَوْصَى: „naređivati / preporučiti namaz“.",
       "lemma": "صَلاة",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "بِٱلصَّلَوٰةِ",
-      "translation_bh": "",
+      "translation_bh": "namazom (namaz)",
       "translation_en": "[of] the prayer"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـَات = ženski nastavak za množinu\nNominativ, neodređeno (tanvin)\n22:40.",
       "lemma": "صَلاة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَصَلَوَٰتٌۭ",
-      "translation_bh": "",
+      "translation_bh": "i sinagoge (bogomolje)",
       "translation_en": "and synagogues"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَات = ženski nastavak za množinu\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
       "lemma": "صَلاة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "صَلَوَٰتِهِمْ",
-      "translation_bh": "",
+      "translation_bh": "namaza svojih",
       "translation_en": "their prayers"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
       "lemma": "صَلاة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "صَلَاتَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "molitvu svoju",
       "translation_en": "its prayer"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv",
       "lemma": "صَلاة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "صَلَوٰةِ",
-      "translation_bh": "",
+      "translation_bh": "namaza",
       "translation_en": "(the) prayer"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "صَلاة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلصَّلَوٰةَ ۖ",
-      "translation_bh": "",
+      "translation_bh": "namaz",
       "translation_en": "the prayer"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\n33:56: Allah blagosilja, a meleci mole za Poslanika.",
       "lemma": "صَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُصَلُّونَ",
-      "translation_bh": "",
+      "translation_bh": "blagosiljaju",
       "translation_en": "send blessings"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
       "lemma": "صَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "صَلُّوا۟",
-      "translation_bh": "",
+      "translation_bh": "molite blagoslov (donosite salavat)!",
       "translation_en": "Send blessings"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nGenitiv",
       "lemma": "صَلاة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لِلصَّلَوٰةِ",
-      "translation_bh": "",
+      "translation_bh": "za namaz",
       "translation_en": "for (the) prayer"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "صَلاة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلصَّلَوٰةُ",
-      "translation_bh": "",
+      "translation_bh": "namaz",
       "translation_en": "the prayer"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)",
       "lemma": "مُصَلّي",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْمُصَلِّينَ",
-      "translation_bh": "",
+      "translation_bh": "klanjače",
       "translation_en": "those who pray "
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)\n96:10: iza إِذَا „kada klanja“.",
       "lemma": "صَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "صَلَّىٰ",
-      "translation_bh": "",
+      "translation_bh": "klanjao je",
       "translation_en": "he prayed"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme)",
       "lemma": "صَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَصَلَّىٰ",
-      "translation_bh": "",
+      "translation_bh": "i klanjao",
       "translation_en": "and prays"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)\n96:10: iza إِذَا „kada klanja“.",
       "lemma": "صَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "صَلَّىٰٓ",
-      "translation_bh": "",
+      "translation_bh": "klanjao je",
       "translation_en": "he prays"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv",
       "lemma": "مُصَلّي",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لِّلْمُصَلِّينَ",
-      "translation_bh": "",
+      "translation_bh": "klanjačima",
       "translation_en": "to those who pray"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)",
       "lemma": "صَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَصَلِّ",
-      "translation_bh": "",
+      "translation_bh": "zato klanjaj!",
       "translation_en": "So pray"
     }
   ]

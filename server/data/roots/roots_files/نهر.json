@@ -1,268 +1,268 @@
 {
-  "description_bh": "",
+  "description_bh": "Osnovno značenje: ono što se široko otvara i teče. Odatle: نَهَر („rijeka“) i نَهَار („dan“). Od istih slova je i glagol „podviknuti, otjerati“.",
   "id": 100,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "Množina: أَنْهَـٰر.",
       "lemma": "نَهَر",
-      "translation_bh": ""
+      "translation_bh": "rijeka"
     },
     {
       "description_bh": "",
       "lemma": "نَهار",
-      "translation_bh": ""
+      "translation_bh": "dan (od zore do mraka)"
     },
     {
       "description_bh": "",
       "lemma": "تَنْهَرْ",
-      "translation_bh": ""
+      "translation_bh": "podviknuti; grubo odbiti"
     }
   ],
   "root": "نهر",
-  "translation_bh": "",
+  "translation_bh": "rijeka; dan; podviknuti",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "نَهَر",
       "occurrences": 7,
       "part_of_speech": "N",
       "text": "ٱلْأَنْهَـٰرُ ۖ",
-      "translation_bh": "",
+      "translation_bh": "rijeke",
       "translation_en": "the rivers"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "نَهَر",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "ٱلْأَنْهَـٰرُ ۚ",
-      "translation_bh": "",
+      "translation_bh": "rijeke",
       "translation_en": "[the] rivers"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nGenitiv",
       "lemma": "نَهار",
       "occurrences": 11,
       "part_of_speech": "N",
       "text": "وَٱلنَّهَارِ",
-      "translation_bh": "",
+      "translation_bh": "i dana",
       "translation_en": "and the day"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)",
       "lemma": "نَهَر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِنَهَرٍۢ",
-      "translation_bh": "",
+      "translation_bh": "rijekom",
       "translation_en": "with a river"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "نَهَر",
       "occurrences": 29,
       "part_of_speech": "N",
       "text": "ٱلْأَنْهَـٰرُ",
-      "translation_bh": "",
+      "translation_bh": "rijeke",
       "translation_en": "the rivers"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "نَهار",
       "occurrences": 12,
       "part_of_speech": "N",
       "text": "ٱلنَّهَارِ",
-      "translation_bh": "",
+      "translation_bh": "dana",
       "translation_en": "the day"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "نَهار",
       "occurrences": 11,
       "part_of_speech": "N",
       "text": "ٱلنَّهَارَ",
-      "translation_bh": "",
+      "translation_bh": "dan",
       "translation_en": "the day"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "نَهَر",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "ٱلْأَنْهَـٰرَ",
-      "translation_bh": "",
+      "translation_bh": "rijeke",
       "translation_en": "the rivers"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nGenitiv",
       "lemma": "نَهار",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَٱلنَّهَارِ ۚ",
-      "translation_bh": "",
+      "translation_bh": "i dana",
       "translation_en": "and the day"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nGenitiv",
       "lemma": "نَهار",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بِٱلنَّهَارِ",
-      "translation_bh": "",
+      "translation_bh": "danju",
       "translation_en": "by the day"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "نَهار",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "نَهَارًۭا",
-      "translation_bh": "",
+      "translation_bh": "danju",
       "translation_en": "(by) day"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nAkuzativ",
       "lemma": "نَهار",
       "occurrences": 10,
       "part_of_speech": "N",
       "text": "وَٱلنَّهَارَ",
-      "translation_bh": "",
+      "translation_bh": "i dan",
       "translation_en": "and the day"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ, neodređeno (tanvin)",
       "lemma": "نَهَر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَأَنْهَـٰرًۭا ۖ",
-      "translation_bh": "",
+      "translation_bh": "i rijeke",
       "translation_en": "and rivers"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "نَهار",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلنَّهَارَ ۚ",
-      "translation_bh": "",
+      "translation_bh": "dan",
       "translation_en": "(with) the day"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ, neodređeno (tanvin)",
       "lemma": "نَهَر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَأَنْهَـٰرًۭا",
-      "translation_bh": "",
+      "translation_bh": "i rijeke",
       "translation_en": "and rivers"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـهُمَا = zamjenica „njih dvoje“, „njihov“\nJusiv (medžzum)",
       "lemma": "تَنْهَرْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَنْهَرْهُمَا",
-      "translation_bh": "",
+      "translation_bh": "(ne) podvikni na njih dvoje",
       "translation_en": "repel them"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "نَهَر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نَهَرًۭا",
-      "translation_bh": "",
+      "translation_bh": "rijeku",
       "translation_en": "a river"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nAkuzativ",
       "lemma": "نَهار",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَٱلنَّهَارَ ۚ",
-      "translation_bh": "",
+      "translation_bh": "i dan",
       "translation_en": "and the day"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "نَهَر",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "أَنْهَـٰرًۭا",
-      "translation_bh": "",
+      "translation_bh": "rijeke",
       "translation_en": "rivers"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "نَهار",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلنَّهَارِ ۚ",
-      "translation_bh": "",
+      "translation_bh": "dana",
       "translation_en": "the day"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nNominativ",
       "lemma": "نَهار",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلنَّهَارُ",
-      "translation_bh": "",
+      "translation_bh": "i dan",
       "translation_en": "and the day"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "نَهار",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نَّهَارٍۭ ۚ",
-      "translation_bh": "",
+      "translation_bh": "dana",
       "translation_en": "a day"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "نَهَر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَنْهَـٰرٌۭ",
-      "translation_bh": "",
+      "translation_bh": "rijeke",
       "translation_en": "(are) rivers"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nNominativ, neodređeno (tanvin)",
       "lemma": "نَهَر",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "وَأَنْهَـٰرٌۭ",
-      "translation_bh": "",
+      "translation_bh": "i rijeke",
       "translation_en": "and rivers"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nGenitiv, neodređeno (tanvin)\n54:54: jednina sa značenjem množine.",
       "lemma": "نَهَر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَنَهَرٍۢ",
-      "translation_bh": "",
+      "translation_bh": "i (kraj) rijeka",
       "translation_en": "and river"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ, neodređeno (tanvin)",
       "lemma": "نَهار",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَنَهَارًۭا",
-      "translation_bh": "",
+      "translation_bh": "i danju",
       "translation_en": "and day"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nJusiv (medžzum)",
       "lemma": "تَنْهَرْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَنْهَرْ",
-      "translation_bh": "",
+      "translation_bh": "(ne) podvikni (ne tjeraj)",
       "translation_en": "repel"
     }
   ]
