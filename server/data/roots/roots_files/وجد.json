@@ -18,7 +18,7 @@
   "translation_en": "",
   "words": [
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nلَ = čestica potvrde („zaista“, „sigurno“)\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـنَّ = nun potvrde („sigurno“, „nikako“)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“",
+      "description_bh": "وَ = veznik „i“ / „a“\nلَ = čestica potvrde („zaista“, „sigurno“)\nتَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nـنَّ = nun potvrde („sigurno“, „nikako“)\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)",
       "lemma": "وَجَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -27,7 +27,7 @@
       "translation_en": "And surely you will find them"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nJusiv (medžzum)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nJusiv (medžzum)",
       "lemma": "وَجَدَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -36,7 +36,7 @@
       "translation_en": "you will find it"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nJusiv (medžzum)",
       "lemma": "وَجَدَ",
       "occurrences": 7,
       "part_of_speech": "V",
@@ -45,7 +45,7 @@
       "translation_en": "find "
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nJusiv (medžzum)",
       "lemma": "وَجَدَ",
       "occurrences": 7,
       "part_of_speech": "V",
@@ -63,7 +63,7 @@
       "translation_en": "will find"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "وَجَدَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -72,7 +72,7 @@
       "translation_en": "he found"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nKonjunktiv (mensub)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "وَجَدَ",
       "occurrences": 11,
       "part_of_speech": "V",
@@ -81,7 +81,7 @@
       "translation_en": "will you find"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "وَجَدَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -90,7 +90,7 @@
       "translation_en": "surely they would have found"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nKonjunktiv (mensub)",
       "lemma": "وَجَدَ",
       "occurrences": 5,
       "part_of_speech": "V",
@@ -99,7 +99,7 @@
       "translation_en": "they find"
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)\nKorijensko د stopljeno je s تُ; ispred zamjenice dodaje se و.",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)\nKorijensko د stopljeno je s تُ; ispred zamjenice dodaje se و.",
       "lemma": "وَجَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -108,7 +108,7 @@
       "translation_en": "you find them"
     },
     {
-      "description_bh": "سَ = čestica budućeg vremena („će“)\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "سَ = čestica budućeg vremena („će“)\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "وَجَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -117,7 +117,7 @@
       "translation_en": "You will find"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)\nKesra na kraju je samo veza s narednim ٱ.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nJusiv (medžzum)\nKesra na kraju je samo veza s narednim ٱ.",
       "lemma": "وَجَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -126,7 +126,7 @@
       "translation_en": "he will find"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "وَجَدَ",
       "occurrences": 10,
       "part_of_speech": "V",
@@ -135,7 +135,7 @@
       "translation_en": "they will find"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـنَّ = nun potvrde („sigurno“, „nikako“)",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nتَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nـنَّ = nun potvrde („sigurno“, „nikako“)",
       "lemma": "وَجَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -144,7 +144,7 @@
       "translation_en": "Surely you will find"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nلَ = čestica potvrde („zaista“, „sigurno“)\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـنَّ = nun potvrde („sigurno“, „nikako“)",
+      "description_bh": "وَ = veznik „i“ / „a“\nلَ = čestica potvrde („zaista“, „sigurno“)\nتَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nـنَّ = nun potvrde („sigurno“, „nikako“)",
       "lemma": "وَجَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -153,7 +153,7 @@
       "translation_en": "and surely you will find"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "وَجَدَ",
       "occurrences": 8,
       "part_of_speech": "V",
@@ -171,7 +171,7 @@
       "translation_en": "(do) I find"
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)\nKorijensko د stopljeno je s nastavkom تُمْ.",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)\nKorijensko د stopljeno je s nastavkom تُمْ.",
       "lemma": "وَجَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -180,7 +180,7 @@
       "translation_en": "you found"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "وَجَدَ",
       "occurrences": 5,
       "part_of_speech": "V",
@@ -189,7 +189,7 @@
       "translation_en": "We found"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "وَجَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -198,7 +198,7 @@
       "translation_en": "they find him"
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)\nKorijensko د stopljeno je s تُ; ispred zamjenice dodaje se و.",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)\nKorijensko د stopljeno je s تُ; ispred zamjenice dodaje se و.",
       "lemma": "وَجَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -207,7 +207,7 @@
       "translation_en": "you find them"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)",
+      "description_bh": "وَ = veznik „i“ / „a“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nJusiv (medžzum)",
       "lemma": "وَجَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -216,7 +216,7 @@
       "translation_en": "and let them find"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "وَجَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -225,7 +225,7 @@
       "translation_en": "they found"
     },
     {
-      "description_bh": "Pasiv, perfekt (prošlo vrijeme)",
+      "description_bh": "Pasiv, perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "وَجَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -252,7 +252,7 @@
       "translation_en": "I will surely find"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nPerfekt za siguran budući događaj.",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)\nPerfekt za siguran budući događaj.",
       "lemma": "وَجَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -261,7 +261,7 @@
       "translation_en": "And they will find"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـَا = nastavak dvojine („njih dvojica“ / „vas dvojica“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـَا = nastavak za 3. lice dvojine muškog roda („njih dvojica“)\nPerfekt (prošlo vrijeme)",
       "lemma": "وَجَدَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -270,7 +270,7 @@
       "translation_en": "Then they found"
     },
     {
-      "description_bh": "سَ = čestica budućeg vremena („će“)\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـنِى = zamjenica „mene“, „me“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "سَ = čestica budućeg vremena („će“)\nتَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nـنِى = zamjenica 1. lica jednine („mene“, „me“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "وَجَدَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -279,7 +279,7 @@
       "translation_en": "You will find me"
     },
     {
-      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)\nٱلشَّمْس je u arapskom ženskog roda.",
+      "description_bh": "ـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nٱلشَّمْس je u arapskom ženskog roda.",
       "lemma": "وَجَدَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -288,7 +288,7 @@
       "translation_en": "he found it"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "وَجَدَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -306,7 +306,7 @@
       "translation_en": "We found"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nJusiv (medžzum)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nJusiv (medžzum)",
       "lemma": "وَجَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -315,7 +315,7 @@
       "translation_en": "he finds it"
     },
     {
-      "description_bh": "ـتُ = „ja“ (perfekt)\nPerfekt (prošlo vrijeme)\nKorijensko د stopljeno je s nastavkom تُ („ja“).",
+      "description_bh": "ـتُ = nastavak za 1. lice jednine („ja“), perfekt\nPerfekt (prošlo vrijeme)\nKorijensko د stopljeno je s nastavkom تُ („ja“).",
       "lemma": "وَجَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -324,7 +324,7 @@
       "translation_en": "found"
     },
     {
-      "description_bh": "ـتُ = „ja“ (perfekt)\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتُ = nastavak za 1. lice jednine („ja“), perfekt\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "وَجَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -333,7 +333,7 @@
       "translation_en": "And I found her"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "وَجَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -342,7 +342,7 @@
       "translation_en": "and found"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "وَجَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -351,7 +351,7 @@
       "translation_en": "[We] found him"
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)\nKorijensko د stopljeno je s nastavkom تُمْ.",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)\nKorijensko د stopljeno je s nastavkom تُمْ.",
       "lemma": "وَجَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -360,7 +360,7 @@
       "translation_en": "you found"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nGenitiv",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nGenitiv",
       "lemma": "وُجْد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -369,7 +369,7 @@
       "translation_en": "your means"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = „mi“ (perfekt)\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)\n72:8: ـهَا se odnosi na nebo.",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)\n72:8: ـهَا se odnosi na nebo.",
       "lemma": "وَجَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -387,7 +387,7 @@
       "translation_en": "can I find"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـكَ = zamjenica „tebe“, „tvoj“\nJusiv (medžzum)\n93:6: أَلَمْ يَجِدْكَ.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nJusiv (medžzum)\n93:6: أَلَمْ يَجِدْكَ.",
       "lemma": "وَجَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -396,7 +396,7 @@
       "translation_en": "He find you"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـكَ = zamjenica „tebe“, „tvoj“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "وَجَدَ",
       "occurrences": 2,
       "part_of_speech": "V",

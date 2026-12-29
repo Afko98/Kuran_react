@@ -58,7 +58,7 @@
   "translation_en": "",
   "words": [
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\n2:50: وَأَنتُمْ تَنظُرُونَ = „dok ste gledali“.",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)\n2:50: وَأَنتُمْ تَنظُرُونَ = „dok ste gledali“.",
       "lemma": "نَظَرَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -67,7 +67,7 @@
       "translation_en": "(were) looking"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)",
+      "description_bh": "ٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "ناظِر",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -76,7 +76,7 @@
       "translation_en": "(to) those who see (it).'"
     },
     {
-      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nImperativ (zapovijed)",
+      "description_bh": "ـنَا = zamjenica 1. lica množine („nas“, „naš“)\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "نَظَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -85,7 +85,7 @@
       "translation_en": "Unzurna"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nPasiv, imperfekt (sadašnje / buduće vrijeme)\nUz لَا: „neće im se dati odgoda“.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nPasiv, imperfekt (sadašnje / buduće vrijeme)\nUz لَا: „neće im se dati odgoda“.",
       "lemma": "يُنظَرُ",
       "occurrences": 6,
       "part_of_speech": "V",
@@ -94,7 +94,7 @@
       "translation_en": "will be reprieved"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\n2:210: هَلْ يَنظُرُونَ = „zar čekaju“; 7:198: „gledaju te“.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)\n2:210: هَلْ يَنظُرُونَ = „zar čekaju“; 7:198: „gledaju te“.",
       "lemma": "نَظَرَ",
       "occurrences": 19,
       "part_of_speech": "V",
@@ -103,7 +103,7 @@
       "translation_en": "they waiting"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "نَظَرَ",
       "occurrences": 13,
       "part_of_speech": "V",
@@ -112,7 +112,7 @@
       "translation_en": "Then look"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "نَظَرَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -130,7 +130,7 @@
       "translation_en": "then postponement"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "نَظَرَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -139,7 +139,7 @@
       "translation_en": "look"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "نَظَرَ",
       "occurrences": 5,
       "part_of_speech": "V",
@@ -148,7 +148,7 @@
       "translation_en": "and see"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = zamjenica „nas“, „naš“\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = zamjenica 1. lica množine („nas“, „naš“)\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "نَظَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -157,7 +157,7 @@
       "translation_en": "and look (at) us"
     },
     {
-      "description_bh": "Imperativ (zapovijed)",
+      "description_bh": "Imperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "نَظَرَ",
       "occurrences": 10,
       "part_of_speech": "V",
@@ -166,7 +166,7 @@
       "translation_en": "See"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "ـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "نَظَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -175,7 +175,7 @@
       "translation_en": "see"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "ـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "نَظَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -184,7 +184,7 @@
       "translation_en": "Look"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "ـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "يَنتَظِرُ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -193,7 +193,7 @@
       "translation_en": "Wait"
     },
     {
-      "description_bh": "مُـ = prefiks participa\nـُونَ = nastavak muške množine\nNominativ",
+      "description_bh": "مُـ = prefiks participa\nـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "مُنتَظِر",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -202,7 +202,7 @@
       "translation_en": "(are) those who wait"
     },
     {
-      "description_bh": "ـنِى = zamjenica „mene“, „me“\nImperativ (zapovijed)",
+      "description_bh": "ـنِى = zamjenica 1. lica jednine („mene“, „me“)\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "يُنظَرُ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -211,7 +211,7 @@
       "translation_en": "Give me respite"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv",
+      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nGenitiv",
       "lemma": "مُنظَر",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -220,7 +220,7 @@
       "translation_en": "the ones given respite"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "يَنتَظِرُ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -229,7 +229,7 @@
       "translation_en": "Then wait"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv",
+      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nGenitiv",
       "lemma": "مُنتَظِر",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -238,7 +238,7 @@
       "translation_en": "the ones who wait"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "نَظَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -247,7 +247,7 @@
       "translation_en": "And see"
     },
     {
-      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nGenitiv",
       "lemma": "ناظِر",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -256,7 +256,7 @@
       "translation_en": "for the observers"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "نَظَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -274,7 +274,7 @@
       "translation_en": "(that) I may look"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)\nUz لَمْ: prošlo vrijeme.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nJusiv (medžzum)\nUz لَمْ: prošlo vrijeme.",
       "lemma": "نَظَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -283,7 +283,7 @@
       "translation_en": "they look"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nJusiv (medžzum)\nـِ na kraju je skraćena zamjenica ـِى („meni“).\nUz لَا: „i ne dajite mi odgode“.",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nJusiv (medžzum)\nـِ na kraju je skraćena zamjenica 1. lica jednine ـِى („meni“).\nUz لَا: „i ne dajite mi odgode“.",
       "lemma": "يُنظَرُ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -292,7 +292,7 @@
       "translation_en": "give me respite"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "نَظَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -310,7 +310,7 @@
       "translation_en": "so that We may see"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يَنتَظِرُ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -319,7 +319,7 @@
       "translation_en": "they wait"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "يَنتَظِرُ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -328,7 +328,7 @@
       "translation_en": "And wait"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)",
       "lemma": "نَظَرَ",
       "occurrences": 6,
       "part_of_speech": "V",
@@ -337,7 +337,7 @@
       "translation_en": "and seen"
     },
     {
-      "description_bh": "مُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)\nAkuzativ",
+      "description_bh": "مُـ = prefiks participa\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nAkuzativ",
       "lemma": "مُنظَر",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -346,7 +346,7 @@
       "translation_en": "given respite"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـنِى = zamjenica „mene“, „me“\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـنِى = zamjenica 1. lica jednine („mene“, „me“)\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "يُنظَرُ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -355,7 +355,7 @@
       "translation_en": "Then give me respite"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nJusiv (medžzum)",
       "lemma": "نَظَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -364,7 +364,7 @@
       "translation_en": "and let him see"
     },
     {
-      "description_bh": "مُـ = prefiks participa\nـُونَ = nastavak muške množine\nNominativ\n26:203: „hoće li nam se dati odgoda?“",
+      "description_bh": "مُـ = prefiks participa\nـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ\n26:203: „hoće li nam se dati odgoda?“",
       "lemma": "مُنظَر",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -382,7 +382,7 @@
       "translation_en": "We will see"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)\nـِى = nastavak ženskog roda u imperativu.",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)\nـِى = nastavak za 2. lice jednine ženskog roda („ti“)",
       "lemma": "نَظَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -409,7 +409,7 @@
       "translation_en": "we will see"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "يَنتَظِرُ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -418,7 +418,7 @@
       "translation_en": "and wait"
     },
     {
-      "description_bh": "مُـ = prefiks participa\nـُونَ = nastavak muške množine\nNominativ",
+      "description_bh": "مُـ = prefiks participa\nـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "مُنتَظِر",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -427,7 +427,7 @@
       "translation_en": "(are) waiting"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يَنتَظِرُ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -436,7 +436,7 @@
       "translation_en": "awaits"
     },
     {
-      "description_bh": "ـِينَ = muška množina (akuzativ / genitiv)\nAkuzativ\n33:53: „ne čekajući da jelo bude gotovo“.",
+      "description_bh": "ـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nAkuzativ\n33:53: „ne čekajući da jelo bude gotovo“.",
       "lemma": "ناظِر",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -445,7 +445,7 @@
       "translation_en": "awaiting"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "نَظَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -463,7 +463,7 @@
       "translation_en": "a glance"
     },
     {
-      "description_bh": "مُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)\nAkuzativ",
+      "description_bh": "مُـ = prefiks participa\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nAkuzativ",
       "lemma": "مُنظَر",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -481,7 +481,7 @@
       "translation_en": "a look"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)\nUz لَمْ: prošlo vrijeme.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nJusiv (medžzum)\nUz لَمْ: prošlo vrijeme.",
       "lemma": "نَظَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -490,7 +490,7 @@
       "translation_en": "they look"
     },
     {
-      "description_bh": "ـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـنَا = zamjenica „nas“, „naš“\nImperativ (zapovijed)",
+      "description_bh": "ـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nـنَا = zamjenica 1. lica množine („nas“, „naš“)\nImperativ (zapovijed)",
       "lemma": "نَظَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -499,7 +499,7 @@
       "translation_en": "Wait for us"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nلْ / لِ = lam zapovijedi („neka“)\nتَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nJusiv (medžzum)",
+      "description_bh": "وَ = veznik „i“ / „a“\nلْ / لِ = lam zapovijedi („neka“)\nتَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nJusiv (medžzum)",
       "lemma": "نَظَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -508,7 +508,7 @@
       "translation_en": "and let look"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "نَظَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -526,7 +526,7 @@
       "translation_en": "looking"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)\nKesra na kraju je samo veza s narednim ٱ.",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nJusiv (medžzum)\nKesra na kraju je samo veza s narednim ٱ.",
       "lemma": "نَظَرَ",
       "occurrences": 2,
       "part_of_speech": "V",

@@ -52,7 +52,7 @@
       "translation_en": "All praises and thanks"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـكَ = zamjenica „tebe“, „tvoj“\nGenitiv",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nGenitiv",
       "lemma": "حَمْد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -79,7 +79,7 @@
       "translation_en": "(is) Muhammad "
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nPasiv, konjunktiv (ن otpada).",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPasiv, konjunktiv (ن otpada).",
       "lemma": "يُحْمَدُ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -106,7 +106,7 @@
       "translation_en": "And all praises and thanks"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak muške množine",
+      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak za množinu muškog roda (nominativ)",
       "lemma": "حامِد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -169,7 +169,7 @@
       "translation_en": "the Praiseworthy"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "حَمْد",
       "occurrences": 1,
       "part_of_speech": "N",

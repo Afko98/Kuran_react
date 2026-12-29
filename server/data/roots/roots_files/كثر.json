@@ -76,7 +76,7 @@
       "translation_en": "many"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nNominativ",
       "lemma": "أَكْثَر",
       "occurrences": 11,
       "part_of_speech": "N",
@@ -130,7 +130,7 @@
       "translation_en": "abundant"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nNominativ",
       "lemma": "أَكْثَر",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -139,7 +139,7 @@
       "translation_en": "but most of them"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)\n4:7: مِمَّا قَلَّ مِنْهُ أَوْ كَثُرَ = „bilo toga malo ili mnogo“.",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n4:7: مِمَّا قَلَّ مِنْهُ أَوْ كَثُرَ = „bilo toga malo ili mnogo“.",
       "lemma": "كَثُرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -175,7 +175,7 @@
       "translation_en": "much"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nAkuzativ",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nAkuzativ",
       "lemma": "أَكْثَر",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -202,7 +202,7 @@
       "translation_en": "abundance"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nNominativ",
       "lemma": "أَكْثَر",
       "occurrences": 4,
       "part_of_speech": "N",
@@ -211,7 +211,7 @@
       "translation_en": "and most of them"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nAkuzativ",
       "lemma": "أَكْثَر",
       "occurrences": 15,
       "part_of_speech": "N",
@@ -229,7 +229,7 @@
       "translation_en": "much (of it)"
     },
     {
-      "description_bh": "ـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)\n6:128: obraćanje džinima: „mnoge ste ljude zaveli“.",
+      "description_bh": "ـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)\n6:128: obraćanje džinima: „mnoge ste ljude zaveli“.",
       "lemma": "اسْتَكْثَرْ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -247,7 +247,7 @@
       "translation_en": "to many"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "كَثَّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -256,7 +256,7 @@
       "translation_en": "and He increased you"
     },
     {
-      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "أَكْثَر",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -265,7 +265,7 @@
       "translation_en": "for most of them"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـتُ = „ja“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـتُ = nastavak za 1. lice jednine („ja“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "اسْتَكْثَرْ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -274,7 +274,7 @@
       "translation_en": "surely I could have multiplied"
     },
     {
-      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)\n8:19: odnosi se na فِئَة („skupina“).",
+      "description_bh": "ـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nPerfekt (prošlo vrijeme)\n8:19: odnosi se na فِئَة („skupina“).",
       "lemma": "كَثُرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -292,7 +292,7 @@
       "translation_en": "many"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nNominativ",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nNominativ",
       "lemma": "كَثْرَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -310,7 +310,7 @@
       "translation_en": "and more abundant"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـتَ = „ti“ (m. r., perfekt)\nPerfekt (prošlo vrijeme)\n11:32: فَأَكْثَرْتَ جِدَٰلَنَا = „i mnogo si s nama raspravljao“.",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـتَ = nastavak za 2. lice jednine muškog roda („ti“), perfekt\nPerfekt (prošlo vrijeme)\n11:32: فَأَكْثَرْتَ جِدَٰلَنَا = „i mnogo si s nama raspravljao“.",
       "lemma": "أَكْثَرُ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -328,7 +328,7 @@
       "translation_en": "most"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nNominativ",
       "lemma": "أَكْثَر",
       "occurrences": 11,
       "part_of_speech": "N",
@@ -373,7 +373,7 @@
       "translation_en": "and greater"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "أَكْثَر",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -418,7 +418,7 @@
       "translation_en": "and competition in increase"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nImperfekt (sadašnje / buduće vrijeme)\n74:6: „i ne daji da bi više dobio“.",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nImperfekt (sadašnje / buduće vrijeme)\n74:6: „i ne daji da bi više dobio“.",
       "lemma": "اسْتَكْثَرْ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -427,7 +427,7 @@
       "translation_en": "(to) acquire more"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَكْثَرُ",
       "occurrences": 1,
       "part_of_speech": "V",

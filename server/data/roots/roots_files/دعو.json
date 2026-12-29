@@ -43,7 +43,7 @@
   "translation_en": "",
   "words": [
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "دَعا",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -52,7 +52,7 @@
       "translation_en": "and call"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "دَعا",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -61,7 +61,7 @@
       "translation_en": "so pray"
     },
     {
-      "description_bh": "Imperativ (zapovijed)\nU 16:125 i sličnim ajetima znači „pozivaj“.",
+      "description_bh": "Imperativ (zapovijed), 2. lice jednine muškog roda („ti“)\nU 16:125 i sličnim ajetima znači „pozivaj“.",
       "lemma": "دَعا",
       "occurrences": 6,
       "part_of_speech": "V",
@@ -97,7 +97,7 @@
       "translation_en": "(of) the supplicant"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)\nZamjenica „Mene“ skraćena je na نِ; perfekt se uz إِذَا prevodi prezentom.",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nZamjenica „Mene“ skraćena je na نِ; perfekt se uz إِذَا prevodi prezentom.",
       "lemma": "دَعا",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -106,7 +106,7 @@
       "translation_en": "he calls Me"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "دَعا",
       "occurrences": 23,
       "part_of_speech": "V",
@@ -115,7 +115,7 @@
       "translation_en": "they invite"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "دَعا",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -124,7 +124,7 @@
       "translation_en": "invites"
     },
     {
-      "description_bh": "ـهُنَّ = zamjenica „njih“, „njihov“ (ž. r.)\nImperativ (zapovijed)",
+      "description_bh": "ـهُنَّ = zamjenica 3. lica množine ženskog roda („njih“, „njihov“)\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "دَعا",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -133,7 +133,7 @@
       "translation_en": "call them"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme), pasiv\nPerfekt se uz إِذَا prevodi prezentom.",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme), pasiv\nPerfekt se uz إِذَا prevodi prezentom.",
       "lemma": "دَعا",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -142,7 +142,7 @@
       "translation_en": "they are called"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme), pasiv",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme), pasiv",
       "lemma": "دَعا",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -151,7 +151,7 @@
       "translation_en": "They are invited"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "دَعا",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -178,7 +178,7 @@
       "translation_en": "let us call"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "دَعا",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -187,7 +187,7 @@
       "translation_en": "was calling you"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "دَعا",
       "occurrences": 16,
       "part_of_speech": "V",
@@ -196,7 +196,7 @@
       "translation_en": "you call"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "دَعا",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -214,7 +214,7 @@
       "translation_en": "Shall we call"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "دَعا",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -223,7 +223,7 @@
       "translation_en": "who call him"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nNominativ",
       "lemma": "دَعْوَى",
       "occurrences": 4,
       "part_of_speech": "N",
@@ -232,7 +232,7 @@
       "translation_en": "their plea"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperativ (zapovijed)",
       "lemma": "دَعا",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -241,7 +241,7 @@
       "translation_en": "and invoke Him"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)\nZavisno od konteksta: „molite se“ ili „pozovite“.",
+      "description_bh": "ـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)\nZavisno od konteksta: „molite se“ ili „pozovite“.",
       "lemma": "دَعا",
       "occurrences": 8,
       "part_of_speech": "V",
@@ -250,7 +250,7 @@
       "translation_en": "Call upon"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperativ (zapovijed)",
       "lemma": "دَعا",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -259,7 +259,7 @@
       "translation_en": "so invoke Him"
     },
     {
-      "description_bh": "ـَا = nastavak dvojine („njih dvojica“ / „vas dvojica“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـَا = nastavak za 3. lice dvojine muškog roda („njih dvojica“)\nPerfekt (prošlo vrijeme)",
       "lemma": "دَعا",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -268,7 +268,7 @@
       "translation_en": "they both invoke"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
       "lemma": "دَعا",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -277,7 +277,7 @@
       "translation_en": "you call them"
     },
     {
-      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nـتُمْ = „vi“ (perfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)\nوْ se dodaje radi spajanja sa zamjenicom.",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)\nوْ se dodaje radi spajanja sa zamjenicom.",
       "lemma": "دَعا",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -286,7 +286,7 @@
       "translation_en": "whether you call them"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperativ (zapovijed)",
       "lemma": "دَعا",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -295,7 +295,7 @@
       "translation_en": "So invoke them"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)\nPerfekt se uz إِذَا prevodi prezentom.",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nPerfekt se uz إِذَا prevodi prezentom.",
       "lemma": "دَعا",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -304,7 +304,7 @@
       "translation_en": "he calls you"
     },
     {
-      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـنَا = zamjenica 1. lica množine („nas“, „naš“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "دَعا",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -313,7 +313,7 @@
       "translation_en": "he calls Us"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـنَا = zamjenica „nas“, „naš“\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nUz لَمْ: „kao da Nas nije ni molio“.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـنَا = zamjenica 1. lica množine („nas“, „naš“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nUz لَمْ: „kao da Nas nije ni molio“.",
       "lemma": "دَعا",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -322,7 +322,7 @@
       "translation_en": "called Us"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "دَعا",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -331,7 +331,7 @@
       "translation_en": "They call"
     },
     {
-      "description_bh": "ـكُمَا = zamjenica „vas dvoje“\nNominativ",
+      "description_bh": "ـكُمَا = zamjenica 2. lica dvojine („vas dvoje“)\nNominativ",
       "lemma": "دَعْوَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -340,7 +340,7 @@
       "translation_en": "(the) invocation of both of you"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nUz لَا: „ne dozivaj“.",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nUz لَا: „ne dozivaj“.",
       "lemma": "دَعا",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -349,7 +349,7 @@
       "translation_en": "invoke"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـنَا = zamjenica „nas“, „naš“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nـنَا = zamjenica 1. lica množine („nas“, „naš“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "دَعا",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -358,7 +358,7 @@
       "translation_en": "you call us"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـنَ = nastavak ženske množine\nـنِى = zamjenica „mene“, „me“\nImperfekt (sadašnje / buduće vrijeme)\nOdnosi se na žene (12:33).",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine ženskog roda („one“), imperfekt\nـنَ = nastavak za 3. lice množine ženskog roda („one“)\nـنِى = zamjenica 1. lica jednine („mene“, „me“)\nImperfekt (sadašnje / buduće vrijeme)\nOdnosi se na žene (12:33).",
       "lemma": "دَعا",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -403,7 +403,7 @@
       "translation_en": "I call"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nـنَا = zamjenica „nas“, „naš“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nـنَا = zamjenica 1. lica množine („nas“, „naš“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "دَعا",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -412,7 +412,7 @@
       "translation_en": "you invite us"
     },
     {
-      "description_bh": "ـتُ = „ja“ (perfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتُ = nastavak za 1. lice jednine („ja“), perfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nPerfekt (prošlo vrijeme)",
       "lemma": "دَعا",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -430,7 +430,7 @@
       "translation_en": "my prayer"
     },
     {
-      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nAkuzativ",
+      "description_bh": "ـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nAkuzativ",
       "lemma": "دَعْوَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -448,7 +448,7 @@
       "translation_en": "invoke"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nU mushafu je krajnje و izostavljeno.",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)\nU mushafu je krajnje و izostavljeno.",
       "lemma": "دَعا",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -457,7 +457,7 @@
       "translation_en": "And prays"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ\nInfinitiv koji pokazuje kako se moli (17:11).",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nAkuzativ\nInfinitiv koji pokazuje kako se moli (17:11).",
       "lemma": "دُعاء",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -466,7 +466,7 @@
       "translation_en": "(as) he prays"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
       "lemma": "دَعا",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -484,7 +484,7 @@
       "translation_en": "we will invoke"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)\nPerfekt za siguran budući događaj.",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)\nPerfekt za siguran budući događaj.",
       "lemma": "دَعا",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -493,7 +493,7 @@
       "translation_en": "then they will call them"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
       "lemma": "دَعا",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -502,7 +502,7 @@
       "translation_en": "you call them"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـكَ = zamjenica „tebe“, „tvoj“\nGenitiv",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nGenitiv",
       "lemma": "دُعاء",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -529,7 +529,7 @@
       "translation_en": "in invocation"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nU 19:91 (دَعَوْا۟ لِلرَّحْمَـٰنِ وَلَدًا) znači „pripisali su“.",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)\nU 19:91 (دَعَوْا۟ لِلرَّحْمَـٰنِ وَلَدًا) znači „pripisali su“.",
       "lemma": "دَعا",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -556,7 +556,7 @@
       "translation_en": "the call"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nـنَا = zamjenica „nas“, „naš“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nـنَا = zamjenica 1. lica množine („nas“, „naš“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "دَعا",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -565,7 +565,7 @@
       "translation_en": "and they supplicate to Us"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "دَعا",
       "occurrences": 5,
       "part_of_speech": "V",
@@ -574,7 +574,7 @@
       "translation_en": "He calls"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "دَعا",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -583,7 +583,7 @@
       "translation_en": "but invite (them)"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nتَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "دَعا",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -592,7 +592,7 @@
       "translation_en": "certainly call them"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
       "lemma": "دَعا",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -601,7 +601,7 @@
       "translation_en": "invokes"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme), pasiv\nPerfekt se uz إِذَا prevodi prezentom.",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme), pasiv\nPerfekt se uz إِذَا prevodi prezentom.",
       "lemma": "دَعا",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -628,7 +628,7 @@
       "translation_en": "as (the) call"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nNominativ",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nNominativ",
       "lemma": "دُعاء",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -637,7 +637,7 @@
       "translation_en": "your prayer (is to Him)"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "دَعا",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -646,7 +646,7 @@
       "translation_en": "he calls Him"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـكَ = zamjenica „tebe“, „tvoj“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "دَعا",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -664,7 +664,7 @@
       "translation_en": "(with) a call"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "دَعا",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -673,7 +673,7 @@
       "translation_en": "(to) call them"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nAkuzativ",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nAkuzativ",
       "lemma": "دُعاء",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -682,7 +682,7 @@
       "translation_en": "your adopted sons"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperativ (zapovijed)",
+      "description_bh": "ـُوا = nastavak za 2. lice množine muškog roda („vi“)\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperativ (zapovijed)",
       "lemma": "دَعا",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -691,7 +691,7 @@
       "translation_en": "Call them"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "دُعاء",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -709,7 +709,7 @@
       "translation_en": "And as one who invites"
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme), pasiv",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme), pasiv",
       "lemma": "دَعا",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -718,7 +718,7 @@
       "translation_en": "you are invited"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nAkuzativ\nMisli se: vaše dozivanje.",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nAkuzativ\nMisli se: vaše dozivanje.",
       "lemma": "دُعاء",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -727,7 +727,7 @@
       "translation_en": "your call"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يَدَّعُ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -736,7 +736,7 @@
       "translation_en": "they call for"
     },
     {
-      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "دَعا",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -745,7 +745,7 @@
       "translation_en": "Do you call"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme), pasiv",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme), pasiv",
       "lemma": "دَعا",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -754,7 +754,7 @@
       "translation_en": "you were called"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme), pasiv",
+      "description_bh": "Perfekt (prošlo vrijeme), pasiv, 3. lice jednine muškog roda („on“)",
       "lemma": "دَعا",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -763,7 +763,7 @@
       "translation_en": "Allah was invoked"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "دَعا",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -772,7 +772,7 @@
       "translation_en": "So invoke"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
+      "description_bh": "وَ = veznik „i“ / „a“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
       "lemma": "دَعا",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -781,7 +781,7 @@
       "translation_en": "and let him call"
     },
     {
-      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nـكُمْ = zamjenica „vas“, „vaš“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "دَعا",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -790,7 +790,7 @@
       "translation_en": "(that) I call you"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nـنِى = zamjenica „mene“, „me“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nـنِى = zamjenica 1. lica jednine („mene“, „me“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "دَعا",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -799,7 +799,7 @@
       "translation_en": "while you call me"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nـنِى = zamjenica „mene“, „me“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nـنِى = zamjenica 1. lica jednine („mene“, „me“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "دَعا",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -808,7 +808,7 @@
       "translation_en": "You call me"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nـنِى = zamjenica „mene“, „me“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nـنِى = zamjenica 1. lica jednine („mene“, „me“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "دَعا",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -826,7 +826,7 @@
       "translation_en": "a claim"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "دَعا",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -844,7 +844,7 @@
       "translation_en": "(is the) call"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nـنِى = zamjenica „mene“, „me“\nImperativ (zapovijed)",
+      "description_bh": "ـُوا = nastavak za 2. lice množine muškog roda („vi“)\nـنِى = zamjenica 1. lica jednine („mene“, „me“)\nImperativ (zapovijed)",
       "lemma": "دَعا",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -862,7 +862,7 @@
       "translation_en": "[we] call"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يَدَّعُ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -871,7 +871,7 @@
       "translation_en": "you ask"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)\nU 41:33 دَعَآ إِلَى ٱللَّهِ = „poziva Allahu“.",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nU 41:33 دَعَآ إِلَى ٱللَّهِ = „poziva Allahu“.",
       "lemma": "دَعا",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -889,7 +889,7 @@
       "translation_en": "(of) supplication"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "دَعا",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -898,7 +898,7 @@
       "translation_en": "then invite"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "دَعا",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -907,7 +907,7 @@
       "translation_en": "So he called"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), pasiv",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nImperfekt (sadašnje / buduće vrijeme), pasiv",
       "lemma": "دَعا",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -916,7 +916,7 @@
       "translation_en": "will be called"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "دُعاء",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -934,7 +934,7 @@
       "translation_en": "(to the) caller"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nUz إِلَى ٱلسَّلْمِ: „i da nudite mir“.",
+      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nUz إِلَى ٱلسَّلْمِ: „i da nudite mir“.",
       "lemma": "دَعا",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -943,7 +943,7 @@
       "translation_en": "and call"
     },
     {
-      "description_bh": "سَ = čestica budućeg vremena („će“)\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme), pasiv",
+      "description_bh": "سَ = čestica budućeg vremena („će“)\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme), pasiv",
       "lemma": "دَعا",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -952,7 +952,7 @@
       "translation_en": "You will be called"
     },
     {
-      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "دَعا",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -970,7 +970,7 @@
       "translation_en": "the caller"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), pasiv",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme), pasiv",
       "lemma": "دَعا",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -979,7 +979,7 @@
       "translation_en": "is invited"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme), pasiv",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme), pasiv",
       "lemma": "دَعا",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -988,7 +988,7 @@
       "translation_en": "and they will be called"
     },
     {
-      "description_bh": "ـتُ = „ja“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتُ = nastavak za 1. lice jednine („ja“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "دَعا",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -997,7 +997,7 @@
       "translation_en": "invited"
     },
     {
-      "description_bh": "ـِى = zamjenica „moj“",
+      "description_bh": "ـِى = zamjenica 1. lica jednine („moj“)",
       "lemma": "دُعاء",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1006,7 +1006,7 @@
       "translation_en": "my invitation"
     },
     {
-      "description_bh": "ـتُ = „ja“ (perfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتُ = nastavak za 1. lice jednine („ja“), perfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "دَعا",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -1015,7 +1015,7 @@
       "translation_en": "I invited them"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "دَعا",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1024,7 +1024,7 @@
       "translation_en": "calling (upon) Him"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
       "lemma": "دَعا",
       "occurrences": 1,
       "part_of_speech": "V",

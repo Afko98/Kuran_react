@@ -82,7 +82,7 @@
       "translation_en": "(as) enemy"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nUz كَانُوا: „prelazili su granicu“.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)\nUz كَانُوا: „prelazili su granicu“.",
       "lemma": "اعْتَدَى",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -91,7 +91,7 @@
       "translation_en": "transgressing"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)\nـَوْا = nastavak muške množine („oni“) kod glagola sa slabim zadnjim slovom.",
+      "description_bh": "Perfekt (prošlo vrijeme)\nـَوْا = nastavak za 3. lice množine muškog roda („oni“) kod glagola sa slabim zadnjim slovom",
       "lemma": "اعْتَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -136,7 +136,7 @@
       "translation_en": "transgressor"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)\nIza مَنْ perfekt ima uvjetno značenje.",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nIza مَنْ perfekt ima uvjetno značenje.",
       "lemma": "اعْتَدَى",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -145,7 +145,7 @@
       "translation_en": "transgresses"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)\n5:2: أَن تَعْتَدُوا = „da prelazite granicu“ (konjunktiv).",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nJusiv (medžzum)\n5:2: أَن تَعْتَدُوا = „da prelazite granicu“ (konjunktiv).",
       "lemma": "اعْتَدَى",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -154,7 +154,7 @@
       "translation_en": "transgress"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)\nAkuzativ",
+      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nAkuzativ",
       "lemma": "مُعْتَدي",
       "occurrences": 4,
       "part_of_speech": "N",
@@ -172,7 +172,7 @@
       "translation_en": "hostility"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)\n2:194: uzvratiti istom mjerom.",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)\n2:194: uzvratiti istom mjerom.",
       "lemma": "اعْتَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -181,7 +181,7 @@
       "translation_en": "then you transgress"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nJusiv (medžzum)\nـهَا se odnosi na Allahove granice.",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nJusiv (medžzum)\nـهَا se odnosi na Allahove granice.",
       "lemma": "اعْتَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -190,7 +190,7 @@
       "translation_en": "transgress them"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)\nJusiv iza مَنْ: završno ـَى ispada.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nJusiv (medžzum)\nJusiv iza مَنْ: završno ـَى ispada.",
       "lemma": "يَتَعَدَّ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -199,7 +199,7 @@
       "translation_en": "transgresses"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)",
+      "description_bh": "لِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nKonjunktiv (mensub)",
       "lemma": "اعْتَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -217,7 +217,7 @@
       "translation_en": "enemies"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)\nJusiv iza مَنْ: završno ـَى ispada.",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nJusiv (medžzum)\nJusiv iza مَنْ: završno ـَى ispada.",
       "lemma": "يَتَعَدَّ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -235,7 +235,7 @@
       "translation_en": "(in) aggression"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـكُمْ = zamjenica „vas“, „vaš“\nGenitiv\nبِ dolazi uz أَعْلَمُ („bolje zna“).",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nGenitiv\nبِ dolazi uz أَعْلَمُ („bolje zna“).",
       "lemma": "عَدُوّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -253,7 +253,7 @@
       "translation_en": "hostile"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nJusiv (medžzum)",
       "lemma": "يَعْدُ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -262,7 +262,7 @@
       "translation_en": "transgress"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)\n5:2: أَن تَعْتَدُوا = „da prelazite granicu“ (konjunktiv).",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nJusiv (medžzum)\n5:2: أَن تَعْتَدُوا = „da prelazite granicu“ (konjunktiv).",
       "lemma": "اعْتَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -307,7 +307,7 @@
       "translation_en": "(in) enmity"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "اعْتَدَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -325,7 +325,7 @@
       "translation_en": "(in) enmity"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv\nبِ dolazi uz أَعْلَمُ („dobro zna“).",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nGenitiv\nبِ dolazi uz أَعْلَمُ („dobro zna“).",
       "lemma": "مُعْتَدي",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -334,7 +334,7 @@
       "translation_en": "of the transgressors"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nAkuzativ",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nAkuzativ",
       "lemma": "عَدُوّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -352,7 +352,7 @@
       "translation_en": "the enemies"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يَعْدُ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -379,7 +379,7 @@
       "translation_en": "(the) enemy"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـكُمْ = zamjenica „vas“, „vaš“\nAkuzativ",
+      "description_bh": "وَ = veznik „i“ / „a“\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nAkuzativ",
       "lemma": "عَدُوّ",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -388,7 +388,7 @@
       "translation_en": "and your enemy"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nـُونَ = nastavak muške množine\nNominativ",
+      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "مُعْتَدي",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -415,7 +415,7 @@
       "translation_en": "and enmity"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nJusiv (medžzum)\n18:28: „neka tvoje oči ne skreću s njih“. Završno و ispada.",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nJusiv (medžzum)\n18:28: „neka tvoje oči ne skreću s njih“. Završno و ispada.",
       "lemma": "يَعْدُ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -442,7 +442,7 @@
       "translation_en": "and an enemy"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nGenitiv",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nGenitiv",
       "lemma": "عَدُوّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -451,7 +451,7 @@
       "translation_en": "your enemy"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak muške množine\nNominativ",
+      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "عاد",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -460,7 +460,7 @@
       "translation_en": "(are) the transgressors"
     },
     {
-      "description_bh": "ـُونَ = nastavak muške množine\nNominativ",
+      "description_bh": "ـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "عاد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -469,7 +469,7 @@
       "translation_en": "transgressing"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "عَدُوّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -478,7 +478,7 @@
       "translation_en": "his enemy"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "عَدُوّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -541,7 +541,7 @@
       "translation_en": "transgressor"
     },
     {
-      "description_bh": "ـِى = zamjenica „moj“",
+      "description_bh": "ـِى = zamjenica 1. lica jednine („moj“)",
       "lemma": "عَدُوّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -559,7 +559,7 @@
       "translation_en": "enmity"
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)\n60:7: „oni s kojima ste u neprijateljstvu“.",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)\n60:7: „oni s kojima ste u neprijateljstvu“.",
       "lemma": "عادَيْ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -568,7 +568,7 @@
       "translation_en": "you have been enemies"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "عَدُوّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -595,7 +595,7 @@
       "translation_en": "transgressor"
     },
     {
-      "description_bh": "وَ = čestica zakletve („tako mi“)\nٱلْ = određeni član\nـَات = ženski nastavak za množinu\nGenitiv",
+      "description_bh": "وَ = čestica zakletve („tako mi“)\nٱلْ = određeni član\nـَات = nastavak za množinu ženskog roda\nGenitiv",
       "lemma": "عادِيَة",
       "occurrences": 1,
       "part_of_speech": "N",

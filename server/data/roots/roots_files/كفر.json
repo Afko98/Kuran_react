@@ -73,7 +73,7 @@
   "translation_en": "",
   "words": [
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "كَفَرَ",
       "occurrences": 156,
       "part_of_speech": "V",
@@ -82,7 +82,7 @@
       "translation_en": "disbelieve[d]"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "كافِر",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -91,7 +91,7 @@
       "translation_en": "the disbelievers"
     },
     {
-      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "كافِر",
       "occurrences": 16,
       "part_of_speech": "N",
@@ -100,7 +100,7 @@
       "translation_en": "for the disbelievers"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "كَفَرَ",
       "occurrences": 11,
       "part_of_speech": "V",
@@ -109,7 +109,7 @@
       "translation_en": "(can) you disbelieve"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)",
+      "description_bh": "ٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "كافِر",
       "occurrences": 52,
       "part_of_speech": "N",
@@ -127,7 +127,7 @@
       "translation_en": "disbeliever"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "كَفَرَ",
       "occurrences": 12,
       "part_of_speech": "V",
@@ -136,7 +136,7 @@
       "translation_en": "disbelieve"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "كَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -145,7 +145,7 @@
       "translation_en": "and disbelieve"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "كُفْر",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -154,7 +154,7 @@
       "translation_en": "for their disbelief"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nJusiv (medžzum)",
       "lemma": "كَفَرَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -163,7 +163,7 @@
       "translation_en": "they disbelieve"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nلِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)",
+      "description_bh": "وَ = veznik „i“ / „a“\nلِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "كافِر",
       "occurrences": 5,
       "part_of_speech": "N",
@@ -172,7 +172,7 @@
       "translation_en": "And for the disbelievers"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "كَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -181,7 +181,7 @@
       "translation_en": "And they disbelieve"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "كُفْر",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -190,7 +190,7 @@
       "translation_en": "because of their disbelief"
     },
     {
-      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "كافِر",
       "occurrences": 7,
       "part_of_speech": "N",
@@ -199,7 +199,7 @@
       "translation_en": "to the disbelievers"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "كَفَرَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -208,7 +208,7 @@
       "translation_en": "disbelieves"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "كَفَرَ",
       "occurrences": 16,
       "part_of_speech": "V",
@@ -217,7 +217,7 @@
       "translation_en": "disbelieved"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nJusiv (medžzum)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nJusiv (medžzum)",
       "lemma": "كَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -244,7 +244,7 @@
       "translation_en": "(to) disbelievers"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nJusiv (medžzum)",
       "lemma": "كَفَرَ",
       "occurrences": 8,
       "part_of_speech": "V",
@@ -253,7 +253,7 @@
       "translation_en": "disbelieves"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nJusiv (medžzum)\nـنِ je skraćeno ـنِى („Meni“).",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُو = nastavak za 2. lice množine muškog roda („vi“)\nJusiv (medžzum)\nـنِ je skraćena zamjenica 1. lica jednine ـنِى („Meni“).",
       "lemma": "كَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -289,7 +289,7 @@
       "translation_en": "(is) a disbeliever"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "كَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -298,7 +298,7 @@
       "translation_en": "denied"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـُونَ = nastavak muške množine\nNominativ",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "كافِر",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -307,7 +307,7 @@
       "translation_en": "And the deniers "
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "كَفَرَ",
       "occurrences": 22,
       "part_of_speech": "V",
@@ -316,7 +316,7 @@
       "translation_en": "disbelieve(d)"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "كَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -325,7 +325,7 @@
       "translation_en": "disbelieved"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "كَفَّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -352,7 +352,7 @@
       "translation_en": "disbelievers"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "كَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -388,7 +388,7 @@
       "translation_en": "(are) disbelievers"
     },
     {
-      "description_bh": "ـِينَ = muška množina (akuzativ / genitiv)\nNeodređeno (tanvin)",
+      "description_bh": "ـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nNeodređeno (tanvin)",
       "lemma": "كافِر",
       "occurrences": 8,
       "part_of_speech": "N",
@@ -397,7 +397,7 @@
       "translation_en": "(as) disbelievers"
     },
     {
-      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "كَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -406,7 +406,7 @@
       "translation_en": "Did you disbelieve"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPasiv",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPasiv",
       "lemma": "كَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -433,7 +433,7 @@
       "translation_en": "[the] disbelief"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "كَفَّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -469,7 +469,7 @@
       "translation_en": "We will remove"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "كَفَرَ",
       "occurrences": 6,
       "part_of_speech": "V",
@@ -478,7 +478,7 @@
       "translation_en": "disbelieved"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "كَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -487,7 +487,7 @@
       "translation_en": "disbelieved"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nJusiv (medžzum)",
       "lemma": "كَفَرَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -496,7 +496,7 @@
       "translation_en": "you disbelieve "
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "كَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -505,7 +505,7 @@
       "translation_en": "being rejected"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "كافِر",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -523,7 +523,7 @@
       "translation_en": "and we disbelieve"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak muške množine\nNominativ",
+      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "كافِر",
       "occurrences": 17,
       "part_of_speech": "N",
@@ -532,7 +532,7 @@
       "translation_en": "(are) the disbelievers"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "كُفْر",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -541,7 +541,7 @@
       "translation_en": "and their disbelief"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nبِ = prijedlog „s“, „u“, „pomoću“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "وَ = veznik „i“ / „a“\nبِ = prijedlog „s“, „u“, „pomoću“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "كُفْر",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -595,7 +595,7 @@
       "translation_en": "and disbelief"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "كَفَّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -613,7 +613,7 @@
       "translation_en": "and disbelief"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nNominativ",
       "lemma": "كَفّارَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -640,7 +640,7 @@
       "translation_en": "an expiation "
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـِينَ = muška množina (akuzativ / genitiv)",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "كافِر",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -649,7 +649,7 @@
       "translation_en": "disbelievers"
     },
     {
-      "description_bh": "ـُونَ = nastavak muške množine\nNominativ",
+      "description_bh": "ـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "كافِر",
       "occurrences": 15,
       "part_of_speech": "N",
@@ -658,7 +658,7 @@
       "translation_en": "disbelievers"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nJusiv (medžzum)",
       "lemma": "كَفَّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -667,7 +667,7 @@
       "translation_en": "and will remove"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "كَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -703,7 +703,7 @@
       "translation_en": "the disbelief"
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "كَفَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -721,7 +721,7 @@
       "translation_en": "the disbelievers"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "كَفَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -766,7 +766,7 @@
       "translation_en": "the disbelievers"
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "كَفَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -775,7 +775,7 @@
       "translation_en": "you are ungrateful"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nJusiv (medžzum)",
       "lemma": "كَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -784,7 +784,7 @@
       "translation_en": "you disbelieve"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "كَفَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -793,7 +793,7 @@
       "translation_en": "[we] disbelieve"
     },
     {
-      "description_bh": "ـتُ = „ja“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتُ = nastavak za 1. lice jednine („ja“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "كَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -811,7 +811,7 @@
       "translation_en": "(and) ungrateful"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nKonjunktiv (mensub)",
       "lemma": "كَفَرَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -820,7 +820,7 @@
       "translation_en": "So as to deny"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "كَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -847,7 +847,7 @@
       "translation_en": "ungrateful"
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "كَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -865,7 +865,7 @@
       "translation_en": "disbelief"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nJusiv (medžzum)",
       "lemma": "كَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -874,7 +874,7 @@
       "translation_en": "let him disbelieve"
     },
     {
-      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nـتَ = „ti“ (m. r., perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nـتَ = nastavak za 2. lice jednine muškog roda („ti“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "كَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -883,7 +883,7 @@
       "translation_en": "Do you disbelieve"
     },
     {
-      "description_bh": "سَ = čestica budućeg vremena („će“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine",
+      "description_bh": "سَ = čestica budućeg vremena („će“)\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)",
       "lemma": "كَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -919,7 +919,7 @@
       "translation_en": "(is) surely ungrateful"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "كَفَرَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -955,7 +955,7 @@
       "translation_en": "surely, We will remove"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـُونَ = nastavak muške množine\nNominativ",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "كافِر",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -964,7 +964,7 @@
       "translation_en": "surely (are) disbelievers"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nNominativ",
       "lemma": "كُفْر",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -973,7 +973,7 @@
       "translation_en": "(is) his disbelief"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nNominativ",
       "lemma": "كُفْر",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1009,7 +1009,7 @@
       "translation_en": "we disbelieve"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nNominativ",
       "lemma": "كُفْر",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -1018,7 +1018,7 @@
       "translation_en": "their disbelief"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "كَفَرَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -1036,7 +1036,7 @@
       "translation_en": "ungratefulness"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـكَ = zamjenica „tebe“, „tvoj“\nGenitiv",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nGenitiv",
       "lemma": "كُفْر",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1045,7 +1045,7 @@
       "translation_en": "in your disbelief"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "كَفَّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1054,7 +1054,7 @@
       "translation_en": "That Allah will remove"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "كَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1063,7 +1063,7 @@
       "translation_en": "and you disbelieved"
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "كَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1081,7 +1081,7 @@
       "translation_en": "that I disbelieve"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "كَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1090,7 +1090,7 @@
       "translation_en": "and we disbelieve"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "كَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1099,7 +1099,7 @@
       "translation_en": "[surely] disbelieve"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "كَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1108,7 +1108,7 @@
       "translation_en": "and you disbelieve"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "كَفَّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1117,7 +1117,7 @@
       "translation_en": "He will remove"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "كَفَّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1135,7 +1135,7 @@
       "translation_en": "the disbelievers"
     },
     {
-      "description_bh": "Pasiv, perfekt (prošlo vrijeme)",
+      "description_bh": "Pasiv, perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "كَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1144,7 +1144,7 @@
       "translation_en": "denied"
     },
     {
-      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nـكُمْ = zamjenica „vas“, „vaš“\nNominativ",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nNominativ",
       "lemma": "كافِر",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1153,7 +1153,7 @@
       "translation_en": "Are your disbelievers"
     },
     {
-      "description_bh": "Imperativ (zapovijed)",
+      "description_bh": "Imperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "كَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1189,7 +1189,7 @@
       "translation_en": "the disbelievers"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "كَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1198,7 +1198,7 @@
       "translation_en": "and disbelieved"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nJusiv (medžzum)",
       "lemma": "كَفَّرَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -1207,7 +1207,7 @@
       "translation_en": "He will remove"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "كَفَّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1234,7 +1234,7 @@
       "translation_en": "(of) Kafur"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)",
       "lemma": "أَكْفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1252,7 +1252,7 @@
       "translation_en": "(are) the disbelievers"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "كَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",

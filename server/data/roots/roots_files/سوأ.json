@@ -85,7 +85,7 @@
       "translation_en": "to (do) the evil"
     },
     {
-      "description_bh": "ـَات = ženski nastavak za množinu\nـكُمْ = zamjenica „vas“, „vaš“\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
+      "description_bh": "ـَات = nastavak za množinu ženskog roda\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
       "lemma": "سَيِّئَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -103,7 +103,7 @@
       "translation_en": "evil"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nJusiv (medžzum)",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nJusiv (medžzum)",
       "lemma": "ساءَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -130,7 +130,7 @@
       "translation_en": "any harm"
     },
     {
-      "description_bh": "ـَات = ženski nastavak za množinu\nـنَا = zamjenica „nas“, „naš“\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
+      "description_bh": "ـَات = nastavak za množinu ženskog roda\nـنَا = zamjenica 1. lica množine („nas“, „naš“)\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
       "lemma": "سَيِّئَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -139,7 +139,7 @@
       "translation_en": "our evil deeds"
     },
     {
-      "description_bh": "ـَات = ženski nastavak za množinu\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
+      "description_bh": "ـَات = nastavak za množinu ženskog roda\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
       "lemma": "سَيِّئَة",
       "occurrences": 6,
       "part_of_speech": "N",
@@ -157,7 +157,7 @@
       "translation_en": "the evil"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
+      "description_bh": "ٱلْ = određeni član\nـَات = nastavak za množinu ženskog roda\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
       "lemma": "سَيِّئَة",
       "occurrences": 10,
       "part_of_speech": "N",
@@ -166,7 +166,7 @@
       "translation_en": "the evil deeds"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "ساءَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -175,7 +175,7 @@
       "translation_en": "and (an) evil"
     },
     {
-      "description_bh": "ـَات = ženski nastavak za množinu\nـكُمْ = zamjenica „vas“, „vaš“\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
+      "description_bh": "ـَات = nastavak za množinu ženskog roda\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
       "lemma": "سَيِّئَة",
       "occurrences": 4,
       "part_of_speech": "N",
@@ -184,7 +184,7 @@
       "translation_en": "your evil deeds"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "ساءَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -202,7 +202,7 @@
       "translation_en": "(the) evil"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "ساءَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -238,7 +238,7 @@
       "translation_en": "(the) dead body"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "ساءَ",
       "occurrences": 11,
       "part_of_speech": "V",
@@ -247,7 +247,7 @@
       "translation_en": "evil"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nJusiv (medžzum)",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nJusiv (medžzum)",
       "lemma": "ساءَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -274,7 +274,7 @@
       "translation_en": "with an evil deed"
     },
     {
-      "description_bh": "ـَات = ženski nastavak za množinu\nـهُمَا = zamjenica „njih dvoje“, „njihov“\nGenitiv",
+      "description_bh": "ـَات = nastavak za množinu ženskog roda\nـهُمَا = zamjenica 3. lica dvojine („njih dvoje“, „njihov“)\nGenitiv",
       "lemma": "سَوْءَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -283,7 +283,7 @@
       "translation_en": "their shame"
     },
     {
-      "description_bh": "ـَات = ženski nastavak za množinu\nـهُمَا = zamjenica „njih dvoje“, „njihov“\nNominativ",
+      "description_bh": "ـَات = nastavak za množinu ženskog roda\nـهُمَا = zamjenica 3. lica dvojine („njih dvoje“, „njihov“)\nNominativ",
       "lemma": "سَوْءَة",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -292,7 +292,7 @@
       "translation_en": "their shame"
     },
     {
-      "description_bh": "ـَات = ženski nastavak za množinu\nـكُمْ = zamjenica „vas“, „vaš“\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
+      "description_bh": "ـَات = nastavak za množinu ženskog roda\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
       "lemma": "سَوْءَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -301,7 +301,7 @@
       "translation_en": "your shame"
     },
     {
-      "description_bh": "ـَات = ženski nastavak za množinu\nـهُمَا = zamjenica „njih dvoje“, „njihov“\nGenitiv",
+      "description_bh": "ـَات = nastavak za množinu ženskog roda\nـهُمَا = zamjenica 3. lica dvojine („njih dvoje“, „njihov“)\nGenitiv",
       "lemma": "سَوْءَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -337,7 +337,7 @@
       "translation_en": "the evil"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـَات = nastavak za množinu ženskog roda\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
       "lemma": "سَيِّئَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -364,7 +364,7 @@
       "translation_en": "(the) evil"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nJusiv (medžzum)",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nJusiv (medžzum)",
       "lemma": "ساءَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -400,7 +400,7 @@
       "translation_en": "(of) an evil deed"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـَات = ženski nastavak za množinu\nNominativ",
+      "description_bh": "ٱلْ = određeni član\nـَات = nastavak za množinu ženskog roda\nNominativ",
       "lemma": "سَيِّئَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -418,7 +418,7 @@
       "translation_en": "with evil"
     },
     {
-      "description_bh": "Pasiv, perfekt (prošlo vrijeme)",
+      "description_bh": "Pasiv, perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "ساءَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -427,7 +427,7 @@
       "translation_en": "he was distressed"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
+      "description_bh": "ٱلْ = određeni član\nـَات = nastavak za množinu ženskog roda\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
       "lemma": "سَيِّئَة",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -472,7 +472,7 @@
       "translation_en": "evil"
     },
     {
-      "description_bh": "ـَات = ženski nastavak za množinu\nNominativ",
+      "description_bh": "ـَات = nastavak za množinu ženskog roda\nNominativ",
       "lemma": "سَيِّئَة",
       "occurrences": 5,
       "part_of_speech": "N",
@@ -499,7 +499,7 @@
       "translation_en": "(of) the evil"
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "أَساءَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -508,7 +508,7 @@
       "translation_en": "you do evil"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)\n17:7: لِيَسُـۥٓـُٔوا۟ وُجُوهَكُمْ = „da vam tugu na lica navuku“.",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nKonjunktiv (mensub)\n17:7: لِيَسُـۥٓـُٔوا۟ وُجُوهَكُمْ = „da vam tugu na lica navuku“.",
       "lemma": "ساءَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -517,7 +517,7 @@
       "translation_en": "to sadden"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nNominativ",
       "lemma": "سَيِّئ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -562,7 +562,7 @@
       "translation_en": "(of) evil"
     },
     {
-      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "ساءَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -580,7 +580,7 @@
       "translation_en": "harm"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَساءَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -643,7 +643,7 @@
       "translation_en": "the evil"
     },
     {
-      "description_bh": "ـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
+      "description_bh": "ـَات = nastavak za množinu ženskog roda\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
       "lemma": "سَيِّئَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -670,7 +670,7 @@
       "translation_en": "the evil (deed)"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَساءَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -679,7 +679,7 @@
       "translation_en": "does evil"
     },
     {
-      "description_bh": "ـَات = ženski nastavak za množinu\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
+      "description_bh": "ـَات = nastavak za množinu ženskog roda\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
       "lemma": "سَيِّئَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -697,7 +697,7 @@
       "translation_en": "evil"
     },
     {
-      "description_bh": "ـَات = ženski nastavak za množinu\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
+      "description_bh": "ـَات = nastavak za množinu ženskog roda\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
       "lemma": "سَيِّئَة",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -706,7 +706,7 @@
       "translation_en": "his evil deeds"
     },
     {
-      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nPasiv, perfekt (prošlo vrijeme)\n67:27: odnosi se na وُجُوه („lica“); perfekt sa značenjem budućeg.",
+      "description_bh": "ـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nPasiv, perfekt (prošlo vrijeme)\n67:27: odnosi se na وُجُوه („lica“); perfekt sa značenjem budućeg.",
       "lemma": "ساءَ",
       "occurrences": 1,
       "part_of_speech": "V",

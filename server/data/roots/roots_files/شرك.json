@@ -43,7 +43,7 @@
   "translation_en": "",
   "words": [
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَشْرَكَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -52,7 +52,7 @@
       "translation_en": "associate[d] partners (with Allah)"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
+      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
       "lemma": "مُشْرِك",
       "occurrences": 23,
       "part_of_speech": "N",
@@ -61,7 +61,7 @@
       "translation_en": "those who associate partners (with Allah)"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nـَات = ženski nastavak za množinu\nAkuzativ",
+      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nـَات = nastavak za množinu ženskog roda\nAkuzativ",
       "lemma": "مُشْرِكَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -97,7 +97,7 @@
       "translation_en": "we associate partners"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَشْرَكَ",
       "occurrences": 6,
       "part_of_speech": "V",
@@ -106,7 +106,7 @@
       "translation_en": "they associated partners"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَشْرَكَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -124,7 +124,7 @@
       "translation_en": "(are) partners"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nJusiv (medžzum)",
       "lemma": "أَشْرَكَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -133,7 +133,7 @@
       "translation_en": "associate"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nPasiv, konjunktiv (mensub)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nPasiv, konjunktiv (mensub)",
       "lemma": "أَشْرَكَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -142,7 +142,7 @@
       "translation_en": "partners be associated"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nJusiv (medžzum)",
       "lemma": "أَشْرَكَ",
       "occurrences": 5,
       "part_of_speech": "V",
@@ -151,7 +151,7 @@
       "translation_en": "associates partners"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَشْرَكَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -160,7 +160,7 @@
       "translation_en": "(are) polytheists"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَشْرَكَ",
       "occurrences": 7,
       "part_of_speech": "V",
@@ -169,7 +169,7 @@
       "translation_en": "you associate (with Him)"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nNominativ",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nNominativ",
       "lemma": "شَرِيك",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -178,7 +178,7 @@
       "translation_en": "your partners"
     },
     {
-      "description_bh": "مُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
+      "description_bh": "مُـ = prefiks participa\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
       "lemma": "مُشْرِك",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -187,7 +187,7 @@
       "translation_en": "those who associated others (with Allah)"
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "أَشْرَكَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -196,7 +196,7 @@
       "translation_en": "you associate (with Allah)"
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "أَشْرَكَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -223,7 +223,7 @@
       "translation_en": "partners "
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَشْرَكَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -232,7 +232,7 @@
       "translation_en": "associated partners (with Him)"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nمُـ = prefiks participa\nـُونَ = nastavak muške množine\nNominativ",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nمُـ = prefiks participa\nـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "مُشْرِك",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -241,7 +241,7 @@
       "translation_en": "(would) be the polytheists"
     },
     {
-      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـنَا = zamjenica „nas“, „naš“\nGenitiv",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـنَا = zamjenica 1. lica množine („nas“, „naš“)\nGenitiv",
       "lemma": "شَرِيك",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -250,7 +250,7 @@
       "translation_en": "(is) for our partners"
     },
     {
-      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "شَرِيك",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -259,7 +259,7 @@
       "translation_en": "for their partners"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "شَرِيك",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -268,7 +268,7 @@
       "translation_en": "their partners"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nNominativ",
       "lemma": "شَرِيك",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -286,7 +286,7 @@
       "translation_en": "(are) partners"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "أَشْرَكَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -304,7 +304,7 @@
       "translation_en": "partners"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)\nGlagol stoji u jednini ispred subjekta u množini.",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nGlagol stoji u jednini ispred subjekta u množini.",
       "lemma": "أَشْرَكَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -313,7 +313,7 @@
       "translation_en": "partners (were) associated (with Allah)"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَشْرَكَ",
       "occurrences": 19,
       "part_of_speech": "V",
@@ -322,7 +322,7 @@
       "translation_en": "they associate (with Him)"
     },
     {
-      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَشْرَكَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -331,7 +331,7 @@
       "translation_en": "Do they associate"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nAkuzativ",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nAkuzativ",
       "lemma": "شَرِيك",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -340,7 +340,7 @@
       "translation_en": "your partners"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
+      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
       "lemma": "مُشْرِك",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -349,7 +349,7 @@
       "translation_en": "(to) the polytheists"
     },
     {
-      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nGenitiv",
       "lemma": "مُشْرِك",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -358,7 +358,7 @@
       "translation_en": "for the polytheists"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nـُونَ = nastavak muške množine\nNominativ",
+      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "مُشْرِك",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -367,7 +367,7 @@
       "translation_en": "the polytheists"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـكُمْ = zamjenica „vas“, „vaš“\nNominativ",
+      "description_bh": "وَ = veznik „i“ / „a“\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nNominativ",
       "lemma": "شَرِيك",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -376,7 +376,7 @@
       "translation_en": "and your partners"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nNominativ",
       "lemma": "شَرِيك",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -385,7 +385,7 @@
       "translation_en": "their partners"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nGenitiv",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nGenitiv",
       "lemma": "شَرِيك",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -403,7 +403,7 @@
       "translation_en": "partners"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـكُمْ = zamjenica „vas“, „vaš“\nAkuzativ",
+      "description_bh": "وَ = veznik „i“ / „a“\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nAkuzativ",
       "lemma": "شَرِيك",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -421,7 +421,7 @@
       "translation_en": "we associate"
     },
     {
-      "description_bh": "مُـ = prefiks participa\nـُونَ = nastavak muške množine\nNominativ",
+      "description_bh": "مُـ = prefiks participa\nـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "مُشْرِك",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -439,7 +439,7 @@
       "translation_en": "I associate partners"
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)\nـتُمُو = „vi“ sa veznim و ispred zamjenice; ـنِ = „mene“ (krajnje ـِى je ispušteno).",
+      "description_bh": "ـتُمُو = nastavak za 2. lice množine muškog roda („vi“), perfekt; و je vezno ispred zamjenice; ـنِ = zamjenica 1. lica jednine („mene“), krajnje ـِى je ispušteno\nPerfekt (prošlo vrijeme)",
       "lemma": "أَشْرَكَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -448,7 +448,7 @@
       "translation_en": "your association of me (with Allah)"
     },
     {
-      "description_bh": "ـِى = zamjenica „moj“",
+      "description_bh": "ـِى = zamjenica 1. lica jednine („moj“)",
       "lemma": "شَرِيك",
       "occurrences": 4,
       "part_of_speech": "N",
@@ -457,7 +457,7 @@
       "translation_en": "(are) My partners"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nAkuzativ",
       "lemma": "شَرِيك",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -466,7 +466,7 @@
       "translation_en": "their partners"
     },
     {
-      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nNominativ",
+      "description_bh": "ـنَا = zamjenica 1. lica množine („nas“, „naš“)\nNominativ",
       "lemma": "شَرِيك",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -475,7 +475,7 @@
       "translation_en": "(are) our partners"
     },
     {
-      "description_bh": "مُـ = prefiks participa\nـُونَ = nastavak muške množine\nNominativ",
+      "description_bh": "مُـ = prefiks participa\nـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "مُشْرِك",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -484,7 +484,7 @@
       "translation_en": "associate partners"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "شارِكْ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -502,7 +502,7 @@
       "translation_en": "a partner"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\n18:26: وَلَا يُشْرِكُ فِى حُكْمِهِۦٓ أَحَدًا = „i On nikoga ne uzima za sudruga u svojoj vlasti“.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)\n18:26: وَلَا يُشْرِكُ فِى حُكْمِهِۦٓ أَحَدًا = „i On nikoga ne uzima za sudruga u svojoj vlasti“.",
       "lemma": "أَشْرَكَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -529,7 +529,7 @@
       "translation_en": "I had not associated"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "أَشْرَكَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -538,7 +538,7 @@
       "translation_en": "And make him share"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nJusiv (medžzum)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nJusiv (medžzum)",
       "lemma": "أَشْرَكَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -565,7 +565,7 @@
       "translation_en": "a polytheist man"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nKonjunktiv (mensub)",
+      "description_bh": "لِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "أَشْرَكَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -574,7 +574,7 @@
       "translation_en": "to make you associate"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "شَرِيك",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -583,7 +583,7 @@
       "translation_en": "theirs partners"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "شَرِيك",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -592,7 +592,7 @@
       "translation_en": "in their partners"
     },
     {
-      "description_bh": "مُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
+      "description_bh": "مُـ = prefiks participa\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
       "lemma": "مُشْرِك",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -610,7 +610,7 @@
       "translation_en": "associating partners"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nKonjunktiv (mensub)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "أَشْرَكَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -619,7 +619,7 @@
       "translation_en": "you associate partners"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
       "lemma": "مُشْرِك",
       "occurrences": 4,
       "part_of_speech": "N",
@@ -628,7 +628,7 @@
       "translation_en": "and the polytheist men"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nمُـ = prefiks participa\nـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nمُـ = prefiks participa\nـَات = nastavak za množinu ženskog roda\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
       "lemma": "مُشْرِكَة",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -655,7 +655,7 @@
       "translation_en": "(as) partners"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـكُمْ = zamjenica „vas“, „vaš“\nGenitiv\nبِ ide uz glagol يَكْفُرُونَ: „poricat će“.",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nGenitiv\nبِ ide uz glagol يَكْفُرُونَ: „poricat će“.",
       "lemma": "شِرْك",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -664,7 +664,7 @@
       "translation_en": "your association"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nAkuzativ",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nAkuzativ",
       "lemma": "شَرِيك",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -682,7 +682,7 @@
       "translation_en": "(is) a share"
     },
     {
-      "description_bh": "مُـ = prefiks participa\nـُونَ = nastavak muške množine\nNominativ",
+      "description_bh": "مُـ = prefiks participa\nـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "مُشْتَرِك",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -691,7 +691,7 @@
       "translation_en": "(will be) sharers"
     },
     {
-      "description_bh": "ـتَ = „ti“ (m. r., perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتَ = nastavak za 2. lice jednine muškog roda („ti“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "أَشْرَكَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -700,7 +700,7 @@
       "translation_en": "you associate (with Allah)"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nPasiv, jusiv (medžzum)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nPasiv, jusiv (medžzum)",
       "lemma": "أَشْرَكَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -718,7 +718,7 @@
       "translation_en": "and (to) associate"
     },
     {
-      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nGenitiv",
       "lemma": "مُشْرِك",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -727,7 +727,7 @@
       "translation_en": "to the polytheists"
     },
     {
-      "description_bh": "ـِى = zamjenica „moj“",
+      "description_bh": "ـِى = zamjenica 1. lica jednine („moj“)",
       "lemma": "شَرِيك",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -745,7 +745,7 @@
       "translation_en": "(are) partners"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـنَ = nastavak ženske množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine ženskog roda („one“), imperfekt\nـنَ = nastavak za 3. lice množine ženskog roda („one“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَشْرَكَ",
       "occurrences": 1,
       "part_of_speech": "V",

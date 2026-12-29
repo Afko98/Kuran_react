@@ -38,7 +38,7 @@
   "translation_en": "",
   "words": [
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "قالَ",
       "occurrences": 35,
       "part_of_speech": "V",
@@ -47,7 +47,7 @@
       "translation_en": "say"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme), pasiv",
+      "description_bh": "Perfekt (prošlo vrijeme), pasiv, 3. lice jednine muškog roda („on“)",
       "lemma": "قالَ",
       "occurrences": 34,
       "part_of_speech": "V",
@@ -56,7 +56,7 @@
       "translation_en": "it is said"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "قالَ",
       "occurrences": 75,
       "part_of_speech": "V",
@@ -65,7 +65,7 @@
       "translation_en": "they say"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "قالَ",
       "occurrences": 171,
       "part_of_speech": "V",
@@ -74,7 +74,7 @@
       "translation_en": "they (will) say"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -83,7 +83,7 @@
       "translation_en": "[thus] they will say"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "قالَ",
       "occurrences": 407,
       "part_of_speech": "V",
@@ -92,7 +92,7 @@
       "translation_en": "said"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "قالَ",
       "occurrences": 27,
       "part_of_speech": "V",
@@ -110,7 +110,7 @@
       "translation_en": "I say"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "قالَ",
       "occurrences": 13,
       "part_of_speech": "V",
@@ -119,7 +119,7 @@
       "translation_en": "We said"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "قالَ",
       "occurrences": 6,
       "part_of_speech": "V",
@@ -128,7 +128,7 @@
       "translation_en": "And We said"
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "قالَ",
       "occurrences": 7,
       "part_of_speech": "V",
@@ -137,7 +137,7 @@
       "translation_en": "you said"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "قالَ",
       "occurrences": 7,
       "part_of_speech": "V",
@@ -155,7 +155,7 @@
       "translation_en": "(the) word"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "قالَ",
       "occurrences": 6,
       "part_of_speech": "V",
@@ -164,7 +164,7 @@
       "translation_en": "[so] We said"
     },
     {
-      "description_bh": "يَ = prefiks 3. lice\nقُولُ = glagol\nونَ = sufiks 3. lice množine muškog roda",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nقُولُ = glagol\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)",
       "lemma": "قالَ",
       "occurrences": 48,
       "part_of_speech": "V",
@@ -173,7 +173,7 @@
       "translation_en": "they say"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "قالَ",
       "occurrences": 49,
       "part_of_speech": "V",
@@ -182,7 +182,7 @@
       "translation_en": "And they say"
     },
     {
-      "description_bh": "Imperativ (zapovijed)",
+      "description_bh": "Imperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "قالَ",
       "occurrences": 209,
       "part_of_speech": "V",
@@ -191,7 +191,7 @@
       "translation_en": "Say"
     },
     {
-      "description_bh": "imperfekt\nتَ = prefiks 2. lice\nقُولُ = glagol\nونَ = sufiks množine muškog roda",
+      "description_bh": "imperfekt\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nقُولُ = glagol\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)",
       "lemma": "قالَ",
       "occurrences": 6,
       "part_of_speech": "V",
@@ -200,7 +200,7 @@
       "translation_en": "(do) you say"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـَا = nastavak dvojine („njih dvojica“ / „vas dvojica“)\nKonjunktiv (mensub): حَتَّىٰ يَقُولَآ = „dok ne kažu“ (2:102).",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica dvojine muškog roda („njih dvojica“), imperfekt\nـَا = nastavak za 3. lice dvojine muškog roda („njih dvojica“)\nKonjunktiv (mensub): حَتَّىٰ يَقُولَآ = „dok ne kažu“ (2:102).",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -209,7 +209,7 @@
       "translation_en": "they [both] say"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperfekt u jusivu ili konjunktivu (ن otpada), nije imperativ.",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt u jusivu ili konjunktivu (ن otpada), nije imperativ.",
       "lemma": "قالَ",
       "occurrences": 13,
       "part_of_speech": "V",
@@ -218,7 +218,7 @@
       "translation_en": "say"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـَتْ = „ona“ (3. lice ž. r., perfekt); kesra na kraju je zbog spajanja\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "قالَ",
       "occurrences": 8,
       "part_of_speech": "V",
@@ -227,7 +227,7 @@
       "translation_en": "And said"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "قَوْل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -236,7 +236,7 @@
       "translation_en": "their saying"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "قالَ",
       "occurrences": 81,
       "part_of_speech": "V",
@@ -245,7 +245,7 @@
       "translation_en": "And said"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "قَوْل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -254,7 +254,7 @@
       "translation_en": "their saying"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "ـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "قالَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -263,7 +263,7 @@
       "translation_en": "Say"
     },
     {
-      "description_bh": "سَـ prefiks budućeg vremena „će“\nيَ prefiks 3. lice jednina muškog roda",
+      "description_bh": "سَـ prefiks budućeg vremena „će“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -272,7 +272,7 @@
       "translation_en": "Will say"
     },
     {
-      "description_bh": "Imperativ (zapovijed)",
+      "description_bh": "Imperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "قالَ",
       "occurrences": 45,
       "part_of_speech": "V",
@@ -281,7 +281,7 @@
       "translation_en": "Say"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nNominativ",
       "lemma": "قَوْل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -290,7 +290,7 @@
       "translation_en": "(with) his speech"
     },
     {
-      "description_bh": "يَ prefiks 3. lice jednina muškog roda",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt",
       "lemma": "قالَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -299,7 +299,7 @@
       "translation_en": "said"
     },
     {
-      "description_bh": "Imperativ (zapovijed)\nKesra na kraju je samo zbog spajanja sa sljedećom riječju; oblik je muškog roda („reci“).",
+      "description_bh": "Imperativ (zapovijed), 2. lice jednine muškog roda („ti“)\nKesra na kraju je samo zbog spajanja sa sljedećom riječju; oblik je muškog roda („reci“).",
       "lemma": "قالَ",
       "occurrences": 30,
       "part_of_speech": "V",
@@ -326,7 +326,7 @@
       "translation_en": "A word"
     },
     {
-      "description_bh": "Imperativ (zapovijed)",
+      "description_bh": "Imperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "قالَ",
       "occurrences": 9,
       "part_of_speech": "V",
@@ -335,7 +335,7 @@
       "translation_en": "Say"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "قالَ",
       "occurrences": 12,
       "part_of_speech": "V",
@@ -344,7 +344,7 @@
       "translation_en": "then say"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "قالَ",
       "occurrences": 12,
       "part_of_speech": "V",
@@ -353,7 +353,7 @@
       "translation_en": "And say"
     },
     {
-      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "قالَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -362,7 +362,7 @@
       "translation_en": "[she] said"
     },
     {
-      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "قالَ",
       "occurrences": 22,
       "part_of_speech": "V",
@@ -371,7 +371,7 @@
       "translation_en": "she said"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "قالَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -380,7 +380,7 @@
       "translation_en": "then say"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -389,7 +389,7 @@
       "translation_en": "And said"
     },
     {
-      "description_bh": "وَ = „i“ (veznik)\nيَ = prefiks 3. lice muškog roda (imperfekt)\nقُول = glagol\nونَ = sufiks množina muškog roda",
+      "description_bh": "وَ = „i“ (veznik)\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nقُول = glagol\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)",
       "lemma": "قالَ",
       "occurrences": 28,
       "part_of_speech": "V",
@@ -398,7 +398,7 @@
       "translation_en": "And they say"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "قالَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -407,7 +407,7 @@
       "translation_en": "you said"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nAkuzativ",
       "lemma": "قَوْل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -416,7 +416,7 @@
       "translation_en": "their words"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nPasiv, perfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nPasiv, perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "قالَ",
       "occurrences": 14,
       "part_of_speech": "V",
@@ -443,7 +443,7 @@
       "translation_en": "and We will say"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)",
+      "description_bh": "وَ = veznik „i“ / „a“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nJusiv (medžzum)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -461,7 +461,7 @@
       "translation_en": "a word"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـَنَّ = pojačajni nun („sigurno“).",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـَنَّ = pojačajni nun („sigurno“).",
       "lemma": "قالَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -470,7 +470,7 @@
       "translation_en": "he would surely say"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nKonjunktiv (mensub)",
       "lemma": "قالَ",
       "occurrences": 10,
       "part_of_speech": "V",
@@ -479,7 +479,7 @@
       "translation_en": "they say"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -515,7 +515,7 @@
       "translation_en": "[the] words"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "قالَ",
       "occurrences": 7,
       "part_of_speech": "V",
@@ -524,7 +524,7 @@
       "translation_en": "for they said"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "قَوْل",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -533,7 +533,7 @@
       "translation_en": "and their saying"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "قالَ",
       "occurrences": 11,
       "part_of_speech": "V",
@@ -542,7 +542,7 @@
       "translation_en": "And will say"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "قَوْل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -551,7 +551,7 @@
       "translation_en": "their saying"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -560,7 +560,7 @@
       "translation_en": "they said"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "قالَ",
       "occurrences": 12,
       "part_of_speech": "V",
@@ -569,7 +569,7 @@
       "translation_en": "and He will say"
     },
     {
-      "description_bh": "ـتَ = „ti“ (m. r., perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتَ = nastavak za 2. lice jednine muškog roda („ti“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "قالَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -587,7 +587,7 @@
       "translation_en": "I say"
     },
     {
-      "description_bh": "ـتُ = „ja“ (perfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتُ = nastavak za 1. lice jednine („ja“), perfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -596,7 +596,7 @@
       "translation_en": "said it"
     },
     {
-      "description_bh": "ـتُ = „ja“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتُ = nastavak za 1. lice jednine („ja“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -605,7 +605,7 @@
       "translation_en": "I said"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -623,7 +623,7 @@
       "translation_en": "We will say"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "قالَ",
       "occurrences": 11,
       "part_of_speech": "V",
@@ -632,7 +632,7 @@
       "translation_en": "then they (will) say"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "قالَ",
       "occurrences": 11,
       "part_of_speech": "V",
@@ -641,7 +641,7 @@
       "translation_en": "And they said"
     },
     {
-      "description_bh": "يَ = prefiks 3. lice\nقُولُ = glagol\nونَ = sufiks 3. lice množine muškog roda",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nقُولُ = glagol\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)",
       "lemma": "قالَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -659,7 +659,7 @@
       "translation_en": "(do) I say"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nKonjunktiv (mensub)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -668,7 +668,7 @@
       "translation_en": "that they say"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nNominativ",
       "lemma": "قَوْل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -677,7 +677,7 @@
       "translation_en": "His word"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nلِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)",
+      "description_bh": "وَ = veznik „i“ / „a“\nلِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nKonjunktiv (mensub)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -686,7 +686,7 @@
       "translation_en": "that they (may) say"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "قالَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -695,7 +695,7 @@
       "translation_en": "then say"
     },
     {
-      "description_bh": "سَـ prefiks budućeg vremena „će“\nيَ prefiks 3. lice jednina muškog roda",
+      "description_bh": "سَـ prefiks budućeg vremena „će“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt",
       "lemma": "قالَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -704,7 +704,7 @@
       "translation_en": "Will say"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperfekt u jusivu ili konjunktivu (ن otpada), nije imperativ.",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt u jusivu ili konjunktivu (ن otpada), nije imperativ.",
       "lemma": "قالَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -722,7 +722,7 @@
       "translation_en": "and [I] say"
     },
     {
-      "description_bh": "ـَا = nastavak dvojine („njih dvojica“ / „vas dvojica“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـَا = nastavak za 3. lice dvojine muškog roda („njih dvojica“)\nPerfekt (prošlo vrijeme)",
       "lemma": "قالَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -731,7 +731,7 @@
       "translation_en": "Both of them said"
     },
     {
-      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "قالَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -740,7 +740,7 @@
       "translation_en": "Do you say"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "قالَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -749,7 +749,7 @@
       "translation_en": "And (will) say"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "قالَ",
       "occurrences": 5,
       "part_of_speech": "V",
@@ -758,7 +758,7 @@
       "translation_en": "Said"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -767,7 +767,7 @@
       "translation_en": "and said"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -776,7 +776,7 @@
       "translation_en": "surely, we could say"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nNominativ",
       "lemma": "قَوْل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -785,7 +785,7 @@
       "translation_en": "(is) their saying"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُنَّ = pojačajni nun uz mušku množinu.",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُنَّ = pojačajni nun uz mušku množinu.",
       "lemma": "قالَ",
       "occurrences": 9,
       "part_of_speech": "V",
@@ -794,7 +794,7 @@
       "translation_en": "surely they will say"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)\nKesra na kraju je zbog spajanja s idućom riječju (nije ženski rod).",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)\nKesra na kraju je zbog spajanja s idućom riječju (nije ženski rod).",
       "lemma": "قالَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -803,7 +803,7 @@
       "translation_en": "And say"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nسَ = čestica budućeg vremena („će“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nسَ = čestica budućeg vremena („će“)\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)",
       "lemma": "قالَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -812,7 +812,7 @@
       "translation_en": "Then they will say"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nNominativ",
       "lemma": "قَوْل",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -821,7 +821,7 @@
       "translation_en": "their speech"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُنَّ = pojačajni nun uz mušku množinu.",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُنَّ = pojačajni nun uz mušku množinu.",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -839,7 +839,7 @@
       "translation_en": "the word"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "قالَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -848,7 +848,7 @@
       "translation_en": "And he said"
     },
     {
-      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nGenitiv",
+      "description_bh": "ـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nGenitiv",
       "lemma": "قَوْل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -875,7 +875,7 @@
       "translation_en": "a speaker"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـنَ = nastavak ženske množine\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَ = nastavak za 3. lice množine ženskog roda („one“)\nPerfekt (prošlo vrijeme)",
       "lemma": "قالَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -884,7 +884,7 @@
       "translation_en": "they said"
     },
     {
-      "description_bh": "ـنَ = nastavak ženske množine\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـنَ = nastavak za 3. lice množine ženskog roda („one“)\nPerfekt (prošlo vrijeme)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -893,7 +893,7 @@
       "translation_en": "They said"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "قالَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -902,7 +902,7 @@
       "translation_en": "They said"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nNominativ",
       "lemma": "قَوْل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -929,7 +929,7 @@
       "translation_en": "the words"
     },
     {
-      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -947,7 +947,7 @@
       "translation_en": "with the firm word"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -956,7 +956,7 @@
       "translation_en": "They would surely say"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "قالَ",
       "occurrences": 5,
       "part_of_speech": "V",
@@ -965,7 +965,7 @@
       "translation_en": "And say"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nPasiv, perfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nPasiv, perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -974,7 +974,7 @@
       "translation_en": "And it will be said"
     },
     {
-      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nNominativ",
+      "description_bh": "ـنَا = zamjenica 1. lica množine („nas“, „naš“)\nNominativ",
       "lemma": "قَوْل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -992,7 +992,7 @@
       "translation_en": "We say"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nJusiv (medžzum)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nJusiv (medžzum)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1001,7 +1001,7 @@
       "translation_en": "say"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1010,7 +1010,7 @@
       "translation_en": "surely say"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1019,7 +1019,7 @@
       "translation_en": "we would have said"
     },
     {
-      "description_bh": "سَ = čestica budućeg vremena („će“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "سَ = čestica budućeg vremena („će“)\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "قالَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -1028,7 +1028,7 @@
       "translation_en": "They say"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nUz لَا: ـَنَّ pojačava zabranu.",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nUz لَا: ـَنَّ pojačava zabranu.",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1055,7 +1055,7 @@
       "translation_en": "And we will speak"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)\nـِى = nastavak za ženski rod („ti“).",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)\nـِى = nastavak za 2. lice jednine ženskog roda („ti“)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1064,7 +1064,7 @@
       "translation_en": "then say"
     },
     {
-      "description_bh": "ـِى = zamjenica „moj“",
+      "description_bh": "ـِى = zamjenica 1. lica jednine („moj“)",
       "lemma": "قَوْل",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -1073,7 +1073,7 @@
       "translation_en": "my speech"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nتَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nتَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1082,7 +1082,7 @@
       "translation_en": "and she said"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـَا = nastavak dvojine („njih dvojica“ / „vas dvojica“)\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـَا = nastavak za 2. lice dvojine („vas dvoje“)\nImperativ (zapovijed)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1091,7 +1091,7 @@
       "translation_en": "And speak"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـَا = nastavak dvojine („njih dvojica“ / „vas dvojica“)\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـَا = nastavak za 2. lice dvojine („vas dvoje“)\nImperativ (zapovijed)",
       "lemma": "قالَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -1100,7 +1100,7 @@
       "translation_en": "and say"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nKonjunktiv (mensub)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "قالَ",
       "occurrences": 6,
       "part_of_speech": "V",
@@ -1109,7 +1109,7 @@
       "translation_en": "you would say"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1118,7 +1118,7 @@
       "translation_en": "surely they (would) have said"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nJusiv (medžzum)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1127,7 +1127,7 @@
       "translation_en": "says"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "قالَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -1136,7 +1136,7 @@
       "translation_en": "he is called"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "قالَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -1145,7 +1145,7 @@
       "translation_en": "He said"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)\nKesra na kraju je zbog spajanja s idućom riječju.",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)\nKesra na kraju je zbog spajanja s idućom riječju.",
       "lemma": "قالَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -1154,7 +1154,7 @@
       "translation_en": "then say"
     },
     {
-      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nNominativ",
+      "description_bh": "ـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nNominativ",
       "lemma": "قائِل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1163,7 +1163,7 @@
       "translation_en": "speaks it"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1172,7 +1172,7 @@
       "translation_en": "and you said"
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "قالَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -1181,7 +1181,7 @@
       "translation_en": "you said"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nKonjunktiv (mensub)",
       "lemma": "قالَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -1190,7 +1190,7 @@
       "translation_en": "Then they will say"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـَا = nastavak dvojine („njih dvojica“ / „vas dvojica“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـَا = nastavak za 3. lice dvojine muškog roda („njih dvojica“)\nPerfekt (prošlo vrijeme)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1199,7 +1199,7 @@
       "translation_en": "and they said"
     },
     {
-      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nGenitiv",
+      "description_bh": "ـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nGenitiv",
       "lemma": "قَوْل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1217,7 +1217,7 @@
       "translation_en": "we will surely say"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1226,7 +1226,7 @@
       "translation_en": "so she said"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)\nـَتَا = dvojina ženskog roda.",
+      "description_bh": "Perfekt (prošlo vrijeme)\nـَتَا = nastavak za 3. lice dvojine ženskog roda („njih dvije“), perfekt",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1235,7 +1235,7 @@
       "translation_en": "They said"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nKonjunktiv (mensub)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1244,7 +1244,7 @@
       "translation_en": "they say"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)\nوا lice množina muškog roda",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)\nـُوا = nastavak za 2. lice množine muškog roda („vi“)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1253,7 +1253,7 @@
       "translation_en": "and say"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـَنَّ = pojačajni nun („sigurno“).",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـَنَّ = pojačajni nun („sigurno“).",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1262,7 +1262,7 @@
       "translation_en": "surely will say"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nNominativ",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nNominativ",
       "lemma": "قَوْل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1271,7 +1271,7 @@
       "translation_en": "(is) your saying"
     },
     {
-      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1280,7 +1280,7 @@
       "translation_en": "said"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "قائِل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1289,7 +1289,7 @@
       "translation_en": "and those who say"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1307,7 +1307,7 @@
       "translation_en": "(the) Word"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "قالَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -1316,7 +1316,7 @@
       "translation_en": "[they] say"
     },
     {
-      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1325,7 +1325,7 @@
       "translation_en": "said it"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)\nـَتَا = dvojina ženskog roda.",
+      "description_bh": "Perfekt (prošlo vrijeme)\nـَتَا = nastavak za 3. lice dvojine ženskog roda („njih dvije“), perfekt",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1334,7 +1334,7 @@
       "translation_en": "They both said"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1343,7 +1343,7 @@
       "translation_en": "they (would have) said"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)",
+      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nKonjunktiv (mensub)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1352,7 +1352,7 @@
       "translation_en": "and say"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1361,7 +1361,7 @@
       "translation_en": "He said"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "قِيل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1379,7 +1379,7 @@
       "translation_en": "and a word"
     },
     {
-      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1397,7 +1397,7 @@
       "translation_en": "word"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1415,7 +1415,7 @@
       "translation_en": "a speech"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)\nV vrsta تَقَوَّلَ: pripisati nekome riječi koje nije rekao.",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nV vrsta تَقَوَّلَ: pripisati nekome riječi koje nije rekao.",
       "lemma": "تَقَوَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1424,7 +1424,7 @@
       "translation_en": "He has made it up"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1442,7 +1442,7 @@
       "translation_en": "we say"
     },
     {
-      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "قَوْل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1451,7 +1451,7 @@
       "translation_en": "to their speech"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1460,7 +1460,7 @@
       "translation_en": "and he says"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nAkuzativ",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nAkuzativ",
       "lemma": "قَوْل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1487,7 +1487,7 @@
       "translation_en": "(is the) word"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "تَقَوَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1505,7 +1505,7 @@
       "translation_en": "sayings"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـتُ = „ja“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـتُ = nastavak za 1. lice jednine („ja“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1523,7 +1523,7 @@
       "translation_en": "(for) Word"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nلِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)",
+      "description_bh": "وَ = veznik „i“ / „a“\nلِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "قالَ",
       "occurrences": 1,
       "part_of_speech": "V",

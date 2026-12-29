@@ -53,7 +53,7 @@
   "translation_en": "",
   "words": [
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَنفَقَ",
       "occurrences": 19,
       "part_of_speech": "V",
@@ -62,7 +62,7 @@
       "translation_en": "they spend"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "أَنفَقَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -71,7 +71,7 @@
       "translation_en": "And spend"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَنفَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -80,7 +80,7 @@
       "translation_en": "they (should) spend"
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)\nIza مَا perfekt ima uvjetno značenje.",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)\nIza مَا perfekt ima uvjetno značenje.",
       "lemma": "أَنفَقَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -89,7 +89,7 @@
       "translation_en": "you spend"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "ـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "أَنفَقَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -98,7 +98,7 @@
       "translation_en": "Spend"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَنفَقَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -107,7 +107,7 @@
       "translation_en": "they spend"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَنفَقَ",
       "occurrences": 5,
       "part_of_speech": "V",
@@ -116,7 +116,7 @@
       "translation_en": "spends"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَنفَقَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -134,7 +134,7 @@
       "translation_en": "(your) expenditures"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)",
       "lemma": "أَنفَقَ",
       "occurrences": 8,
       "part_of_speech": "V",
@@ -143,7 +143,7 @@
       "translation_en": "you spend"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)\nAkuzativ",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nAkuzativ",
       "lemma": "مُنفِق",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -152,7 +152,7 @@
       "translation_en": "and those who spend"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "نافَقُ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -161,7 +161,7 @@
       "translation_en": "(are) hypocrites"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَنفَقَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -170,7 +170,7 @@
       "translation_en": "and spent"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)",
+      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "مُنافِق",
       "occurrences": 15,
       "part_of_speech": "N",
@@ -188,7 +188,7 @@
       "translation_en": "a tunnel"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nسَ = čestica budućeg vremena („će“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nسَ = čestica budućeg vremena („će“)\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَنفَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -197,7 +197,7 @@
       "translation_en": "So they will spend it"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nـُونَ = nastavak muške množine\nNominativ",
+      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "مُنافِق",
       "occurrences": 7,
       "part_of_speech": "N",
@@ -206,7 +206,7 @@
       "translation_en": "the hypocrites"
     },
     {
-      "description_bh": "ـتَ = „ti“ (m. r., perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتَ = nastavak za 2. lice jednine muškog roda („ti“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "أَنفَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -215,7 +215,7 @@
       "translation_en": "you (had) spent"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)\nـهَا se odnosi na zlato i srebro.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)\nـهَا se odnosi na zlato i srebro.",
       "lemma": "أَنفَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -224,7 +224,7 @@
       "translation_en": "spend it"
     },
     {
-      "description_bh": "ـَات = ženski nastavak za množinu\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
+      "description_bh": "ـَات = nastavak za množinu ženskog roda\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nNominativ",
       "lemma": "نَفَقَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -233,7 +233,7 @@
       "translation_en": "their contributions"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nمُـ = prefiks participa\nـَات = ženski nastavak za množinu\nNominativ",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nمُـ = prefiks participa\nـَات = nastavak za množinu ženskog roda\nNominativ",
       "lemma": "مُنافِقَة",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -242,7 +242,7 @@
       "translation_en": "and the hypocrite women"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nمُـ = prefiks participa\nـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nمُـ = prefiks participa\nـَات = nastavak za množinu ženskog roda\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
       "lemma": "مُنافِقَة",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -251,7 +251,7 @@
       "translation_en": "and the hypocrite women"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "مُنافِق",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -278,7 +278,7 @@
       "translation_en": "and hypocrisy"
     },
     {
-      "description_bh": "مُـ = prefiks participa\nـُونَ = nastavak muške množine\nNominativ",
+      "description_bh": "مُـ = prefiks participa\nـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "مُنافِق",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -305,7 +305,7 @@
       "translation_en": "any spending"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nJusiv (medžzum)",
       "lemma": "أَنفَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -323,7 +323,7 @@
       "translation_en": "(of) spending"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَنفَقَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -332,7 +332,7 @@
       "translation_en": "he (had) spent"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "مُنافِق",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -341,7 +341,7 @@
       "translation_en": "and the hypocrites"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)",
+      "description_bh": "لِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nKonjunktiv (mensub)",
       "lemma": "أَنفَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -350,7 +350,7 @@
       "translation_en": "to spend"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "نافَقُ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -359,7 +359,7 @@
       "translation_en": "(were) hypocrites"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَنفَقَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -368,7 +368,7 @@
       "translation_en": "they have spent"
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "أَنفَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -377,7 +377,7 @@
       "translation_en": "you have spent"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "أَنفَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -386,7 +386,7 @@
       "translation_en": "then spend"
     },
     {
-      "description_bh": "لْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)",
+      "description_bh": "لْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nJusiv (medžzum)",
       "lemma": "أَنفَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -395,7 +395,7 @@
       "translation_en": "Let spend"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nJusiv (medžzum)",
       "lemma": "أَنفَقَ",
       "occurrences": 1,
       "part_of_speech": "V",

@@ -48,7 +48,7 @@
   "translation_en": "",
   "words": [
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nAkuzativ",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nAkuzativ",
       "lemma": "شَهِيد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -57,7 +57,7 @@
       "translation_en": "your witnesses"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "شَهِدَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -93,7 +93,7 @@
       "translation_en": "a witness"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)\n2:185: فَمَن شَهِدَ مِنكُمُ ٱلشَّهْرَ = „ko od vas zatekne taj mjesec“; 3:18: شَهِدَ ٱللَّهُ = „Allah svjedoči“.",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n2:185: فَمَن شَهِدَ مِنكُمُ ٱلشَّهْرَ = „ko od vas zatekne taj mjesec“; 3:18: شَهِدَ ٱللَّهُ = „Allah svjedoči“.",
       "lemma": "شَهِدَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -102,7 +102,7 @@
       "translation_en": "witnesses"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَشْهَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -111,7 +111,7 @@
       "translation_en": "and he calls to witness"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "اسْتَشْهِدُ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -120,7 +120,7 @@
       "translation_en": "And call for evidence"
     },
     {
-      "description_bh": "ـَيْنِ = dvojina (akuzativ / genitiv)",
+      "description_bh": "ـَيْنِ = nastavak za dvojinu (akuzativ / genitiv)",
       "lemma": "شَهِيد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -156,7 +156,7 @@
       "translation_en": "for evidence"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "أَشْهَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -183,7 +183,7 @@
       "translation_en": "the evidence"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "شَهِدَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -192,7 +192,7 @@
       "translation_en": "and bear witness"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv",
+      "description_bh": "ٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nGenitiv",
       "lemma": "شاهِد",
       "occurrences": 6,
       "part_of_speech": "N",
@@ -201,7 +201,7 @@
       "translation_en": "the witnesses"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "ـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "شَهِدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -210,7 +210,7 @@
       "translation_en": "Bear witness"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "شَهِدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -219,7 +219,7 @@
       "translation_en": "Then bear witness"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "شَهِدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -255,7 +255,7 @@
       "translation_en": "martyrs"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "أَشْهَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -264,7 +264,7 @@
       "translation_en": "then take witnesses"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "اسْتَشْهِدُ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -273,7 +273,7 @@
       "translation_en": "then call to witness"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "شَهِدَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -318,7 +318,7 @@
       "translation_en": "and the martyrs"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "شَهِدَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -327,7 +327,7 @@
       "translation_en": "bears witness"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "شَهِدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -363,7 +363,7 @@
       "translation_en": "testimony"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـنَا = zamjenica „nas“, „naš“\nNominativ",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـنَا = zamjenica 1. lica množine („nas“, „naš“)\nNominativ",
       "lemma": "شَهادَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -372,7 +372,7 @@
       "translation_en": "Surely our testimony"
     },
     {
-      "description_bh": "ـهُمَا = zamjenica „njih dvoje“, „njihov“\nGenitiv",
+      "description_bh": "ـهُمَا = zamjenica 3. lica dvojine („njih dvoje“, „njihov“)\nGenitiv",
       "lemma": "شَهادَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -408,7 +408,7 @@
       "translation_en": "(is) Witness"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "شَهِدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -435,7 +435,7 @@
       "translation_en": "and the seen"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "شَهِدَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -444,7 +444,7 @@
       "translation_en": "We bear witness"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "شَهِدَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -453,7 +453,7 @@
       "translation_en": "and they will bear witness"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nAkuzativ",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nAkuzativ",
       "lemma": "شَهِيد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -462,7 +462,7 @@
       "translation_en": "your witnesses"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "شَهِدَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -471,7 +471,7 @@
       "translation_en": "testify"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nJusiv (medžzum)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nJusiv (medžzum)",
       "lemma": "شَهِدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -480,7 +480,7 @@
       "translation_en": "testify"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَشْهَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -489,7 +489,7 @@
       "translation_en": "and made them testify"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "شَهِدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -498,7 +498,7 @@
       "translation_en": "we have testified"
     },
     {
-      "description_bh": "ـِينَ = muška množina (akuzativ / genitiv)\nAkuzativ, neodređeno (tanvin)",
+      "description_bh": "ـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nAkuzativ, neodređeno (tanvin)",
       "lemma": "شاهِد",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -561,7 +561,7 @@
       "translation_en": "[I] call Allah to witness"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "شَهِدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -579,7 +579,7 @@
       "translation_en": "witnessed"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "شَهِدَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -588,7 +588,7 @@
       "translation_en": "And testified"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "شَهِدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -606,7 +606,7 @@
       "translation_en": "ever witnessed"
     },
     {
-      "description_bh": "ـتُ = „ja“ (perfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)\nتُّ = korijensko د stopljeno s nastavkom تُ („ja“).",
+      "description_bh": "ـتُ = nastavak za 1. lice jednine („ja“), perfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)\nتُّ = korijensko د stopljeno s nastavkom تُ („ja“).",
       "lemma": "أَشْهَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -624,7 +624,7 @@
       "translation_en": "(the) witnessing"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nKonjunktiv (mensub)",
       "lemma": "شَهِدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -633,7 +633,7 @@
       "translation_en": "That they may witness"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)",
+      "description_bh": "وَ = veznik „i“ / „a“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nJusiv (medžzum)",
       "lemma": "شَهِدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -660,7 +660,7 @@
       "translation_en": "then (the) testimony"
     },
     {
-      "description_bh": "ـَات = ženski nastavak za množinu\nGenitiv, neodređeno (tanvin)",
+      "description_bh": "ـَات = nastavak za množinu ženskog roda\nGenitiv, neodređeno (tanvin)",
       "lemma": "شَهادَة",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -669,7 +669,7 @@
       "translation_en": "testimonies"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nKonjunktiv (mensub)",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "شَهِدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -687,7 +687,7 @@
       "translation_en": "the witnesses"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "شَهِدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -696,7 +696,7 @@
       "translation_en": "will bear witness"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nKonjunktiv (mensub)\n27:32: حَتَّىٰ تَشْهَدُونِ = „dok vi ne budete prisutni“; ـنِ = „mene“.",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nKonjunktiv (mensub)\n27:32: حَتَّىٰ تَشْهَدُونِ = „dok vi ne budete prisutni“; ـنِ = „mene“.",
       "lemma": "شَهِدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -732,7 +732,7 @@
       "translation_en": "a Witness"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "شَهِدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -741,7 +741,7 @@
       "translation_en": "and will bear witness"
     },
     {
-      "description_bh": "ـُونَ = nastavak muške množine\nNominativ",
+      "description_bh": "ـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "شاهِد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -750,7 +750,7 @@
       "translation_en": "(were) witnesses"
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)\nتُّ = korijensko د stopljeno s nastavkom تُمْ („vi“).",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)\nتُّ = korijensko د stopljeno s nastavkom تُمْ („vi“).",
       "lemma": "شَهِدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -759,7 +759,7 @@
       "translation_en": "you testify"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "شَهِدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -777,7 +777,7 @@
       "translation_en": "witness"
     },
     {
-      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "شَهِدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -786,7 +786,7 @@
       "translation_en": "Did they witness"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nNominativ",
       "lemma": "شَهادَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -831,7 +831,7 @@
       "translation_en": "We testify"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "أَشْهَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -849,7 +849,7 @@
       "translation_en": "the testimony"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـَات = ženski nastavak za množinu\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـَات = nastavak za množinu ženskog roda\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "شَهادَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -876,7 +876,7 @@
       "translation_en": "present"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperfekt (sadašnje / buduće vrijeme)\n83:21: subjekat je ٱلْمُقَرَّبُونَ („bliski meleci“).",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperfekt (sadašnje / buduće vrijeme)\n83:21: subjekat je ٱلْمُقَرَّبُونَ („bliski meleci“).",
       "lemma": "شَهِدَ",
       "occurrences": 1,
       "part_of_speech": "V",

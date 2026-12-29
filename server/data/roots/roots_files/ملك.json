@@ -80,7 +80,7 @@
       "translation_en": "the angels"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "مَلَك",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -98,7 +98,7 @@
       "translation_en": "(the) kingdom"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـَيْنِ = dvojina (akuzativ / genitiv)",
+      "description_bh": "ٱلْ = određeni član\nـَيْنِ = nastavak za dvojinu (akuzativ / genitiv)",
       "lemma": "مَلَك",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -170,7 +170,7 @@
       "translation_en": "to kingship"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nAkuzativ",
       "lemma": "مُلْك",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -179,7 +179,7 @@
       "translation_en": "His kingdom"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "مُلْك",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -242,7 +242,7 @@
       "translation_en": "the Angels"
     },
     {
-      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "مَلَكَتْ",
       "occurrences": 15,
       "part_of_speech": "V",
@@ -260,7 +260,7 @@
       "translation_en": "a kingdom"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "مَلَكَتْ",
       "occurrences": 8,
       "part_of_speech": "V",
@@ -287,7 +287,7 @@
       "translation_en": "(have) power"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
       "lemma": "مَلَكَتْ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -332,7 +332,7 @@
       "translation_en": "the kingdom"
     },
     {
-      "description_bh": "ـَيْنِ = dvojina (akuzativ / genitiv)",
+      "description_bh": "ـَيْنِ = nastavak za dvojinu (akuzativ / genitiv)",
       "lemma": "مَلَك",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -386,7 +386,7 @@
       "translation_en": "(of) the king"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "مَلَكَتْ",
       "occurrences": 10,
       "part_of_speech": "V",
@@ -422,7 +422,7 @@
       "translation_en": "Angels"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "مَلَكَتْ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -440,7 +440,7 @@
       "translation_en": "a king"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـنَا = zamjenica „nas“, „naš“\nGenitiv",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـنَا = zamjenica 1. lica množine („nas“, „naš“)\nGenitiv",
       "lemma": "مَلْك",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -476,7 +476,7 @@
       "translation_en": "(is the) dominion"
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "مَلَكَتْ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -485,7 +485,7 @@
       "translation_en": "you possess"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "مَلَكَتْ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -512,7 +512,7 @@
       "translation_en": "(the) Angel"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nNominativ",
       "lemma": "مَلَك",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -521,7 +521,7 @@
       "translation_en": "and His Angels"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nAkuzativ",
       "lemma": "مَلَك",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -539,7 +539,7 @@
       "translation_en": "(is) the Dominion"
     },
     {
-      "description_bh": "ـُونَ = nastavak muške množine\nNominativ",
+      "description_bh": "ـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "مالِك",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -647,7 +647,7 @@
       "translation_en": "and a kingdom"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "مَلَكَتْ",
       "occurrences": 1,
       "part_of_speech": "V",

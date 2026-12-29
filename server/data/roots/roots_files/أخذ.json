@@ -43,7 +43,7 @@
   "translation_en": "",
   "words": [
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), pasiv\nUz لَا: „neće se uzeti“.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme), pasiv\nUz لَا: „neće se uzeti“.",
       "lemma": "أَخَذَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -52,7 +52,7 @@
       "translation_en": "will be taken"
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)\nNpr. uzeli ste tele za božanstvo (2:51).",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)\nNpr. uzeli ste tele za božanstvo (2:51).",
       "lemma": "اتَّخَذَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -61,7 +61,7 @@
       "translation_en": "you took"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـكُمْ = zamjenica „vas“, „vaš“\nGenitiv\nDoslovno: „vašim uzimanjem“.",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nGenitiv\nDoslovno: „vašim uzimanjem“.",
       "lemma": "اتِّخاذ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -70,7 +70,7 @@
       "translation_en": "by your taking"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـَتْ = „ona“ (3. lice ž. r., perfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -79,7 +79,7 @@
       "translation_en": "So seized you"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "أَخَذَ",
       "occurrences": 9,
       "part_of_speech": "V",
@@ -88,7 +88,7 @@
       "translation_en": "We took"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)\nZnači i „čvrsto prihvatite“.",
+      "description_bh": "ـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)\nZnači i „čvrsto prihvatite“.",
       "lemma": "أَخَذَ",
       "occurrences": 5,
       "part_of_speech": "V",
@@ -97,7 +97,7 @@
       "translation_en": "Hold"
     },
     {
-      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـنَا = zamjenica „nas“, „naš“\nImperfekt (sadašnje / buduće vrijeme)\nأَتَتَّخِذُنَا هُزُوًا = „zar s nama zbijaš šalu“.",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nتَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nـنَا = zamjenica 1. lica množine („nas“, „naš“)\nImperfekt (sadašnje / buduće vrijeme)\nأَتَتَّخِذُنَا هُزُوًا = „zar s nama zbijaš šalu“.",
       "lemma": "اتَّخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -106,7 +106,7 @@
       "translation_en": "Do you take us"
     },
     {
-      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "اتَّخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -115,7 +115,7 @@
       "translation_en": "Have you taken"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "اتَّخَذَ",
       "occurrences": 15,
       "part_of_speech": "V",
@@ -124,7 +124,7 @@
       "translation_en": "has taken"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "اتَّخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -133,7 +133,7 @@
       "translation_en": "and (said), \"Take"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "اتَّخَذَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -142,7 +142,7 @@
       "translation_en": "takes"
     },
     {
-      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)\nPerfekt se uz إِذَا prevodi prezentom.",
+      "description_bh": "ـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)\nPerfekt se uz إِذَا prevodi prezentom.",
       "lemma": "أَخَذَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -151,7 +151,7 @@
       "translation_en": "takes him"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nImperfekt (sadašnje / buduće vrijeme)\nUz لَا: „neće vas pozvati na odgovornost“.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nImperfekt (sadašnje / buduće vrijeme)\nUz لَا: „neće vas pozvati na odgovornost“.",
       "lemma": "يُؤاخِذُ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -160,7 +160,7 @@
       "translation_en": "will take you to task"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يُؤاخِذُ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -169,7 +169,7 @@
       "translation_en": "He takes you to task"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
       "lemma": "أَخَذَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -178,7 +178,7 @@
       "translation_en": "you take (back)"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nUz لَا: „ne uzimajte“.",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nUz لَا: „ne uzimajte“.",
       "lemma": "اتَّخَذَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -187,7 +187,7 @@
       "translation_en": "take"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperfekt (sadašnje / buduće vrijeme)\nUz لَا: „ne obuzima Ga“ (2:255).",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperfekt (sadašnje / buduće vrijeme)\nUz لَا: „ne obuzima Ga“ (2:255).",
       "lemma": "أَخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -196,7 +196,7 @@
       "translation_en": "overtakes Him"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "أَخَذَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -205,7 +205,7 @@
       "translation_en": "Then take"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nلَسْتُم بِـَٔاخِذِيهِ = „vi ga ne biste uzeli“.",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nلَسْتُم بِـَٔاخِذِيهِ = „vi ga ne biste uzeli“.",
       "lemma": "آخِذ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -214,7 +214,7 @@
       "translation_en": "take it"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـنَا = zamjenica „nas“, „naš“\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nUz لَا (molba): „ne kazni nas“.",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nـنَا = zamjenica 1. lica množine („nas“, „naš“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nUz لَا (molba): „ne kazni nas“.",
       "lemma": "يُؤاخِذُ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -223,7 +223,7 @@
       "translation_en": "take us to task"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَخَذَ",
       "occurrences": 7,
       "part_of_speech": "V",
@@ -232,7 +232,7 @@
       "translation_en": "so seized them"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nUz لَا: „neka ne uzimaju“. Glagol je u jednini jer stoji ispred subjekta.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nUz لَا: „neka ne uzimaju“. Glagol je u jednini jer stoji ispred subjekta.",
       "lemma": "اتَّخَذَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -241,7 +241,7 @@
       "translation_en": "take"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
       "lemma": "اتَّخَذَ",
       "occurrences": 5,
       "part_of_speech": "V",
@@ -250,7 +250,7 @@
       "translation_en": "take"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nUz لَا: „ne uzimajte“.",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nUz لَا: „ne uzimajte“.",
       "lemma": "اتَّخَذَ",
       "occurrences": 9,
       "part_of_speech": "V",
@@ -259,7 +259,7 @@
       "translation_en": "you take"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَخَذَ",
       "occurrences": 9,
       "part_of_speech": "V",
@@ -268,7 +268,7 @@
       "translation_en": "took"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "أَخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -277,7 +277,7 @@
       "translation_en": "and take"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
       "lemma": "اتَّخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -286,7 +286,7 @@
       "translation_en": "and take"
     },
     {
-      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -295,7 +295,7 @@
       "translation_en": "Would you take it"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -304,7 +304,7 @@
       "translation_en": "could you take it"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـنَ = nastavak ženske množine\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَ = nastavak za 3. lice množine ženskog roda („one“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -313,7 +313,7 @@
       "translation_en": "and they have taken"
     },
     {
-      "description_bh": "ـَات = ženski nastavak za množinu\nGenitiv",
+      "description_bh": "ـَات = nastavak za množinu ženskog roda\nGenitiv",
       "lemma": "مُتَّخِذ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -322,7 +322,7 @@
       "translation_en": "those who take"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperativ (zapovijed)",
       "lemma": "أَخَذَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -331,7 +331,7 @@
       "translation_en": "seize them"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
+      "description_bh": "وَ = veznik „i“ / „a“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
       "lemma": "أَخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -340,7 +340,7 @@
       "translation_en": "and let them take"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
+      "description_bh": "وَ = veznik „i“ / „a“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
       "lemma": "أَخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -349,7 +349,7 @@
       "translation_en": "and let them take"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "أَخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -367,7 +367,7 @@
       "translation_en": "I will surely take"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "اتَّخَذَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -376,7 +376,7 @@
       "translation_en": "And was taken"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "اتَّخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -385,7 +385,7 @@
       "translation_en": "take"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
       "lemma": "اتَّخَذَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -394,7 +394,7 @@
       "translation_en": "they take"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـَتْ = „ona“ (3. lice ž. r., perfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَخَذَ",
       "occurrences": 8,
       "part_of_speech": "V",
@@ -403,7 +403,7 @@
       "translation_en": "so struck them"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "اتَّخَذَ",
       "occurrences": 17,
       "part_of_speech": "V",
@@ -412,7 +412,7 @@
       "translation_en": "they took"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "أَخَذَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -421,7 +421,7 @@
       "translation_en": "And We took"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "أَخْذ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -430,7 +430,7 @@
       "translation_en": "And for their taking"
     },
     {
-      "description_bh": "ـِينَ = muška množina (akuzativ / genitiv)\nKrajnje ن otpada zbog genitivne veze.",
+      "description_bh": "ـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nKrajnje ن otpada zbog genitivne veze.",
       "lemma": "مُتَّخِذ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -439,7 +439,7 @@
       "translation_en": "ones (who are) taking"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperativ (zapovijed)",
       "lemma": "أَخَذَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -448,7 +448,7 @@
       "translation_en": "[so] take it"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)\nZamjenica se odnosi na namaz (ٱلصَّلَوٰة), koji je ženskog roda (5:58).",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)\nZamjenica se odnosi na namaz (ٱلصَّلَوٰة), koji je ženskog roda (5:58).",
       "lemma": "اتَّخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -457,7 +457,7 @@
       "translation_en": "they take it"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "اتَّخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -466,7 +466,7 @@
       "translation_en": "they (would have) taken them"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nـنِى = zamjenica „mene“, „me“\nImperativ (zapovijed)",
+      "description_bh": "ـُوا = nastavak za 2. lice množine muškog roda („vi“)\nـنِى = zamjenica 1. lica jednine („mene“, „me“)\nImperativ (zapovijed)",
       "lemma": "اتَّخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -484,7 +484,7 @@
       "translation_en": "I (should) take"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = „mi“ (perfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَخَذَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -493,7 +493,7 @@
       "translation_en": "then We seized them"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَخَذَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -502,7 +502,7 @@
       "translation_en": "We seized them"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), pasiv, jusiv (medžzum)\nUz لَا: „neće biti uzeto“.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme), pasiv, jusiv (medžzum)\nUz لَا: „neće biti uzeto“.",
       "lemma": "أَخَذَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -511,7 +511,7 @@
       "translation_en": "will it be taken"
     },
     {
-      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nتَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "اتَّخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -520,7 +520,7 @@
       "translation_en": "Do you take"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
       "lemma": "أَخَذَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -529,7 +529,7 @@
       "translation_en": "lest seizes you"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nUz قُصُور: „gradite“ (7:74).",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)\nUz قُصُور: „gradite“ (7:74).",
       "lemma": "اتَّخَذَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -538,7 +538,7 @@
       "translation_en": "You take"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "أَخَذَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -547,7 +547,7 @@
       "translation_en": "We seized"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nImperativ (zapovijed)\nZamjenica se odnosi na ploče (أَلْوَاح).",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)\nZamjenica se odnosi na ploče (أَلْوَاح).",
       "lemma": "أَخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -556,7 +556,7 @@
       "translation_en": "So take them"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nJusiv jer je odgovor na zapovijed.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nJusiv jer je odgovor na zapovijed.",
       "lemma": "أَخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -565,7 +565,7 @@
       "translation_en": "(to) take"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nUz لَا: „ne uzimaju ga“.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nUz لَا: „ne uzimaju ga“.",
       "lemma": "اتَّخَذَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -574,7 +574,7 @@
       "translation_en": "(will) they take it"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "اتَّخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -583,7 +583,7 @@
       "translation_en": "They took it (for worship)"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَخَذَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -592,7 +592,7 @@
       "translation_en": "and seized"
     },
     {
-      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -601,7 +601,7 @@
       "translation_en": "seized them"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -610,7 +610,7 @@
       "translation_en": "taking"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nJusiv zbog uslovne rečenice.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nJusiv zbog uslovne rečenice.",
       "lemma": "أَخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -619,7 +619,7 @@
       "translation_en": "they will take it"
     },
     {
-      "description_bh": "Imperativ (zapovijed)\nخُذِ ٱلْعَفْوَ = „drži se praštanja“.",
+      "description_bh": "Imperativ (zapovijed), 2. lice jednine muškog roda („ti“)\nخُذِ ٱلْعَفْوَ = „drži se praštanja“.",
       "lemma": "أَخَذَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -628,7 +628,7 @@
       "translation_en": "Hold"
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "أَخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -637,7 +637,7 @@
       "translation_en": "you took "
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme), pasiv",
+      "description_bh": "Perfekt (prošlo vrijeme), pasiv, 3. lice jednine muškog roda („on“)",
       "lemma": "أَخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -646,7 +646,7 @@
       "translation_en": "was taken"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperativ (zapovijed)",
       "lemma": "أَخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -655,7 +655,7 @@
       "translation_en": "and seize them"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "اتَّخَذَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -664,7 +664,7 @@
       "translation_en": "They have taken"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "اتَّخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -673,7 +673,7 @@
       "translation_en": "and takes"
     },
     {
-      "description_bh": "Imperativ (zapovijed)",
+      "description_bh": "Imperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "أَخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -682,7 +682,7 @@
       "translation_en": "Take"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -691,7 +691,7 @@
       "translation_en": "and takes"
     },
     {
-      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "أَخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -709,7 +709,7 @@
       "translation_en": "has grasp"
     },
     {
-      "description_bh": "وَ = veznik stanja („a“, „dok“)\nـتُمْ = „vi“ (perfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)\nوْ se dodaje radi spajanja sa zamjenicom.",
+      "description_bh": "وَ = veznik stanja („a“, „dok“)\nـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)\nوْ se dodaje radi spajanja sa zamjenicom.",
       "lemma": "اتَّخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -718,7 +718,7 @@
       "translation_en": "And you have taken Him"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "أَخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -736,7 +736,7 @@
       "translation_en": "(is) the seizure (of) your Lord"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nAkuzativ",
       "lemma": "أَخْذ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -745,7 +745,7 @@
       "translation_en": "His seizure"
     },
     {
-      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
       "lemma": "اتَّخَذَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -754,7 +754,7 @@
       "translation_en": "we will take him"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
       "lemma": "أَخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -772,7 +772,7 @@
       "translation_en": "we take"
     },
     {
-      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nفَ = veznik „pa“ / „zato“\nـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nفَ = veznik „pa“ / „zato“\nـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "اتَّخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -781,7 +781,7 @@
       "translation_en": "Have you then taken"
     },
     {
-      "description_bh": "ـتُ = „ja“ (perfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتُ = nastavak za 1. lice jednine („ja“), perfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَخَذَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -790,7 +790,7 @@
       "translation_en": "I seized them"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
       "lemma": "أَخَذَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -799,7 +799,7 @@
       "translation_en": "that He may seize them"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nUz لَوْ: „da kažnjava“.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)\nUz لَوْ: „da kažnjava“.",
       "lemma": "يُؤاخِذُ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -808,7 +808,7 @@
       "translation_en": "Allah were to seize"
     },
     {
-      "description_bh": "ـِى = nastavak ženskog roda u imperativu („ti“, ž. r.)\nImperativ (zapovijed)\nŽenski rod: obraćanje pčeli (16:68).",
+      "description_bh": "ـِى = nastavak za 2. lice jednine ženskog roda („ti“)\nImperativ (zapovijed)\nŽenski rod: obraćanje pčeli (16:68).",
       "lemma": "اتَّخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -817,7 +817,7 @@
       "translation_en": "Take"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـُوا = nastavak muške množine („oni“ / „vi“)\nـكَ = zamjenica „tebe“, „tvoj“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nPerfekt (prošlo vrijeme)",
       "lemma": "اتَّخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -826,7 +826,7 @@
       "translation_en": "surely they would take you"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nUz لَمْ: „nije uzeo“.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nUz لَمْ: „nije uzeo“.",
       "lemma": "اتَّخَذَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -844,7 +844,7 @@
       "translation_en": "Surely we will take"
     },
     {
-      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nفَ = veznik „pa“ / „zato“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nفَ = veznik „pa“ / „zato“\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "اتَّخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -862,7 +862,7 @@
       "translation_en": "the One to take"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "اتَّخَذَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -871,7 +871,7 @@
       "translation_en": "And they take"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperfekt (sadašnje / buduće vrijeme)\nUz لَوْ: „da ih kažnjava“.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)\nUz لَوْ: „da ih kažnjava“.",
       "lemma": "يُؤاخِذُ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -880,7 +880,7 @@
       "translation_en": "He were to seize them"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme)\nSubjekt je riba (حُوت), koja je u arapskom muškog roda.",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nSubjekt je riba (حُوت), koja je u arapskom muškog roda.",
       "lemma": "اتَّخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -889,7 +889,7 @@
       "translation_en": "and it took"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـنِى = zamjenica „mene“, „me“\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nUz لَا: „nemoj me koriti“.",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nـنِى = zamjenica 1. lica jednine („mene“, „me“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nUz لَا: „nemoj me koriti“.",
       "lemma": "يُؤاخِذُ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -898,7 +898,7 @@
       "translation_en": "blame me"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـتَ = „ti“ (m. r., perfekt)\nPerfekt (prošlo vrijeme)\nUz لَوْ: „da si htio, mogao si“.",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـتَ = nastavak za 2. lice jednine muškog roda („ti“), perfekt\nPerfekt (prošlo vrijeme)\nUz لَوْ: „da si htio, mogao si“.",
       "lemma": "اتَّخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -907,7 +907,7 @@
       "translation_en": "surely you (could) have taken"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -916,7 +916,7 @@
       "translation_en": "who seized"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
       "lemma": "اتَّخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -925,7 +925,7 @@
       "translation_en": "you take"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "اتَّخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -934,7 +934,7 @@
       "translation_en": "Then she took"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "اتَّخَذَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -943,7 +943,7 @@
       "translation_en": "And they have taken"
     },
     {
-      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nImperativ (zapovijed)",
+      "description_bh": "ـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "أَخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -952,7 +952,7 @@
       "translation_en": "Seize it"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nJusiv jer je odgovor na zapovijed.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nJusiv jer je odgovor na zapovijed.",
       "lemma": "أَخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -961,7 +961,7 @@
       "translation_en": "will take him"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nUz لَا: „ne hvataj“.",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nUz لَا: „ne hvataj“.",
       "lemma": "أَخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -979,7 +979,7 @@
       "translation_en": "We take"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـنَا = „mi“ (perfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)\nZamjenica se odnosi na razonodu (لَهْو).",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)\nZamjenica se odnosi na razonodu (لَهْو).",
       "lemma": "اتَّخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -988,7 +988,7 @@
       "translation_en": "surely We (could have) taken it"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nـكَ = zamjenica „tebe“, „tvoj“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "اتَّخَذَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -997,7 +997,7 @@
       "translation_en": "they take you"
     },
     {
-      "description_bh": "ـتُ = „ja“ (perfekt)\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)\nZamjenica se odnosi na grad (قَرْيَة), koji je u arapskom ženskog roda.",
+      "description_bh": "ـتُ = nastavak za 1. lice jednine („ja“), perfekt\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)\nZamjenica se odnosi na grad (قَرْيَة), koji je u arapskom ženskog roda.",
       "lemma": "أَخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1006,7 +1006,7 @@
       "translation_en": "I seized it"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـتُمْ = „vi“ (perfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "اتَّخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1015,7 +1015,7 @@
       "translation_en": "But you took them"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nUz لَا: „neka vas ne obuzme“.",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nUz لَا: „neka vas ne obuzme“.",
       "lemma": "أَخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1024,7 +1024,7 @@
       "translation_en": "withhold you"
     },
     {
-      "description_bh": "ـتُ = „ja“ (perfekt)\nPerfekt (prošlo vrijeme)\nUz يَا لَيْتَنِى: „da sam uzeo“.",
+      "description_bh": "ـتُ = nastavak za 1. lice jednine („ja“), perfekt\nPerfekt (prošlo vrijeme)\nUz يَا لَيْتَنِى: „da sam uzeo“.",
       "lemma": "اتَّخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1042,7 +1042,7 @@
       "translation_en": "I had taken"
     },
     {
-      "description_bh": "ـتَ = „ti“ (m. r., perfekt)\nPerfekt (prošlo vrijeme)\nPerfekt se u uslovnoj rečenici prevodi prezentom.",
+      "description_bh": "ـتَ = nastavak za 2. lice jednine muškog roda („ti“), perfekt\nPerfekt (prošlo vrijeme)\nPerfekt se u uslovnoj rečenici prevodi prezentom.",
       "lemma": "اتَّخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1051,7 +1051,7 @@
       "translation_en": "you take"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "اتَّخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1060,7 +1060,7 @@
       "translation_en": "And take for yourselves"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَخَذَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -1069,7 +1069,7 @@
       "translation_en": "so seized them"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = „mi“ (perfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَخَذَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -1078,7 +1078,7 @@
       "translation_en": "So We seized him"
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "اتَّخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1087,7 +1087,7 @@
       "translation_en": "you have taken"
     },
     {
-      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)\nPauk (عَنكَبُوت) je ovdje u ženskom rodu (29:41).",
+      "description_bh": "ـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nPerfekt (prošlo vrijeme)\nPauk (عَنكَبُوت) je ovdje u ženskom rodu (29:41).",
       "lemma": "اتَّخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1096,7 +1096,7 @@
       "translation_en": "who takes"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
       "lemma": "اتَّخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1105,7 +1105,7 @@
       "translation_en": "and takes it"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme), pasiv",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme), pasiv",
       "lemma": "أَخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1114,7 +1114,7 @@
       "translation_en": "they are seized"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme), pasiv\nPerfekt za siguran budući događaj.",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme), pasiv\nPerfekt za siguran budući događaj.",
       "lemma": "أَخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1123,7 +1123,7 @@
       "translation_en": "and they will be seized"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperativ (zapovijed)",
       "lemma": "اتَّخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1132,7 +1132,7 @@
       "translation_en": "so take him"
     },
     {
-      "description_bh": "ـتُ = „ja“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتُ = nastavak za 1. lice jednine („ja“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "أَخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1150,7 +1150,7 @@
       "translation_en": "Should I take"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1159,7 +1159,7 @@
       "translation_en": "it will seize them"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "أَخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1168,7 +1168,7 @@
       "translation_en": "And take"
     },
     {
-      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nـنَا = „mi“ (perfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "اتَّخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1177,7 +1177,7 @@
       "translation_en": "Did we take them"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
       "lemma": "أَخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1186,7 +1186,7 @@
       "translation_en": "to seize him"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـتُ = „ja“ (perfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـتُ = nastavak za 1. lice jednine („ja“), perfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1195,7 +1195,7 @@
       "translation_en": "So I seized them"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـَتْ = „ona“ (3. lice ž. r., perfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1204,7 +1204,7 @@
       "translation_en": "so seized them"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)\nGlagol je u jednini jer stoji ispred subjekta.",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)\nGlagol je u jednini jer stoji ispred subjekta.",
       "lemma": "اتَّخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1213,7 +1213,7 @@
       "translation_en": "so that may take"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1222,7 +1222,7 @@
       "translation_en": "and We seized them"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperativ (zapovijed)",
+      "description_bh": "ـُوا = nastavak za 2. lice množine muškog roda („vi“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperativ (zapovijed)",
       "lemma": "أَخَذَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -1231,7 +1231,7 @@
       "translation_en": "Seize him"
     },
     {
-      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)\nPerfekt se u uslovnoj rečenici prevodi prezentom.",
+      "description_bh": "ـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nPerfekt se u uslovnoj rečenici prevodi prezentom.",
       "lemma": "اتَّخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1240,7 +1240,7 @@
       "translation_en": "he takes them"
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "اتَّخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1249,7 +1249,7 @@
       "translation_en": "took"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)\nZamjenica se odnosi na plijen (مَغَانِم).",
+      "description_bh": "لِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)\nZamjenica se odnosi na plijen (مَغَانِم).",
       "lemma": "أَخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1258,7 +1258,7 @@
       "translation_en": "to take it"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1267,7 +1267,7 @@
       "translation_en": "that they will take"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1276,7 +1276,7 @@
       "translation_en": "that you will take it"
     },
     {
-      "description_bh": "ـِينَ = muška množina (akuzativ / genitiv)\nStanje (hal): primaju ono što im Gospodar daje.",
+      "description_bh": "ـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nStanje (hal): primaju ono što im Gospodar daje.",
       "lemma": "آخِذ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1285,7 +1285,7 @@
       "translation_en": "Taking"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = „mi“ (perfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1303,7 +1303,7 @@
       "translation_en": "(with) a seizure"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), pasiv",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme), pasiv",
       "lemma": "أَخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1321,7 +1321,7 @@
       "translation_en": "(with) a seizure"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "أَخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1330,7 +1330,7 @@
       "translation_en": "Certainly We (would) have seized"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "اتَّخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1348,7 +1348,7 @@
       "translation_en": "(with) a seizure"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَخَذَ",
       "occurrences": 1,
       "part_of_speech": "V",

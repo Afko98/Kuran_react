@@ -58,7 +58,7 @@
   "translation_en": "",
   "words": [
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nPasiv, imperfekt (sadašnje / buduće vrijeme)\nUz لَا: „neće im niko pomoći“.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nPasiv, imperfekt (sadašnje / buduće vrijeme)\nUz لَا: „neće im niko pomoći“.",
       "lemma": "نَصَرَ",
       "occurrences": 11,
       "part_of_speech": "V",
@@ -130,7 +130,7 @@
       "translation_en": "help"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = zamjenica „nas“, „naš“\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = zamjenica 1. lica množine („nas“, „naš“)\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "نَصَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -148,7 +148,7 @@
       "translation_en": "helpers"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = zamjenica „nas“, „naš“\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = zamjenica 1. lica množine („nas“, „naš“)\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "نَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -157,7 +157,7 @@
       "translation_en": "so help us"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "نَصْر",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -166,7 +166,7 @@
       "translation_en": "with His help"
     },
     {
-      "description_bh": "ـِينَ = muška množina (akuzativ / genitiv)\nGenitiv\nNeodređeno (bez člana).",
+      "description_bh": "ـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nGenitiv\nNeodređeno (bez člana).",
       "lemma": "ناصِر",
       "occurrences": 7,
       "part_of_speech": "N",
@@ -175,7 +175,7 @@
       "translation_en": "helpers"
     },
     {
-      "description_bh": "ـِى = zamjenica „moj“\n3:52: مَنْ أَنصَارِىٓ إِلَى ٱللَّهِ = „ko će biti moji pomagači na Allahovom putu“.",
+      "description_bh": "ـِى = zamjenica 1. lica jednine („moj“)\n3:52: مَنْ أَنصَارِىٓ إِلَى ٱللَّهِ = „ko će biti moji pomagači na Allahovom putu“.",
       "lemma": "نَصِير",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -202,7 +202,7 @@
       "translation_en": "a Christian"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nلَ = čestica potvrde („zaista“, „sigurno“)\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـنَّ = nun potvrde („sigurno“, „nikako“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nNastavak množine ـُو ispao je ispred نَّ, a ostala je damma („vi“).",
+      "description_bh": "وَ = veznik „i“ / „a“\nلَ = čestica potvrde („zaista“, „sigurno“)\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُنَّ = nun potvrde („sigurno“, „nikako“); ispred njega otpada množinsko و\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nNastavak množine ـُو ispao je ispred نَّ, a ostala je damma („vi“).",
       "lemma": "نَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -211,7 +211,7 @@
       "translation_en": "and you must help him"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "نَصَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -229,7 +229,7 @@
       "translation_en": "[the] victory"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv\n3:150: خَيْرُ ٱلنَّـٰصِرِينَ = „najbolji pomagač“.",
+      "description_bh": "ٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nGenitiv\n3:150: خَيْرُ ٱلنَّـٰصِرِينَ = „najbolji pomagač“.",
       "lemma": "ناصِر",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -238,7 +238,7 @@
       "translation_en": "(of) the Helpers"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nJusiv (medžzum)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nJusiv (medžzum)",
       "lemma": "نَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -247,7 +247,7 @@
       "translation_en": "helps you"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "نَصَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -310,7 +310,7 @@
       "translation_en": "(are) Christians"
     },
     {
-      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nNominativ",
+      "description_bh": "ـنَا = zamjenica 1. lica množine („nas“, „naš“)\nNominativ",
       "lemma": "نَصْر",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -319,7 +319,7 @@
       "translation_en": "Our help"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُو = nastavak za 3. lice množine muškog roda („oni“); alif se izostavlja ispred zamjenice\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "نَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -337,7 +337,7 @@
       "translation_en": "any help"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "نَصَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -346,7 +346,7 @@
       "translation_en": "can they help"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nAkuzativ\n7:197: لَا يَسْتَطِيعُونَ نَصْرَكُمْ = „ne mogu vam pomoći“.",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nAkuzativ\n7:197: لَا يَسْتَطِيعُونَ نَصْرَكُمْ = „ne mogu vam pomoći“.",
       "lemma": "نَصْر",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -364,7 +364,7 @@
       "translation_en": "(is) the Helper"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "نَصَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -373,7 +373,7 @@
       "translation_en": "and helped"
     },
     {
-      "description_bh": "ـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُو = nastavak za 3. lice množine muškog roda („oni“); alif se izostavlja ispred zamjenice\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nPerfekt (prošlo vrijeme)",
       "lemma": "اسْتَنصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -382,7 +382,7 @@
       "translation_en": "they seek your help"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nJusiv (medžzum)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nJusiv (medžzum)",
       "lemma": "نَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -400,7 +400,7 @@
       "translation_en": "the Christians"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nJusiv (medžzum)\n9:40: إِلَّا تَنصُرُوهُ = „ako mu vi ne pomognete“.",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nJusiv (medžzum)\n9:40: إِلَّا تَنصُرُوهُ = „ako mu vi ne pomognete“.",
       "lemma": "نَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -409,7 +409,7 @@
       "translation_en": "you help him"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "نَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -436,7 +436,7 @@
       "translation_en": "and the helpers"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـنِى = zamjenica „mene“, „me“\nImperfekt (sadašnje / buduće vrijeme)\n11:30: مَن يَنصُرُنِى مِنَ ٱللَّهِ = „ko bi me odbranio od Allaha“.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـنِى = zamjenica 1. lica jednine („mene“, „me“)\nImperfekt (sadašnje / buduće vrijeme)\n11:30: مَن يَنصُرُنِى مِنَ ٱللَّهِ = „ko bi me odbranio od Allaha“.",
       "lemma": "نَصَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -445,7 +445,7 @@
       "translation_en": "would help me"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "نَصَرَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -454,7 +454,7 @@
       "translation_en": "you will be helped"
     },
     {
-      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nNominativ",
+      "description_bh": "ـنَا = zamjenica 1. lica množine („nas“, „naš“)\nNominativ",
       "lemma": "نَصْر",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -481,7 +481,7 @@
       "translation_en": "helping"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "نَصَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -499,7 +499,7 @@
       "translation_en": "(he) supported"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)\n21:68: وَٱنصُرُوٓا۟ ءَالِهَتَكُمْ = „i pomozite (osvetite) svoje bogove“.",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)\n21:68: وَٱنصُرُوٓا۟ ءَالِهَتَكُمْ = „i pomozite (osvetite) svoje bogove“.",
       "lemma": "نَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -508,7 +508,7 @@
       "translation_en": "and support"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)\n21:77: uz مِنَ ima smisao „zaštitili smo ga od“.",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)\n21:77: uz مِنَ ima smisao „zaštitili smo ga od“.",
       "lemma": "نَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -517,7 +517,7 @@
       "translation_en": "And We helped him"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nKonjunktiv (mensub)\n22:15: uz لَن = „neće mu pomoći“.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nKonjunktiv (mensub)\n22:15: uz لَن = „neće mu pomoći“.",
       "lemma": "نَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -526,7 +526,7 @@
       "translation_en": "Allah will help him"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "نَصْر",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -535,7 +535,7 @@
       "translation_en": "their victory"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nلَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـنَّ = nun potvrde („sigurno“, „nikako“)",
+      "description_bh": "وَ = veznik „i“ / „a“\nلَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـنَّ = nun potvrde („sigurno“, „nikako“)",
       "lemma": "نَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -544,7 +544,7 @@
       "translation_en": "And surely Allah will help"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperfekt (sadašnje / buduće vrijeme)\nMisli se: pomaže Allahovu vjeru.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperfekt (sadašnje / buduće vrijeme)\nMisli se: pomaže Allahovu vjeru.",
       "lemma": "نَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -553,7 +553,7 @@
       "translation_en": "help Him"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـنَّ = nun potvrde („sigurno“, „nikako“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـنَّ = nun potvrde („sigurno“, „nikako“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)",
       "lemma": "نَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -571,7 +571,7 @@
       "translation_en": "helper"
     },
     {
-      "description_bh": "ـنِى = zamjenica „mene“, „me“\nImperativ (zapovijed)",
+      "description_bh": "ـنِى = zamjenica 1. lica jednine („mene“, „me“)\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "نَصَرَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -598,7 +598,7 @@
       "translation_en": "and a Helper"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nـكُمْ = zamjenica „vas“, „vaš“\nImperfekt (sadašnje / buduće vrijeme)\nUpitna čestica هَلْ stoji ispred glagola.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nImperfekt (sadašnje / buduće vrijeme)\nUpitna čestica هَلْ stoji ispred glagola.",
       "lemma": "نَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -607,7 +607,7 @@
       "translation_en": "they help you"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nـتَـ = dodatak VIII glagolskog oblika.\n26:93: „ili sami sebi pomoći“; 42:39: „brane se“ od nepravde.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)\nـتَـ = dodatak VIII glagolskog oblika.\n26:93: „ili sami sebi pomoći“; 42:39: „brane se“ od nepravde.",
       "lemma": "انتَصَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -616,7 +616,7 @@
       "translation_en": "help themselves"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nـتَـ = dodatak VIII glagolskog oblika.",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)\nـتَـ = dodatak VIII glagolskog oblika.",
       "lemma": "انتَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -625,7 +625,7 @@
       "translation_en": "and defend themselves"
     },
     {
-      "description_bh": "ـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "اسْتَنصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -634,7 +634,7 @@
       "translation_en": "sought his help"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv\nـتَـ = dodatak VIII glagolskog oblika.",
+      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nGenitiv\nـتَـ = dodatak VIII glagolskog oblika.",
       "lemma": "مُنتَصِر",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -661,7 +661,7 @@
       "translation_en": "With (the) help"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "نَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -679,7 +679,7 @@
       "translation_en": "helper"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nAkuzativ",
       "lemma": "نَصْر",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -688,7 +688,7 @@
       "translation_en": "to help them"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nJedno تَـ je izostavljeno (تَتَنَاصَرُونَ).",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)\nJedno تَـ je izostavljeno (تَتَنَاصَرُونَ).",
       "lemma": "تَناصَرُ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -697,7 +697,7 @@
       "translation_en": "you help one another"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "نَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -706,7 +706,7 @@
       "translation_en": "And We helped them"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nمَـ = prefiks pasivnog participa (مَفْعُول)\nـُونَ = nastavak muške množine\nNominativ",
+      "description_bh": "ٱلْ = određeni član\nمَـ = prefiks pasivnog participa (مَفْعُول)\nـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "مَنصُور",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -715,7 +715,7 @@
       "translation_en": "(would be) the victorious"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـنَا = zamjenica „nas“, „naš“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـنَا = zamjenica 1. lica množine („nas“, „naš“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "نَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -733,7 +733,7 @@
       "translation_en": "We will surely help"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)\nـتَـ = dodatak VIII glagolskog oblika.",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nـتَـ = dodatak VIII glagolskog oblika.",
       "lemma": "انتَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -742,7 +742,7 @@
       "translation_en": "defends himself"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "نَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -751,7 +751,7 @@
       "translation_en": "(who) will help them"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)\nGlagol je u jednini jer stoji ispred subjekta u množini.",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nGlagol je u jednini jer stoji ispred subjekta u množini.",
       "lemma": "نَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -760,7 +760,7 @@
       "translation_en": "help them"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nPerfekt (prošlo vrijeme)\nـتَـ = dodatak VIII glagolskog oblika.\nUz مِنْهُمْ: „kaznio bi ih“.",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nـتَـ = dodatak VIII glagolskog oblika.\nUz مِنْهُمْ: „kaznio bi ih“.",
       "lemma": "انتَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -769,7 +769,7 @@
       "translation_en": "surely, He could have taken retribution"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nJusiv (medžzum)",
       "lemma": "نَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -778,7 +778,7 @@
       "translation_en": "you help"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nJusiv (medžzum)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nJusiv (medžzum)",
       "lemma": "نَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -796,7 +796,7 @@
       "translation_en": "helper"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـكَ = zamjenica „tebe“, „tvoj“\nKonjunktiv (mensub)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nKonjunktiv (mensub)",
       "lemma": "نَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -814,7 +814,7 @@
       "translation_en": "(with) a help"
     },
     {
-      "description_bh": "مُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)\nAkuzativ\nـتَـ = dodatak VIII glagolskog oblika.",
+      "description_bh": "مُـ = prefiks participa\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nAkuzativ\nـتَـ = dodatak VIII glagolskog oblika.",
       "lemma": "مُنتَصِر",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -823,7 +823,7 @@
       "translation_en": "help themselves"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)\nـتَـ = dodatak VIII glagolskog oblika.",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)\nـتَـ = dodatak VIII glagolskog oblika.",
       "lemma": "انتَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -841,7 +841,7 @@
       "translation_en": "helping (each other)"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nـَانِ = nastavak dvojine u imperfektu.\n55:35: uz لَا: „nećete se moći odbraniti“ (ljudi i džini).",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica dvojine („vas dvoje“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)\nـَانِ = nastavak za 2. lice dvojine („vas dvoje“)\n55:35: uz لَا: „nećete se moći odbraniti“ (ljudi i džini).",
       "lemma": "انتَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -850,7 +850,7 @@
       "translation_en": "you will (be able to) defend yourselves"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperfekt (sadašnje / buduće vrijeme)\nMisli se: pomaže Allahovu vjeru.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperfekt (sadašnje / buduće vrijeme)\nMisli se: pomaže Allahovu vjeru.",
       "lemma": "نَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -859,7 +859,7 @@
       "translation_en": "helps Him"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "نَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -868,7 +868,7 @@
       "translation_en": "and helping"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـنَّ = nun potvrde („sigurno“, „nikako“)\nـكُمْ = zamjenica „vas“, „vaš“",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـنَّ = nun potvrde („sigurno“, „nikako“)\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)",
       "lemma": "نَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -877,7 +877,7 @@
       "translation_en": "certainly we will help you"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperfekt (sadašnje / buduće vrijeme)\n59:12: uz لَا: „neće im pomoći“.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)\n59:12: uz لَا: „neće im pomoći“.",
       "lemma": "نَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -886,7 +886,7 @@
       "translation_en": "they will help them"
     },
     {
-      "description_bh": "ـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـُو = nastavak za 3. lice množine muškog roda („oni“); alif se izostavlja ispred zamjenice\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "نَصَرَ",
       "occurrences": 1,
       "part_of_speech": "V",

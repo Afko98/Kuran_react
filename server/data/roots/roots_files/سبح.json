@@ -1,378 +1,378 @@
 {
-  "description_bh": "",
+  "description_bh": "Osnovno značenje: brzo se kretati po vodi ili zraku (ploviti). سَبَّحَ = „veličati Allaha i smatrati Ga čistim od svakog nedostatka“.",
   "id": 121,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "II glagolski oblik (فَعَّلَ).",
       "lemma": "سَبَّحَ",
-      "translation_bh": ""
+      "translation_bh": "veličati; slaviti (Allaha)"
     },
     {
-      "description_bh": "",
+      "description_bh": "Glagolska imenica koja se koristi samo u genitivnoj vezi.",
       "lemma": "سُبْحان",
-      "translation_bh": ""
+      "translation_bh": "slava (Njemu); hvaljen neka je"
     },
     {
-      "description_bh": "",
+      "description_bh": "Glagolska imenica II oblika.",
       "lemma": "تَسْبِيح",
-      "translation_bh": ""
+      "translation_bh": "veličanje (tesbih)"
     },
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik.",
       "lemma": "يَسْبَحُ",
-      "translation_bh": ""
+      "translation_bh": "ploviti; plivati"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip II oblika.",
       "lemma": "مُسَبِّح",
-      "translation_bh": ""
+      "translation_bh": "koji veliča"
     },
     {
       "description_bh": "",
       "lemma": "سَبْح",
-      "translation_bh": ""
+      "translation_bh": "zaposlenost (mnogo kretanja)"
     },
     {
       "description_bh": "",
       "lemma": "سابِحَة",
-      "translation_bh": ""
+      "translation_bh": "koji plove"
     }
   ],
   "root": "سبح",
-  "translation_bh": "",
+  "translation_bh": "veličati (slaviti); ploviti",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "سَبَّحَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نُسَبِّحُ",
-      "translation_bh": "",
+      "translation_bh": "veličamo (Te)",
       "translation_en": "[we] glorify (You)"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nAkuzativ\nسُبْحَانَ je uvijek u akuzativu: „slava Tebi, čist si od nedostataka“.",
       "lemma": "سُبْحان",
       "occurrences": 9,
       "part_of_speech": "N",
       "text": "سُبْحَـٰنَكَ",
-      "translation_bh": "",
+      "translation_bh": "hvaljen neka si!",
       "translation_en": "Glory be to You"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nAkuzativ",
       "lemma": "سُبْحان",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "سُبْحَـٰنَهُۥ ۖ",
-      "translation_bh": "",
+      "translation_bh": "hvaljen neka je On",
       "translation_en": "Glory be to Him"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "سَبَّحَ",
       "occurrences": 6,
       "part_of_speech": "V",
       "text": "وَسَبِّحْ",
-      "translation_bh": "",
+      "translation_bh": "i veličaj!",
       "translation_en": "and glorify (Him)"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nAkuzativ",
       "lemma": "سُبْحان",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "سُبْحَـٰنَهُۥٓ",
-      "translation_bh": "",
+      "translation_bh": "hvaljen neka je On",
       "translation_en": "Glory be to Him"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nAkuzativ",
       "lemma": "سُبْحان",
       "occurrences": 7,
       "part_of_speech": "N",
       "text": "سُبْحَـٰنَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "hvaljen neka je On",
       "translation_en": "Glorified is He"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "سَبَّحَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيُسَبِّحُونَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "i veličaju Ga",
       "translation_en": "And they glorify Him"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ",
       "lemma": "سُبْحان",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَسُبْحَـٰنَ",
-      "translation_bh": "",
+      "translation_bh": "i hvaljen neka je",
       "translation_en": "And Glory be"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "سَبَّحَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيُسَبِّحُ",
-      "translation_bh": "",
+      "translation_bh": "i veliča",
       "translation_en": "And glorifies"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "سَبَّحَ",
       "occurrences": 6,
       "part_of_speech": "V",
       "text": "فَسَبِّحْ",
-      "translation_bh": "",
+      "translation_bh": "zato veličaj!",
       "translation_en": "So glorify"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nAkuzativ",
       "lemma": "سُبْحان",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "سُبْحَـٰنَهُۥ ۙ",
-      "translation_bh": "",
+      "translation_bh": "hvaljen neka je On",
       "translation_en": "Glory be to Him"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ",
       "lemma": "سُبْحان",
       "occurrences": 12,
       "part_of_speech": "N",
       "text": "سُبْحَـٰنَ",
-      "translation_bh": "",
+      "translation_bh": "hvaljen neka je",
       "translation_en": "Exalted"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)\nGlagol u ženskom rodu jednine uz množinu („nebesa“).",
       "lemma": "سَبَّحَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُسَبِّحُ",
-      "translation_bh": "",
+      "translation_bh": "veliča (veličaju)",
       "translation_en": "Glorify"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "سَبَّحَ",
       "occurrences": 6,
       "part_of_speech": "V",
       "text": "يُسَبِّحُ",
-      "translation_bh": "",
+      "translation_bh": "veliča",
       "translation_en": "glorifies"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nAkuzativ",
       "lemma": "تَسْبِيح",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "تَسْبِيحَهُمْ ۗ",
-      "translation_bh": "",
+      "translation_bh": "veličanje njihovo",
       "translation_en": "their glorification"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ",
       "lemma": "سُبْحان",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "سُبْحَانَ",
-      "translation_bh": "",
+      "translation_bh": "hvaljen neka je",
       "translation_en": "Glorified (is)"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "سَبَّحَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "سَبِّحُوا۟",
-      "translation_bh": "",
+      "translation_bh": "veličajte!",
       "translation_en": "glorify (Allah)"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nAkuzativ",
       "lemma": "سُبْحان",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "سُبْحَـٰنَهُۥٓ ۚ",
-      "translation_bh": "",
+      "translation_bh": "hvaljen neka je On",
       "translation_en": "Glory be to Him"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nKonjunktiv (mensub)",
       "lemma": "سَبَّحَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نُسَبِّحَكَ",
-      "translation_bh": "",
+      "translation_bh": "da Te veličamo",
       "translation_en": "we may glorify You"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "سَبَّحَ",
       "occurrences": 5,
       "part_of_speech": "V",
       "text": "يُسَبِّحُونَ",
-      "translation_bh": "",
+      "translation_bh": "veličaju",
       "translation_en": "They glorify (Him)"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nAkuzativ",
       "lemma": "سُبْحان",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "فَسُبْحَـٰنَ",
-      "translation_bh": "",
+      "translation_bh": "pa hvaljen neka je",
       "translation_en": "So glorified"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nAkuzativ",
       "lemma": "سُبْحان",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "سُبْحَـٰنَهُۥ ۚ",
-      "translation_bh": "",
+      "translation_bh": "hvaljen neka je On",
       "translation_en": "Glorified is He"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يَسْبَحُ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يَسْبَحُونَ",
-      "translation_bh": "",
+      "translation_bh": "plove",
       "translation_en": "floating"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine ženskog roda („one“), imperfekt\nـنَ = nastavak za 3. lice množine ženskog roda („one“)\nImperfekt (sadašnje / buduće vrijeme)\nOdnosi se na brda (i ptice).",
       "lemma": "سَبَّحَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يُسَبِّحْنَ",
-      "translation_bh": "",
+      "translation_bh": "veličaju (Allaha)",
       "translation_en": "(to) glorify Our praises"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nAkuzativ",
       "lemma": "تَسْبِيح",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَتَسْبِيحَهُۥ ۗ",
-      "translation_bh": "",
+      "translation_bh": "i veličanje svoje",
       "translation_en": "and its glorification"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "سَبَّحَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَسَبَّحُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i veličaju",
       "translation_en": "and glorify"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperativ (zapovijed)",
       "lemma": "سَبَّحَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَسَبِّحُوهُ",
-      "translation_bh": "",
+      "translation_bh": "i veličajte Ga!",
       "translation_en": "And glorify Him"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "مُسَبِّح",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْمُسَبِّحِينَ",
-      "translation_bh": "",
+      "translation_bh": "onih koji veličaju",
       "translation_en": "those who glorify"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "مُسَبِّح",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْمُسَبِّحُونَ",
-      "translation_bh": "",
+      "translation_bh": "oni koji veličaju",
       "translation_en": "glorify (Allah)"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nKonjunktiv (mensub)",
       "lemma": "سَبَّحَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَتُسَبِّحُوهُ",
-      "translation_bh": "",
+      "translation_bh": "i da Ga veličate",
       "translation_en": "and glorify Him"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "سَبَّحَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "فَسَبِّحْهُ",
-      "translation_bh": "",
+      "translation_bh": "i veličaj Ga!",
       "translation_en": "glorify Him"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nPerfekt sa značenjem stalne radnje.",
       "lemma": "سَبَّحَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "سَبَّحَ",
-      "translation_bh": "",
+      "translation_bh": "veliča (Allaha)",
       "translation_en": "Glorifies"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "سَبَّحَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُسَبِّحُونَ",
-      "translation_bh": "",
+      "translation_bh": "veličate",
       "translation_en": "you glorify (Allah)?'"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "سَبْح",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "سَبْحًۭا",
-      "translation_bh": "",
+      "translation_bh": "zaposlenost (mnogo posla)",
       "translation_en": "(is) occupation"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "سَبَّحَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَسَبِّحْهُ",
-      "translation_bh": "",
+      "translation_bh": "i veličaj Ga!",
       "translation_en": "and glorify Him"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = čestica zakletve („tako mi“)\nٱلْ = određeni član\nـَات = nastavak za množinu ženskog roda\nGenitiv",
       "lemma": "سابِحَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلسَّـٰبِحَـٰتِ",
-      "translation_bh": "",
+      "translation_bh": "tako mi onih koji plove",
       "translation_en": "And those who glide"
     },
     {
-      "description_bh": "",
+      "description_bh": "Imperativ (zapovijed), 2. lice jednine muškog roda („ti“)\nKesra na kraju je samo veza s narednim ٱ.",
       "lemma": "سَبَّحَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "سَبِّحِ",
-      "translation_bh": "",
+      "translation_bh": "veličaj!",
       "translation_en": "Glorify"
     }
   ]

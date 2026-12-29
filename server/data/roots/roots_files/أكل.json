@@ -38,7 +38,7 @@
   "translation_en": "",
   "words": [
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـَا = nastavak dvojine („njih dvojica“ / „vas dvojica“)\nImperativ (zapovijed)\nHemze iz korijena ispada u ovom obliku imperativa.",
+      "description_bh": "وَ = veznik „i“ / „a“\nـَا = nastavak za 2. lice dvojine („vas dvoje“)\nImperativ (zapovijed)\nHemze iz korijena ispada u ovom obliku imperativa.",
       "lemma": "أَكَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -47,7 +47,7 @@
       "translation_en": "and [you both] eat"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)\nHemze iz korijena ispada u imperativu.",
+      "description_bh": "ـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)\nHemze iz korijena ispada u imperativu.",
       "lemma": "أَكَلَ",
       "occurrences": 15,
       "part_of_speech": "V",
@@ -56,7 +56,7 @@
       "translation_en": "Eat"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "أَكَلَ",
       "occurrences": 7,
       "part_of_speech": "V",
@@ -65,7 +65,7 @@
       "translation_en": "then eat"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَكَلَ",
       "occurrences": 7,
       "part_of_speech": "V",
@@ -74,7 +74,7 @@
       "translation_en": "they eat"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "أَكَلَ",
       "occurrences": 5,
       "part_of_speech": "V",
@@ -83,7 +83,7 @@
       "translation_en": "And eat"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)\n2:188: uz لَا: „ne prisvajajte imetak jedni drugih“.",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nJusiv (medžzum)\n2:188: uz لَا: „ne prisvajajte imetak jedni drugih“.",
       "lemma": "أَكَلَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -92,7 +92,7 @@
       "translation_en": "eat"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)",
+      "description_bh": "لِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nKonjunktiv (mensub)",
       "lemma": "أَكَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -101,7 +101,7 @@
       "translation_en": "so that you may eat"
     },
     {
-      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nAkuzativ",
+      "description_bh": "ـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nAkuzativ",
       "lemma": "أُكُل",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -110,7 +110,7 @@
       "translation_en": "its harvest"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَكَلَ",
       "occurrences": 11,
       "part_of_speech": "V",
@@ -119,7 +119,7 @@
       "translation_en": "you eat"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)\n2:188: uz لَا: „ne prisvajajte imetak jedni drugih“.",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nJusiv (medžzum)\n2:188: uz لَا: „ne prisvajajte imetak jedni drugih“.",
       "lemma": "أَكَلَ",
       "occurrences": 5,
       "part_of_speech": "V",
@@ -128,7 +128,7 @@
       "translation_en": "eat"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperfekt (sadašnje / buduće vrijeme)\n3:183: vatra koja proguta žrtvu.",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperfekt (sadašnje / buduće vrijeme)\n3:183: vatra koja proguta žrtvu.",
       "lemma": "أَكَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -137,7 +137,7 @@
       "translation_en": "consumes it"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperativ (zapovijed)",
       "lemma": "أَكَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -146,7 +146,7 @@
       "translation_en": "then eat it"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nJusiv (medžzum)\n4:6: ـهَا se odnosi na imetak siročadi.",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nJusiv (medžzum)\n4:6: ـهَا se odnosi na imetak siročadi.",
       "lemma": "أَكَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -155,7 +155,7 @@
       "translation_en": "eat it"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nJusiv (medžzum)",
       "lemma": "أَكَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -164,7 +164,7 @@
       "translation_en": "then let him eat (of it)"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "أَكْل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -173,7 +173,7 @@
       "translation_en": "and (for) their consuming"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَكَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -182,7 +182,7 @@
       "translation_en": "ate (it)"
     },
     {
-      "description_bh": "ـُونَ = nastavak muške množine\nNominativ",
+      "description_bh": "ـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "أَكّال",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -191,7 +191,7 @@
       "translation_en": "devourers"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "أَكْل",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -200,7 +200,7 @@
       "translation_en": "and eating"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَكَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -209,7 +209,7 @@
       "translation_en": "surely they (would have) eaten"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nـَانِ = nastavak dvojine u imperfektu.\nUz كَانَا: prošlo trajno vrijeme.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica dvojine muškog roda („njih dvojica“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)\nـَانِ = nastavak za 3. lice dvojine muškog roda („njih dvojica“)\nUz كَانَا: prošlo trajno vrijeme.",
       "lemma": "أَكَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -227,7 +227,7 @@
       "translation_en": "we eat"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nNominativ",
       "lemma": "أُكُل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -236,7 +236,7 @@
       "translation_en": "(are) its taste"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـَا = nastavak dvojine („njih dvojica“ / „vas dvojica“)\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـَا = nastavak za 2. lice dvojine („vas dvoje“)\nImperativ (zapovijed)",
       "lemma": "أَكَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -245,7 +245,7 @@
       "translation_en": "and you both eat"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nJusiv (medžzum)\nOdnosi se na Salihovu devu.",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nJusiv (medžzum)\nOdnosi se na Salihovu devu.",
       "lemma": "أَكَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -254,7 +254,7 @@
       "translation_en": "(to) eat"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَكَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -263,7 +263,7 @@
       "translation_en": "surely eat"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَكَلَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -272,7 +272,7 @@
       "translation_en": "eat"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nKonjunktiv (mensub)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nKonjunktiv (mensub)",
       "lemma": "أَكَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -281,7 +281,7 @@
       "translation_en": "would eat him"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَكَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -290,7 +290,7 @@
       "translation_en": "eats him"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَكَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -299,7 +299,7 @@
       "translation_en": "and ate him"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَكَلَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -308,7 +308,7 @@
       "translation_en": "(were) eating"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nتَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nتَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَكَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -317,7 +317,7 @@
       "translation_en": "and will eat"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُنَّ = zamjenica „njih“, „njihov“ (ž. r.)\nImperfekt (sadašnje / buduće vrijeme)\n12:43: sedam mršavih krava jede sedam debelih.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُنَّ = zamjenica 3. lica množine ženskog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)\n12:43: sedam mršavih krava jede sedam debelih.",
       "lemma": "أَكَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -326,7 +326,7 @@
       "translation_en": "eating them"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـنَ = nastavak ženske množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine ženskog roda („one“), imperfekt\nـنَ = nastavak za 3. lice množine ženskog roda („one“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَكَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -344,7 +344,7 @@
       "translation_en": "the fruit"
     },
     {
-      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nNominativ",
+      "description_bh": "ـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nNominativ",
       "lemma": "أُكُل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -353,7 +353,7 @@
       "translation_en": "Its food"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nJusiv (medžzum)",
       "lemma": "أَكَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -362,7 +362,7 @@
       "translation_en": "(to) eat"
     },
     {
-      "description_bh": "Imperativ (zapovijed)\nـِى = nastavak ženskog roda u imperativu.",
+      "description_bh": "Imperativ (zapovijed)\nـِى = nastavak za 2. lice jednine ženskog roda („ti“)",
       "lemma": "أَكَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -371,7 +371,7 @@
       "translation_en": "eat"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)\nـِى = nastavak ženskog roda u imperativu (Merjemi).",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)\nـِى = nastavak za 2. lice jednine ženskog roda („ti“) (obraća se Merjemi)",
       "lemma": "أَكَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -380,7 +380,7 @@
       "translation_en": "So eat"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـَا = nastavak dvojine („njih dvojica“ / „vas dvojica“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـَا = nastavak za 3. lice dvojine muškog roda („njih dvojica“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَكَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -389,7 +389,7 @@
       "translation_en": "Then they both ate"
     },
     {
-      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nGenitiv",
       "lemma": "آكِل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -407,7 +407,7 @@
       "translation_en": "producing fruit"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nKonjunktiv (mensub)",
       "lemma": "أَكَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -416,7 +416,7 @@
       "translation_en": "That they may eat"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـُونَ = nastavak muške množine\nNominativ",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "آكِل",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -425,7 +425,7 @@
       "translation_en": "(will) surely eat"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَكَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -434,7 +434,7 @@
       "translation_en": "and eat"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "أَكَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -443,7 +443,7 @@
       "translation_en": "eat"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperfekt (sadašnje / buduće vrijeme)\n69:37: uz لَا: „jedu ga samo grješnici“.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperfekt (sadašnje / buduće vrijeme)\n69:37: uz لَا: „jedu ga samo grješnici“.",
       "lemma": "أَكَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -452,7 +452,7 @@
       "translation_en": "will eat it"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَكَلَ",
       "occurrences": 1,
       "part_of_speech": "V",

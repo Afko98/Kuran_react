@@ -38,7 +38,7 @@
   "translation_en": "",
   "words": [
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "ـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "دَخَلَ",
       "occurrences": 11,
       "part_of_speech": "V",
@@ -47,7 +47,7 @@
       "translation_en": "Enter"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "دَخَلَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -56,7 +56,7 @@
       "translation_en": "and enter"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)\n2:111: لَن يَدْخُلَ = „neće ući“.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nKonjunktiv (mensub)\n2:111: لَن يَدْخُلَ = „neće ući“.",
       "lemma": "دَخَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -65,7 +65,7 @@
       "translation_en": "will enter"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\n2:114: „da u njih ulaze“; 7:46: لَمْ يَدْخُلُوهَا = „još nisu ušli u njega“.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُو = nastavak za 3. lice množine muškog roda („oni“); alif se izostavlja ispred zamjenice\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\n2:114: „da u njih ulaze“; 7:46: لَمْ يَدْخُلُوهَا = „još nisu ušli u njega“.",
       "lemma": "دَخَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -74,7 +74,7 @@
       "translation_en": "they enter them"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\n2:214: „(da) ćete ući“; 24:27: uz لَا: „ne ulazite“.",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\n2:214: „(da) ćete ući“; 24:27: uz لَا: „ne ulazite“.",
       "lemma": "دَخَلَ",
       "occurrences": 6,
       "part_of_speech": "V",
@@ -83,7 +83,7 @@
       "translation_en": "you will enter"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "دَخَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -92,7 +92,7 @@
       "translation_en": "entered"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "دَخَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -101,7 +101,7 @@
       "translation_en": "enters it "
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nPasiv, perfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nPasiv, perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أُدْخِلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -110,7 +110,7 @@
       "translation_en": "and admitted"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nJusiv (medžzum)\nKesra na kraju je samo veza s narednim ٱ.",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nJusiv (medžzum)\nKesra na kraju je samo veza s narednim ٱ.",
       "lemma": "أُدْخِلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -119,7 +119,7 @@
       "translation_en": "You admit"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nلَ = čestica potvrde („zaista“, „sigurno“)\nأَ / أُ = prefiks 1. lica jednine („ja“)\nـنَّ = nun potvrde („sigurno“, „nikako“)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“",
+      "description_bh": "وَ = veznik „i“ / „a“\nلَ = čestica potvrde („zaista“, „sigurno“)\nأَ / أُ = prefiks 1. lica jednine („ja“)\nـنَّ = nun potvrde („sigurno“, „nikako“)\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)",
       "lemma": "أُدْخِلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -128,7 +128,7 @@
       "translation_en": "and surely I will admit them"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nJusiv (medžzum)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nJusiv (medžzum)",
       "lemma": "أُدْخِلَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -137,7 +137,7 @@
       "translation_en": "He will admit him"
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)\n4:23: دَخَلْتُم بِهِنَّ = „ste s njima imali bračni odnos“.",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)\n4:23: دَخَلْتُم بِهِنَّ = „ste s njima imali bračni odnos“.",
       "lemma": "دَخَلَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -146,7 +146,7 @@
       "translation_en": "you had relations"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـكُمْ = zamjenica „vas“, „vaš“\nJusiv (medžzum)",
+      "description_bh": "وَ = veznik „i“ / „a“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nJusiv (medžzum)",
       "lemma": "أُدْخِلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -164,7 +164,7 @@
       "translation_en": "(to) an entrance"
     },
     {
-      "description_bh": "سَ = čestica budućeg vremena („će“)\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "سَ = čestica budućeg vremena („će“)\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أُدْخِلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -173,7 +173,7 @@
       "translation_en": "We will admit them"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أُدْخِلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -182,7 +182,7 @@
       "translation_en": "and We will admit them"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "دَخَلَ",
       "occurrences": 6,
       "part_of_speech": "V",
@@ -191,7 +191,7 @@
       "translation_en": "will enter"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nسَ = čestica budućeg vremena („će“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nسَ = čestica budućeg vremena („će“)\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أُدْخِلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -200,7 +200,7 @@
       "translation_en": "then He will admit them"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nلَ = čestica potvrde („zaista“, „sigurno“)\nأَ / أُ = prefiks 1. lica jednine („ja“)\nـنَّ = nun potvrde („sigurno“, „nikako“)\nـكُمْ = zamjenica „vas“, „vaš“",
+      "description_bh": "وَ = veznik „i“ / „a“\nلَ = čestica potvrde („zaista“, „sigurno“)\nأَ / أُ = prefiks 1. lica jednine („ja“)\nـنَّ = nun potvrde („sigurno“, „nikako“)\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)",
       "lemma": "أُدْخِلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -209,7 +209,7 @@
       "translation_en": "and I will surely admit you"
     },
     {
-      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nKonjunktiv (mensub)\n5:22, 5:24: uz لَن: „nećemo ući“.",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nKonjunktiv (mensub)\n5:22, 5:24: uz لَن: „nećemo ući“.",
       "lemma": "دَخَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -218,7 +218,7 @@
       "translation_en": "will enter it"
     },
     {
-      "description_bh": "ـُونَ = nastavak muške množine\nNominativ",
+      "description_bh": "ـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "داخِل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -227,7 +227,7 @@
       "translation_en": "enter (it)"
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)\nIspred zamjenice dodaje se و (تُمُو).\n5:23: iza إِذَا: buduće značenje.",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)\nIspred zamjenice dodaje se و (تُمُو).\n5:23: iza إِذَا: buduće značenje.",
       "lemma": "دَخَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -236,7 +236,7 @@
       "translation_en": "you have entered it"
     },
     {
-      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nKonjunktiv (mensub)\n5:22, 5:24: uz لَن: „nećemo ući“.",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nKonjunktiv (mensub)\n5:22, 5:24: uz لَن: „nećemo ući“.",
       "lemma": "دَخَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -245,7 +245,7 @@
       "translation_en": "will enter it"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "دَخَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -254,7 +254,7 @@
       "translation_en": "they entered"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nلَ = čestica potvrde („zaista“, „sigurno“)\nـنَا = „mi“ (perfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nلَ = čestica potvrde („zaista“, „sigurno“)\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أُدْخِلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -263,7 +263,7 @@
       "translation_en": "and surely We (would have) admitted them"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـنَا = zamjenica „nas“, „naš“\nKonjunktiv (mensub)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـنَا = zamjenica 1. lica množine („nas“, „naš“)\nKonjunktiv (mensub)",
       "lemma": "أُدْخِلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -272,7 +272,7 @@
       "translation_en": "will admit us"
     },
     {
-      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)\n7:38: „kad god neka zajednica uđe“.",
+      "description_bh": "ـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nPerfekt (prošlo vrijeme)\n7:38: „kad god neka zajednica uđe“.",
       "lemma": "دَخَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -281,7 +281,7 @@
       "translation_en": "entered"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\n2:114: „da u njih ulaze“; 7:46: لَمْ يَدْخُلُوهَا = „još nisu ušli u njega“.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُو = nastavak za 3. lice množine muškog roda („oni“); alif se izostavlja ispred zamjenice\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\n2:114: „da u njih ulaze“; 7:46: لَمْ يَدْخُلُوهَا = „još nisu ušli u njega“.",
       "lemma": "دَخَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -290,7 +290,7 @@
       "translation_en": "they have entered it"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = zamjenica „nas“, „naš“\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = zamjenica 1. lica množine („nas“, „naš“)\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "أُدْخِلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -308,7 +308,7 @@
       "translation_en": "a place to enter"
     },
     {
-      "description_bh": "سَ = čestica budućeg vremena („će“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "سَ = čestica budućeg vremena („će“)\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أُدْخِلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -317,7 +317,7 @@
       "translation_en": "Allah will admit them"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "دَخَلَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -326,7 +326,7 @@
       "translation_en": "And entered"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "دَخَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -335,7 +335,7 @@
       "translation_en": "and they entered"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "دَخَلَ",
       "occurrences": 8,
       "part_of_speech": "V",
@@ -344,7 +344,7 @@
       "translation_en": "they entered"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "دَخَلَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -353,7 +353,7 @@
       "translation_en": "they will enter them"
     },
     {
-      "description_bh": "ـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nImperativ (zapovijed)",
+      "description_bh": "ـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nImperativ (zapovijed)",
       "lemma": "دَخَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -362,7 +362,7 @@
       "translation_en": "Enter it"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "دَخَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -380,7 +380,7 @@
       "translation_en": "(as) a deception"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nلِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)",
+      "description_bh": "وَ = veznik „i“ / „a“\nلِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nKonjunktiv (mensub)",
       "lemma": "دَخَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -389,7 +389,7 @@
       "translation_en": "and to enter"
     },
     {
-      "description_bh": "ـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـُو = nastavak za 3. lice množine muškog roda („oni“); alif se izostavlja ispred zamjenice\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "دَخَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -398,7 +398,7 @@
       "translation_en": "they (had) entered it"
     },
     {
-      "description_bh": "ـنِى = zamjenica „mene“, „me“\nImperativ (zapovijed)",
+      "description_bh": "ـنِى = zamjenica 1. lica jednine („mene“, „me“)\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "أُدْخِلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -416,7 +416,7 @@
       "translation_en": "an entrance"
     },
     {
-      "description_bh": "ـتَ = „ti“ (m. r., perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتَ = nastavak za 2. lice jednine muškog roda („ti“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "دَخَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -425,7 +425,7 @@
       "translation_en": "you entered"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أُدْخِلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -434,7 +434,7 @@
       "translation_en": "And We admitted him"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أُدْخِلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -443,7 +443,7 @@
       "translation_en": "And We admitted them"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أُدْخِلَ",
       "occurrences": 5,
       "part_of_speech": "V",
@@ -452,7 +452,7 @@
       "translation_en": "will admit"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـنَّ = nun potvrde („sigurno“, „nikako“)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـنَّ = nun potvrde („sigurno“, „nikako“)\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)",
       "lemma": "أُدْخِلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -461,7 +461,7 @@
       "translation_en": "Surely, He will admit them"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nJusiv (medžzum)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nJusiv (medžzum)",
       "lemma": "دَخَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -470,7 +470,7 @@
       "translation_en": "enter it"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)\n27:12: „i uvuci ruku svoju u njedra“.",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)\n27:12: „i uvuci ruku svoju u njedra“.",
       "lemma": "أُدْخِلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -479,7 +479,7 @@
       "translation_en": "And enter"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـنِى = zamjenica „mene“, „me“\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنِى = zamjenica 1. lica jednine („mene“, „me“)\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "أُدْخِلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -488,7 +488,7 @@
       "translation_en": "And admit me"
     },
     {
-      "description_bh": "Imperativ (zapovijed)\nـِى = nastavak ženskog roda u imperativu.",
+      "description_bh": "Imperativ (zapovijed)\nـِى = nastavak za 2. lice jednine ženskog roda („ti“)",
       "lemma": "دَخَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -497,7 +497,7 @@
       "translation_en": "Enter"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـنَّ = nun potvrde („sigurno“, „nikako“)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـنَّ = nun potvrde („sigurno“, „nikako“)\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)",
       "lemma": "أُدْخِلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -506,7 +506,7 @@
       "translation_en": "We will surely admit them"
     },
     {
-      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nPasiv, perfekt (prošlo vrijeme)\n33:14: uz وَلَوْ: „a da im se sa svih strana prodre“.",
+      "description_bh": "ـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nPasiv, perfekt (prošlo vrijeme)\n33:14: uz وَلَوْ: „a da im se sa svih strana prodre“.",
       "lemma": "دَخَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -515,7 +515,7 @@
       "translation_en": "had been entered"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "دَخَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -524,7 +524,7 @@
       "translation_en": "then enter"
     },
     {
-      "description_bh": "Imperativ (zapovijed)\nKesra na kraju je samo veza s narednim ٱ.",
+      "description_bh": "Imperativ (zapovijed), 2. lice jednine muškog roda („ti“)\nKesra na kraju je samo veza s narednim ٱ.",
       "lemma": "دَخَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -533,7 +533,7 @@
       "translation_en": "Enter"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "ـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "دَخَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -542,7 +542,7 @@
       "translation_en": "Enter"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nImperativ (zapovijed)",
       "lemma": "دَخَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -551,7 +551,7 @@
       "translation_en": "so enter it"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "أُدْخِلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -560,7 +560,7 @@
       "translation_en": "And admit them"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "ـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "أُدْخِلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -569,7 +569,7 @@
       "translation_en": "Cause to enter"
     },
     {
-      "description_bh": "سَ = čestica budućeg vremena („će“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "سَ = čestica budućeg vremena („će“)\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "دَخَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -578,7 +578,7 @@
       "translation_en": "will enter"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أُدْخِلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -587,7 +587,7 @@
       "translation_en": "will admit them"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أُدْخِلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -596,7 +596,7 @@
       "translation_en": "And admit them"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "أُدْخِلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -605,7 +605,7 @@
       "translation_en": "That He may admit"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـنَّ = nun potvrde („sigurno“, „nikako“)\nNastavak množine ـُو ispao je ispred نَّ, a ostala je damma („vi“).",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُنَّ = nun potvrde („sigurno“, „nikako“); ispred njega otpada množinsko و\nNastavak množine ـُو ispao je ispred نَّ, a ostala je damma („vi“).",
       "lemma": "دَخَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -614,7 +614,7 @@
       "translation_en": "Surely, you will enter"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)\n49:14: وَلَمَّا يَدْخُلِ = „a još nije ušlo“; kesra je veza s narednim ٱ.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nJusiv (medžzum)\n49:14: وَلَمَّا يَدْخُلِ = „a još nije ušlo“; kesra je veza s narednim ٱ.",
       "lemma": "دَخَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -623,7 +623,7 @@
       "translation_en": "entered"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أُدْخِلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -632,7 +632,7 @@
       "translation_en": "And He will admit them"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nJusiv (medžzum)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nJusiv (medžzum)",
       "lemma": "أُدْخِلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -641,7 +641,7 @@
       "translation_en": "and admit you"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nJusiv (medžzum)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nJusiv (medžzum)",
       "lemma": "أُدْخِلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -650,7 +650,7 @@
       "translation_en": "and He will admit him"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nKonjunktiv (mensub)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nKonjunktiv (mensub)",
       "lemma": "أُدْخِلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -659,7 +659,7 @@
       "translation_en": "and admit you"
     },
     {
-      "description_bh": "ـَا = nastavak dvojine („njih dvojica“ / „vas dvojica“)\nImperativ (zapovijed)\n66:10: govori se dvjema ženama.",
+      "description_bh": "ـَا = nastavak za 2. lice dvojine („vas dvoje“)\nImperativ (zapovijed)\n66:10: govori se dvjema ženama.",
       "lemma": "دَخَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -668,7 +668,7 @@
       "translation_en": "Enter"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv",
+      "description_bh": "ٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nGenitiv",
       "lemma": "داخِل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -677,7 +677,7 @@
       "translation_en": "those who enter"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـنَّ = nun potvrde („sigurno“, „nikako“)\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\n68:24: أَن لَّا يَدْخُلَنَّهَا = „da u nju nikako ne uđe“.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـنَّ = nun potvrde („sigurno“, „nikako“)\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\n68:24: أَن لَّا يَدْخُلَنَّهَا = „da u nju nikako ne uđe“.",
       "lemma": "دَخَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -686,7 +686,7 @@
       "translation_en": "will enter it"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nPasiv, konjunktiv (mensub)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nPasiv, konjunktiv (mensub)",
       "lemma": "أُدْخِلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -695,7 +695,7 @@
       "translation_en": "he enters"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPasiv, perfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "أُدْخِلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -704,7 +704,7 @@
       "translation_en": "then made to enter"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)\nـِى = nastavak ženskog roda u imperativu („duša“).",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)\nـِى = nastavak za 2. lice jednine ženskog roda („ti“) (obraćanje duši)",
       "lemma": "دَخَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -713,7 +713,7 @@
       "translation_en": "So enter"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)\nـِى = nastavak ženskog roda u imperativu.",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)\nـِى = nastavak za 2. lice jednine ženskog roda („ti“)",
       "lemma": "دَخَلَ",
       "occurrences": 1,
       "part_of_speech": "V",

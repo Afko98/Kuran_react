@@ -114,7 +114,7 @@
       "translation_en": "severe"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nAkuzativ",
       "lemma": "أَشُدّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -141,7 +141,7 @@
       "translation_en": "the severe"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)\n10:88: „stegni srca njihova“. Udvojeno د se u imperativu razdvaja.",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)\n10:88: „stegni srca njihova“. Udvojeno د se u imperativu razdvaja.",
       "lemma": "شَدَدْ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -168,7 +168,7 @@
       "translation_en": "(and) severe"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nAkuzativ",
       "lemma": "أَشُدّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -213,7 +213,7 @@
       "translation_en": "(is) surely severe"
     },
     {
-      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "اشْتَدَّتْ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -222,7 +222,7 @@
       "translation_en": "blows furiously"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nAkuzativ",
       "lemma": "أَشُدّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -240,7 +240,7 @@
       "translation_en": "severe"
     },
     {
-      "description_bh": "ـهُمَا = zamjenica „njih dvoje“, „njihov“\nAkuzativ",
+      "description_bh": "ـهُمَا = zamjenica 3. lica dvojine („njih dvoje“, „njihov“)\nAkuzativ",
       "lemma": "أَشُدّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -249,7 +249,7 @@
       "translation_en": "their maturity"
     },
     {
-      "description_bh": "Imperativ (zapovijed)\nUdvojeno د se u imperativu razdvaja.",
+      "description_bh": "Imperativ (zapovijed), 2. lice jednine muškog roda („ti“)\nUdvojeno د se u imperativu razdvaja.",
       "lemma": "شَدَدْ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -267,7 +267,7 @@
       "translation_en": "(will be) severe"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nAkuzativ",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nAkuzativ",
       "lemma": "أَشُدّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -285,7 +285,7 @@
       "translation_en": "severe"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nAkuzativ",
       "lemma": "أَشُدّ",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -312,7 +312,7 @@
       "translation_en": "severe"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "شَدَدْ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -330,7 +330,7 @@
       "translation_en": "severe"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nAkuzativ",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nAkuzativ",
       "lemma": "أَشُدّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -339,7 +339,7 @@
       "translation_en": "your maturity"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "شَدَدْ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -384,7 +384,7 @@
       "translation_en": "(is) severe"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "شَدَدْ",
       "occurrences": 1,
       "part_of_speech": "V",

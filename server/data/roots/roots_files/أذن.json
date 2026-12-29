@@ -53,7 +53,7 @@
   "translation_en": "",
   "words": [
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "أُذُن",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -71,7 +71,7 @@
       "translation_en": "by (the) permission"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "إِذْن",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -80,7 +80,7 @@
       "translation_en": "with His permission"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "إِذْن",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -89,7 +89,7 @@
       "translation_en": "by His permission"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "إِذْن",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -98,7 +98,7 @@
       "translation_en": "by His permission"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)\n2:279: „znajte da vas čeka rat“.",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)\n2:279: „znajte da vas čeka rat“.",
       "lemma": "أَذِنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -125,7 +125,7 @@
       "translation_en": "(the) ears"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "إِذْن",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -152,7 +152,7 @@
       "translation_en": "for the ear"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـِى = zamjenica „moj“\nGenitiv",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـِى = zamjenica 1. lica jednine („moj“)\nGenitiv",
       "lemma": "إِذْن",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -161,7 +161,7 @@
       "translation_en": "by My permission"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـِى = zamjenica „moj“\nGenitiv",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـِى = zamjenica 1. lica jednine („moj“)\nGenitiv",
       "lemma": "إِذْن",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -170,7 +170,7 @@
       "translation_en": "by My permission"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "أُذُن",
       "occurrences": 6,
       "part_of_speech": "N",
@@ -179,7 +179,7 @@
       "translation_en": "their ears"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme)\nPerfekt za siguran budući događaj (Sudnji dan).",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nPerfekt za siguran budući događaj (Sudnji dan).",
       "lemma": "أَذَّنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -206,7 +206,7 @@
       "translation_en": "I give permission"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "تَأَذَّنَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -233,7 +233,7 @@
       "translation_en": "And an announcement"
     },
     {
-      "description_bh": "ـتَ = „ti“ (m. r., perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتَ = nastavak za 2. lice jednine muškog roda („ti“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "أَذِنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -242,7 +242,7 @@
       "translation_en": "you grant leave"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـكَ = zamjenica „tebe“, „tvoj“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "اسْتَأْذَنَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -251,7 +251,7 @@
       "translation_en": "(Would) not ask your permission"
     },
     {
-      "description_bh": "Imperativ (zapovijed)\nٱئْـ = pomoćni hemze + korijensko hemze.",
+      "description_bh": "Imperativ (zapovijed), 2. lice jednine muškog roda („ti“)\nٱئْـ = pomoćni hemze + korijensko hemze.",
       "lemma": "أَذِنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -278,7 +278,7 @@
       "translation_en": "An ear"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـكَ = zamjenica „tebe“, „tvoj“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُو = nastavak za 3. lice množine muškog roda („oni“); alif se izostavlja ispred zamjenice\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nPerfekt (prošlo vrijeme)",
       "lemma": "اسْتَأْذَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -287,7 +287,7 @@
       "translation_en": "and they ask you permission"
     },
     {
-      "description_bh": "ـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـكَ = zamjenica „tebe“, „tvoj“\nPerfekt (prošlo vrijeme)\nGlagol je u jednini jer stoji ispred subjekta u množini.",
+      "description_bh": "ـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nGlagol je u jednini jer stoji ispred subjekta u množini.",
       "lemma": "اسْتَأْذَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -296,7 +296,7 @@
       "translation_en": "ask your permission"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nPasiv, konjunktiv (mensub)",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nPasiv, konjunktiv (mensub)",
       "lemma": "أَذِنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -305,7 +305,7 @@
       "translation_en": "that permission be granted"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُونَ = nastavak muške množine\nـكَ = zamjenica „tebe“, „tvoj“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "اسْتَأْذَنَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -314,7 +314,7 @@
       "translation_en": "ask your permission"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "إِذْن",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -323,7 +323,7 @@
       "translation_en": "His permission"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَذِنَ",
       "occurrences": 5,
       "part_of_speech": "V",
@@ -332,7 +332,7 @@
       "translation_en": "permitted"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَذَّنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -350,7 +350,7 @@
       "translation_en": "an announcer"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "أَذِنَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -359,7 +359,7 @@
       "translation_en": "permits"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَذِنَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -368,7 +368,7 @@
       "translation_en": "will be permitted"
     },
     {
-      "description_bh": "ـتُ = „ja“ (perfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتُ = nastavak za 1. lice jednine („ja“), perfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nPerfekt (prošlo vrijeme)",
       "lemma": "آذَن",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -377,7 +377,7 @@
       "translation_en": "I (have) announced to you"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "أَذَّنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -386,7 +386,7 @@
       "translation_en": "And proclaim"
     },
     {
-      "description_bh": "Pasiv, perfekt (prošlo vrijeme)",
+      "description_bh": "Pasiv, perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَذِنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -395,7 +395,7 @@
       "translation_en": "Permission is given"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "إِذْن",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -404,7 +404,7 @@
       "translation_en": "by His permission"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nPasiv, konjunktiv (mensub)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nPasiv, konjunktiv (mensub)",
       "lemma": "أَذِنَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -413,7 +413,7 @@
       "translation_en": "permission has been given"
     },
     {
-      "description_bh": "لْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـكُمْ = zamjenica „vas“, „vaš“\nJusiv (medžzum)",
+      "description_bh": "لْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nJusiv (medžzum)",
       "lemma": "اسْتَأْذَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -422,7 +422,7 @@
       "translation_en": "Let ask your permission"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nJusiv (medžzum)",
       "lemma": "اسْتَأْذَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -431,7 +431,7 @@
       "translation_en": "then let them ask permission"
     },
     {
-      "description_bh": "ـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nPerfekt (prošlo vrijeme)\nGlagol je u jednini jer stoji ispred subjekta u množini.",
+      "description_bh": "ـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nGlagol je u jednini jer stoji ispred subjekta u množini.",
       "lemma": "اسْتَأْذَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -440,7 +440,7 @@
       "translation_en": "asked permission"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nKonjunktiv (mensub)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُو = nastavak za 3. lice množine muškog roda („oni“); alif se izostavlja ispred zamjenice\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nKonjunktiv (mensub)",
       "lemma": "اسْتَأْذَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -449,7 +449,7 @@
       "translation_en": "they (have) asked his permission"
     },
     {
-      "description_bh": "ـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـكَ = zamjenica „tebe“, „tvoj“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُو = nastavak za 3. lice množine muškog roda („oni“); alif se izostavlja ispred zamjenice\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nPerfekt (prošlo vrijeme)",
       "lemma": "اسْتَأْذَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -458,7 +458,7 @@
       "translation_en": "they ask your permission"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "أَذِنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -467,7 +467,7 @@
       "translation_en": "then give permission"
     },
     {
-      "description_bh": "ـَيْنِ = dvojina (akuzativ / genitiv)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nنَ dvojine ispada zbog genitivne veze.",
+      "description_bh": "ـَيْنِ = nastavak za dvojinu (akuzativ / genitiv)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nنَ dvojine ispada zbog genitivne veze.",
       "lemma": "أُذُن",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -476,7 +476,7 @@
       "translation_en": "his ears"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nImperfekt (sadašnje / buduće vrijeme)\nGlagol je u jednini uz فَرِيق („skupina“).",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nImperfekt (sadašnje / buduće vrijeme)\nGlagol je u jednini uz فَرِيق („skupina“).",
       "lemma": "اسْتَأْذَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -485,7 +485,7 @@
       "translation_en": "And asked permission"
     },
     {
-      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nGenitiv",
+      "description_bh": "ـنَا = zamjenica 1. lica množine („nas“, „naš“)\nGenitiv",
       "lemma": "أُذُن",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -494,7 +494,7 @@
       "translation_en": "our ears"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nـكَ = zamjenica „tebe“, „tvoj“\nPerfekt (prošlo vrijeme)\nKorijensko ن stopljeno je s ـنَا.",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nPerfekt (prošlo vrijeme)\nKorijensko ن stopljeno je s ـنَا.",
       "lemma": "آذَن",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -503,7 +503,7 @@
       "translation_en": "We announce (to) You"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)\nUz لَمْ: prošlo vrijeme.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nJusiv (medžzum)\nUz لَمْ: prošlo vrijeme.",
       "lemma": "أَذِنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -521,7 +521,7 @@
       "translation_en": "an ear"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)\n84:2, 84:5: „poslušala Gospodara svoga“.",
+      "description_bh": "وَ = veznik „i“ / „a“\nـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nPerfekt (prošlo vrijeme)\n84:2, 84:5: „poslušala Gospodara svoga“.",
       "lemma": "أَذِنَ",
       "occurrences": 2,
       "part_of_speech": "V",

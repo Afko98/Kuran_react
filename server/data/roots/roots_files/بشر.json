@@ -63,7 +63,7 @@
   "translation_en": "",
   "words": [
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)\nKesra na kraju je samo veza s narednim ٱ.",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)\nKesra na kraju je samo veza s narednim ٱ.",
       "lemma": "بُشِّرَ",
       "occurrences": 11,
       "part_of_speech": "V",
@@ -90,7 +90,7 @@
       "translation_en": "(as) a bearer of good news"
     },
     {
-      "description_bh": "ـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـهُنَّ = zamjenica „njih“, „njihov“ (ž. r.)\nImperativ (zapovijed)",
+      "description_bh": "ـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nـهُنَّ = zamjenica 3. lica množine ženskog roda („njih“, „njihov“)\nImperativ (zapovijed)",
       "lemma": "باشِرُ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -99,7 +99,7 @@
       "translation_en": "have relations with them"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـهُنَّ = zamjenica „njih“, „njihov“ (ž. r.)\nJusiv (medžzum)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nـهُنَّ = zamjenica 3. lica množine ženskog roda („njih“, „njihov“)\nJusiv (medžzum)",
       "lemma": "باشِرُ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -108,7 +108,7 @@
       "translation_en": "have relations with them"
     },
     {
-      "description_bh": "مُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)\nAkuzativ",
+      "description_bh": "مُـ = prefiks participa\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nAkuzativ",
       "lemma": "مُبَشِّر",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -117,7 +117,7 @@
       "translation_en": "(as) bearers of glad tidings"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperativ (zapovijed)\nUz „bolnu patnju“ ima ironično značenje.",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)\nUz „bolnu patnju“ ima ironično značenje.",
       "lemma": "بُشِّرَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -126,7 +126,7 @@
       "translation_en": "then give them tidings"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـكَ = zamjenica „tebe“, „tvoj“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "بُشِّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -135,7 +135,7 @@
       "translation_en": "gives you glad tidings"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـكِ = zamjenica „tebe“, „tvoj“ (ž. r.)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـكِ = zamjenica 2. lica jednine ženskog roda („tebe“, „tvoj“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "بُشِّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -171,7 +171,7 @@
       "translation_en": "(as) good news"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يَسْتَبْشِرُ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -180,7 +180,7 @@
       "translation_en": "and they receive good tidings"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يَسْتَبْشِرُ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -189,7 +189,7 @@
       "translation_en": "They receive good tidings"
     },
     {
-      "description_bh": "Imperativ (zapovijed)\n4:138: ironično – „obraduj licemjere“ patnjom.",
+      "description_bh": "Imperativ (zapovijed), 2. lice jednine muškog roda („ti“)\n4:138: ironično – „obraduj licemjere“ patnjom.",
       "lemma": "بُشِّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -198,7 +198,7 @@
       "translation_en": "Give tidings"
     },
     {
-      "description_bh": "مُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)\nAkuzativ",
+      "description_bh": "مُـ = prefiks participa\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nAkuzativ",
       "lemma": "مُبَشِّر",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -261,7 +261,7 @@
       "translation_en": "and a bearer of good tidings"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "بُشِّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -270,7 +270,7 @@
       "translation_en": "Their Lord gives them glad tidings"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "يَسْتَبْشِرُ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -279,7 +279,7 @@
       "translation_en": "So rejoice"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يَسْتَبْشِرُ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -315,7 +315,7 @@
       "translation_en": "with glad tidings"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = „mi“ (perfekt)\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "بُشِّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -351,7 +351,7 @@
       "translation_en": "the bearer of glad tidings"
     },
     {
-      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـكَ = zamjenica „tebe“, „tvoj“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "بُشِّرَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -360,7 +360,7 @@
       "translation_en": "[we] bring glad tidings to you"
     },
     {
-      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nـتُمْ = „vi“ (perfekt)\nـنِى = zamjenica „mene“, „me“\nPerfekt (prošlo vrijeme)\nIspred zamjenice dodaje se و (تُمُو).",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nـنِى = zamjenica 1. lica jednine („mene“, „me“)\nPerfekt (prošlo vrijeme)\nIspred zamjenice dodaje se و (تُمُو).",
       "lemma": "بُشِّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -369,7 +369,7 @@
       "translation_en": "Do you give me glad tidings"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "بُشِّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -378,7 +378,7 @@
       "translation_en": "you give glad tidings"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nـكَ = zamjenica „tebe“, „tvoj“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nPerfekt (prošlo vrijeme)",
       "lemma": "بُشِّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -387,7 +387,7 @@
       "translation_en": "We give you glad tidings"
     },
     {
-      "description_bh": "Pasiv, perfekt (prošlo vrijeme)\n16:58, 43:17: javljeno mu je da mu se rodila kći.",
+      "description_bh": "Pasiv, perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n16:58, 43:17: javljeno mu je da mu se rodila kći.",
       "lemma": "بُشِّرَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -405,7 +405,7 @@
       "translation_en": "a human being"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "بُشِّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -423,7 +423,7 @@
       "translation_en": "(as) a bearer of glad tidings"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "بُشِّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -441,7 +441,7 @@
       "translation_en": "human being"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nKonjunktiv (mensub)",
+      "description_bh": "لِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "بُشِّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -459,7 +459,7 @@
       "translation_en": "for any man"
     },
     {
-      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـَيْنِ = dvojina (akuzativ / genitiv)",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـَيْنِ = nastavak za dvojinu (akuzativ / genitiv)",
       "lemma": "بَشَر",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -468,7 +468,7 @@
       "translation_en": "(in) two men"
     },
     {
-      "description_bh": "مُـ = prefiks participa\nـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru), neodređeno (tanvin)",
+      "description_bh": "مُـ = prefiks participa\nـَات = nastavak za množinu ženskog roda\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru), neodređeno (tanvin)",
       "lemma": "مُبَشِّرَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -477,7 +477,7 @@
       "translation_en": "(as) bearers of glad tidings"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperativ (zapovijed)\n31:7, 45:8: ironično – „bolnom patnjom“.",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)\n31:7, 45:8: ironično – „bolnom patnjom“.",
       "lemma": "بُشِّرَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -495,7 +495,7 @@
       "translation_en": "and a bearer of glad tidings"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = „mi“ (perfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "بُشِّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -504,7 +504,7 @@
       "translation_en": "So We gave him the glad tidings"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "بُشِّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -522,7 +522,7 @@
       "translation_en": "(are) glad tidings"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "بُشِّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -531,7 +531,7 @@
       "translation_en": "So give glad tidings"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "أَبْشِرُ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -540,7 +540,7 @@
       "translation_en": "but receive the glad tidings"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "بُشِّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -549,7 +549,7 @@
       "translation_en": "Allah gives glad tidings"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُو = nastavak za 3. lice množine muškog roda („oni“); alif se izostavlja ispred zamjenice\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "بُشِّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -567,7 +567,7 @@
       "translation_en": "Is (it) a human being"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)",
       "lemma": "بُشْرَى",
       "occurrences": 1,
       "part_of_speech": "N",

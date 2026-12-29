@@ -55,7 +55,7 @@
       "translation_en": "your Lord"
     },
     {
-      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nNominativ",
+      "description_bh": "ـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nNominativ",
       "lemma": "رَبّ",
       "occurrences": 38,
       "part_of_speech": "N",
@@ -73,7 +73,7 @@
       "translation_en": "his Lord"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)",
       "lemma": "رَبّ",
       "occurrences": 47,
       "part_of_speech": "N",
@@ -82,7 +82,7 @@
       "translation_en": "their Lord"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)",
       "lemma": "رَبّ",
       "occurrences": 20,
       "part_of_speech": "N",
@@ -91,7 +91,7 @@
       "translation_en": "your Lord"
     },
     {
-      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nAkuzativ; iza إِنَّ prevodi se „Gospodar tvoj“.",
+      "description_bh": "ـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nAkuzativ; iza إِنَّ prevodi se „Gospodar tvoj“.",
       "lemma": "رَبّ",
       "occurrences": 52,
       "part_of_speech": "N",
@@ -100,7 +100,7 @@
       "translation_en": "(to) your Lord"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)",
       "lemma": "رَبّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -109,7 +109,7 @@
       "translation_en": "your Lord"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)",
       "lemma": "رَبّ",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -226,7 +226,7 @@
       "translation_en": "your Lord"
     },
     {
-      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nDozivanje bez يَا: رَبَّ je u akuzativu jer je u genitivnoj vezi sa zamjenicom نَا.",
+      "description_bh": "ـنَا = zamjenica 1. lica množine („nas“, „naš“)\nDozivanje bez يَا: رَبَّ je u akuzativu jer je u genitivnoj vezi sa zamjenicom نَا.",
       "lemma": "رَبّ",
       "occurrences": 26,
       "part_of_speech": "N",
@@ -235,7 +235,7 @@
       "translation_en": "Our Lord"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv (kesra).",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv (kesra).",
       "lemma": "رَبّ",
       "occurrences": 4,
       "part_of_speech": "N",
@@ -244,7 +244,7 @@
       "translation_en": "his Lord"
     },
     {
-      "description_bh": "ـِى = zamjenica „moj“",
+      "description_bh": "ـِى = zamjenica 1. lica jednine („moj“)",
       "lemma": "رَبّ",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -253,7 +253,7 @@
       "translation_en": "My Lord"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nAkuzativ",
       "lemma": "رَبّ",
       "occurrences": 11,
       "part_of_speech": "N",
@@ -262,7 +262,7 @@
       "translation_en": "his Lord"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nAkuzativ",
       "lemma": "رَبّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -271,7 +271,7 @@
       "translation_en": "his Lord"
     },
     {
-      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nGenitiv (kesra). Uporedi: رَبُّنَا = nominativ, رَبَّنَا = akuzativ / dozivanje.",
+      "description_bh": "ـنَا = zamjenica 1. lica množine („nas“, „naš“)\nGenitiv (kesra). Uporedi: رَبُّنَا = nominativ, رَبَّنَا = akuzativ / dozivanje.",
       "lemma": "رَبّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -280,7 +280,7 @@
       "translation_en": "our Lord"
     },
     {
-      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nNominativ",
+      "description_bh": "ـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nNominativ",
       "lemma": "رَبّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -289,7 +289,7 @@
       "translation_en": "her Lord"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nAkuzativ",
       "lemma": "رَبّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -316,7 +316,7 @@
       "translation_en": "to your Lord"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nGenitiv",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nGenitiv",
       "lemma": "رَبّ",
       "occurrences": 7,
       "part_of_speech": "N",
@@ -325,7 +325,7 @@
       "translation_en": "your Lord"
     },
     {
-      "description_bh": "ـِى = zamjenica „moj“\nUz ovu zamjenicu padež se ne vidi.",
+      "description_bh": "ـِى = zamjenica 1. lica jednine („moj“)\nUz ovu zamjenicu padež se ne vidi.",
       "lemma": "رَبّ",
       "occurrences": 61,
       "part_of_speech": "N",
@@ -379,7 +379,7 @@
       "translation_en": "(as) lords"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nNominativ",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nNominativ",
       "lemma": "رَبّ",
       "occurrences": 5,
       "part_of_speech": "N",
@@ -397,7 +397,7 @@
       "translation_en": "(were) religious scholars"
     },
     {
-      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nDozivanje bez يَا: رَبَّ je u akuzativu jer je u genitivnoj vezi sa zamjenicom نَا.",
+      "description_bh": "ـنَا = zamjenica 1. lica množine („nas“, „naš“)\nDozivanje bez يَا: رَبَّ je u akuzativu jer je u genitivnoj vezi sa zamjenicom نَا.",
       "lemma": "رَبّ",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -415,7 +415,7 @@
       "translation_en": "in your Lord"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nNominativ",
       "lemma": "رَبّ",
       "occurrences": 7,
       "part_of_speech": "N",
@@ -442,7 +442,7 @@
       "translation_en": "their Lord"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـكُمْ = zamjenica „vas“, „vaš“\nNominativ",
+      "description_bh": "وَ = veznik „i“ / „a“\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nNominativ",
       "lemma": "رَبائِب",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -460,7 +460,7 @@
       "translation_en": "by your Lord"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـكَ = zamjenica „tebe“, „tvoj“\nNominativ",
+      "description_bh": "وَ = veznik „i“ / „a“\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nNominativ",
       "lemma": "رَبّ",
       "occurrences": 9,
       "part_of_speech": "N",
@@ -478,7 +478,7 @@
       "translation_en": "(the) Lord"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـُونَ = nastavak muške množine\nNominativ",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "رَبّانِيِّن",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -487,7 +487,7 @@
       "translation_en": "and the Rabbis"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak muške množine\nNominativ",
+      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "رَبّانِيِّن",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -496,7 +496,7 @@
       "translation_en": "the Rabbis"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـكُمْ = zamjenica „vas“, „vaš“\nAkuzativ",
+      "description_bh": "وَ = veznik „i“ / „a“\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nAkuzativ",
       "lemma": "رَبّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -505,7 +505,7 @@
       "translation_en": "and your Lord"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـكُمْ = zamjenica „vas“, „vaš“\nAkuzativ",
+      "description_bh": "وَ = veznik „i“ / „a“\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nAkuzativ",
       "lemma": "رَبّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -523,7 +523,7 @@
       "translation_en": "in their Lord"
     },
     {
-      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nGenitiv",
+      "description_bh": "ـنَا = zamjenica 1. lica množine („nas“, „naš“)\nGenitiv",
       "lemma": "رَبّ",
       "occurrences": 11,
       "part_of_speech": "N",
@@ -532,7 +532,7 @@
       "translation_en": "our Lord"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "رَبّ",
       "occurrences": 4,
       "part_of_speech": "N",
@@ -541,7 +541,7 @@
       "translation_en": "their Lord"
     },
     {
-      "description_bh": "وَ = čestica zakletve („tako mi“)\nـنَا = zamjenica „nas“, „naš“\nGenitiv",
+      "description_bh": "وَ = čestica zakletve („tako mi“)\nـنَا = zamjenica 1. lica množine („nas“, „naš“)\nGenitiv",
       "lemma": "رَبّ",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -550,7 +550,7 @@
       "translation_en": "by our Lord"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "رَبّ",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -559,7 +559,7 @@
       "translation_en": "his Lord"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "رَبّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -568,7 +568,7 @@
       "translation_en": "their Lord"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nAkuzativ",
       "lemma": "رَبّ",
       "occurrences": 8,
       "part_of_speech": "N",
@@ -577,7 +577,7 @@
       "translation_en": "their Lord"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nNominativ",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nNominativ",
       "lemma": "رَبّ",
       "occurrences": 18,
       "part_of_speech": "N",
@@ -586,7 +586,7 @@
       "translation_en": "your Lord"
     },
     {
-      "description_bh": "ـِى = zamjenica „moj“",
+      "description_bh": "ـِى = zamjenica 1. lica jednine („moj“)",
       "lemma": "رَبّ",
       "occurrences": 5,
       "part_of_speech": "N",
@@ -595,7 +595,7 @@
       "translation_en": "my Lord"
     },
     {
-      "description_bh": "ـِى = zamjenica „moj“",
+      "description_bh": "ـِى = zamjenica 1. lica jednine („moj“)",
       "lemma": "رَبّ",
       "occurrences": 4,
       "part_of_speech": "N",
@@ -604,7 +604,7 @@
       "translation_en": "(is) my Lord"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nNominativ",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nNominativ",
       "lemma": "رَبّ",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -613,7 +613,7 @@
       "translation_en": "your Lord"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "رَبّ",
       "occurrences": 5,
       "part_of_speech": "N",
@@ -631,7 +631,7 @@
       "translation_en": "(of) your Lord"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "رَبّ",
       "occurrences": 4,
       "part_of_speech": "N",
@@ -640,7 +640,7 @@
       "translation_en": "their Lord"
     },
     {
-      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nNominativ",
+      "description_bh": "ـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nNominativ",
       "lemma": "رَبّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -649,7 +649,7 @@
       "translation_en": "your Lord"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nNominativ",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nNominativ",
       "lemma": "رَبّ",
       "occurrences": 4,
       "part_of_speech": "N",
@@ -658,7 +658,7 @@
       "translation_en": "Your Lord"
     },
     {
-      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nGenitiv",
+      "description_bh": "ـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nGenitiv",
       "lemma": "رَبّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -667,7 +667,7 @@
       "translation_en": "(of) your Lord"
     },
     {
-      "description_bh": "ـِى = zamjenica „moj“",
+      "description_bh": "ـِى = zamjenica 1. lica jednine („moj“)",
       "lemma": "رَبّ",
       "occurrences": 11,
       "part_of_speech": "N",
@@ -694,7 +694,7 @@
       "translation_en": "(is) the Lord"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nGenitiv",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nGenitiv",
       "lemma": "رَبّ",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -730,7 +730,7 @@
       "translation_en": "your Lord"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "رَبّ",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -748,7 +748,7 @@
       "translation_en": "(the) Lord"
     },
     {
-      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nNominativ",
+      "description_bh": "ـنَا = zamjenica 1. lica množine („nas“, „naš“)\nNominativ",
       "lemma": "رَبّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -811,7 +811,7 @@
       "translation_en": "their Lord"
     },
     {
-      "description_bh": "ـِى = zamjenica „moj“",
+      "description_bh": "ـِى = zamjenica 1. lica jednine („moj“)",
       "lemma": "رَبّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -820,7 +820,7 @@
       "translation_en": "my Lord"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nNominativ",
       "lemma": "رَبّ",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -829,7 +829,7 @@
       "translation_en": "Their Lord gives them glad tidings"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "رَبّ",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -838,7 +838,7 @@
       "translation_en": "his Lord"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nNominativ",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nNominativ",
       "lemma": "رَبّ",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -847,7 +847,7 @@
       "translation_en": "your Lord"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـِى = zamjenica „moj“",
+      "description_bh": "وَ = veznik „i“ / „a“\nـِى = zamjenica 1. lica jednine („moj“)",
       "lemma": "رَبّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -856,7 +856,7 @@
       "translation_en": "by my Lord"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nAkuzativ",
       "lemma": "رَبّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -865,7 +865,7 @@
       "translation_en": "(to) his Lord"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـكُمْ = zamjenica „vas“, „vaš“\nGenitiv",
+      "description_bh": "وَ = veznik „i“ / „a“\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nGenitiv",
       "lemma": "رَبّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -874,7 +874,7 @@
       "translation_en": "and your Lord"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nAkuzativ",
       "lemma": "رَبّ",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -883,7 +883,7 @@
       "translation_en": "their Lord"
     },
     {
-      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nGenitiv",
+      "description_bh": "ـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nGenitiv",
       "lemma": "رَبّ",
       "occurrences": 7,
       "part_of_speech": "N",
@@ -892,7 +892,7 @@
       "translation_en": "(of) your Lord"
     },
     {
-      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nNominativ",
+      "description_bh": "ـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nNominativ",
       "lemma": "رَبّ",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -901,7 +901,7 @@
       "translation_en": "what your Lord wills"
     },
     {
-      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nNominativ",
+      "description_bh": "ـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nNominativ",
       "lemma": "رَبّ",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -910,7 +910,7 @@
       "translation_en": "what your Lord wills "
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "رَبّ",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -919,7 +919,7 @@
       "translation_en": "(of) his Lord"
     },
     {
-      "description_bh": "ـِى = zamjenica „moj“",
+      "description_bh": "ـِى = zamjenica 1. lica jednine („moj“)",
       "lemma": "رَبّ",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -937,7 +937,7 @@
       "translation_en": "Are lords"
     },
     {
-      "description_bh": "ـِى = zamjenica „moj“",
+      "description_bh": "ـِى = zamjenica 1. lica jednine („moj“)",
       "lemma": "رَبّ",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -955,7 +955,7 @@
       "translation_en": "My Lord"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "رَبّ",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -964,7 +964,7 @@
       "translation_en": "in their Lord"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "رَبّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -982,7 +982,7 @@
       "translation_en": "(is) the Lord"
     },
     {
-      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "رَبّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -991,7 +991,7 @@
       "translation_en": "to their Lord"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "رَبّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1000,7 +1000,7 @@
       "translation_en": "his Lord"
     },
     {
-      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nGenitiv",
+      "description_bh": "ـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nGenitiv",
       "lemma": "رَبّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1009,7 +1009,7 @@
       "translation_en": "of its Lord"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nوَ = čestica zakletve („tako mi“)\nـكَ = zamjenica „tebe“, „tvoj“\nGenitiv",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nوَ = čestica zakletve („tako mi“)\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nGenitiv",
       "lemma": "رَبّ",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -1018,7 +1018,7 @@
       "translation_en": "So by your Lord"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nNominativ",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nNominativ",
       "lemma": "رَبّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1027,7 +1027,7 @@
       "translation_en": "has your Lord sent down"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nNominativ",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nNominativ",
       "lemma": "رَبّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1036,7 +1036,7 @@
       "translation_en": "has your Lord sent down"
     },
     {
-      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nGenitiv",
+      "description_bh": "ـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nGenitiv",
       "lemma": "رَبّ",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -1054,7 +1054,7 @@
       "translation_en": "(of) your Lord"
     },
     {
-      "description_bh": "بِـ = prijedlog; u وَكَفَىٰ بِرَبِّكَ samo pojačava i ne prevodi se\nـكَ = zamjenica „tebe“, „tvoj“\nGenitiv (iza prijedloga)",
+      "description_bh": "بِـ = prijedlog; u وَكَفَىٰ بِرَبِّكَ samo pojačava i ne prevodi se\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nGenitiv (iza prijedloga)",
       "lemma": "رَبّ",
       "occurrences": 5,
       "part_of_speech": "N",
@@ -1072,7 +1072,7 @@
       "translation_en": "to his Lord"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "رَبّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1081,7 +1081,7 @@
       "translation_en": "their Lord"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nNominativ",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nNominativ",
       "lemma": "رَبّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1090,7 +1090,7 @@
       "translation_en": "Your Lord"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـكُمْ = zamjenica „vas“, „vaš“\nNominativ",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nNominativ",
       "lemma": "رَبّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1099,7 +1099,7 @@
       "translation_en": "but your Lord"
     },
     {
-      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nGenitiv",
+      "description_bh": "ـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nGenitiv",
       "lemma": "رَبّ",
       "occurrences": 5,
       "part_of_speech": "N",
@@ -1108,7 +1108,7 @@
       "translation_en": "your Lord"
     },
     {
-      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nGenitiv\nDozivanje: „Gospodaru naš“.",
+      "description_bh": "ـنَا = zamjenica 1. lica množine („nas“, „naš“)\nGenitiv\nDozivanje: „Gospodaru naš“.",
       "lemma": "رَبّ",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -1117,7 +1117,7 @@
       "translation_en": "our Lord"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nNominativ",
       "lemma": "رَبّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1126,7 +1126,7 @@
       "translation_en": "Their Lord"
     },
     {
-      "description_bh": "ـِى = zamjenica „moj“",
+      "description_bh": "ـِى = zamjenica 1. lica jednine („moj“)",
       "lemma": "رَبّ",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -1135,7 +1135,7 @@
       "translation_en": "My Lord"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـِى = zamjenica „moj“\nUz أَشْرَكَ: „pripisivati nekoga Gospodaru kao druga“.",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـِى = zamjenica 1. lica jednine („moj“)\nUz أَشْرَكَ: „pripisivati nekoga Gospodaru kao druga“.",
       "lemma": "رَبّ",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -1144,7 +1144,7 @@
       "translation_en": "with my Lord"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "رَبّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1162,7 +1162,7 @@
       "translation_en": "their Lord"
     },
     {
-      "description_bh": "ـِى = zamjenica „moj“",
+      "description_bh": "ـِى = zamjenica 1. lica jednine („moj“)",
       "lemma": "رَبّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1189,7 +1189,7 @@
       "translation_en": "(is) your Lord"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـنَا = zamjenica „nas“, „naš“\nGenitiv",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـنَا = zamjenica 1. lica množine („nas“, „naš“)\nGenitiv",
       "lemma": "رَبّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1198,7 +1198,7 @@
       "translation_en": "in our Lord"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "رَبّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1207,7 +1207,7 @@
       "translation_en": "his Lord"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "رَبّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1216,7 +1216,7 @@
       "translation_en": "their Lord"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nAkuzativ",
       "lemma": "رَبّ",
       "occurrences": 4,
       "part_of_speech": "N",
@@ -1225,7 +1225,7 @@
       "translation_en": "(to) his Lord"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = zamjenica „nas“, „naš“\nNominativ",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = zamjenica 1. lica množine („nas“, „naš“)\nNominativ",
       "lemma": "رَبّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1234,7 +1234,7 @@
       "translation_en": "And our Lord"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nAkuzativ",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nAkuzativ",
       "lemma": "رَبّ",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -1243,7 +1243,7 @@
       "translation_en": "your Lord"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "رَبّ",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -1261,7 +1261,7 @@
       "translation_en": "and (the) Lord"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "رَبّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1270,7 +1270,7 @@
       "translation_en": "his Lord"
     },
     {
-      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nAkuzativ",
+      "description_bh": "ـنَا = zamjenica 1. lica množine („nas“, „naš“)\nAkuzativ",
       "lemma": "رَبّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1288,7 +1288,7 @@
       "translation_en": "O my Lord"
     },
     {
-      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nGenitiv",
+      "description_bh": "ـنَا = zamjenica 1. lica množine („nas“, „naš“)\nGenitiv",
       "lemma": "رَبّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1297,7 +1297,7 @@
       "translation_en": "our Lord"
     },
     {
-      "description_bh": "وَ = čestica zakletve („tako mi“)\nـِى = zamjenica „moj“",
+      "description_bh": "وَ = čestica zakletve („tako mi“)\nـِى = zamjenica 1. lica jednine („moj“)",
       "lemma": "رَبّ",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -1324,7 +1324,7 @@
       "translation_en": "a Lord"
     },
     {
-      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nGenitiv",
+      "description_bh": "ـنَا = zamjenica 1. lica množine („nas“, „naš“)\nGenitiv",
       "lemma": "رَبّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1351,7 +1351,7 @@
       "translation_en": "Does your Lord"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nGenitiv",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nGenitiv",
       "lemma": "رَبّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1369,7 +1369,7 @@
       "translation_en": "(of) its Lord"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nAkuzativ",
       "lemma": "رَبّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1387,7 +1387,7 @@
       "translation_en": "in my Lord"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـكُمْ = zamjenica „vas“, „vaš“\nGenitiv",
+      "description_bh": "وَ = veznik „i“ / „a“\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nGenitiv",
       "lemma": "رَبّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1396,7 +1396,7 @@
       "translation_en": "and your Lord"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـكُمْ = zamjenica „vas“, „vaš“\nNominativ",
+      "description_bh": "وَ = veznik „i“ / „a“\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nNominativ",
       "lemma": "رَبّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1414,7 +1414,7 @@
       "translation_en": "to your Lord"
     },
     {
-      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nAkuzativ\nDozivanje: „Gospodaru naš“.",
+      "description_bh": "ـنَا = zamjenica 1. lica množine („nas“, „naš“)\nAkuzativ\nDozivanje: „Gospodaru naš“.",
       "lemma": "رَبّ",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -1423,7 +1423,7 @@
       "translation_en": "Our Lord"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـكُمْ = zamjenica „vas“, „vaš“\nGenitiv",
+      "description_bh": "وَ = veznik „i“ / „a“\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nGenitiv",
       "lemma": "رَبّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1441,7 +1441,7 @@
       "translation_en": "and (the) Lord"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "رَبّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1450,7 +1450,7 @@
       "translation_en": "their Lord"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "رَبّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1459,7 +1459,7 @@
       "translation_en": "their Lord"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nNominativ",
       "lemma": "رَبّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1486,7 +1486,7 @@
       "translation_en": "your Lord"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "رَبّ",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -1495,7 +1495,7 @@
       "translation_en": "(of) his Lord"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "رَبّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1513,7 +1513,7 @@
       "translation_en": "(of) your Lord"
     },
     {
-      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nAkuzativ",
+      "description_bh": "ـنَا = zamjenica 1. lica množine („nas“, „naš“)\nAkuzativ",
       "lemma": "رَبّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1522,7 +1522,7 @@
       "translation_en": "our Lord"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nAkuzativ",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nAkuzativ",
       "lemma": "رَبّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1531,7 +1531,7 @@
       "translation_en": "your Lord"
     },
     {
-      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nNominativ",
+      "description_bh": "ـنَا = zamjenica 1. lica množine („nas“, „naš“)\nNominativ",
       "lemma": "رَبّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1540,7 +1540,7 @@
       "translation_en": "our Lord"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـنَا = zamjenica „nas“, „naš“\nUz أَشْرَكَ: „pripisivati nekoga Gospodaru kao druga“.",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـنَا = zamjenica 1. lica množine („nas“, „naš“)\nUz أَشْرَكَ: „pripisivati nekoga Gospodaru kao druga“.",
       "lemma": "رَبّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1549,7 +1549,7 @@
       "translation_en": "with our Lord"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "رَبّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1558,7 +1558,7 @@
       "translation_en": "in his Lord"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـكَ = zamjenica „tebe“, „tvoj“\nAkuzativ",
+      "description_bh": "وَ = veznik „i“ / „a“\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nAkuzativ",
       "lemma": "رَبّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1567,7 +1567,7 @@
       "translation_en": "And your Lord"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nلِ = prijedlog „za“, „radi“, „pripada“\nـكَ = zamjenica „tebe“, „tvoj“\nGenitiv",
+      "description_bh": "وَ = veznik „i“ / „a“\nلِ = prijedlog „za“, „radi“, „pripada“\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nGenitiv",
       "lemma": "رَبّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1576,7 +1576,7 @@
       "translation_en": "And for your Lord"
     },
     {
-      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nGenitiv",
+      "description_bh": "ـنَا = zamjenica 1. lica množine („nas“, „naš“)\nGenitiv",
       "lemma": "رَبّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1594,7 +1594,7 @@
       "translation_en": "to its Lord"
     },
     {
-      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـكَ = zamjenica „tebe“, „tvoj“\nGenitiv",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nGenitiv",
       "lemma": "رَبّ",
       "occurrences": 1,
       "part_of_speech": "N",

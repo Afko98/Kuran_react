@@ -73,7 +73,7 @@
   "translation_en": "",
   "words": [
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nUz لَا: „ne ustručava se, ne stidi se“.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)\nUz لَا: „ne ustručava se, ne stidi se“.",
       "lemma": "يَسْتَحْىِۦ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -82,7 +82,7 @@
       "translation_en": "ashamed"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَحْيا",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -91,7 +91,7 @@
       "translation_en": "then He gave you life"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَحْيا",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -100,7 +100,7 @@
       "translation_en": "He will give you life"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يَسْتَحْىِۦ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -109,7 +109,7 @@
       "translation_en": "and letting live"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَحْيا",
       "occurrences": 6,
       "part_of_speech": "V",
@@ -154,7 +154,7 @@
       "translation_en": "(they are) alive"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَحْيا",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -181,7 +181,7 @@
       "translation_en": "(is) the life"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَحْيا",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -199,7 +199,7 @@
       "translation_en": "the Ever-Living"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَحْيا",
       "occurrences": 10,
       "part_of_speech": "V",
@@ -217,7 +217,7 @@
       "translation_en": "give life"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَحْيا",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -271,7 +271,7 @@
       "translation_en": "They are alive"
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme), pasiv\nPerfekt se uz إِذَا prevodi prezentom.",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme), pasiv\nPerfekt se uz إِذَا prevodi prezentom.",
       "lemma": "حَيَّ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -289,7 +289,7 @@
       "translation_en": "with a greeting"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "حَيَّ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -298,7 +298,7 @@
       "translation_en": "then greet"
     },
     {
-      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)\nZamjenica se odnosi na osobu (نَفْس), imenicu ženskog roda (5:32).",
+      "description_bh": "ـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nZamjenica se odnosi na osobu (نَفْس), imenicu ženskog roda (5:32).",
       "lemma": "أَحْيا",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -307,7 +307,7 @@
       "translation_en": "saves it"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَحْيا",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -316,7 +316,7 @@
       "translation_en": "he has saved"
     },
     {
-      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nNominativ",
+      "description_bh": "ـنَا = zamjenica 1. lica množine („nas“, „naš“)\nNominativ",
       "lemma": "حَياة",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -343,7 +343,7 @@
       "translation_en": "the living"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = „mi“ (perfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَحْيا",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -352,7 +352,7 @@
       "translation_en": "and We gave him life"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـِى = zamjenica „moj“",
+      "description_bh": "وَ = veznik „i“ / „a“\nـِى = zamjenica 1. lica jednine („moj“)",
       "lemma": "مَحْيا",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -361,7 +361,7 @@
       "translation_en": "and my living"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "حَىَّ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -379,7 +379,7 @@
       "translation_en": "and we will let live"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَحْيا",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -388,7 +388,7 @@
       "translation_en": "gives you life"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
       "lemma": "حَىَّ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -397,7 +397,7 @@
       "translation_en": "and (might) live"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "حَىَّ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -415,7 +415,7 @@
       "translation_en": "with the life"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nNominativ",
       "lemma": "تَحِيَّة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -433,7 +433,7 @@
       "translation_en": "the living"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nNominativ",
       "lemma": "تَحِيَّة",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -460,7 +460,7 @@
       "translation_en": "not alive"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nلَ = čestica potvrde („zaista“, „sigurno“)\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperfekt (sadašnje / buduće vrijeme)\nNastavak نَّ pojačava tvrdnju.",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nلَ = čestica potvrde („zaista“, „sigurno“)\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperfekt (sadašnje / buduće vrijeme)\nNastavak نَّ pojačava tvrdnju.",
       "lemma": "أَحْيا",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -523,7 +523,7 @@
       "translation_en": "(was) a snake"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nUz وَلَا: „i neće živjeti“.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)\nUz وَلَا: „i neće živjeti“.",
       "lemma": "حَىَّ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -550,7 +550,7 @@
       "translation_en": "living thing"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَحْيا",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -559,7 +559,7 @@
       "translation_en": "gave you life"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَحْيا",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -595,7 +595,7 @@
       "translation_en": "That We may give life"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nZamjenica „me“ skraćena je na نِ.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)\nZamjenica „me“ skraćena je na نِ.",
       "lemma": "أَحْيا",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -604,7 +604,7 @@
       "translation_en": "he will give me life"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يَسْتَحْىِۦ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -631,7 +631,7 @@
       "translation_en": "(is) the life"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَحْيا",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -640,7 +640,7 @@
       "translation_en": "and He gives life"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَحْيا",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -658,7 +658,7 @@
       "translation_en": "surely He (will) give life"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يَسْتَحْىِۦ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -667,7 +667,7 @@
       "translation_en": "and he is shy"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nUz لَا: „ne ustručava se, ne stidi se“.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)\nUz لَا: „ne ustručava se, ne stidi se“.",
       "lemma": "يَسْتَحْىِۦ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -676,7 +676,7 @@
       "translation_en": "is not shy"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "أَحْيا",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -703,7 +703,7 @@
       "translation_en": "[We] give life"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَحْيا",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -712,7 +712,7 @@
       "translation_en": "We give it life"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)\nZamjenica se odnosi na kosti (عِظَام).",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)\nZamjenica se odnosi na kosti (عِظَام).",
       "lemma": "أَحْيا",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -721,7 +721,7 @@
       "translation_en": "He will give them life"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـتَ = „ti“ (m. r., perfekt)\nـنَا = zamjenica „nas“, „naš“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـتَ = nastavak za 2. lice jednine muškog roda („ti“), perfekt\nـنَا = zamjenica 1. lica množine („nas“, „naš“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَحْيا",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -730,7 +730,7 @@
       "translation_en": "and You gave us life"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "يَسْتَحْىِۦ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -739,7 +739,7 @@
       "translation_en": "and let live"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nNominativ",
       "lemma": "مَحْيا",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -748,7 +748,7 @@
       "translation_en": "(in) their life"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nGenitiv",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nGenitiv",
       "lemma": "حَياة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -757,7 +757,7 @@
       "translation_en": "your life"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)\nUz أَن: „da oživi“.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)\nUz أَن: „da oživi“.",
       "lemma": "أَحْيا",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -766,7 +766,7 @@
       "translation_en": "to give life"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "أَحْيا",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -775,7 +775,7 @@
       "translation_en": "and We give life"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَحْيا",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -784,7 +784,7 @@
       "translation_en": "and gives life"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nـكَ = zamjenica „tebe“, „tvoj“\nPerfekt (prošlo vrijeme)\nPerfekt se uz إِذَا prevodi prezentom.",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nPerfekt (prošlo vrijeme)\nPerfekt se uz إِذَا prevodi prezentom.",
       "lemma": "حَيَّ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -793,7 +793,7 @@
       "translation_en": "they greet you"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـكَ = zamjenica „tebe“, „tvoj“\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nUz لَمْ: „nije te pozdravio“.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nUz لَمْ: „nije te pozdravio“.",
       "lemma": "حَيَّ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -820,7 +820,7 @@
       "translation_en": "(For the) living"
     },
     {
-      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـِى = zamjenica „moj“",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـِى = zamjenica 1. lica jednine („moj“)",
       "lemma": "حَياة",
       "occurrences": 1,
       "part_of_speech": "N",

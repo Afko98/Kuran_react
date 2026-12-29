@@ -83,7 +83,7 @@
   "translation_en": "",
   "words": [
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "آمَنَ",
       "occurrences": 86,
       "part_of_speech": "V",
@@ -92,7 +92,7 @@
       "translation_en": "believe"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "آمَنَ",
       "occurrences": 30,
       "part_of_speech": "V",
@@ -101,7 +101,7 @@
       "translation_en": "We believed"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـِينَ = muška množina (akuzativ / genitiv)\nبِـ uz negaciju (وَمَا هُم بِمُؤْمِنِينَ) pojačava značenje i ne prevodi se.",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nبِـ uz negaciju (وَمَا هُم بِمُؤْمِنِينَ) pojačava značenje i ne prevodi se.",
       "lemma": "مُؤْمِن",
       "occurrences": 6,
       "part_of_speech": "N",
@@ -110,7 +110,7 @@
       "translation_en": "(are) believers (at all)"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "آمَنَ",
       "occurrences": 206,
       "part_of_speech": "V",
@@ -119,7 +119,7 @@
       "translation_en": "believe[d]"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "ـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "آمَنَ",
       "occurrences": 10,
       "part_of_speech": "V",
@@ -128,7 +128,7 @@
       "translation_en": "Believe"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "آمَنَ",
       "occurrences": 25,
       "part_of_speech": "V",
@@ -146,7 +146,7 @@
       "translation_en": "Should we believe"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "آمَنَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -164,7 +164,7 @@
       "translation_en": "(will) we believe"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nKonjunktiv (mensub)",
       "lemma": "آمَنَ",
       "occurrences": 9,
       "part_of_speech": "V",
@@ -173,7 +173,7 @@
       "translation_en": "they will believe"
     },
     {
-      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nفَ = veznik „pa“ / „zato“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nفَ = veznik „pa“ / „zato“\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "آمَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -191,7 +191,7 @@
       "translation_en": "We believe"
     },
     {
-      "description_bh": "ـِينَ = muška množina (akuzativ / genitiv)\nNeodređeno (tanvin)",
+      "description_bh": "ـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nNeodređeno (tanvin)",
       "lemma": "مُؤْمِن",
       "occurrences": 24,
       "part_of_speech": "N",
@@ -200,7 +200,7 @@
       "translation_en": "believers"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nNominativ",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nNominativ",
       "lemma": "إِيمان",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -209,7 +209,7 @@
       "translation_en": "your faith"
     },
     {
-      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "مُؤْمِن",
       "occurrences": 7,
       "part_of_speech": "N",
@@ -227,7 +227,7 @@
       "translation_en": "with [the] faith"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nGenitiv",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nGenitiv",
       "lemma": "إِيمان",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -254,7 +254,7 @@
       "translation_en": "secure"
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "آمَنَ",
       "occurrences": 6,
       "part_of_speech": "V",
@@ -263,7 +263,7 @@
       "translation_en": "you have believed"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nAkuzativ",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nAkuzativ",
       "lemma": "إِيمان",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -272,7 +272,7 @@
       "translation_en": "your faith"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "آمَنَ",
       "occurrences": 39,
       "part_of_speech": "V",
@@ -281,7 +281,7 @@
       "translation_en": "believe[d]"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)",
+      "description_bh": "وَ = veznik „i“ / „a“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nJusiv (medžzum)",
       "lemma": "آمَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -290,7 +290,7 @@
       "translation_en": "and let them believe"
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "أَمِنَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -299,7 +299,7 @@
       "translation_en": "you are secure"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "آمَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -308,7 +308,7 @@
       "translation_en": "believe[d]"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)\nيُؤْمِنَّ: ـنَّ nastaje spajanjem glasa ن iz glagola i nastavka ženske množine („one povjeruju“).",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine ženskog roda („one“), imperfekt\nـنَّ = korijensko ن + ـنَ, nastavak za 3. lice množine ženskog roda („one“)\nJusiv (medžzum)\nيُؤْمِنَّ: ـنَّ nastaje spajanjem glasa ن iz glagola i nastavka ženske množine („one povjeruju“).",
       "lemma": "آمَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -326,7 +326,7 @@
       "translation_en": "(who is) believing"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nKonjunktiv (mensub)",
       "lemma": "آمَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -344,7 +344,7 @@
       "translation_en": "(who is) believing"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)",
+      "description_bh": "ٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "مُؤْمِن",
       "occurrences": 70,
       "part_of_speech": "N",
@@ -353,7 +353,7 @@
       "translation_en": "(to) the believers"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)\nيُؤْمِنَّ: ـنَّ nastaje spajanjem glasa ن iz glagola i nastavka ženske množine („one povjeruju“).",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine ženskog roda („one“), imperfekt\nـنَّ = korijensko ن + ـنَ, nastavak za 3. lice množine ženskog roda („one“)\nJusiv (medžzum)\nيُؤْمِنَّ: ـنَّ nastaje spajanjem glasa ن iz glagola i nastavka ženske množine („one povjeruju“).",
       "lemma": "آمَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -362,7 +362,7 @@
       "translation_en": "believe"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "آمَنَ",
       "occurrences": 18,
       "part_of_speech": "V",
@@ -371,7 +371,7 @@
       "translation_en": "believes"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nJusiv (medžzum)",
       "lemma": "آمَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -380,7 +380,7 @@
       "translation_en": "and believes"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nJusiv (medžzum)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nJusiv (medžzum)",
       "lemma": "آمَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -389,7 +389,7 @@
       "translation_en": "you believed"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَمِنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -398,7 +398,7 @@
       "translation_en": "entrusts"
     },
     {
-      "description_bh": "Pasiv, perfekt (prošlo vrijeme)",
+      "description_bh": "Pasiv, perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "اؤْتُمِنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -407,7 +407,7 @@
       "translation_en": "is entrusted"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nAkuzativ",
       "lemma": "أَمانَت",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -416,7 +416,7 @@
       "translation_en": "his trust"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـُونَ = nastavak muške množine\nNominativ",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "مُؤْمِن",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -425,7 +425,7 @@
       "translation_en": "and the believers"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak muške množine\nNominativ",
+      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "مُؤْمِن",
       "occurrences": 22,
       "part_of_speech": "N",
@@ -434,7 +434,7 @@
       "translation_en": "the believers"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)",
+      "description_bh": "ٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "مُؤْمِن",
       "occurrences": 4,
       "part_of_speech": "N",
@@ -443,7 +443,7 @@
       "translation_en": "the believers"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "آمَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -452,7 +452,7 @@
       "translation_en": "believe[d]"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nKonjunktiv (mensub)",
       "lemma": "آمَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -461,7 +461,7 @@
       "translation_en": "believe"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nJusiv (medžzum)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nJusiv (medžzum)",
       "lemma": "أَمِنَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -470,7 +470,7 @@
       "translation_en": "you entrust him"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُنَّ = pojačajni nun uz mušku množinu.",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُنَّ = pojačajni nun uz mušku množinu.",
       "lemma": "آمَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -479,7 +479,7 @@
       "translation_en": "you must believe"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "إِيمان",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -497,7 +497,7 @@
       "translation_en": "safe"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "آمَنَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -533,7 +533,7 @@
       "translation_en": "(in) faith"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "آمَنَ",
       "occurrences": 5,
       "part_of_speech": "V",
@@ -542,7 +542,7 @@
       "translation_en": "so believe"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nKonjunktiv (mensub)",
       "lemma": "آمَنَ",
       "occurrences": 6,
       "part_of_speech": "V",
@@ -569,7 +569,7 @@
       "translation_en": "to the faith"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "آمَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -578,7 +578,7 @@
       "translation_en": "so we have believed"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
+      "description_bh": "ٱلْ = određeni član\nـَات = nastavak za množinu ženskog roda\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
       "lemma": "مُؤْمِنَة",
       "occurrences": 4,
       "part_of_speech": "N",
@@ -587,7 +587,7 @@
       "translation_en": "[the] believing women"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
+      "description_bh": "ٱلْ = određeni član\nـَات = nastavak za množinu ženskog roda\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
       "lemma": "مُؤْمِنَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -596,7 +596,7 @@
       "translation_en": "(of) the believers"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـكُمْ = zamjenica „vas“, „vaš“\nGenitiv",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nGenitiv",
       "lemma": "إِيمان",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -605,7 +605,7 @@
       "translation_en": "about your faith"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
+      "description_bh": "ٱلْ = određeni član\nـَات = nastavak za množinu ženskog roda\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
       "lemma": "أَمانَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -614,7 +614,7 @@
       "translation_en": "the trusts"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "آمَنَ",
       "occurrences": 5,
       "part_of_speech": "V",
@@ -632,7 +632,7 @@
       "translation_en": "the security"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nـكُمْ = zamjenica „vas“, „vaš“\nKonjunktiv (mensub)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nKonjunktiv (mensub)",
       "lemma": "أَمِنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -641,7 +641,7 @@
       "translation_en": "they be secure from you"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nKonjunktiv (mensub)",
       "lemma": "أَمِنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -704,7 +704,7 @@
       "translation_en": "a believer"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)",
+      "description_bh": "ٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "مُؤْمِن",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -713,7 +713,7 @@
       "translation_en": "the believers"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "آمَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -722,7 +722,7 @@
       "translation_en": "and you believe"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـَنَّ = pojačajni nun („sigurno“).",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـَنَّ = pojačajni nun („sigurno“).",
       "lemma": "آمَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -731,7 +731,7 @@
       "translation_en": "surely he believes"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـُونَ = nastavak muške množine\nNominativ",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "مُؤْمِن",
       "occurrences": 4,
       "part_of_speech": "N",
@@ -740,7 +740,7 @@
       "translation_en": "and the believers"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "آمَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -749,7 +749,7 @@
       "translation_en": "and you believe"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nJusiv (medžzum)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nJusiv (medžzum)",
       "lemma": "آمَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -758,7 +758,7 @@
       "translation_en": "believe"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "مُؤْمِن",
       "occurrences": 6,
       "part_of_speech": "N",
@@ -767,7 +767,7 @@
       "translation_en": "(are) the believers"
     },
     {
-      "description_bh": "ـُونَ = nastavak muške množine\nNominativ",
+      "description_bh": "ـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "مُؤْمِن",
       "occurrences": 4,
       "part_of_speech": "N",
@@ -776,7 +776,7 @@
       "translation_en": "believers"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "آمَنَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -794,7 +794,7 @@
       "translation_en": "to security"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nAkuzativ",
       "lemma": "إِيمان",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -812,7 +812,7 @@
       "translation_en": "(is) the security"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُنَّ = pojačajni nun uz mušku množinu.",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُنَّ = pojačajni nun uz mušku množinu.",
       "lemma": "آمَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -821,7 +821,7 @@
       "translation_en": "they would surely believe"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nKonjunktiv (mensub)",
       "lemma": "آمَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -830,7 +830,7 @@
       "translation_en": "to believe"
     },
     {
-      "description_bh": "ـِينَ = muška množina (akuzativ / genitiv)\nNeodređeno (tanvin)",
+      "description_bh": "ـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nNeodređeno (tanvin)",
       "lemma": "مُؤْمِن",
       "occurrences": 8,
       "part_of_speech": "N",
@@ -839,7 +839,7 @@
       "translation_en": "believers"
     },
     {
-      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nNominativ",
+      "description_bh": "ـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nNominativ",
       "lemma": "إِيمان",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -848,7 +848,7 @@
       "translation_en": "its faith"
     },
     {
-      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "آمَنَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -857,7 +857,7 @@
       "translation_en": "believed"
     },
     {
-      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nGenitiv",
+      "description_bh": "ـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nGenitiv",
       "lemma": "إِيمان",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -875,7 +875,7 @@
       "translation_en": "trustworthy"
     },
     {
-      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nفَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nفَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَمِنَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -884,7 +884,7 @@
       "translation_en": "Then did feel secure"
     },
     {
-      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nوَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nوَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَمِنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -893,7 +893,7 @@
       "translation_en": "Or felt secure"
     },
     {
-      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nفَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nفَ = veznik „pa“ / „zato“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَمِنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -902,7 +902,7 @@
       "translation_en": "Then did they feel secure"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَمِنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -911,7 +911,7 @@
       "translation_en": "feel secure"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nKonjunktiv (mensub)",
       "lemma": "آمَنَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -929,7 +929,7 @@
       "translation_en": "surely, we will believe"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "آمَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -938,7 +938,7 @@
       "translation_en": "and believed"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "آمَنَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -947,7 +947,7 @@
       "translation_en": "believed"
     },
     {
-      "description_bh": "ـَات = ženski nastavak za množinu\nـكُمْ = zamjenica „vas“, „vaš“\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
+      "description_bh": "ـَات = nastavak za množinu ženskog roda\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
       "lemma": "أَمانَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -956,7 +956,7 @@
       "translation_en": "your trusts"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nبِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)",
+      "description_bh": "وَ = veznik „i“ / „a“\nبِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "مُؤْمِن",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -965,7 +965,7 @@
       "translation_en": "and with the believers"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nAkuzativ",
       "lemma": "مَأْمَن",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -992,7 +992,7 @@
       "translation_en": "[the] belief"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "آمَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1001,7 +1001,7 @@
       "translation_en": "and believes"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nGenitiv",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nGenitiv",
       "lemma": "إِيمان",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1010,7 +1010,7 @@
       "translation_en": "your belief"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـَات = ženski nastavak za množinu\nNominativ",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـَات = nastavak za množinu ženskog roda\nNominativ",
       "lemma": "مُؤْمِنَة",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -1019,7 +1019,7 @@
       "translation_en": "and the believing women"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـَات = nastavak za množinu ženskog roda\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
       "lemma": "مُؤْمِنَة",
       "occurrences": 7,
       "part_of_speech": "N",
@@ -1028,7 +1028,7 @@
       "translation_en": "and the believing women"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـُونَ = nastavak muške množine\nNominativ",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "مُؤْمِن",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1046,7 +1046,7 @@
       "translation_en": "(in) faith"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "إِيمان",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1055,7 +1055,7 @@
       "translation_en": "by their faith"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nKonjunktiv (mensub)",
       "lemma": "آمَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1064,7 +1064,7 @@
       "translation_en": "to believe"
     },
     {
-      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "مُؤْمِن",
       "occurrences": 7,
       "part_of_speech": "N",
@@ -1073,7 +1073,7 @@
       "translation_en": "for the believers"
     },
     {
-      "description_bh": "ـتُ = „ja“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتُ = nastavak za 1. lice jednine („ja“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "آمَنَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -1082,7 +1082,7 @@
       "translation_en": "I believe"
     },
     {
-      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nNominativ",
+      "description_bh": "ـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nNominativ",
       "lemma": "إِيمان",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1091,7 +1091,7 @@
       "translation_en": "its faith"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "آمَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1100,7 +1100,7 @@
       "translation_en": "surely, (would) have believed"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nKonjunktiv (mensub)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“) ili 3. lica jednine ženskog roda („ona“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "آمَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1109,7 +1109,7 @@
       "translation_en": "believe"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "آمَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1118,7 +1118,7 @@
       "translation_en": "believed"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "آمَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1127,7 +1127,7 @@
       "translation_en": "believe"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "آمَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1136,7 +1136,7 @@
       "translation_en": "believed"
     },
     {
-      "description_bh": "ـِينَ = muška množina (akuzativ / genitiv)\nNeodređeno (tanvin)",
+      "description_bh": "ـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nNeodređeno (tanvin)",
       "lemma": "مُؤْمِن",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1145,7 +1145,7 @@
       "translation_en": "believers"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـنَا = zamjenica „nas“, „naš“\nSpojeno od تَأْمَنُ + نَا, uz posebno učenje (išmām).",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nـنَا = zamjenica 1. lica množine („nas“, „naš“)\nSpojeno od تَأْمَنُ + نَا, uz posebno učenje (išmām).",
       "lemma": "أَمِنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1172,7 +1172,7 @@
       "translation_en": "(and) trusted"
     },
     {
-      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nـكُمْ = zamjenica „vas“, „vaš“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَمِنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1181,7 +1181,7 @@
       "translation_en": "I entrust you"
     },
     {
-      "description_bh": "ـتُ = „ja“ (perfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتُ = nastavak za 1. lice jednine („ja“), perfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَمِنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1190,7 +1190,7 @@
       "translation_en": "I entrusted you"
     },
     {
-      "description_bh": "ـِينَ = muška množina (akuzativ / genitiv)\nNeodređeno (tanvin)",
+      "description_bh": "ـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nNeodređeno (tanvin)",
       "lemma": "آمِن",
       "occurrences": 7,
       "part_of_speech": "N",
@@ -1199,7 +1199,7 @@
       "translation_en": "safe"
     },
     {
-      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nفَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nفَ = veznik „pa“ / „zato“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَمِنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1208,7 +1208,7 @@
       "translation_en": "Do they then feel secure"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nلِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)",
+      "description_bh": "وَ = veznik „i“ / „a“\nلِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "مُؤْمِن",
       "occurrences": 4,
       "part_of_speech": "N",
@@ -1217,7 +1217,7 @@
       "translation_en": "and the believers"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "إِيمان",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1235,7 +1235,7 @@
       "translation_en": "secure"
     },
     {
-      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nفَ = veznik „pa“ / „zato“\nـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nفَ = veznik „pa“ / „zato“\nـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "أَمِنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1244,7 +1244,7 @@
       "translation_en": "Do you then feel secure"
     },
     {
-      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "مُؤْمِن",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1253,7 +1253,7 @@
       "translation_en": "for the believers"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nKonjunktiv (mensub)",
       "lemma": "آمَنَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -1262,7 +1262,7 @@
       "translation_en": "they believe"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nKonjunktiv (mensub)",
       "lemma": "آمَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1271,7 +1271,7 @@
       "translation_en": "believe"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nJusiv (medžzum)",
       "lemma": "آمَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1280,7 +1280,7 @@
       "translation_en": "let him believe"
     },
     {
-      "description_bh": "ـَيْنِ = dvojina (akuzativ / genitiv)",
+      "description_bh": "ـَيْنِ = nastavak za dvojinu (akuzativ / genitiv)",
       "lemma": "مُؤْمِن",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1289,7 +1289,7 @@
       "translation_en": "believers"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "آمَنَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -1298,7 +1298,7 @@
       "translation_en": "and believed"
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "آمَنَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -1307,7 +1307,7 @@
       "translation_en": "You believe"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nJusiv (medžzum)",
       "lemma": "آمَنَ",
       "occurrences": 6,
       "part_of_speech": "V",
@@ -1316,7 +1316,7 @@
       "translation_en": "believes"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "آمَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1325,7 +1325,7 @@
       "translation_en": "believe"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nKonjunktiv (mensub)",
       "lemma": "آمَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1334,7 +1334,7 @@
       "translation_en": "and they believe"
     },
     {
-      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـَات = ženski nastavak za množinu\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـَات = nastavak za množinu ženskog roda\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "أَمانَة",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -1343,7 +1343,7 @@
       "translation_en": "of their trusts"
     },
     {
-      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nـَات = nastavak za množinu ženskog roda\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
       "lemma": "مُؤْمِنَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1370,7 +1370,7 @@
       "translation_en": "[the] Trustworthy"
     },
     {
-      "description_bh": "ـُونَ = nastavak muške množine\nNominativ",
+      "description_bh": "ـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "آمِن",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -1379,7 +1379,7 @@
       "translation_en": "(will be) safe"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)",
+      "description_bh": "ٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "آمِن",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1388,7 +1388,7 @@
       "translation_en": "the secure"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "آمَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1406,7 +1406,7 @@
       "translation_en": "and the faith"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nNominativ",
       "lemma": "إِيمان",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -1415,7 +1415,7 @@
       "translation_en": "their belief"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "مُؤْمِن",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1451,7 +1451,7 @@
       "translation_en": "believing"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)",
+      "description_bh": "ٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "مُؤْمِن",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1469,7 +1469,7 @@
       "translation_en": "the Trust"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـَات = nastavak za množinu ženskog roda\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
       "lemma": "مُؤْمِنَة",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -1478,7 +1478,7 @@
       "translation_en": "and the believing women"
     },
     {
-      "description_bh": "ـُونَ = nastavak muške množine\nNominativ",
+      "description_bh": "ـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "مُؤْمِن",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -1487,7 +1487,7 @@
       "translation_en": "(were) believers"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "آمَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1496,7 +1496,7 @@
       "translation_en": "And they believed"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "آمَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1514,7 +1514,7 @@
       "translation_en": "the faith"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nKonjunktiv (mensub)",
       "lemma": "آمَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1532,7 +1532,7 @@
       "translation_en": "believing"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nAkuzativ",
       "lemma": "إِيمان",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1559,7 +1559,7 @@
       "translation_en": "secure"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "آمَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1568,7 +1568,7 @@
       "translation_en": "then he believed"
     },
     {
-      "description_bh": "Imperativ (zapovijed)",
+      "description_bh": "Imperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "آمَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1577,7 +1577,7 @@
       "translation_en": "Believe"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "آمَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1586,7 +1586,7 @@
       "translation_en": "and believe"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "إِيمان",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1595,7 +1595,7 @@
       "translation_en": "their faith"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)",
+      "description_bh": "لِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nKonjunktiv (mensub)",
       "lemma": "آمَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1604,7 +1604,7 @@
       "translation_en": "That you may believe"
     },
     {
-      "description_bh": "ـَات = ženski nastavak za množinu\nNominativ, neodređeno (tanvin)",
+      "description_bh": "ـَات = nastavak za množinu ženskog roda\nNominativ, neodređeno (tanvin)",
       "lemma": "مُؤْمِنَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1622,7 +1622,7 @@
       "translation_en": "the Faith"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "آمَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1640,7 +1640,7 @@
       "translation_en": "in faith"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)",
+      "description_bh": "لِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nKonjunktiv (mensub)",
       "lemma": "آمَنَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -1658,7 +1658,7 @@
       "translation_en": "the Giver of Security"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـَات = ženski nastavak za množinu\nNominativ",
+      "description_bh": "ٱلْ = određeni član\nـَات = nastavak za množinu ženskog roda\nNominativ",
       "lemma": "مُؤْمِنَة",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -1667,7 +1667,7 @@
       "translation_en": "the believing women"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُنَّ = zamjenica „njih“, „njihov“ (ž. r.)\nGenitiv",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُنَّ = zamjenica 3. lica množine ženskog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "إِيمان",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1676,7 +1676,7 @@
       "translation_en": "of their faith"
     },
     {
-      "description_bh": "ـَات = ženski nastavak za množinu\nNeodređeno (tanvin), genitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
+      "description_bh": "ـَات = nastavak za množinu ženskog roda\nNeodređeno (tanvin), genitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
       "lemma": "مُؤْمِنَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1685,7 +1685,7 @@
       "translation_en": "(to be) believers"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "آمَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1703,7 +1703,7 @@
       "translation_en": "(is) a believer"
     },
     {
-      "description_bh": "ـَات = ženski nastavak za množinu\nNeodređeno (tanvin), genitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
+      "description_bh": "ـَات = nastavak za množinu ženskog roda\nNeodređeno (tanvin), genitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
       "lemma": "مُؤْمِنَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1712,7 +1712,7 @@
       "translation_en": "faithful"
     },
     {
-      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "أَمِنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1721,7 +1721,7 @@
       "translation_en": "Do you feel secure"
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "أَمِنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1739,7 +1739,7 @@
       "translation_en": "to be felt secure (of) "
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "آمَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1757,7 +1757,7 @@
       "translation_en": "(in) faith"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـُونَ = nastavak muške množine\nNominativ",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "مُؤْمِن",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1775,7 +1775,7 @@
       "translation_en": "[the] secure"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "آمَنَ",
       "occurrences": 1,
       "part_of_speech": "V",

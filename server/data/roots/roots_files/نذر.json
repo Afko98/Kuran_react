@@ -48,7 +48,7 @@
   "translation_en": "",
   "words": [
     {
-      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nـتَ = „ti“ (m. r., perfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)\nسَوَآءٌ عَلَيْهِمْ ءَأَنذَرْتَهُمْ = „svejedno im je upozoravao ih ti ili ne“.",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nـتَ = nastavak za 2. lice jednine muškog roda („ti“), perfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)\nسَوَآءٌ عَلَيْهِمْ ءَأَنذَرْتَهُمْ = „svejedno im je upozoravao ih ti ili ne“.",
       "lemma": "أَنذَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -57,7 +57,7 @@
       "translation_en": "whether you warn them"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nJusiv (medžzum)\nUz لَمْ: „(ili) ih ne upozorio“.",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nJusiv (medžzum)\nUz لَمْ: „(ili) ih ne upozorio“.",
       "lemma": "أَنذَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -75,7 +75,7 @@
       "translation_en": "and (as) a warner"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nمُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)\nAkuzativ",
+      "description_bh": "وَ = veznik „i“ / „a“\nمُـ = prefiks participa\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nAkuzativ",
       "lemma": "مُنذِر",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -84,7 +84,7 @@
       "translation_en": "and (as) warners"
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "نَذَرْ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -102,7 +102,7 @@
       "translation_en": "vow(s)"
     },
     {
-      "description_bh": "ـتُ = „ja“ (perfekt)\nPerfekt (prošlo vrijeme)\n3:35 govori Imranova žena, 19:26 Merjema.",
+      "description_bh": "ـتُ = nastavak za 1. lice jednine („ja“), perfekt\nPerfekt (prošlo vrijeme)\n3:35 govori Imranova žena, 19:26 Merjema.",
       "lemma": "نَذَرْ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -129,7 +129,7 @@
       "translation_en": "and a warner"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nأَ / أُ = prefiks 1. lica jednine („ja“)\nـكُمْ = zamjenica „vas“, „vaš“\nKonjunktiv (mensub)",
+      "description_bh": "لِ = čestica „da bi“\nأَ / أُ = prefiks 1. lica jednine („ja“)\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nKonjunktiv (mensub)",
       "lemma": "أَنذَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -138,7 +138,7 @@
       "translation_en": "that I may warn you"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nمُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)\nAkuzativ",
+      "description_bh": "وَ = veznik „i“ / „a“\nمُـ = prefiks participa\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nAkuzativ",
       "lemma": "مُنذِر",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -147,7 +147,7 @@
       "translation_en": "and (as) warners"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "أَنذَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -156,7 +156,7 @@
       "translation_en": "And warn"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nلِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nKonjunktiv (mensub)",
+      "description_bh": "وَ = veznik „i“ / „a“\nلِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "أَنذَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -165,7 +165,7 @@
       "translation_en": "so that you may warn"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nـكُمْ = zamjenica „vas“, „vaš“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَنذَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -174,7 +174,7 @@
       "translation_en": "and warning you"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nKonjunktiv (mensub)",
+      "description_bh": "لِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "أَنذَرَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -183,7 +183,7 @@
       "translation_en": "that you warn"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nKonjunktiv (mensub)",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nKonjunktiv (mensub)",
       "lemma": "أَنذَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -192,7 +192,7 @@
       "translation_en": "that he may warn you"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nKonjunktiv (mensub)",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nKonjunktiv (mensub)",
       "lemma": "أَنذَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -210,7 +210,7 @@
       "translation_en": "a warner"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nلِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)",
+      "description_bh": "وَ = veznik „i“ / „a“\nلِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nKonjunktiv (mensub)",
       "lemma": "أَنذَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -219,7 +219,7 @@
       "translation_en": "and that they may warn"
     },
     {
-      "description_bh": "Imperativ (zapovijed)\nKesra na kraju je samo veza s narednim ٱ.",
+      "description_bh": "Imperativ (zapovijed), 2. lice jednine muškog roda („ti“)\nKesra na kraju je samo veza s narednim ٱ.",
       "lemma": "أَنذَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -228,7 +228,7 @@
       "translation_en": "Warn"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv",
+      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nGenitiv",
       "lemma": "مُنذَر",
       "occurrences": 5,
       "part_of_speech": "N",
@@ -264,7 +264,7 @@
       "translation_en": "(are) a warner"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)\nKesra na kraju je samo veza s narednim ٱ.",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)\nKesra na kraju je samo veza s narednim ٱ.",
       "lemma": "أَنذَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -273,7 +273,7 @@
       "translation_en": "And warn"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nلِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nPasiv, konjunktiv (mensub)",
+      "description_bh": "وَ = veznik „i“ / „a“\nلِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPasiv, konjunktiv (mensub)",
       "lemma": "أَنذَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -291,7 +291,7 @@
       "translation_en": "a warner"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "ـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "أَنذَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -309,7 +309,7 @@
       "translation_en": "and a warner"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "أَنذَرَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -318,7 +318,7 @@
       "translation_en": "to warn"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "أَنذَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -327,7 +327,7 @@
       "translation_en": "And to warn"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nمُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)\nAkuzativ",
+      "description_bh": "وَ = veznik „i“ / „a“\nمُـ = prefiks participa\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nAkuzativ",
       "lemma": "مُنذِر",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -336,7 +336,7 @@
       "translation_en": "and (as) warners"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPasiv, perfekt (prošlo vrijeme)\n18:56: „ono čime su upozoreni“.",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPasiv, perfekt (prošlo vrijeme)\n18:56: „ono čime su upozoreni“.",
       "lemma": "أَنذَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -345,7 +345,7 @@
       "translation_en": "they are warned"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "أَنذَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -354,7 +354,7 @@
       "translation_en": "And warn them"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nKonjunktiv (mensub)",
+      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "أَنذَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -363,7 +363,7 @@
       "translation_en": "and warn"
     },
     {
-      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nـكُمْ = zamjenica „vas“, „vaš“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَنذَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -372,7 +372,7 @@
       "translation_en": "I warn you"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "نَذَرْ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -381,7 +381,7 @@
       "translation_en": "they are warned"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nAkuzativ",
       "lemma": "نُذُور",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -408,7 +408,7 @@
       "translation_en": "a warner"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv",
+      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nGenitiv",
       "lemma": "مُنذِر",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -417,7 +417,7 @@
       "translation_en": "the warners"
     },
     {
-      "description_bh": "مُـ = prefiks participa\nـُونَ = nastavak muške množine\nNominativ",
+      "description_bh": "مُـ = prefiks participa\nـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "مُنذِر",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -444,7 +444,7 @@
       "translation_en": "warner"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَنذَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -480,7 +480,7 @@
       "translation_en": "the warner"
     },
     {
-      "description_bh": "Pasiv, perfekt (prošlo vrijeme)\n36:6: مَّآ أُنذِرَ ءَابَآؤُهُمْ = „čiji preci nisu upozoreni“.",
+      "description_bh": "Pasiv, perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n36:6: مَّآ أُنذِرَ ءَابَآؤُهُمْ = „čiji preci nisu upozoreni“.",
       "lemma": "أَنذَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -489,7 +489,7 @@
       "translation_en": "were warned"
     },
     {
-      "description_bh": "مُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)\nAkuzativ",
+      "description_bh": "مُـ = prefiks participa\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nAkuzativ",
       "lemma": "مُنذِر",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -507,7 +507,7 @@
       "translation_en": "a warner"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "أَنذَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -516,7 +516,7 @@
       "translation_en": "to warn"
     },
     {
-      "description_bh": "ـتُ = „ja“ (perfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتُ = nastavak za 1. lice jednine („ja“), perfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَنذَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -525,7 +525,7 @@
       "translation_en": "I have warned you"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nKonjunktiv (mensub)",
+      "description_bh": "لِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "أَنذَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -534,7 +534,7 @@
       "translation_en": "that you may warn"
     },
     {
-      "description_bh": "مُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)\nAkuzativ",
+      "description_bh": "مُـ = prefiks participa\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nAkuzativ",
       "lemma": "مُنذِر",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -543,7 +543,7 @@
       "translation_en": "(ever) warning"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَنذَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -588,7 +588,7 @@
       "translation_en": "the warnings"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَنذَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -606,7 +606,7 @@
       "translation_en": "(was) My warning"
     },
     {
-      "description_bh": "Imperativ (zapovijed)",
+      "description_bh": "Imperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "أَنذَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -615,7 +615,7 @@
       "translation_en": "Warn"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "أَنذَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -651,7 +651,7 @@
       "translation_en": "warning"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَنذَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -669,7 +669,7 @@
       "translation_en": "(are) a warner"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـتُ = „ja“ (perfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـتُ = nastavak za 1. lice jednine („ja“), perfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَنذَرَ",
       "occurrences": 1,
       "part_of_speech": "V",

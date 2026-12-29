@@ -48,7 +48,7 @@
   "translation_en": "",
   "words": [
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "قَتَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -57,7 +57,7 @@
       "translation_en": "and kill"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "قَتَلَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -66,7 +66,7 @@
       "translation_en": "and kill"
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "قَتَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -75,7 +75,7 @@
       "translation_en": "you killed"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "قَتَلَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -84,7 +84,7 @@
       "translation_en": "(who) kill"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "قَتَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -102,7 +102,7 @@
       "translation_en": "(the matter of) the murdered"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "قاتَلَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -111,7 +111,7 @@
       "translation_en": "And fight"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nـكُمْ = zamjenica „vas“, „vaš“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "قاتَلَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -120,7 +120,7 @@
       "translation_en": "fight you"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperativ (zapovijed)\n2:191: u borbi protiv onih koji vas napadaju (v. 2:190).",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperativ (zapovijed)\n2:191: u borbi protiv onih koji vas napadaju (v. 2:190).",
       "lemma": "قَتَلَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -138,7 +138,7 @@
       "translation_en": "[the] killing"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nJusiv (medžzum)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nJusiv (medžzum)",
       "lemma": "قاتَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -147,7 +147,7 @@
       "translation_en": "fight them"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـكُمْ = zamjenica „vas“, „vaš“\nKonjunktiv (mensub)\nS حَتَّىٰ: „dok vas oni ne napadnu“.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُو = nastavak za 3. lice množine muškog roda („oni“); alif se izostavlja ispred zamjenice\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nKonjunktiv (mensub)\nS حَتَّىٰ: „dok vas oni ne napadnu“.",
       "lemma": "قاتَلَ",
       "occurrences": 5,
       "part_of_speech": "V",
@@ -156,7 +156,7 @@
       "translation_en": "they fight you"
     },
     {
-      "description_bh": "ـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـُو = nastavak za 3. lice množine muškog roda („oni“); alif se izostavlja ispred zamjenice\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nPerfekt (prošlo vrijeme)",
       "lemma": "قاتَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -165,7 +165,7 @@
       "translation_en": "they fight you"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperativ (zapovijed)",
       "lemma": "قَتَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -174,7 +174,7 @@
       "translation_en": "then kill them"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperativ (zapovijed)",
       "lemma": "قاتَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -228,7 +228,7 @@
       "translation_en": "we may fight"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nKonjunktiv (mensub)",
       "lemma": "قاتَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -246,7 +246,7 @@
       "translation_en": "we fight"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "قَتَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -255,7 +255,7 @@
       "translation_en": "and killed"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "اقْتَتَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -264,7 +264,7 @@
       "translation_en": "(would have) fought each other"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "اقْتَتَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -273,7 +273,7 @@
       "translation_en": "they (would have) fought each other"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "قاتَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -291,7 +291,7 @@
       "translation_en": "for the battle"
     },
     {
-      "description_bh": "Pasiv, perfekt (prošlo vrijeme)",
+      "description_bh": "Pasiv, perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "قَتَلَ",
       "occurrences": 6,
       "part_of_speech": "V",
@@ -300,7 +300,7 @@
       "translation_en": "is slain"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "قاتَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -309,7 +309,7 @@
       "translation_en": "fought"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nPasiv, perfekt (prošlo vrijeme)",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "قَتَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -327,7 +327,7 @@
       "translation_en": "[the] death"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPasiv, perfekt (prošlo vrijeme)",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "قَتَلَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -336,7 +336,7 @@
       "translation_en": "they (would have) been killed"
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPasiv, perfekt (prošlo vrijeme)",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "قَتَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -345,7 +345,7 @@
       "translation_en": "you are killed"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "ـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "قاتَلَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -363,7 +363,7 @@
       "translation_en": "fighting"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPasiv, perfekt (prošlo vrijeme)",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "قَتَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -372,7 +372,7 @@
       "translation_en": "they would have been killed"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nAkuzativ",
       "lemma": "قَتْل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -381,7 +381,7 @@
       "translation_en": "and their killing"
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)\nـتُمُو = „vi“ sa veznim و ispred zamjenice.",
+      "description_bh": "ـتُمُو = nastavak za 2. lice množine muškog roda („vi“), perfekt; و je vezno ispred zamjenice\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "قَتَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -390,7 +390,7 @@
       "translation_en": "you killed them"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "قاتَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -399,7 +399,7 @@
       "translation_en": "and fought"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPasiv, perfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "قَتَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -408,7 +408,7 @@
       "translation_en": "and were killed "
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nJusiv (medžzum)",
       "lemma": "قَتَلَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -417,7 +417,7 @@
       "translation_en": "kill"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "ـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "قَتَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -426,7 +426,7 @@
       "translation_en": "Kill"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nJusiv (medžzum)",
       "lemma": "قاتَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -435,7 +435,7 @@
       "translation_en": "So let fight"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nJusiv (medžzum)",
       "lemma": "قاتَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -444,7 +444,7 @@
       "translation_en": "fights"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nPasiv, jusiv (medžzum)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nPasiv, jusiv (medžzum)",
       "lemma": "قَتَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -453,7 +453,7 @@
       "translation_en": "then he is killed"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "قاتَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -462,7 +462,7 @@
       "translation_en": "you fight"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "قاتَلَ",
       "occurrences": 5,
       "part_of_speech": "V",
@@ -471,7 +471,7 @@
       "translation_en": "they fight"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "قاتَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -489,7 +489,7 @@
       "translation_en": "[the] fighting"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "قاتَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -498,7 +498,7 @@
       "translation_en": "So fight"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nKonjunktiv (mensub)",
       "lemma": "قاتَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -507,7 +507,7 @@
       "translation_en": "they fight"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nلَ = čestica potvrde („zaista“, „sigurno“)\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nلَ = čestica potvrde („zaista“, „sigurno“)\nـُو = nastavak za 3. lice množine muškog roda („oni“); alif se izostavlja ispred zamjenice\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nPerfekt (prošlo vrijeme)",
       "lemma": "قاتَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -516,7 +516,7 @@
       "translation_en": "and surely they (would have) fought you"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "قَتَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -525,7 +525,7 @@
       "translation_en": "he kills"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "قَتَلَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -534,7 +534,7 @@
       "translation_en": "killed"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nJusiv (medžzum)",
       "lemma": "قَتَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -543,7 +543,7 @@
       "translation_en": "kills"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "قَتْل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -552,7 +552,7 @@
       "translation_en": "and their killing"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "قَتَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -561,7 +561,7 @@
       "translation_en": "killed"
     },
     {
-      "description_bh": "ـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـُو = nastavak za 3. lice množine muškog roda („oni“); alif se izostavlja ispred zamjenice\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "قَتَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -570,7 +570,7 @@
       "translation_en": "they killed him"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـَا = nastavak dvojine („njih dvojica“ / „vas dvojica“)\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـَا = nastavak za 2. lice dvojine („vas dvoje“)\nImperativ (zapovijed)",
       "lemma": "قاتَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -579,7 +579,7 @@
       "translation_en": "and you both fight"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nأَ / أُ = prefiks 1. lica jednine („ja“)\nـنَّ = nun potvrde („sigurno“, „nikako“)\nـكَ = zamjenica „tebe“, „tvoj“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nأَ / أُ = prefiks 1. lica jednine („ja“)\nـنَّ = nun potvrde („sigurno“, „nikako“)\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "قَتَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -588,7 +588,7 @@
       "translation_en": "Surely I will kill you"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـنِى = zamjenica „mene“, „me“\nKonjunktiv (mensub)",
+      "description_bh": "لِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nـنِى = zamjenica 1. lica jednine („mene“, „me“)\nKonjunktiv (mensub)",
       "lemma": "قَتَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -597,7 +597,7 @@
       "translation_en": "to kill me"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nأَ / أُ = prefiks 1. lica jednine („ja“)\nـكَ = zamjenica „tebe“, „tvoj“\nKonjunktiv (mensub)",
+      "description_bh": "لِ = čestica „da bi“\nأَ / أُ = prefiks 1. lica jednine („ja“)\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nKonjunktiv (mensub)",
       "lemma": "قَتَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -615,7 +615,7 @@
       "translation_en": "(to) kill"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "قَتَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -624,7 +624,7 @@
       "translation_en": "so he killed him"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nPasiv, konjunktiv (mensub)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPasiv, konjunktiv (mensub)",
       "lemma": "قُتِّلُ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -633,7 +633,7 @@
       "translation_en": "they be killed"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "قَتَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -642,7 +642,7 @@
       "translation_en": "they kill"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nJusiv (medžzum)",
       "lemma": "قَتَلَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -651,7 +651,7 @@
       "translation_en": "kill"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)\n5:95: o lovu u ihramima.",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n5:95: o lovu u ihramima.",
       "lemma": "قَتَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -660,7 +660,7 @@
       "translation_en": "killed it"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "قَتَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -678,7 +678,7 @@
       "translation_en": "We will kill"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "قُتِّلُ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -687,7 +687,7 @@
       "translation_en": "they were killing"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nـنِى = zamjenica „mene“, „me“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nـنِى = zamjenica 1. lica jednine („mene“, „me“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "قَتَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -705,7 +705,7 @@
       "translation_en": "of war"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nJusiv (medžzum)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nJusiv (medžzum)",
       "lemma": "قَتَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -714,7 +714,7 @@
       "translation_en": "you kill them"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "قَتَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -723,7 +723,7 @@
       "translation_en": "killed them"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـكَ = zamjenica „tebe“, „tvoj“\nKonjunktiv (mensub)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُو = nastavak za 3. lice množine muškog roda („oni“); alif se izostavlja ispred zamjenice\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nKonjunktiv (mensub)",
       "lemma": "قَتَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -741,7 +741,7 @@
       "translation_en": "[the] fight"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "قَتَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -750,7 +750,7 @@
       "translation_en": "then kill"
     },
     {
-      "description_bh": "ـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperativ (zapovijed)",
+      "description_bh": "ـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperativ (zapovijed)",
       "lemma": "قاتَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -759,7 +759,7 @@
       "translation_en": "Fight them "
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)\nUstaljen izraz prijekora: „Allah ih prokleo!“ (9:30, 63:4).",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nUstaljen izraz prijekora: „Allah ih prokleo!“ (9:30, 63:4).",
       "lemma": "قاتَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -768,7 +768,7 @@
       "translation_en": "(May) Allah destroy them"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nKonjunktiv (mensub)",
       "lemma": "قاتَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -777,7 +777,7 @@
       "translation_en": "will you fight"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "قَتَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -786,7 +786,7 @@
       "translation_en": "they slay"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "قَتَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -795,7 +795,7 @@
       "translation_en": "and they are slain"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "ـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "قَتَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -804,7 +804,7 @@
       "translation_en": "Kill"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nAkuzativ",
       "lemma": "قَتْل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -822,7 +822,7 @@
       "translation_en": "the killing"
     },
     {
-      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nـتَ = „ti“ (m. r., perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nـتَ = nastavak za 2. lice jednine muškog roda („ti“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "قَتَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -831,7 +831,7 @@
       "translation_en": "Have you killed"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـتَ = „ti“ (m. r., perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـتَ = nastavak za 2. lice jednine muškog roda („ti“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "قَتَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -840,7 +840,7 @@
       "translation_en": "And you killed"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "قاتَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -849,7 +849,7 @@
       "translation_en": "are being fought"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPasiv, perfekt (prošlo vrijeme)",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "قَتَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -858,7 +858,7 @@
       "translation_en": "were killed"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nKonjunktiv (mensub)\nـنِ = „mene“: krajnje ـِى je ispušteno.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُو = nastavak za 3. lice množine muškog roda („oni“); alif se izostavlja ispred zamjenice\nKonjunktiv (mensub)\nـنِ = zamjenica 1. lica jednine („mene“); krajnje ـِى je ispušteno.",
       "lemma": "قَتَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -867,7 +867,7 @@
       "translation_en": "they will kill me"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nJusiv (medžzum)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nJusiv (medžzum)",
       "lemma": "قَتَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -876,7 +876,7 @@
       "translation_en": "kill him"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـَانِ = dvojina (nominativ)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica dvojine muškog roda („njih dvojica“), imperfekt\nـَانِ = nastavak za dvojinu (nominativ)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "اقْتَتَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -885,7 +885,7 @@
       "translation_en": "fighting each other"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـنِى = zamjenica „mene“, „me“\nKonjunktiv (mensub)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nـنِى = zamjenica 1. lica jednine („mene“, „me“)\nKonjunktiv (mensub)",
       "lemma": "قَتَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -894,7 +894,7 @@
       "translation_en": "kill me"
     },
     {
-      "description_bh": "ـتَ = „ti“ (m. r., perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتَ = nastavak za 2. lice jednine muškog roda („ti“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "قَتَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -903,7 +903,7 @@
       "translation_en": "you killed"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـكَ = zamjenica „tebe“, „tvoj“\nKonjunktiv (mensub)",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُو = nastavak za 3. lice množine muškog roda („oni“); alif se izostavlja ispred zamjenice\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nKonjunktiv (mensub)",
       "lemma": "قَتَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -912,7 +912,7 @@
       "translation_en": "to kill you"
     },
     {
-      "description_bh": "ـتُ = „ja“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتُ = nastavak za 1. lice jednine („ja“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "قَتَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -921,7 +921,7 @@
       "translation_en": "I killed"
     },
     {
-      "description_bh": "ـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperativ (zapovijed)",
+      "description_bh": "ـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperativ (zapovijed)",
       "lemma": "قَتَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -939,7 +939,7 @@
       "translation_en": "killing"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "قاتَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -957,7 +957,7 @@
       "translation_en": "(in) the battle"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPasiv, perfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "قُتِّلُ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -984,7 +984,7 @@
       "translation_en": "(so that) I kill"
     },
     {
-      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "قَتَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1002,7 +1002,7 @@
       "translation_en": "the fighting"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "قاتَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1011,7 +1011,7 @@
       "translation_en": "you will fight them"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "قاتَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1020,7 +1020,7 @@
       "translation_en": "fight you"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "قاتَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1029,7 +1029,7 @@
       "translation_en": "then fight"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "قاتَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1038,7 +1038,7 @@
       "translation_en": "and fought"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "قاتَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1047,7 +1047,7 @@
       "translation_en": "and fought"
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPasiv, perfekt (prošlo vrijeme)",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "قاتَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1056,7 +1056,7 @@
       "translation_en": "you are fought"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPasiv, perfekt (prošlo vrijeme)",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "قاتَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1065,7 +1065,7 @@
       "translation_en": "they are fought"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـنَ = nastavak ženske množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine ženskog roda („one“), imperfekt\nـنَ = nastavak za 3. lice množine ženskog roda („one“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "قَتَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1074,7 +1074,7 @@
       "translation_en": "they will kill"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nPasiv, perfekt (prošlo vrijeme)\nDoslovno: „pa ubijen bio“; ustaljen izraz prijekora (74:19).",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPasiv, perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nDoslovno: „pa ubijen bio“; ustaljen izraz prijekora (74:19).",
       "lemma": "قَتَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1083,7 +1083,7 @@
       "translation_en": "So may he be destroyed"
     },
     {
-      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nPasiv, perfekt (prošlo vrijeme)",
+      "description_bh": "ـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "قَتَلَ",
       "occurrences": 1,
       "part_of_speech": "V",

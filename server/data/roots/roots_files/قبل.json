@@ -73,7 +73,7 @@
   "translation_en": "",
   "words": [
     {
-      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nGenitiv",
+      "description_bh": "ـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nGenitiv",
       "lemma": "قَبْل",
       "occurrences": 24,
       "part_of_speech": "N",
@@ -82,7 +82,7 @@
       "translation_en": "before you"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nGenitiv",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nGenitiv",
       "lemma": "قَبْل",
       "occurrences": 14,
       "part_of_speech": "N",
@@ -100,7 +100,7 @@
       "translation_en": "before"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), pasiv\nUz لَا: „neće se primiti“.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme), pasiv\nUz لَا: „neće se primiti“.",
       "lemma": "يَقْبَلُ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -127,7 +127,7 @@
       "translation_en": "before"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "قَبْل",
       "occurrences": 7,
       "part_of_speech": "N",
@@ -136,7 +136,7 @@
       "translation_en": "before them"
     },
     {
-      "description_bh": "Imperativ (zapovijed)",
+      "description_bh": "Imperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "تَقَبَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -145,7 +145,7 @@
       "translation_en": "Accept"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "قِبْلَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -172,7 +172,7 @@
       "translation_en": "(to the) direction of prayer"
     },
     {
-      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nAkuzativ",
+      "description_bh": "ـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nAkuzativ",
       "lemma": "قِبْلَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -181,7 +181,7 @@
       "translation_en": "your direction of prayer"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nAkuzativ",
       "lemma": "قِبْلَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -208,7 +208,7 @@
       "translation_en": "towards"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "قَبْل",
       "occurrences": 11,
       "part_of_speech": "N",
@@ -217,7 +217,7 @@
       "translation_en": "before [it]"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nGenitiv",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nGenitiv",
       "lemma": "قَبْل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -235,7 +235,7 @@
       "translation_en": "before"
     },
     {
-      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nGenitiv",
+      "description_bh": "ـنَا = zamjenica 1. lica množine („nas“, „naš“)\nGenitiv",
       "lemma": "قَبْل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -244,7 +244,7 @@
       "translation_en": "before us"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "قَبْل",
       "occurrences": 13,
       "part_of_speech": "N",
@@ -253,7 +253,7 @@
       "translation_en": "before them"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "تَقَبَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -262,7 +262,7 @@
       "translation_en": "so accept"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "تَقَبَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -280,7 +280,7 @@
       "translation_en": "with acceptance"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), pasiv, konjunktiv (mensub)\nUz لَن: „neće biti primljeno“.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme), pasiv, konjunktiv (mensub)\nUz لَن: „neće biti primljeno“.",
       "lemma": "يَقْبَلُ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -289,7 +289,7 @@
       "translation_en": "will be accepted"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), pasiv, konjunktiv (mensub)\nUz لَن: „neće biti primljena“.",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nImperfekt (sadašnje / buduće vrijeme), pasiv, konjunktiv (mensub)\nUz لَن: „neće biti primljena“.",
       "lemma": "يَقْبَلُ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -298,7 +298,7 @@
       "translation_en": "will be accepted"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "قَبْل",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -307,7 +307,7 @@
       "translation_en": "before him"
     },
     {
-      "description_bh": "ـِى = zamjenica „moj“\nGenitiv",
+      "description_bh": "ـِى = zamjenica 1. lica jednine („moj“)\nGenitiv",
       "lemma": "قَبْل",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -334,7 +334,7 @@
       "translation_en": "before"
     },
     {
-      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nGenitiv",
+      "description_bh": "ـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nGenitiv",
       "lemma": "قَبْل",
       "occurrences": 4,
       "part_of_speech": "N",
@@ -343,7 +343,7 @@
       "translation_en": "before you"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme), pasiv",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme), pasiv, 3. lice jednine muškog roda („on“)",
       "lemma": "تَقَبَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -352,7 +352,7 @@
       "translation_en": "and it was accepted"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), pasiv, jusiv (medžzum)\nUz لَمْ: „nije primljeno“.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme), pasiv, jusiv (medžzum)\nUz لَمْ: „nije primljeno“.",
       "lemma": "تَقَبَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -361,7 +361,7 @@
       "translation_en": "was accepted"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "تَقَبَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -370,7 +370,7 @@
       "translation_en": "accepts"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme), pasiv\nU 5:36 مَا تُقُبِّلَ مِنْهُمْ = „ne bi im bilo primljeno“.",
+      "description_bh": "Perfekt (prošlo vrijeme), pasiv, 3. lice jednine muškog roda („on“)\nU 5:36 مَا تُقُبِّلَ مِنْهُمْ = „ne bi im bilo primljeno“.",
       "lemma": "تَقَبَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -388,7 +388,7 @@
       "translation_en": "face to face"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "قَبْل",
       "occurrences": 13,
       "part_of_speech": "N",
@@ -397,7 +397,7 @@
       "translation_en": "before them"
     },
     {
-      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nGenitiv",
+      "description_bh": "ـنَا = zamjenica 1. lica množine („nas“, „naš“)\nGenitiv",
       "lemma": "قَبْل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -406,7 +406,7 @@
       "translation_en": "before us"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nNominativ",
       "lemma": "قَبِيل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -415,7 +415,7 @@
       "translation_en": "and his tribe"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nGenitiv",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nGenitiv",
       "lemma": "قَبْل",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -424,7 +424,7 @@
       "translation_en": "before you"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), pasiv, konjunktiv (mensub)\nUz لَن: „neće biti primljeno“.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme), pasiv, konjunktiv (mensub)\nUz لَن: „neće biti primljeno“.",
       "lemma": "تَقَبَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -433,7 +433,7 @@
       "translation_en": "will be accepted"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يَقْبَلُ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -442,7 +442,7 @@
       "translation_en": "(Who) accepts"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "قَبْل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -451,7 +451,7 @@
       "translation_en": "before it"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "قَبْل",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -469,7 +469,7 @@
       "translation_en": "the front"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nأَقْبَلَ عَلَى = okrenuti se prema nekome, prići mu.",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)\nأَقْبَلَ عَلَى = okrenuti se prema nekome, prići mu.",
       "lemma": "أَقْبَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -478,7 +478,7 @@
       "translation_en": "turning towards"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "أَقْبَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -487,7 +487,7 @@
       "translation_en": "we returned"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "قَبْل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -496,7 +496,7 @@
       "translation_en": "(were) before them"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "قَبْل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -505,7 +505,7 @@
       "translation_en": "before them"
     },
     {
-      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nGenitiv",
+      "description_bh": "ـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nGenitiv",
       "lemma": "قَبْل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -514,7 +514,7 @@
       "translation_en": "before it"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "تَقَبَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -523,7 +523,7 @@
       "translation_en": "and accept"
     },
     {
-      "description_bh": "ـِينَ = muška množina (akuzativ / genitiv)\nStanje (hal): sjede okrenuti licem jedni drugima.",
+      "description_bh": "ـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nStanje (hal): sjede okrenuti licem jedni drugima.",
       "lemma": "مُتَقابِل",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -532,7 +532,7 @@
       "translation_en": "facing each other"
     },
     {
-      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nAkuzativ",
+      "description_bh": "ـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nAkuzativ",
       "lemma": "قَبْل",
       "occurrences": 4,
       "part_of_speech": "N",
@@ -550,7 +550,7 @@
       "translation_en": "before (us)"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "قَبْل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -559,7 +559,7 @@
       "translation_en": "before it"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nAkuzativ",
       "lemma": "قَبْل",
       "occurrences": 6,
       "part_of_speech": "N",
@@ -577,7 +577,7 @@
       "translation_en": "and before"
     },
     {
-      "description_bh": "ـِى = zamjenica „moj“\nGenitiv",
+      "description_bh": "ـِى = zamjenica 1. lica jednine („moj“)\nGenitiv",
       "lemma": "قَبْل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -586,7 +586,7 @@
       "translation_en": "(were) before me"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nAkuzativ",
       "lemma": "قَبْل",
       "occurrences": 9,
       "part_of_speech": "N",
@@ -595,7 +595,7 @@
       "translation_en": "before them"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nUz لَا (zabrana): „ne primajte“.",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nUz لَا (zabrana): „ne primajte“.",
       "lemma": "يَقْبَلُ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -604,7 +604,7 @@
       "translation_en": "accept"
     },
     {
-      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nGenitiv",
+      "description_bh": "ـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nGenitiv",
       "lemma": "قَبْل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -613,7 +613,7 @@
       "translation_en": "before her"
     },
     {
-      "description_bh": "Imperativ (zapovijed)",
+      "description_bh": "Imperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "أَقْبَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -622,7 +622,7 @@
       "translation_en": "Draw near"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nGenitiv",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nGenitiv",
       "lemma": "قَبْل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -631,7 +631,7 @@
       "translation_en": "before you"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)\nPerfekt koji opisuje siguran budući događaj.",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nPerfekt koji opisuje siguran budući događaj.",
       "lemma": "أَقْبَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -640,7 +640,7 @@
       "translation_en": "And will approach"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme)\nPerfekt koji opisuje siguran budući događaj.",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nPerfekt koji opisuje siguran budući događaj.",
       "lemma": "أَقْبَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -649,7 +649,7 @@
       "translation_en": "And (will) approach"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَقْبَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -694,7 +694,7 @@
       "translation_en": "and tribes"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "أَقْبَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -703,7 +703,7 @@
       "translation_en": "Then came forward"
     },
     {
-      "description_bh": "ـِينَ = muška množina (akuzativ / genitiv)\nStanje (hal): sjede okrenuti licem jedni drugima.",
+      "description_bh": "ـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nStanje (hal): sjede okrenuti licem jedni drugima.",
       "lemma": "مُتَقابِل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -712,7 +712,7 @@
       "translation_en": "facing each other"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "قِبَل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -721,7 +721,7 @@
       "translation_en": "facing towards [it]"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nAkuzativ",
       "lemma": "قَبْل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -730,7 +730,7 @@
       "translation_en": "before him"
     },
     {
-      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nAkuzativ",
+      "description_bh": "ـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nAkuzativ",
       "lemma": "قِبَل",
       "occurrences": 1,
       "part_of_speech": "N",

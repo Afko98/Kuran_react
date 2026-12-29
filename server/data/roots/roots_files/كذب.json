@@ -53,7 +53,7 @@
   "translation_en": "",
   "words": [
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "كَذَبَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -62,7 +62,7 @@
       "translation_en": "[they] lie"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "كَذَّبَ",
       "occurrences": 10,
       "part_of_speech": "V",
@@ -71,7 +71,7 @@
       "translation_en": "and deny"
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "كَذَّبَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -80,7 +80,7 @@
       "translation_en": "you denied"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "كَذَّبَ",
       "occurrences": 37,
       "part_of_speech": "V",
@@ -89,7 +89,7 @@
       "translation_en": "They denied"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)",
+      "description_bh": "ٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "كاذِب",
       "occurrences": 10,
       "part_of_speech": "N",
@@ -107,7 +107,7 @@
       "translation_en": "the lie"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)",
+      "description_bh": "ٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "مُكَذِّب",
       "occurrences": 6,
       "part_of_speech": "N",
@@ -116,7 +116,7 @@
       "translation_en": "(of) the deniers"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nـكَ = zamjenica „tebe“, „tvoj“\nPerfekt (prošlo vrijeme)\nPerfekt se u uslovnoj rečenici prevodi prezentom.",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nPerfekt (prošlo vrijeme)\nPerfekt se u uslovnoj rečenici prevodi prezentom.",
       "lemma": "كَذَّبَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -125,7 +125,7 @@
       "translation_en": "they reject you"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme), pasiv\nGlagol je u jednini jer stoji ispred subjekta.",
+      "description_bh": "Perfekt (prošlo vrijeme), pasiv, 3. lice jednine muškog roda („on“)\nGlagol je u jednini jer stoji ispred subjekta.",
       "lemma": "كَذَّبَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -161,7 +161,7 @@
       "translation_en": "a lie"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "كَذَّبَ",
       "occurrences": 21,
       "part_of_speech": "V",
@@ -170,7 +170,7 @@
       "translation_en": "rejects"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "كَذَبَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -188,7 +188,7 @@
       "translation_en": "we would deny"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـُونَ = nastavak muške množine",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـُونَ = nastavak za množinu muškog roda (nominativ)",
       "lemma": "كاذِب",
       "occurrences": 9,
       "part_of_speech": "N",
@@ -197,7 +197,7 @@
       "translation_en": "certainly are liars"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nـكَ = zamjenica „tebe“, „tvoj“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "كَذَّبَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -206,7 +206,7 @@
       "translation_en": "deny you"
     },
     {
-      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme), pasiv\nŽenski rod jer je subjekt nepravilna množina.",
+      "description_bh": "ـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nPerfekt (prošlo vrijeme), pasiv\nŽenski rod jer je subjekt nepravilna množina.",
       "lemma": "كَذَّبَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -215,7 +215,7 @@
       "translation_en": "were rejected"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme), pasiv",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme), pasiv",
       "lemma": "كَذَّبَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -224,7 +224,7 @@
       "translation_en": "they were rejected"
     },
     {
-      "description_bh": "وَ = veznik stanja („a“, „dok“)\nـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik stanja („a“, „dok“)\nـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "كَذَّبَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -233,7 +233,7 @@
       "translation_en": "while you deny"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "كَذَّبَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -251,7 +251,7 @@
       "translation_en": "a lie"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "كَذَّبَ",
       "occurrences": 8,
       "part_of_speech": "V",
@@ -269,7 +269,7 @@
       "translation_en": "a lie"
     },
     {
-      "description_bh": "ـِينَ = muška množina (akuzativ / genitiv)\nNeodređeno (tanvin)",
+      "description_bh": "ـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nNeodređeno (tanvin)",
       "lemma": "كاذِب",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -305,7 +305,7 @@
       "translation_en": "with false blood"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "كَذَبَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -314,7 +314,7 @@
       "translation_en": "then she has lied"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme), pasiv\nU 12:110 postoji i kiraet كُذِّبُوا („smatrani su lašcima“).",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme), pasiv\nU 12:110 postoji i kiraet كُذِّبُوا („smatrani su lašcima“).",
       "lemma": "كَذَبَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -323,7 +323,7 @@
       "translation_en": "were denied"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak muške množine\nNominativ",
+      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "كاذِب",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -341,7 +341,7 @@
       "translation_en": "the lie"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "كَذَّبَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -350,7 +350,7 @@
       "translation_en": "but he denied"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nـكَ = zamjenica „tebe“, „tvoj“\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nJusiv zbog uslovne čestice إِن.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nJusiv zbog uslovne čestice إِن.",
       "lemma": "كَذَّبَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -359,7 +359,7 @@
       "translation_en": "they deny you"
     },
     {
-      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)\nŽenski rod jer je subjekt narod ili pleme.",
+      "description_bh": "ـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nPerfekt (prošlo vrijeme)\nŽenski rod jer je subjekt narod ili pleme.",
       "lemma": "كَذَّبَ",
       "occurrences": 13,
       "part_of_speech": "V",
@@ -368,7 +368,7 @@
       "translation_en": "denied"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme), pasiv",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme), pasiv, 3. lice jednine muškog roda („on“)",
       "lemma": "كَذَّبَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -377,7 +377,7 @@
       "translation_en": "And Musa was denied"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nZamjenica „me“ skraćena je na نِ.",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)\nZamjenica „me“ skraćena je na نِ.",
       "lemma": "كَذَّبَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -386,7 +386,7 @@
       "translation_en": "they deny me"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "كَذَّبَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -395,7 +395,7 @@
       "translation_en": "they denied him"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nـهُمَا = zamjenica „njih dvoje“, „njihov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nـهُمَا = zamjenica 3. lica dvojine („njih dvoje“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "كَذَّبَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -404,7 +404,7 @@
       "translation_en": "So they denied them"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "كَذَّبَ",
       "occurrences": 9,
       "part_of_speech": "V",
@@ -413,7 +413,7 @@
       "translation_en": "deny them"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nPerfekt (prošlo vrijeme)",
       "lemma": "كَذَّبَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -422,7 +422,7 @@
       "translation_en": "they deny you"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)\nZamjenica „me“ skraćena je na نِ.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُو = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)\nZamjenica „me“ skraćena je na نِ.",
       "lemma": "كَذَّبَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -431,7 +431,7 @@
       "translation_en": "they will deny me"
     },
     {
-      "description_bh": "ـُونَ = nastavak muške množine\nNeodređeno (tanvin)",
+      "description_bh": "ـُونَ = nastavak za množinu muškog roda (nominativ)\nNeodređeno (tanvin)",
       "lemma": "كاذِب",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -440,7 +440,7 @@
       "translation_en": "(are) liars"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "كَذَّبَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -449,7 +449,7 @@
       "translation_en": "deny"
     },
     {
-      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "كَذَّبَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -458,7 +458,7 @@
       "translation_en": "Did you deny"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nJusiv zbog uslovne čestice إِن.",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nJusiv zbog uslovne čestice إِن.",
       "lemma": "كَذَّبَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -467,7 +467,7 @@
       "translation_en": "you deny"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "كَذَّبَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -476,7 +476,7 @@
       "translation_en": "But they denied"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "كَذَبَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -503,7 +503,7 @@
       "translation_en": "(is) a liar"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "كَذَبَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -512,7 +512,7 @@
       "translation_en": "lies"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـتَ = „ti“ (m. r., perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـتَ = nastavak za 2. lice jednine muškog roda („ti“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "كَذَّبَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -539,7 +539,7 @@
       "translation_en": "a liar"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nNominativ",
       "lemma": "كَذِب",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -566,7 +566,7 @@
       "translation_en": "a lie"
     },
     {
-      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nGenitiv",
       "lemma": "مُكَذِّب",
       "occurrences": 12,
       "part_of_speech": "N",
@@ -575,7 +575,7 @@
       "translation_en": "to the deniers"
     },
     {
-      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)\nŽenski rod jer je subjekt narod ili pleme.",
+      "description_bh": "ـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nPerfekt (prošlo vrijeme)\nŽenski rod jer je subjekt narod ili pleme.",
       "lemma": "كَذَّبَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -593,7 +593,7 @@
       "translation_en": "(is) the liar"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـَانِ = dvojina (nominativ)\nImperfekt (sadašnje / buduće vrijeme)\nObraćanje ljudima i džinima (55:13).",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica dvojine („vas dvoje“), imperfekt\nـَانِ = nastavak za dvojinu (nominativ)\nImperfekt (sadašnje / buduće vrijeme)\nObraćanje ljudima i džinima (55:13).",
       "lemma": "كَذَّبَ",
       "occurrences": 31,
       "part_of_speech": "V",
@@ -611,7 +611,7 @@
       "translation_en": "a denial"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak muške množine\nNominativ",
+      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "مُكَذِّب",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -629,7 +629,7 @@
       "translation_en": "the lie"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "كَذَّبَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -638,7 +638,7 @@
       "translation_en": "but we denied"
     },
     {
-      "description_bh": "ـِينَ = muška množina (akuzativ / genitiv)\nNeodređeno (tanvin)",
+      "description_bh": "ـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nNeodređeno (tanvin)",
       "lemma": "مُكَذِّب",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -647,7 +647,7 @@
       "translation_en": "(are) deniers"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "مُكَذِّب",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -683,7 +683,7 @@
       "translation_en": "any falsehood"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "كَذَّبَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -701,7 +701,7 @@
       "translation_en": "denial"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـكَ = zamjenica „tebe“, „tvoj“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "كَذَّبَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -719,7 +719,7 @@
       "translation_en": "lying"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "كَذَّبَ",
       "occurrences": 1,
       "part_of_speech": "V",

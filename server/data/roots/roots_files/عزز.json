@@ -84,7 +84,7 @@
       "translation_en": "(is) All-Mighty"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "تُعِزُّ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -192,7 +192,7 @@
       "translation_en": "All-Mighty"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "عَزَّزْ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -219,7 +219,7 @@
       "translation_en": "self-glory"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـنِى = zamjenica „mene“, „me“\nPerfekt (prošlo vrijeme)\n38:23: „nadvladao me u prepirci“.",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنِى = zamjenica 1. lica jednine („mene“, „me“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n38:23: „nadvladao me u prepirci“.",
       "lemma": "عَزَّ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -228,7 +228,7 @@
       "translation_en": "and he overpowered me"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nبِ = prijedlog „s“, „u“, „pomoću“\nـكَ = zamjenica „tebe“, „tvoj“\nGenitiv\nبِ ovdje je čestica zakletve.",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nبِ = prijedlog „s“, „u“, „pomoću“\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nGenitiv\nبِ ovdje je čestica zakletve.",
       "lemma": "عِزَّة",
       "occurrences": 1,
       "part_of_speech": "N",

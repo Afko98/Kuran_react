@@ -55,7 +55,7 @@
       "translation_en": "(as) a place of prayer"
     },
     {
-      "description_bh": "ـَات = ženski nastavak za množinu\nNominativ, neodređeno (tanvin)",
+      "description_bh": "ـَات = nastavak za množinu ženskog roda\nNominativ, neodređeno (tanvin)",
       "lemma": "صَلاة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -64,7 +64,7 @@
       "translation_en": "(are) blessings"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـَات = ženski nastavak za množinu\nGenitiv",
+      "description_bh": "ٱلْ = određeni član\nـَات = nastavak za množinu ženskog roda\nGenitiv",
       "lemma": "صَلاة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -82,7 +82,7 @@
       "translation_en": "and the prayer "
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "صَلَّى",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -100,7 +100,7 @@
       "translation_en": "the prayer"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)\nUz لَمْ: prošlo vrijeme.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nJusiv (medžzum)\nUz لَمْ: prošlo vrijeme.",
       "lemma": "صَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -109,7 +109,7 @@
       "translation_en": "prayed"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nJusiv (medžzum)",
       "lemma": "صَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -136,7 +136,7 @@
       "translation_en": "the prayer"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "صَلاة",
       "occurrences": 5,
       "part_of_speech": "N",
@@ -145,7 +145,7 @@
       "translation_en": "their prayers"
     },
     {
-      "description_bh": "ـِى = zamjenica „moj“",
+      "description_bh": "ـِى = zamjenica 1. lica jednine („moj“)",
       "lemma": "صَلاة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -154,7 +154,7 @@
       "translation_en": "my prayer"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nNominativ",
       "lemma": "صَلاة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -163,7 +163,7 @@
       "translation_en": "their prayer"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nJusiv (medžzum)\n9:84. Jusiv: završno ـِى ispada.",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nJusiv (medžzum)\n9:84. Jusiv: završno ـِى ispada.",
       "lemma": "صَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -172,7 +172,7 @@
       "translation_en": "you pray"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)\n9:99: „i molitve Poslanikove“.",
+      "description_bh": "وَ = veznik „i“ / „a“\nـَات = nastavak za množinu ženskog roda\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)\n9:99: „i molitve Poslanikove“.",
       "lemma": "صَلاة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -181,7 +181,7 @@
       "translation_en": "and blessings"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "صَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -190,7 +190,7 @@
       "translation_en": "and bless"
     },
     {
-      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nAkuzativ\nAkuzativ iza إِنَّ.",
+      "description_bh": "ـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nAkuzativ\nAkuzativ iza إِنَّ.",
       "lemma": "صَلاة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -208,7 +208,7 @@
       "translation_en": "the prayer"
     },
     {
-      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nـكَ = zamjenica „tebe“, „tvoj“\nNominativ",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nNominativ",
       "lemma": "صَلاة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -217,7 +217,7 @@
       "translation_en": "Does your prayer"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـكَ = zamjenica „tebe“, „tvoj“\nGenitiv",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nGenitiv",
       "lemma": "صَلاة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -235,7 +235,7 @@
       "translation_en": "[of] the prayer"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـَات = ženski nastavak za množinu\nNominativ, neodređeno (tanvin)\n22:40.",
+      "description_bh": "وَ = veznik „i“ / „a“\nـَات = nastavak za množinu ženskog roda\nNominativ, neodređeno (tanvin)\n22:40.",
       "lemma": "صَلاة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -244,7 +244,7 @@
       "translation_en": "and synagogues"
     },
     {
-      "description_bh": "ـَات = ženski nastavak za množinu\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "ـَات = nastavak za množinu ženskog roda\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "صَلاة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -253,7 +253,7 @@
       "translation_en": "their prayers"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nAkuzativ",
       "lemma": "صَلاة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -280,7 +280,7 @@
       "translation_en": "the prayer"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\n33:56: Allah blagosilja, a meleci mole za Poslanika.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)\n33:56: Allah blagosilja, a meleci mole za Poslanika.",
       "lemma": "صَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -289,7 +289,7 @@
       "translation_en": "send blessings"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "ـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "صَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -316,7 +316,7 @@
       "translation_en": "the prayer"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)",
+      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "مُصَلّي",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -325,7 +325,7 @@
       "translation_en": "those who pray "
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)\n96:10: iza إِذَا „kada klanja“.",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n96:10: iza إِذَا „kada klanja“.",
       "lemma": "صَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -334,7 +334,7 @@
       "translation_en": "he prayed"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "صَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -343,7 +343,7 @@
       "translation_en": "and prays"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)\n96:10: iza إِذَا „kada klanja“.",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n96:10: iza إِذَا „kada klanja“.",
       "lemma": "صَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -352,7 +352,7 @@
       "translation_en": "he prays"
     },
     {
-      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nGenitiv",
       "lemma": "مُصَلّي",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -361,7 +361,7 @@
       "translation_en": "to those who pray"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "صَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",

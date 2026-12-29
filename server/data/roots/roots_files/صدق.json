@@ -98,7 +98,7 @@
   "translation_en": "",
   "words": [
     {
-      "description_bh": "ـِينَ = muška množina (akuzativ / genitiv)\nإِن كُنتُمْ صَـٰدِقِينَ = „ako istinu govorite“.",
+      "description_bh": "ـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nإِن كُنتُمْ صَـٰدِقِينَ = „ako istinu govorite“.",
       "lemma": "صادِق",
       "occurrences": 31,
       "part_of_speech": "N",
@@ -125,7 +125,7 @@
       "translation_en": "confirming"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "صَدَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -152,7 +152,7 @@
       "translation_en": "a charity"
     },
     {
-      "description_bh": "ـَات = ženski nastavak za množinu\nـكُمْ = zamjenica „vas“, „vaš“\nAkuzativ\nŽenska pravilna množina u akuzativu ima kesru.",
+      "description_bh": "ـَات = nastavak za množinu ženskog roda\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nAkuzativ\nŽenska pravilna množina u akuzativu ima kesru.",
       "lemma": "صَدَقَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -161,7 +161,7 @@
       "translation_en": "your charities"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)\n9:58: zekat, milostinja.",
+      "description_bh": "ٱلْ = određeni član\nـَات = nastavak za množinu ženskog roda\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)\n9:58: zekat, milostinja.",
       "lemma": "صَدَقَة",
       "occurrences": 4,
       "part_of_speech": "N",
@@ -170,7 +170,7 @@
       "translation_en": "the charities"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)\n9:58: zekat, milostinja.",
+      "description_bh": "ٱلْ = određeni član\nـَات = nastavak za množinu ženskog roda\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)\n9:58: zekat, milostinja.",
       "lemma": "صَدَقَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -179,7 +179,7 @@
       "translation_en": "(for) the charities"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)\nJedno تَـ je izostavljeno (تَتَصَدَّقُوا).",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nKonjunktiv (mensub)\nJedno تَـ je izostavljeno (تَتَصَدَّقُوا).",
       "lemma": "تَصَدَّقَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -188,7 +188,7 @@
       "translation_en": "you remit as charity"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "صادِق",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -224,7 +224,7 @@
       "translation_en": "confirming"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)\n48:27: صَدَقَ ٱللَّهُ رَسُولَهُ ٱلرُّءْيَا = „Allah je Svome Poslaniku obistinio san“.",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n48:27: صَدَقَ ٱللَّهُ رَسُولَهُ ٱلرُّءْيَا = „Allah je Svome Poslaniku obistinio san“.",
       "lemma": "صَدَقَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -233,7 +233,7 @@
       "translation_en": "(has) spoken the truth"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "صَدَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -242,7 +242,7 @@
       "translation_en": "fulfilled to you"
     },
     {
-      "description_bh": "ـَات = ženski nastavak za množinu\nـهُنَّ = zamjenica „njih“, „njihov“ (ž. r.)\nAkuzativ\nŽenska pravilna množina u akuzativu ima kesru.",
+      "description_bh": "ـَات = nastavak za množinu ženskog roda\nـهُنَّ = zamjenica 3. lica množine ženskog roda („njih“, „njihov“)\nAkuzativ\nŽenska pravilna množina u akuzativu ima kesru.",
       "lemma": "صَدُقَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -251,7 +251,7 @@
       "translation_en": "their dower"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nGenitiv",
       "lemma": "صِدِّيق",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -269,7 +269,7 @@
       "translation_en": "(is) more truthful"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)\nتَ je stopljeno sa ص (يَتَصَدَّقُوا).",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nKonjunktiv (mensub)\nتَ je stopljeno sa ص (يَتَصَدَّقُوا).",
       "lemma": "تَصَدَّقَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -287,7 +287,7 @@
       "translation_en": "charity"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)\n5:45: ko odustane od odmazde. Iza مَن perfekt ima uvjetno značenje.",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n5:45: ko odustane od odmazde. Iza مَن perfekt ima uvjetno značenje.",
       "lemma": "تَصَدَّقَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -305,7 +305,7 @@
       "translation_en": "(was) truthful"
     },
     {
-      "description_bh": "ـتَ = „ti“ (m. r., perfekt)\nـنَا = zamjenica „nas“, „naš“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتَ = nastavak za 2. lice jednine muškog roda („ti“), perfekt\nـنَا = zamjenica 1. lica množine („nas“, „naš“)\nPerfekt (prošlo vrijeme)",
       "lemma": "صَدَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -314,7 +314,7 @@
       "translation_en": "you have spoken the truth to us"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)",
+      "description_bh": "ٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "صادِق",
       "occurrences": 17,
       "part_of_speech": "N",
@@ -323,7 +323,7 @@
       "translation_en": "the truthful"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nNominativ",
       "lemma": "صِدْق",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -350,7 +350,7 @@
       "translation_en": "(in) truth"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـُونَ = nastavak muške množine\nNominativ",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "صادِق",
       "occurrences": 4,
       "part_of_speech": "N",
@@ -359,7 +359,7 @@
       "translation_en": "[surely] are truthful"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "صَدَقَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -368,7 +368,7 @@
       "translation_en": "were truthful"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـَات = ženski nastavak za množinu\nNominativ",
+      "description_bh": "ٱلْ = određeni član\nـَات = nastavak za množinu ženskog roda\nNominativ",
       "lemma": "صَدَقَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -422,7 +422,7 @@
       "translation_en": "honorable"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "صَدَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -440,7 +440,7 @@
       "translation_en": "the truthful one"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "تَصَدَّقَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -449,7 +449,7 @@
       "translation_en": "and be charitable"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)",
+      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "مُتَصَدِّق",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -476,7 +476,7 @@
       "translation_en": "true"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "صَدَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -485,7 +485,7 @@
       "translation_en": "We fulfilled (for) them"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nGenitiv",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nGenitiv",
       "lemma": "صَدِيق",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -503,7 +503,7 @@
       "translation_en": "a friend"
     },
     {
-      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nـتَ = „ti“ (m. r., perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nـتَ = nastavak za 2. lice jednine muškog roda („ti“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "صَدَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -512,7 +512,7 @@
       "translation_en": "whether you speak (the) truth"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـنِى = zamjenica „mene“, „me“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـنِى = zamjenica 1. lica jednine („mene“, „me“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "صَدَّقَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -521,7 +521,7 @@
       "translation_en": "who will confirm me"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "صِدْق",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -530,7 +530,7 @@
       "translation_en": "their truth"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)\nGlagol u jednini ispred dva subjekta ili množine prevodi se množinom („i istinu su rekli“).",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nGlagol u jednini ispred dva subjekta ili množine prevodi se množinom („i istinu su rekli“).",
       "lemma": "صَدَقَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -539,7 +539,7 @@
       "translation_en": "and Allah spoke the truth"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "صِدْق",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -548,7 +548,7 @@
       "translation_en": "for their truth"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـَات = nastavak za množinu ženskog roda\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
       "lemma": "صادِقَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -557,7 +557,7 @@
       "translation_en": "and the truthful women"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)\nAkuzativ",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nAkuzativ",
       "lemma": "مُتَصَدِّق",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -566,7 +566,7 @@
       "translation_en": "and the men who give charity"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nمُـ = prefiks participa\nـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nمُـ = prefiks participa\nـَات = nastavak za množinu ženskog roda\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
       "lemma": "مُتَصَدِّقَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -575,7 +575,7 @@
       "translation_en": "and the women who give charity"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)\n34:20: „Iblis je obistinio svoju pretpostavku“; 75:31: فَلَا صَدَّقَ = „nije povjerovao“.",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n34:20: „Iblis je obistinio svoju pretpostavku“; 75:31: فَلَا صَدَّقَ = „nije povjerovao“.",
       "lemma": "صَدَّقَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -584,7 +584,7 @@
       "translation_en": "found true"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "صَدَّقَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -593,7 +593,7 @@
       "translation_en": "and confirmed"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv",
+      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nGenitiv",
       "lemma": "مُصَدِّق",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -602,7 +602,7 @@
       "translation_en": "those who believe"
     },
     {
-      "description_bh": "ـتَ = „ti“ (m. r., perfekt)\nPerfekt (prošlo vrijeme)\n37:105: قَدْ صَدَّقْتَ ٱلرُّءْيَآ = „ti si se snu odazvao“.",
+      "description_bh": "ـتَ = nastavak za 2. lice jednine muškog roda („ti“), perfekt\nPerfekt (prošlo vrijeme)\n37:105: قَدْ صَدَّقْتَ ٱلرُّءْيَآ = „ti si se snu odazvao“.",
       "lemma": "صَدَّقَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -620,7 +620,7 @@
       "translation_en": "the truth"
     },
     {
-      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـنَا = zamjenica 1. lica množine („nas“, „naš“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "صَدَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -647,7 +647,7 @@
       "translation_en": "true"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak muške množine\nNominativ",
+      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "صادِق",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -665,7 +665,7 @@
       "translation_en": "(is) surely true"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "صَدَّقَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -674,7 +674,7 @@
       "translation_en": "you admit the truth"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)\nAkuzativ\nتَ je stopljeno sa ص (ٱلْمُتَصَدِّقِينَ).",
+      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nAkuzativ\nتَ je stopljeno sa ص (ٱلْمُتَصَدِّقِينَ).",
       "lemma": "مُصَّدِّق",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -683,7 +683,7 @@
       "translation_en": "the men who give charity"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nمُـ = prefiks participa\nـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)\nتَ je stopljeno sa ص.",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nمُـ = prefiks participa\nـَات = nastavak za množinu ženskog roda\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)\nتَ je stopljeno sa ص.",
       "lemma": "مُصَّدِّقَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -692,7 +692,7 @@
       "translation_en": "and the women who give charity"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak muške množine\nNominativ",
+      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "صِدِّيق",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -710,7 +710,7 @@
       "translation_en": "charity"
     },
     {
-      "description_bh": "ـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru), neodređeno (tanvin)",
+      "description_bh": "ـَات = nastavak za množinu ženskog roda\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru), neodređeno (tanvin)",
       "lemma": "صَدَقَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -737,7 +737,7 @@
       "translation_en": "so I would give charity"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "صَدَّقَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -746,7 +746,7 @@
       "translation_en": "And she believed"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "صَدَّقَ",
       "occurrences": 1,
       "part_of_speech": "V",

@@ -48,7 +48,7 @@
   "translation_en": "",
   "words": [
     {
-      "description_bh": "ـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru), neodređeno (tanvin)",
+      "description_bh": "ـَات = nastavak za množinu ženskog roda\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru), neodređeno (tanvin)",
       "lemma": "جَنَّة",
       "occurrences": 37,
       "part_of_speech": "N",
@@ -102,7 +102,7 @@
       "translation_en": "a garden"
     },
     {
-      "description_bh": "ـَات = ženski nastavak za množinu\nNominativ, neodređeno (tanvin)",
+      "description_bh": "ـَات = nastavak za množinu ženskog roda\nNominativ, neodređeno (tanvin)",
       "lemma": "جَنَّة",
       "occurrences": 5,
       "part_of_speech": "N",
@@ -120,7 +120,7 @@
       "translation_en": "and a Garden "
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـَات = ženski nastavak za množinu\nNominativ, neodređeno (tanvin)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـَات = nastavak za množinu ženskog roda\nNominativ, neodređeno (tanvin)",
       "lemma": "جَنَّة",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -129,7 +129,7 @@
       "translation_en": "and Gardens"
     },
     {
-      "description_bh": "ـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)\nZnači i „džennetske bašče“.",
+      "description_bh": "ـَات = nastavak za množinu ženskog roda\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)\nZnači i „džennetske bašče“.",
       "lemma": "جَنَّة",
       "occurrences": 11,
       "part_of_speech": "N",
@@ -138,7 +138,7 @@
       "translation_en": "(to) Gardens"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)\nSubjekt je noć (6:76).",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nSubjekt je noć (6:76).",
       "lemma": "جَنَّ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -147,7 +147,7 @@
       "translation_en": "covered"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru), neodređeno (tanvin)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـَات = nastavak za množinu ženskog roda\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru), neodređeno (tanvin)",
       "lemma": "جَنَّة",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -219,7 +219,7 @@
       "translation_en": "the Jinn"
     },
     {
-      "description_bh": "ـَات = ženski nastavak za množinu\nNominativ",
+      "description_bh": "ـَات = nastavak za množinu ženskog roda\nNominativ",
       "lemma": "جَنَّة",
       "occurrences": 9,
       "part_of_speech": "N",
@@ -255,7 +255,7 @@
       "translation_en": "and the jinn"
     },
     {
-      "description_bh": "ـَيْنِ = dvojina (akuzativ / genitiv)",
+      "description_bh": "ـَيْنِ = nastavak za dvojinu (akuzativ / genitiv)",
       "lemma": "جَنَّة",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -264,7 +264,7 @@
       "translation_en": "two gardens"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـَيْنِ = dvojina (akuzativ / genitiv)",
+      "description_bh": "ٱلْ = određeni član\nـَيْنِ = nastavak za dvojinu (akuzativ / genitiv)",
       "lemma": "جَنَّة",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -273,7 +273,7 @@
       "translation_en": "(of) the two gardens"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nAkuzativ",
       "lemma": "جَنَّة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -282,7 +282,7 @@
       "translation_en": "his garden"
     },
     {
-      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nAkuzativ",
+      "description_bh": "ـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nAkuzativ",
       "lemma": "جَنَّة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -291,7 +291,7 @@
       "translation_en": "your garden"
     },
     {
-      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nGenitiv",
+      "description_bh": "ـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nGenitiv",
       "lemma": "جَنَّة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -372,7 +372,7 @@
       "translation_en": "(to) the jinn"
     },
     {
-      "description_bh": "ـَانِ = dvojina (nominativ)",
+      "description_bh": "ـَانِ = nastavak za dvojinu (nominativ)",
       "lemma": "جَنَّة",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -381,7 +381,7 @@
       "translation_en": "Two gardens"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـَيْنِ = dvojina (akuzativ / genitiv)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv\nبِ označava ono što je zamijenjeno (34:16).",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـَيْنِ = nastavak za dvojinu (akuzativ / genitiv)\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv\nبِ označava ono što je zamijenjeno (34:16).",
       "lemma": "جَنَّة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -435,7 +435,7 @@
       "translation_en": "of Paradise"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـَات = ženski nastavak za množinu\nGenitiv",
+      "description_bh": "ٱلْ = određeni član\nـَات = nastavak za množinu ženskog roda\nGenitiv",
       "lemma": "جَنَّة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -552,7 +552,7 @@
       "translation_en": "(with) a Garden"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru), neodređeno (tanvin)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـَات = nastavak za množinu ženskog roda\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru), neodređeno (tanvin)",
       "lemma": "جَنَّة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -561,7 +561,7 @@
       "translation_en": "And gardens"
     },
     {
-      "description_bh": "ـِى = zamjenica „moj“",
+      "description_bh": "ـِى = zamjenica 1. lica jednine („moj“)",
       "lemma": "جَنَّة",
       "occurrences": 1,
       "part_of_speech": "N",

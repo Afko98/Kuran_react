@@ -81,7 +81,7 @@
       "translation_en": "(is) All-Powerful"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ\n2:236: „prema svojim mogućnostima“.",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nNominativ\n2:236: „prema svojim mogućnostima“.",
       "lemma": "قَدَر",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -90,7 +90,7 @@
       "translation_en": "according to his means"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "قَدَرَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -117,7 +117,7 @@
       "translation_en": "All-Powerful"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\n5:34: „prije nego što ih se domognete“; 48:21: uz لَمْ: „(niste) mogli“.",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\n5:34: „prije nego što ih se domognete“; 48:21: uz لَمْ: „(niste) mogli“.",
       "lemma": "قَدَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -153,7 +153,7 @@
       "translation_en": "(is) All-Capable"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\n6:91: وَمَا قَدَرُوا۟ ٱللَّهَ = „nisu cijenili Allaha (kako treba)“.",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)\n6:91: وَمَا قَدَرُوا۟ ٱللَّهَ = „nisu cijenili Allaha (kako treba)“.",
       "lemma": "قَدَرَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -162,7 +162,7 @@
       "translation_en": "they appraised"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "قَدْر",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -180,7 +180,7 @@
       "translation_en": "(is the) ordaining"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)\n10:5: Mjesecu je odredio mijene (faze).",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n10:5: Mjesecu je odredio mijene (faze).",
       "lemma": "قَدَّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -189,7 +189,7 @@
       "translation_en": "and determined for it"
     },
     {
-      "description_bh": "ـُونَ = nastavak muške množine\nNominativ\n10:24: „misle da njome raspolažu“.",
+      "description_bh": "ـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ\n10:24: „misle da njome raspolažu“.",
       "lemma": "قادِر",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -207,7 +207,7 @@
       "translation_en": "(is) in due proportion"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nGenitiv",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nGenitiv",
       "lemma": "قَدَر",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -216,7 +216,7 @@
       "translation_en": "according to their measure"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nSuprotno od يَبْسُطُ („daje obilno“).",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)\nSuprotno od يَبْسُطُ („daje obilno“).",
       "lemma": "قَدَرَ",
       "occurrences": 5,
       "part_of_speech": "V",
@@ -234,7 +234,7 @@
       "translation_en": "in a measure"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "قَدَّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -243,7 +243,7 @@
       "translation_en": "We have decreed"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\n16:75: uz لَا: „ništa nije u stanju“.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)\n16:75: uz لَا: „ništa nije u stanju“.",
       "lemma": "قَدَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -288,7 +288,7 @@
       "translation_en": "(is) surely Able"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "قَدْر",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -297,7 +297,7 @@
       "translation_en": "[His] estimation"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـُونَ = nastavak muške množine\nNominativ",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "قادِر",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -306,7 +306,7 @@
       "translation_en": "surely (are) Able"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "قَدَّرَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -324,7 +324,7 @@
       "translation_en": "(with) determination"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)\n27:57: „odredili smo da ona ostane (među kažnjenima)“.",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)\n27:57: „odredili smo da ona ostane (među kažnjenima)“.",
       "lemma": "قَدَّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -333,7 +333,7 @@
       "translation_en": "We destined her"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nSuprotno od يَبْسُطُ („daje obilno“).",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)\nSuprotno od يَبْسُطُ („daje obilno“).",
       "lemma": "قَدَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -342,7 +342,7 @@
       "translation_en": "and restricts it"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nSuprotno od يَبْسُطُ („daje obilno“).",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)\nSuprotno od يَبْسُطُ („daje obilno“).",
       "lemma": "قَدَرَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -360,7 +360,7 @@
       "translation_en": "the All-Powerful"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nNominativ",
       "lemma": "مِقْدار",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -387,7 +387,7 @@
       "translation_en": "destined"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)\n34:11: „i odmjeri pri spajanju karika“ (oklopa).",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)\n34:11: „i odmjeri pri spajanju karika“ (oklopa).",
       "lemma": "قَدَّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -405,7 +405,7 @@
       "translation_en": "and cooking-pots"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "قَدَّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -414,7 +414,7 @@
       "translation_en": "And We determined"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "قَدَّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -432,7 +432,7 @@
       "translation_en": "Able"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "قَدْر",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -441,7 +441,7 @@
       "translation_en": "appraisal"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)\n41:10: „i odredio (hranu)“; 74:18: „i smišljao je“.",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n41:10: „i odredio (hranu)“; 74:18: „i smišljao je“.",
       "lemma": "قَدَّرَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -450,7 +450,7 @@
       "translation_en": "and determined"
     },
     {
-      "description_bh": "مُـ = prefiks participa\nـُونَ = nastavak muške množine\nNominativ\nـتَـ = dodatak VIII glagolskog oblika.",
+      "description_bh": "مُـ = prefiks participa\nـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ\nـتَـ = dodatak VIII glagolskog oblika.",
       "lemma": "مُقْتَدِر",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -459,7 +459,7 @@
       "translation_en": "have full power"
     },
     {
-      "description_bh": "Pasiv, perfekt (prošlo vrijeme)\n54:12: „(stvar) već određena“; 65:7: „kome je opskrba oskudna“.",
+      "description_bh": "Pasiv, perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n54:12: „(stvar) već određena“; 65:7: „kome je opskrba oskudna“.",
       "lemma": "قَدَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -486,7 +486,7 @@
       "translation_en": "Most Powerful"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "قَدَّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -513,7 +513,7 @@
       "translation_en": "a measure"
     },
     {
-      "description_bh": "ـِينَ = muška množina (akuzativ / genitiv)\nAkuzativ\n68:25: „uvjereni da to mogu“; 75:4: „(Mi) smo kadri“.",
+      "description_bh": "ـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nAkuzativ\n68:25: „uvjereni da to mogu“; 75:4: „(Mi) smo kadri“.",
       "lemma": "قادِر",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -522,7 +522,7 @@
       "translation_en": "able"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nNominativ",
       "lemma": "مِقْدار",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -531,7 +531,7 @@
       "translation_en": "its measure"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "قَدَّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -540,7 +540,7 @@
       "translation_en": "determines"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)\n74:19: „kako je smislio“; 87:3: „koji je odredio“.",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n74:19: „kako je smislio“; 87:3: „koji je odredio“.",
       "lemma": "قَدَّرَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -549,7 +549,7 @@
       "translation_en": "he plotted"
     },
     {
-      "description_bh": "ـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)\n76:16: čaše odmjerene tačno po mjeri.",
+      "description_bh": "ـُو = nastavak za 3. lice množine muškog roda („oni“); alif se izostavlja ispred zamjenice\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)\n76:16: čaše odmjerene tačno po mjeri.",
       "lemma": "قَدَّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -558,7 +558,7 @@
       "translation_en": "They will determine its"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "قَدَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -567,7 +567,7 @@
       "translation_en": "So We measured"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak muške množine\nNominativ",
+      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "قادِر",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -585,7 +585,7 @@
       "translation_en": "(is) Able"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme)\n89:16: „pa mu uskrati opskrbu“.",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n89:16: „pa mu uskrati opskrbu“.",
       "lemma": "قَدَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -594,7 +594,7 @@
       "translation_en": "and restricts"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)\n90:5: uz لَن: „da mu niko neće moći ništa“.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nKonjunktiv (mensub)\n90:5: uz لَن: „da mu niko neće moći ništa“.",
       "lemma": "قَدَرَ",
       "occurrences": 1,
       "part_of_speech": "V",

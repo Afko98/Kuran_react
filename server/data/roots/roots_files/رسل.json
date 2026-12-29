@@ -61,7 +61,7 @@
       "translation_en": "a Messenger"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)\nPadež zavisi od položaja u rečenici: „i Njegovim poslanicima / i Njegove poslanike“.",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)\nPadež zavisi od položaja u rečenici: „i Njegovim poslanicima / i Njegove poslanike“.",
       "lemma": "رَسُول",
       "occurrences": 7,
       "part_of_speech": "N",
@@ -79,7 +79,7 @@
       "translation_en": "a Messenger"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nAkuzativ",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nAkuzativ",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -88,7 +88,7 @@
       "translation_en": "your Messenger"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nـكَ = zamjenica „tebe“, „tvoj“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَرْسَلَ",
       "occurrences": 12,
       "part_of_speech": "V",
@@ -124,7 +124,7 @@
       "translation_en": "the Messenger"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "أَرْسَلَ",
       "occurrences": 41,
       "part_of_speech": "V",
@@ -133,7 +133,7 @@
       "translation_en": "We sent"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)",
+      "description_bh": "ٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "مُرْسَل",
       "occurrences": 24,
       "part_of_speech": "N",
@@ -151,7 +151,7 @@
       "translation_en": "(are) the Messengers"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "رَسُول",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -160,7 +160,7 @@
       "translation_en": "and His Messenger"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -187,7 +187,7 @@
       "translation_en": "And (make him) a Messenger"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nNominativ",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -232,7 +232,7 @@
       "translation_en": "and the Messenger"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -241,7 +241,7 @@
       "translation_en": "His Messengers"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)\nPadež zavisi od položaja u rečenici: „i Njegovim poslanicima / i Njegove poslanike“.",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)\nPadež zavisi od položaja u rečenici: „i Njegovim poslanicima / i Njegove poslanike“.",
       "lemma": "رَسُول",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -268,7 +268,7 @@
       "translation_en": "Messengers"
     },
     {
-      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nGenitiv\nU 3:194: عَلَىٰ رُسُلِكَ = „preko Tvojih poslanika“.",
+      "description_bh": "ـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nGenitiv\nU 3:194: عَلَىٰ رُسُلِكَ = „preko Tvojih poslanika“.",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -277,7 +277,7 @@
       "translation_en": "Your Messengers"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nAkuzativ",
       "lemma": "رَسُول",
       "occurrences": 19,
       "part_of_speech": "N",
@@ -304,7 +304,7 @@
       "translation_en": "Messenger"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nـكَ = zamjenica „tebe“, „tvoj“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَرْسَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -322,7 +322,7 @@
       "translation_en": "(as) a Messenger"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "رَسُول",
       "occurrences": 15,
       "part_of_speech": "N",
@@ -331,7 +331,7 @@
       "translation_en": "and His Messenger"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "رَسُول",
       "occurrences": 6,
       "part_of_speech": "N",
@@ -385,7 +385,7 @@
       "translation_en": "(was) a Messenger"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)\nPadež zavisi od položaja u rečenici: „i Njegovim poslanicima / i Njegove poslanike“.",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)\nPadež zavisi od položaja u rečenici: „i Njegovim poslanicima / i Njegove poslanike“.",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -394,7 +394,7 @@
       "translation_en": "and His Messengers"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـِى = zamjenica „moj“\nGenitiv",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـِى = zamjenica 1. lica jednine („moj“)\nGenitiv",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -403,7 +403,7 @@
       "translation_en": "in My Messengers"
     },
     {
-      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nNominativ",
+      "description_bh": "ـنَا = zamjenica 1. lica množine („nas“, „naš“)\nNominativ",
       "lemma": "رَسُول",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -421,7 +421,7 @@
       "translation_en": "the Messengers"
     },
     {
-      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nNominativ\nZavisno od konteksta: poslanici (ljudi) ili izaslanici (meleki), npr. kod Ibrahima i Luta.",
+      "description_bh": "ـنَا = zamjenica 1. lica množine („nas“, „naš“)\nNominativ\nZavisno od konteksta: poslanici (ljudi) ili izaslanici (meleki), npr. kod Ibrahima i Luta.",
       "lemma": "رَسُول",
       "occurrences": 5,
       "part_of_speech": "N",
@@ -430,7 +430,7 @@
       "translation_en": "Our Messengers"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nNominativ",
       "lemma": "رَسُول",
       "occurrences": 7,
       "part_of_speech": "N",
@@ -439,7 +439,7 @@
       "translation_en": "and His Messenger"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nAkuzativ",
       "lemma": "رِسالَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -448,7 +448,7 @@
       "translation_en": "His Message"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "أَرْسَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -466,7 +466,7 @@
       "translation_en": "Messengers"
     },
     {
-      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nGenitiv",
+      "description_bh": "ـنَا = zamjenica 1. lica množine („nas“, „naš“)\nGenitiv",
       "lemma": "رَسُول",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -484,7 +484,7 @@
       "translation_en": "the Messengers"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nبِ = prijedlog „s“, „u“, „pomoću“\nـِى = zamjenica „moj“\nGenitiv",
+      "description_bh": "وَ = veznik „i“ / „a“\nبِ = prijedlog „s“, „u“, „pomoću“\nـِى = zamjenica 1. lica jednine („moj“)\nGenitiv",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -493,7 +493,7 @@
       "translation_en": "and in My Messenger"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "أَرْسَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -511,7 +511,7 @@
       "translation_en": "Messengers"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "أَرْسَلَ",
       "occurrences": 7,
       "part_of_speech": "V",
@@ -529,7 +529,7 @@
       "translation_en": "We send"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَرْسَلَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -547,7 +547,7 @@
       "translation_en": "(to the) Messengers"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nAkuzativ",
       "lemma": "رِسالَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -556,7 +556,7 @@
       "translation_en": "His Message"
     },
     {
-      "description_bh": "Pasiv, perfekt (prošlo vrijeme)",
+      "description_bh": "Pasiv, perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَرْسَلَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -565,7 +565,7 @@
       "translation_en": "were sent"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَرْسَلَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -574,7 +574,7 @@
       "translation_en": "sends"
     },
     {
-      "description_bh": "ـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
+      "description_bh": "ـَات = nastavak za množinu ženskog roda\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
       "lemma": "رِسالَة",
       "occurrences": 5,
       "part_of_speech": "N",
@@ -601,7 +601,7 @@
       "translation_en": "(the) Message"
     },
     {
-      "description_bh": "ـتُ = „ja“ (perfekt)\nPasiv, perfekt (prošlo vrijeme)",
+      "description_bh": "ـتُ = nastavak za 1. lice jednine („ja“), perfekt\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "أَرْسَلَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -610,7 +610,7 @@
       "translation_en": "I have been sent"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nNominativ",
       "lemma": "رَسُول",
       "occurrences": 9,
       "part_of_speech": "N",
@@ -619,7 +619,7 @@
       "translation_en": "their Messengers"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "أَرْسَلَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -628,7 +628,7 @@
       "translation_en": "so send"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "أَرْسَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -637,7 +637,7 @@
       "translation_en": "and send"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "أَرْسَلَ",
       "occurrences": 6,
       "part_of_speech": "V",
@@ -655,7 +655,7 @@
       "translation_en": "and surely, we will send"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـَات = ženski nastavak za množinu\nـِى = zamjenica „moj“\nGenitiv",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـَات = nastavak za množinu ženskog roda\nـِى = zamjenica 1. lica jednine („moj“)\nGenitiv",
       "lemma": "رِسالَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -664,7 +664,7 @@
       "translation_en": "with My Messages"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -682,7 +682,7 @@
       "translation_en": "and the Messenger"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nAkuzativ",
       "lemma": "رَسُول",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -691,7 +691,7 @@
       "translation_en": "and His Messenger"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nAkuzativ",
       "lemma": "رَسُول",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -709,7 +709,7 @@
       "translation_en": "and His Messenger"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "رَسُول",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -718,7 +718,7 @@
       "translation_en": "and His Messenger"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nNominativ",
       "lemma": "رَسُول",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -727,7 +727,7 @@
       "translation_en": "and (so is) His Messenger"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -736,7 +736,7 @@
       "translation_en": "His Messenger"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَرْسَلَ",
       "occurrences": 5,
       "part_of_speech": "V",
@@ -745,7 +745,7 @@
       "translation_en": "has sent"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nAkuzativ",
       "lemma": "رَسُول",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -754,7 +754,7 @@
       "translation_en": "His Messenger"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nبِ = prijedlog „s“, „u“, „pomoću“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "وَ = veznik „i“ / „a“\nبِ = prijedlog „s“, „u“, „pomoću“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -763,7 +763,7 @@
       "translation_en": "and in His Messenger"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nNominativ",
       "lemma": "رَسُول",
       "occurrences": 4,
       "part_of_speech": "N",
@@ -772,7 +772,7 @@
       "translation_en": "and His Messenger"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nAkuzativ",
       "lemma": "رَسُول",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -781,7 +781,7 @@
       "translation_en": "and His Messenger"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -799,7 +799,7 @@
       "translation_en": "(the) Messenger"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -808,7 +808,7 @@
       "translation_en": "His Messenger"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "رَسُول",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -817,7 +817,7 @@
       "translation_en": "and His Messenger"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -844,7 +844,7 @@
       "translation_en": "the Messenger"
     },
     {
-      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nAkuzativ",
+      "description_bh": "ـنَا = zamjenica 1. lica množine („nas“, „naš“)\nAkuzativ",
       "lemma": "رَسُول",
       "occurrences": 5,
       "part_of_speech": "N",
@@ -862,7 +862,7 @@
       "translation_en": "(is) a Messenger"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nNominativ",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -880,7 +880,7 @@
       "translation_en": "Messengers"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)\nKesra na kraju je zbog spajanja s idućom riječju.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nJusiv (medžzum)\nKesra na kraju je zbog spajanja s idućom riječju.",
       "lemma": "أَرْسَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -889,7 +889,7 @@
       "translation_en": "He will send"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nAkuzativ",
       "lemma": "رَسُول",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -898,7 +898,7 @@
       "translation_en": "His Messengers"
     },
     {
-      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nNominativ\nZavisno od konteksta: poslanici (ljudi) ili izaslanici (meleki), npr. kod Ibrahima i Luta.",
+      "description_bh": "ـنَا = zamjenica 1. lica množine („nas“, „naš“)\nNominativ\nZavisno od konteksta: poslanici (ljudi) ili izaslanici (meleki), npr. kod Ibrahima i Luta.",
       "lemma": "رَسُول",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -907,7 +907,7 @@
       "translation_en": "Our messengers"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nPasiv, perfekt (prošlo vrijeme)",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "أَرْسَلَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -916,7 +916,7 @@
       "translation_en": "[we] have been sent"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperativ (zapovijed)",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "أَرْسَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -925,7 +925,7 @@
       "translation_en": "Send him"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَرْسَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -934,7 +934,7 @@
       "translation_en": "and they sent"
     },
     {
-      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "أَرْسَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -943,7 +943,7 @@
       "translation_en": "she sent"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)\nـنِ je skraćeno ـنِى („mene“).",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)\nـنِ je skraćena zamjenica 1. lica jednine ـنِى („mene“).",
       "lemma": "أَرْسَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -952,7 +952,7 @@
       "translation_en": "so send me forth"
     },
     {
-      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nKonjunktiv (mensub)",
+      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nKonjunktiv (mensub)",
       "lemma": "أَرْسَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -979,7 +979,7 @@
       "translation_en": "a Messenger"
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPasiv, perfekt (prošlo vrijeme)",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "أَرْسَلَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -988,7 +988,7 @@
       "translation_en": "you have been sent"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nNominativ",
       "lemma": "رَسُول",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -997,7 +997,7 @@
       "translation_en": "their Messengers"
     },
     {
-      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1015,7 +1015,7 @@
       "translation_en": "the Messengers"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nAkuzativ",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1024,7 +1024,7 @@
       "translation_en": "(to) His Messengers"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak muške množine\nNominativ\n„O izaslanici“ kada je dozivanje (أَيُّهَا ٱلْمُرْسَلُونَ).",
+      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ\n„O izaslanici“ kada je dozivanje (أَيُّهَا ٱلْمُرْسَلُونَ).",
       "lemma": "مُرْسَل",
       "occurrences": 7,
       "part_of_speech": "N",
@@ -1051,7 +1051,7 @@
       "translation_en": "We send"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "أَرْسَلَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -1060,7 +1060,7 @@
       "translation_en": "send"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "أَرْسَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1069,7 +1069,7 @@
       "translation_en": "and send"
     },
     {
-      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nGenitiv",
+      "description_bh": "ـنَا = zamjenica 1. lica množine („nas“, „naš“)\nGenitiv",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1087,7 +1087,7 @@
       "translation_en": "a Messenger"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "أَرْسَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1096,7 +1096,7 @@
       "translation_en": "and will send"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـِى = zamjenica „moj“\nNominativ",
+      "description_bh": "وَ = veznik „i“ / „a“\nـِى = zamjenica 1. lica jednine („moj“)\nNominativ",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1105,7 +1105,7 @@
       "translation_en": "and My Messengers"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "أَرْسَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1123,7 +1123,7 @@
       "translation_en": "both (are) Messengers"
     },
     {
-      "description_bh": "ـتَ = „ti“ (m. r., perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتَ = nastavak za 2. lice jednine muškog roda („ti“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "أَرْسَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -1141,7 +1141,7 @@
       "translation_en": "Messenger"
     },
     {
-      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nNominativ",
+      "description_bh": "ـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nNominativ",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1150,7 +1150,7 @@
       "translation_en": "its Messenger"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nAkuzativ",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1186,7 +1186,7 @@
       "translation_en": "(as) a Messenger"
     },
     {
-      "description_bh": "Imperativ (zapovijed)",
+      "description_bh": "Imperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "أَرْسَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1195,7 +1195,7 @@
       "translation_en": "send"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nAkuzativ (iza إِنَّ; prevodi se kao nominativ)",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nAkuzativ (iza إِنَّ; prevodi se kao nominativ)",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1204,7 +1204,7 @@
       "translation_en": "your Messenger"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَرْسَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1231,7 +1231,7 @@
       "translation_en": "going to send"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "أَرْسَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1240,7 +1240,7 @@
       "translation_en": "so send him"
     },
     {
-      "description_bh": "ـِينَ = muška množina (akuzativ / genitiv)",
+      "description_bh": "ـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "مُرْسِل",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -1267,7 +1267,7 @@
       "translation_en": "the Messenger"
     },
     {
-      "description_bh": "ـِى = zamjenica „moj“",
+      "description_bh": "ـِى = zamjenica 1. lica jednine („moj“)",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1285,7 +1285,7 @@
       "translation_en": "(can) release"
     },
     {
-      "description_bh": "ـُونَ = nastavak muške množine\nNominativ",
+      "description_bh": "ـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "مُرْسَل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1294,7 +1294,7 @@
       "translation_en": "(are) Messengers"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـُونَ = nastavak muške množine\nNominativ",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "مُرْسَل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1303,7 +1303,7 @@
       "translation_en": "(are) surely Messengers"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَرْسَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1312,7 +1312,7 @@
       "translation_en": "And We sent him"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1321,7 +1321,7 @@
       "translation_en": "against their Messenger"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nNominativ",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nNominativ",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1330,7 +1330,7 @@
       "translation_en": "your Messengers"
     },
     {
-      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nAkuzativ",
+      "description_bh": "ـنَا = zamjenica 1. lica množine („nas“, „naš“)\nAkuzativ",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1357,7 +1357,7 @@
       "translation_en": "and a Messenger"
     },
     {
-      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nGenitiv",
+      "description_bh": "ـنَا = zamjenica 1. lica množine („nas“, „naš“)\nGenitiv",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1366,7 +1366,7 @@
       "translation_en": "Our Messengers"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = zamjenica „nas“, „naš“\nNominativ",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = zamjenica 1. lica množine („nas“, „naš“)\nNominativ",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1375,7 +1375,7 @@
       "translation_en": "and Our Messengers"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nAkuzativ",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1402,7 +1402,7 @@
       "translation_en": "That we may send down"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَرْسَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1411,7 +1411,7 @@
       "translation_en": "We sent him"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nـُوا (bez ن) = množina ـُونَ kojoj je ن otpao u genitivnoj vezi.",
+      "description_bh": "ـُوا = nastavak za množinu muškog roda u nominativu (نَ otpada u genitivnoj vezi)\nـُوا (bez ن) = množina ـُونَ kojoj je ن otpao u genitivnoj vezi.",
       "lemma": "مُرْسِل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1420,7 +1420,7 @@
       "translation_en": "(are) sending"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَرْسَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1429,7 +1429,7 @@
       "translation_en": "Will be sent"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)\nPadež zavisi od položaja u rečenici: „i Njegovim poslanicima / i Njegove poslanike“.",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)\nPadež zavisi od položaja u rečenici: „i Njegovim poslanicima / i Njegove poslanike“.",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1438,7 +1438,7 @@
       "translation_en": "and His Messengers"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nAkuzativ",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1447,7 +1447,7 @@
       "translation_en": "and His Messengers"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـنَا = zamjenica „nas“, „naš“\nGenitiv",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـنَا = zamjenica 1. lica množine („nas“, „naš“)\nGenitiv",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1456,7 +1456,7 @@
       "translation_en": "Our Messengers"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1465,7 +1465,7 @@
       "translation_en": "in His Messenger"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـِى = zamjenica „moj“\nNominativ",
+      "description_bh": "وَ = veznik „i“ / „a“\nـِى = zamjenica 1. lica jednine („moj“)\nNominativ",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1474,7 +1474,7 @@
       "translation_en": "and My Messengers"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nAkuzativ",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1501,7 +1501,7 @@
       "translation_en": "(are) surely (the) Messenger"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nNominativ",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1510,7 +1510,7 @@
       "translation_en": "(are) surely His Messenger"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nلِ = prijedlog „za“, „radi“, „pripada“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "وَ = veznik „i“ / „a“\nلِ = prijedlog „za“, „radi“, „pripada“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "رَسُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1537,7 +1537,7 @@
       "translation_en": "(of) a Messenger"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـَات = ženski nastavak za množinu\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـَات = nastavak za množinu ženskog roda\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
       "lemma": "رِسالَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1546,7 +1546,7 @@
       "translation_en": "and His Messages"
     },
     {
-      "description_bh": "وَ = čestica zakletve („tako mi“)\nٱلْ = određeni član\nـَات = ženski nastavak za množinu\nGenitiv\n77:1 – mufessiri tumače: vjetrovi ili meleki koji se šalju.",
+      "description_bh": "وَ = čestica zakletve („tako mi“)\nٱلْ = određeni član\nـَات = nastavak za množinu ženskog roda\nGenitiv\n77:1 – mufessiri tumače: vjetrovi ili meleki koji se šalju.",
       "lemma": "مُرْسَلَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1555,7 +1555,7 @@
       "translation_en": "By the ones sent forth"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPasiv, perfekt (prošlo vrijeme)",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "أَرْسَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1564,7 +1564,7 @@
       "translation_en": "they had been sent"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَرْسَلَ",
       "occurrences": 1,
       "part_of_speech": "V",

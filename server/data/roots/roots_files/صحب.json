@@ -1,278 +1,278 @@
 {
-  "description_bh": "",
+  "description_bh": "Osnovno značenje: biti stalno uz nekoga, družiti se. صَاحِب = „drug“; أَصْحَـٰبُ ٱلنَّارِ = „stanovnici Vatre“.",
   "id": 116,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "Množina od صَاحِب. Uz mjesto ili stvar: „oni koji joj pripadaju“ (أَصْحَـٰبُ ٱلْجَنَّةِ = „stanovnici Dženneta“).",
       "lemma": "أَصْحاب",
-      "translation_bh": ""
+      "translation_bh": "stanovnici; drugovi"
     },
     {
       "description_bh": "",
       "lemma": "صاحِب",
-      "translation_bh": ""
+      "translation_bh": "drug; saputnik; vlasnik"
     },
     {
       "description_bh": "",
       "lemma": "صاحِبَة",
-      "translation_bh": ""
+      "translation_bh": "supruga (družica)"
     },
     {
-      "description_bh": "",
+      "description_bh": "III glagolski oblik (فَاعَلَ).",
       "lemma": "تُصاحِبْ",
-      "translation_bh": ""
+      "translation_bh": "družiti se"
     },
     {
-      "description_bh": "",
+      "description_bh": "IV glagolski oblik, pasiv.",
       "lemma": "يُصْحَبُ",
-      "translation_bh": ""
+      "translation_bh": "biti zaštićen (praćen)"
     }
   ],
   "root": "صحب",
-  "translation_bh": "",
+  "translation_bh": "drug; pratiti",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "Nominativ",
       "lemma": "أَصْحاب",
       "occurrences": 41,
       "part_of_speech": "N",
       "text": "أَصْحَـٰبُ",
-      "translation_bh": "",
+      "translation_bh": "stanovnici; drugovi",
       "translation_en": "(are the) companions"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv",
       "lemma": "أَصْحاب",
       "occurrences": 10,
       "part_of_speech": "N",
       "text": "أَصْحَـٰبِ",
-      "translation_bh": "",
+      "translation_bh": "stanovnika; stanovnike",
       "translation_en": "(the) companions"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nGenitiv\n4:36: „i drugu pored sebe“.",
       "lemma": "صاحِب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلصَّاحِبِ",
-      "translation_bh": "",
+      "translation_bh": "i drugu (saputniku)",
       "translation_en": "and the companion"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ",
       "lemma": "أَصْحاب",
       "occurrences": 10,
       "part_of_speech": "N",
       "text": "أَصْحَـٰبَ",
-      "translation_bh": "",
+      "translation_bh": "stanovnike; drugove",
       "translation_en": "companions"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "أَصْحاب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَصْحَـٰبٌۭ",
-      "translation_bh": "",
+      "translation_bh": "stanovnici; drugovi",
       "translation_en": "companions"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "صاحِبَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "صَـٰحِبَةٌۭ ۖ",
-      "translation_bh": "",
+      "translation_bh": "supruga",
       "translation_en": "a companion"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv\n7:184: „u njihovom drugu nema ludila“.",
       "lemma": "صاحِب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِصَاحِبِهِم",
-      "translation_bh": "",
+      "translation_bh": "u njihovog druga",
       "translation_en": "in their companion"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "صاحِب",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "لِصَـٰحِبِهِۦ",
-      "translation_bh": "",
+      "translation_bh": "drugu svome",
       "translation_en": "to his companion"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nGenitiv",
       "lemma": "أَصْحاب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَأَصْحَـٰبِ",
-      "translation_bh": "",
+      "translation_bh": "i stanovnika",
       "translation_en": "and (the) companions"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَا = čestica dozivanja („o“)\nـَىِ = dvojina u genitivnoj vezi; نَ ispada.",
       "lemma": "صاحِب",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "يَـٰصَـٰحِبَىِ",
-      "translation_bh": "",
+      "translation_bh": "o drugovi moji (po tamnici)",
       "translation_en": "O my two companions"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nNominativ",
       "lemma": "صاحِب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "صَاحِبُهُۥ",
-      "translation_bh": "",
+      "translation_bh": "drug njegov",
       "translation_en": "his companion"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nـنِى = zamjenica 1. lica jednine („mene“, „me“)\nJusiv (medžzum)",
       "lemma": "تُصاحِبْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُصَـٰحِبْنِى ۖ",
-      "translation_bh": "",
+      "translation_bh": "(ne) druži se sa mnom",
       "translation_en": "keep me as a companion"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يُصْحَبُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُصْحَبُونَ",
-      "translation_bh": "",
+      "translation_bh": "(neće) biti zaštićeni",
       "translation_en": "can be protected"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nNominativ",
       "lemma": "أَصْحاب",
       "occurrences": 8,
       "part_of_speech": "N",
       "text": "وَأَصْحَـٰبُ",
-      "translation_bh": "",
+      "translation_bh": "i stanovnici",
       "translation_en": "And the inhabitants"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ",
       "lemma": "أَصْحاب",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَأَصْحَـٰبَ",
-      "translation_bh": "",
+      "translation_bh": "i stanovnike",
       "translation_en": "and (the) dwellers"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُمَا = zamjenica 3. lica dvojine („njih dvoje“, „njihov“)\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)\n31:15: s roditeljima lijepo postupati.",
       "lemma": "تُصاحِبْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَصَاحِبْهُمَا",
-      "translation_bh": "",
+      "translation_bh": "i druži se s njima (dvoma)!",
       "translation_en": "But accompany them"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nGenitiv\n34:46: „u vašem drugu nema ludila“.",
       "lemma": "صاحِب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِصَاحِبِكُم",
-      "translation_bh": "",
+      "translation_bh": "u vašeg druga",
       "translation_en": "(is in) your companion"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "أَصْحاب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَصْحَـٰبِهِمْ",
-      "translation_bh": "",
+      "translation_bh": "drugova njihovih",
       "translation_en": "(of) their companions"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nNominativ",
       "lemma": "صاحِب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "صَاحِبُكُمْ",
-      "translation_bh": "",
+      "translation_bh": "drug vaš",
       "translation_en": "your companion"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nAkuzativ",
       "lemma": "صاحِب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "صَاحِبَهُمْ",
-      "translation_bh": "",
+      "translation_bh": "druga svoga",
       "translation_en": "their companion"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nNominativ\n56:8: فَأَصْحَـٰبُ ٱلْمَيْمَنَةِ = „oni sretni“.",
       "lemma": "أَصْحاب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "فَأَصْحَـٰبُ",
-      "translation_bh": "",
+      "translation_bh": "pa (a) stanovnici (drugovi)",
       "translation_en": "Then (the) companions"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nGenitiv",
       "lemma": "أَصْحاب",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "لِّأَصْحَـٰبِ",
-      "translation_bh": "",
+      "translation_bh": "za stanovnike (drugove)",
       "translation_en": "For (the) companions"
     },
     {
-      "description_bh": "",
+      "description_bh": "كَ = prijedlog „kao“, „poput“\nGenitiv\n68:48: صَاحِبِ ٱلْحُوتِ = „onaj kojeg je riba progutala“ (Junus).",
       "lemma": "صاحِب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كَصَاحِبِ",
-      "translation_bh": "",
+      "translation_bh": "kao onaj (drug)",
       "translation_en": "like (the) companion"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "صاحِبَة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَصَـٰحِبَتِهِۦ",
-      "translation_bh": "",
+      "translation_bh": "i supruge svoje",
       "translation_en": "And his spouse"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "صاحِبَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "صَـٰحِبَةًۭ",
-      "translation_bh": "",
+      "translation_bh": "suprugu",
       "translation_en": "a wife"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nNominativ",
       "lemma": "صاحِب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "صَاحِبُكُم",
-      "translation_bh": "",
+      "translation_bh": "drug vaš",
       "translation_en": "(is) your companion"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv",
       "lemma": "أَصْحاب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِأَصْحَـٰبِ",
-      "translation_bh": "",
+      "translation_bh": "s vlasnicima (slona)",
       "translation_en": "with (the) Companions"
     }
   ]

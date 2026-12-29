@@ -80,7 +80,7 @@
       "translation_en": "for [the] forgiveness"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "اسْتَغْفَرَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -125,7 +125,7 @@
       "translation_en": "forgiveness"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "غَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -134,7 +134,7 @@
       "translation_en": "Then, He will forgive"
     },
     {
-      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nAkuzativ\nغُفْرَانَكَ = „molimo Te za oprost“.",
+      "description_bh": "ـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nAkuzativ\nغُفْرَانَكَ = „molimo Te za oprost“.",
       "lemma": "غُفْران",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -143,7 +143,7 @@
       "translation_en": "(Grant) us Your forgiveness"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "غَفَرَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -152,7 +152,7 @@
       "translation_en": "and forgive"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "غَفَرَ",
       "occurrences": 6,
       "part_of_speech": "V",
@@ -161,7 +161,7 @@
       "translation_en": "so forgive"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "مُسْتَغْفِر",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -170,7 +170,7 @@
       "translation_en": "and those who seek forgiveness"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
       "lemma": "غَفَرَ",
       "occurrences": 7,
       "part_of_speech": "V",
@@ -179,7 +179,7 @@
       "translation_en": "and He will forgive"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "غَفَرَ",
       "occurrences": 8,
       "part_of_speech": "V",
@@ -197,7 +197,7 @@
       "translation_en": "forgiveness"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "اسْتَغْفَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -215,7 +215,7 @@
       "translation_en": "(is) forgiveness"
     },
     {
-      "description_bh": "Imperativ (zapovijed)",
+      "description_bh": "Imperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "غَفَرَ",
       "occurrences": 7,
       "part_of_speech": "V",
@@ -233,7 +233,7 @@
       "translation_en": "certainly forgiveness"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "اسْتَغْفَرَ",
       "occurrences": 5,
       "part_of_speech": "V",
@@ -260,7 +260,7 @@
       "translation_en": "Oft-Forgiving"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "غَفَرَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -269,7 +269,7 @@
       "translation_en": "but He forgives"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "اسْتَغْفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -287,7 +287,7 @@
       "translation_en": "and forgiveness"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "اسْتَغْفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -296,7 +296,7 @@
       "translation_en": "And seek forgiveness"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
       "lemma": "اسْتَغْفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -305,7 +305,7 @@
       "translation_en": "seeks forgiveness"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
       "lemma": "غَفَرَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -314,7 +314,7 @@
       "translation_en": "forgive"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "اسْتَغْفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -323,7 +323,7 @@
       "translation_en": "and seek His forgiveness"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
       "lemma": "غَفَرَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -341,7 +341,7 @@
       "translation_en": "[certainly], Oft-Forgiving"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv\nخَيْرُ ٱلْغَـٰفِرِينَ = „Onaj Koji najbolje prašta“.",
+      "description_bh": "ٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nGenitiv\nخَيْرُ ٱلْغَـٰفِرِينَ = „Onaj Koji najbolje prašta“.",
       "lemma": "غافِر",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -350,7 +350,7 @@
       "translation_en": "(of) Forgivers"
     },
     {
-      "description_bh": "سَ = čestica budućeg vremena („će“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), pasiv",
+      "description_bh": "سَ = čestica budućeg vremena („će“)\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme), pasiv",
       "lemma": "غَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -368,7 +368,7 @@
       "translation_en": "and forgiveness"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "اسْتَغْفَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -377,7 +377,7 @@
       "translation_en": "seek forgiveness"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), pasiv, jusiv (medžzum)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme), pasiv, jusiv (medžzum)",
       "lemma": "غَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -386,7 +386,7 @@
       "translation_en": "will be forgiven"
     },
     {
-      "description_bh": "Imperativ (zapovijed)",
+      "description_bh": "Imperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "اسْتَغْفَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -395,7 +395,7 @@
       "translation_en": "Ask forgiveness"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
       "lemma": "اسْتَغْفَرَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -404,7 +404,7 @@
       "translation_en": "ask forgiveness"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)\nUz أَن / لَن: „da oprosti“, „neće oprostiti“.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)\nUz أَن / لَن: „da oprosti“, „neće oprostiti“.",
       "lemma": "غَفَرَ",
       "occurrences": 6,
       "part_of_speech": "V",
@@ -413,7 +413,7 @@
       "translation_en": "will Allah forgive"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
       "lemma": "اسْتَغْفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -440,7 +440,7 @@
       "translation_en": "(is) the Oft-Forgiving"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "ـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "اسْتَغْفَرَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -449,7 +449,7 @@
       "translation_en": "Seek forgiveness"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperativ (zapovijed)",
       "lemma": "اسْتَغْفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -458,7 +458,7 @@
       "translation_en": "So ask forgiveness of Him"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـِى = nastavak ženskog roda u imperativu („ti“, ž. r.)\nImperativ (zapovijed)\nObraćanje ženi (12:29).",
+      "description_bh": "وَ = veznik „i“ / „a“\nـِى = nastavak za 2. lice jednine ženskog roda („ti“)\nImperativ (zapovijed)\nObraćanje ženi (12:29).",
       "lemma": "اسْتَغْفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -476,7 +476,7 @@
       "translation_en": "I will ask forgiveness"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
       "lemma": "اسْتَغْفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -503,7 +503,7 @@
       "translation_en": "the Perpetual Forgiver"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "اسْتَغْفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -512,7 +512,7 @@
       "translation_en": "you ask forgiveness"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "غَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -530,7 +530,7 @@
       "translation_en": "of forgiveness"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "غَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -539,7 +539,7 @@
       "translation_en": "has forgiven"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "اسْتَغْفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -548,7 +548,7 @@
       "translation_en": "and he asked forgiveness"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "غَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -575,7 +575,7 @@
       "translation_en": "(The) Forgiver"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "اسْتَغْفَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -593,7 +593,7 @@
       "translation_en": "the Oft-Forgiving"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperativ (zapovijed)",
       "lemma": "اسْتَغْفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -611,7 +611,7 @@
       "translation_en": "(the) Oft-Forgiving"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "غَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -620,7 +620,7 @@
       "translation_en": "forgive"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)\nPerfekt se u uslovnoj rečenici prevodi prezentom.",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nPerfekt se u uslovnoj rečenici prevodi prezentom.",
       "lemma": "غَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -629,7 +629,7 @@
       "translation_en": "and forgives"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
       "lemma": "غَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -638,7 +638,7 @@
       "translation_en": "(to) forgive"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
       "lemma": "غَفَرَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -647,7 +647,7 @@
       "translation_en": "He will forgive"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
       "lemma": "غَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -656,7 +656,7 @@
       "translation_en": "That may forgive"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "اسْتَغْفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -683,7 +683,7 @@
       "translation_en": "Surely I ask forgiveness"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nJusiv jer je odgovor na zapovijed.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nJusiv jer je odgovor na zapovijed.",
       "lemma": "اسْتَغْفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -692,7 +692,7 @@
       "translation_en": "will ask forgiveness"
     },
     {
-      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nـتَ = „ti“ (m. r., perfekt)\nPerfekt (prošlo vrijeme)\nUz سَوَآءٌ: „tražio ti oprost ili ne“.",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nـتَ = nastavak za 2. lice jednine muškog roda („ti“), perfekt\nPerfekt (prošlo vrijeme)\nUz سَوَآءٌ: „tražio ti oprost ili ne“.",
       "lemma": "اسْتَغْفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -701,7 +701,7 @@
       "translation_en": "whether you ask forgiveness"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
+      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
       "lemma": "غَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -710,7 +710,7 @@
       "translation_en": "and forgive"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
+      "description_bh": "لِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
       "lemma": "غَفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -737,7 +737,7 @@
       "translation_en": "to forgive"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "اسْتَغْفَرَ",
       "occurrences": 1,
       "part_of_speech": "V",

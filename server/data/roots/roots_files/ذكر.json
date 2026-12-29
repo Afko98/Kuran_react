@@ -78,7 +78,7 @@
   "translation_en": "",
   "words": [
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)\nUz Allahovo ime može značiti i „spominjite“.",
+      "description_bh": "ـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)\nUz Allahovo ime može značiti i „spominjite“.",
       "lemma": "ذَكَرَ",
       "occurrences": 9,
       "part_of_speech": "V",
@@ -87,7 +87,7 @@
       "translation_en": "Remember"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "ذَكَرَ",
       "occurrences": 8,
       "part_of_speech": "V",
@@ -96,7 +96,7 @@
       "translation_en": "and remember"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), pasiv, konjunktiv (mensub)\nUz أَن: „da se spominje“.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme), pasiv, konjunktiv (mensub)\nUz أَن: „da se spominje“.",
       "lemma": "ذَكَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -105,7 +105,7 @@
       "translation_en": "be mentioned"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nـنِى = zamjenica „mene“, „me“\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nـنِى = zamjenica 1. lica jednine („mene“, „me“)\nImperativ (zapovijed)",
       "lemma": "ذَكَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -114,7 +114,7 @@
       "translation_en": "So remember Me"
     },
     {
-      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nـكُمْ = zamjenica „vas“, „vaš“\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nJusiv jer je odgovor na zapovijed.",
+      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nJusiv jer je odgovor na zapovijed.",
       "lemma": "ذَكَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -123,7 +123,7 @@
       "translation_en": "I will remember you"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "ذَكَرَ",
       "occurrences": 5,
       "part_of_speech": "V",
@@ -132,7 +132,7 @@
       "translation_en": "then remember"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperativ (zapovijed)",
       "lemma": "ذَكَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -141,7 +141,7 @@
       "translation_en": "And remember Him"
     },
     {
-      "description_bh": "كَ = prijedlog „kao“, „poput“\nـكُمْ = zamjenica „vas“, „vaš“\nGenitiv\nDoslovno: „kao vaše spominjanje“.",
+      "description_bh": "كَ = prijedlog „kao“, „poput“\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nGenitiv\nDoslovno: „kao vaše spominjanje“.",
       "lemma": "ذِكْر",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -159,7 +159,7 @@
       "translation_en": "remembrance"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "ذَكَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -168,7 +168,7 @@
       "translation_en": "And remember"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "تَذَكَّرَ",
       "occurrences": 7,
       "part_of_speech": "V",
@@ -177,7 +177,7 @@
       "translation_en": "take heed"
     },
     {
-      "description_bh": "سَ = čestica budućeg vremena („će“)\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nـهُنَّ = zamjenica „njih“, „njihov“ (ž. r.)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "سَ = čestica budućeg vremena („će“)\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nـهُنَّ = zamjenica 3. lica množine ženskog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "ذَكَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -186,7 +186,7 @@
       "translation_en": "will mention them"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nOd يَتَذَكَّرُ: glas ت stopljen je sa ذ.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)\nOd يَتَذَكَّرُ: glas ت stopljen je sa ذ.",
       "lemma": "تَذَكَّرَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -195,7 +195,7 @@
       "translation_en": "remembers"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nتَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nتَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
       "lemma": "ذُكِّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -213,7 +213,7 @@
       "translation_en": "the male"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "ذَكَرَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -231,7 +231,7 @@
       "translation_en": "and the Reminder "
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nPerfekt se u uslovnoj rečenici prevodi prezentom.",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)\nPerfekt se u uslovnoj rečenici prevodi prezentom.",
       "lemma": "ذَكَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -240,7 +240,7 @@
       "translation_en": "they remember"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "ذَكَرَ",
       "occurrences": 5,
       "part_of_speech": "V",
@@ -276,7 +276,7 @@
       "translation_en": "then the male will have"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme), pasiv",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme), pasiv",
       "lemma": "ذُكِّرَ",
       "occurrences": 7,
       "part_of_speech": "V",
@@ -294,7 +294,7 @@
       "translation_en": "(the) remembrance"
     },
     {
-      "description_bh": "Imperativ (zapovijed)\nMože značiti i „spomeni“.",
+      "description_bh": "Imperativ (zapovijed), 2. lice jednine muškog roda („ti“)\nMože značiti i „spomeni“.",
       "lemma": "ذَكَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -321,7 +321,7 @@
       "translation_en": "(for) reminder"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "ذُكِّرَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -330,7 +330,7 @@
       "translation_en": "But remind"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "تَذَكَّرَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -339,7 +339,7 @@
       "translation_en": "you take heed"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme), pasiv",
+      "description_bh": "Perfekt (prošlo vrijeme), pasiv, 3. lice jednine muškog roda („on“)",
       "lemma": "ذَكَرَ",
       "occurrences": 6,
       "part_of_speech": "V",
@@ -348,7 +348,7 @@
       "translation_en": "(is) mentioned"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), pasiv, jusiv (medžzum)\nUz لَمْ: „nije spomenuto“.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme), pasiv, jusiv (medžzum)\nUz لَمْ: „nije spomenuto“.",
       "lemma": "ذَكَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -357,7 +357,7 @@
       "translation_en": "has been mentioned"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nGlas ت stopljen je sa ذ (يَتَذَكَّرُونَ).",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)\nGlas ت stopljen je sa ذ (يَتَذَكَّرُونَ).",
       "lemma": "تَذَكَّرَ",
       "occurrences": 6,
       "part_of_speech": "V",
@@ -366,7 +366,7 @@
       "translation_en": "who take heed"
     },
     {
-      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـنَا = zamjenica „nas“, „naš“\nGenitiv",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـنَا = zamjenica 1. lica množine („nas“, „naš“)\nGenitiv",
       "lemma": "ذَكَر",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -375,7 +375,7 @@
       "translation_en": "for our males"
     },
     {
-      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nٱلْ = određeni član\nـَيْنِ = dvojina (akuzativ / genitiv)\nUpitna čestica أَ i član spajaju se u آ.",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nٱلْ = određeni član\nـَيْنِ = nastavak za dvojinu (akuzativ / genitiv)\nUpitna čestica أَ i član spajaju se u آ.",
       "lemma": "ذَكَر",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -384,7 +384,7 @@
       "translation_en": "(Are) the two males"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nSkraćeno od تَتَذَكَّرُونَ.",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)\nSkraćeno od تَتَذَكَّرُونَ.",
       "lemma": "تَذَكَّرَ",
       "occurrences": 17,
       "part_of_speech": "V",
@@ -411,7 +411,7 @@
       "translation_en": "a reminder"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "ذَكَرَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -420,7 +420,7 @@
       "translation_en": "And remember"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "ذَكَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -429,7 +429,7 @@
       "translation_en": "So remember"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "تَذَكَّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -438,7 +438,7 @@
       "translation_en": "they remember (Allah)"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـِى = zamjenica „moj“",
+      "description_bh": "وَ = veznik „i“ / „a“\nـِى = zamjenica 1. lica jednine („moj“)",
       "lemma": "تَذْكِير",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -447,7 +447,7 @@
       "translation_en": "and my reminding"
     },
     {
-      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nGenitiv",
       "lemma": "ذاكِر",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -456,7 +456,7 @@
       "translation_en": "for those who remember"
     },
     {
-      "description_bh": "ـنِى = zamjenica „mene“, „me“\nImperativ (zapovijed)",
+      "description_bh": "ـنِى = zamjenica 1. lica jednine („mene“, „me“)\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "ذَكَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -474,7 +474,7 @@
       "translation_en": "(the) mention"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)\nPerfekt: „i sjetio se“.",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nPerfekt: „i sjetio se“.",
       "lemma": "ادَّكَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -483,7 +483,7 @@
       "translation_en": "and remembered"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "ذَكَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -492,7 +492,7 @@
       "translation_en": "remembering"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "تَذَكَّرَ",
       "occurrences": 7,
       "part_of_speech": "V",
@@ -510,7 +510,7 @@
       "translation_en": "in the remembrance"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "ذُكِّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -519,7 +519,7 @@
       "translation_en": "And remind them"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nلِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
+      "description_bh": "وَ = veznik „i“ / „a“\nلِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
       "lemma": "تَذَكَّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -555,7 +555,7 @@
       "translation_en": "(of) the Reminder"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
       "lemma": "تَذَكَّرَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -564,7 +564,7 @@
       "translation_en": "that they may take heed"
     },
     {
-      "description_bh": "ـتَ = „ti“ (m. r., perfekt)\nPerfekt (prošlo vrijeme)\nPerfekt se uz إِذَا prevodi prezentom.",
+      "description_bh": "ـتَ = nastavak za 2. lice jednine muškog roda („ti“), perfekt\nPerfekt (prošlo vrijeme)\nPerfekt se uz إِذَا prevodi prezentom.",
       "lemma": "ذَكَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -573,7 +573,7 @@
       "translation_en": "you mention"
     },
     {
-      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nGenitiv",
+      "description_bh": "ـنَا = zamjenica 1. lica množine („nas“, „naš“)\nGenitiv",
       "lemma": "ذِكْر",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -582,7 +582,7 @@
       "translation_en": "Our remembrance"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme), pasiv",
+      "description_bh": "Perfekt (prošlo vrijeme), pasiv, 3. lice jednine muškog roda („on“)",
       "lemma": "ذُكِّرَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -591,7 +591,7 @@
       "translation_en": "is reminded"
     },
     {
-      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
+      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
       "lemma": "ذَكَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -618,7 +618,7 @@
       "translation_en": "a remembrance"
     },
     {
-      "description_bh": "ـِى = zamjenica „moj“\nDoslovno: „Moje spominjanje“.",
+      "description_bh": "ـِى = zamjenica 1. lica jednine („moj“)\nDoslovno: „Moje spominjanje“.",
       "lemma": "ذِكْر",
       "occurrences": 4,
       "part_of_speech": "N",
@@ -636,7 +636,7 @@
       "translation_en": "(A) mention"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "ذَكَرَ",
       "occurrences": 9,
       "part_of_speech": "V",
@@ -645,7 +645,7 @@
       "translation_en": "And mention"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "ذَكَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -663,7 +663,7 @@
       "translation_en": "(as) a reminder"
     },
     {
-      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـِى = zamjenica „moj“\nGenitiv",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـِى = zamjenica 1. lica jednine („moj“)\nGenitiv",
       "lemma": "ذِكْر",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -672,7 +672,7 @@
       "translation_en": "for My remembrance"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـكَ = zamjenica „tebe“, „tvoj“\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
+      "description_bh": "وَ = veznik „i“ / „a“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
       "lemma": "ذَكَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -690,7 +690,7 @@
       "translation_en": "a Reminder"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nNominativ\nU 21:10 tumači se kao „vaša čast“ ili „opomena za vas“.",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nNominativ\nU 21:10 tumači se kao „vaša čast“ ili „opomena za vas“.",
       "lemma": "ذِكْر",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -717,7 +717,7 @@
       "translation_en": "and a Reminder"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "ذَكَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -726,7 +726,7 @@
       "translation_en": "mention them"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
       "lemma": "ذَكَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -735,7 +735,7 @@
       "translation_en": "and mention"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
       "lemma": "ذَكَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -744,7 +744,7 @@
       "translation_en": "that they may mention"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), pasiv",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme), pasiv",
       "lemma": "ذَكَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -753,7 +753,7 @@
       "translation_en": "is mentioned"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv\nU 23:71; prijedlog بِ uz أَتَى znači „donijeti“. Tumači se i kao „njihova čast“.",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv\nU 23:71; prijedlog بِ uz أَتَى znači „donijeti“. Tumači se i kao „njihova čast“.",
       "lemma": "ذِكْر",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -762,7 +762,7 @@
       "translation_en": "their reminder"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "ذِكْر",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -771,7 +771,7 @@
       "translation_en": "their reminder"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), pasiv, konjunktiv (mensub)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme), pasiv, konjunktiv (mensub)",
       "lemma": "ذَكَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -780,7 +780,7 @@
       "translation_en": "and be mentioned"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)\nUz أَن: „da primi pouku“.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)\nUz أَن: „da primi pouku“.",
       "lemma": "تَذَكَّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -798,7 +798,7 @@
       "translation_en": "the males"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "ذَكَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -816,7 +816,7 @@
       "translation_en": "and surely (the) remembrance"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "ذَكَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -825,7 +825,7 @@
       "translation_en": "and remembers"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـنَ = nastavak ženske množine\nImperativ (zapovijed)\nObraća se ženama (33:34).",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَ = nastavak za 2. lice množine ženskog roda („vi“)\nImperativ (zapovijed)\nObraća se ženama (33:34).",
       "lemma": "ذَكَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -834,7 +834,7 @@
       "translation_en": "And remember"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nAkuzativ",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nAkuzativ",
       "lemma": "ذاكِر",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -843,7 +843,7 @@
       "translation_en": "and the men who remember"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـَات = ženski nastavak za množinu\nOvdje je akuzativ, a kod ove množine znak mu je kesra.",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـَات = nastavak za množinu ženskog roda\nOvdje je akuzativ, a kod ove množine znak mu je kesra.",
       "lemma": "ذاكِرَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -852,7 +852,7 @@
       "translation_en": "and the women who remember"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "تَذَكَّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -861,7 +861,7 @@
       "translation_en": "receives admonition"
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme), pasiv",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme), pasiv",
       "lemma": "ذُكِّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -870,7 +870,7 @@
       "translation_en": "you are admonished"
     },
     {
-      "description_bh": "ـِى = zamjenica „moj“\nDoslovno: „Moje spominjanje“.",
+      "description_bh": "ـِى = zamjenica 1. lica jednine („moj“)\nDoslovno: „Moje spominjanje“.",
       "lemma": "ذِكْر",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -879,7 +879,7 @@
       "translation_en": "My Message"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nلِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
+      "description_bh": "وَ = veznik „i“ / „a“\nلِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
       "lemma": "تَذَكَّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -915,7 +915,7 @@
       "translation_en": "surely, (is) a reminder"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nسَ = čestica budućeg vremena („će“)\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nسَ = čestica budućeg vremena („će“)\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "ذَكَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -951,7 +951,7 @@
       "translation_en": "males"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
       "lemma": "ذَكَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -969,7 +969,7 @@
       "translation_en": "(is) surely, a Reminder"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "ذَكَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -978,7 +978,7 @@
       "translation_en": "And mention"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)",
       "lemma": "ذِكْرَى",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -987,7 +987,7 @@
       "translation_en": "their reminder"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme), pasiv",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme), pasiv, 3. lice jednine muškog roda („on“)",
       "lemma": "ذَكَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1005,7 +1005,7 @@
       "translation_en": "a male"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "ذُكِّرَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -1059,7 +1059,7 @@
       "translation_en": "(is) surely a reminder"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "ذَكَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -1095,7 +1095,7 @@
       "translation_en": "(is) a Reminder"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "ذَكَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -1113,7 +1113,7 @@
       "translation_en": "mentioned"
     },
     {
-      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nZamjenica se odnosi na Čas (السَّاعَة), koji je u arapskom ženskog roda.",
+      "description_bh": "ـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nZamjenica se odnosi na Čas (السَّاعَة), koji je u arapskom ženskog roda.",
       "lemma": "ذِكْرَى",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1131,7 +1131,7 @@
       "translation_en": "the reminder"
     },
     {
-      "description_bh": "سَ = čestica budućeg vremena („će“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "سَ = čestica budućeg vremena („će“)\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "تَذَكَّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1149,7 +1149,7 @@
       "translation_en": "(are) a reminder"
     },
     {
-      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nAkuzativ\nU 94:4 znači i ugled.",
+      "description_bh": "ـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nAkuzativ\nU 94:4 znači i ugled.",
       "lemma": "ذِكْر",
       "occurrences": 1,
       "part_of_speech": "N",

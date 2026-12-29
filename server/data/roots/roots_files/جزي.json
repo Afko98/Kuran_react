@@ -33,7 +33,7 @@
   "translation_en": "",
   "words": [
     {
-      "description_bh": "تَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\n2:48: uz لَا: „nijedna duša neće moći drugu zamijeniti“.",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)\n2:48: uz لَا: „nijedna duša neće moći drugu zamijeniti“.",
       "lemma": "جَزَى",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -51,7 +51,7 @@
       "translation_en": "(should be the) recompense"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nNominativ",
       "lemma": "جَزاء",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -60,7 +60,7 @@
       "translation_en": "their recompense"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nNominativ",
       "lemma": "جَزاء",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -69,7 +69,7 @@
       "translation_en": "their reward"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nسَ = čestica budućeg vremena („će“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nسَ = čestica budućeg vremena („će“)\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "جَزَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -87,7 +87,7 @@
       "translation_en": "And We will reward"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nNominativ",
       "lemma": "جَزاء",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -96,7 +96,7 @@
       "translation_en": "then his recompense"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nPasiv, jusiv (medžzum)\nU jusivu ispada krajnje slovo (يُجْزَى → يُجْزَ).",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nPasiv, jusiv (medžzum)\nU jusivu ispada krajnje slovo (يُجْزَى → يُجْزَ).",
       "lemma": "جَزَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -141,7 +141,7 @@
       "translation_en": "We reward"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nPasiv, imperfekt (sadašnje / buduće vrijeme)\nـَوْنَ = nastavak muške množine kod glagola sa slabim krajnjim slovom.",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nPasiv, imperfekt (sadašnje / buduće vrijeme)\nـَوْنَ = nastavak za 2. lice množine muškog roda („vi“) kod glagola sa slabim zadnjim slovom",
       "lemma": "جَزَى",
       "occurrences": 9,
       "part_of_speech": "V",
@@ -150,7 +150,7 @@
       "translation_en": "you will be recompensed"
     },
     {
-      "description_bh": "سَ = čestica budućeg vremena („će“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nPasiv, imperfekt (sadašnje / buduće vrijeme)\nـَوْنَ = nastavak muške množine.",
+      "description_bh": "سَ = čestica budućeg vremena („će“)\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nPasiv, imperfekt (sadašnje / buduće vrijeme)\nـَوْنَ = nastavak za 3. lice množine muškog roda („oni“) kod glagola sa slabim zadnjim slovom",
       "lemma": "جَزَى",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -159,7 +159,7 @@
       "translation_en": "they will be recompensed"
     },
     {
-      "description_bh": "سَ = čestica budućeg vremena („će“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "سَ = čestica budućeg vremena („će“)\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "جَزَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -168,7 +168,7 @@
       "translation_en": "He will recompense them"
     },
     {
-      "description_bh": "سَ = čestica budućeg vremena („će“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "سَ = čestica budućeg vremena („će“)\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "جَزَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -177,7 +177,7 @@
       "translation_en": "He will recompense them"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "جَزَى",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -195,7 +195,7 @@
       "translation_en": "We will recompense"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "جَزَى",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -204,7 +204,7 @@
       "translation_en": "he will be recompensed"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nPasiv, imperfekt (sadašnje / buduće vrijeme)\nـَوْنَ = nastavak muške množine kod glagola sa slabim krajnjim slovom.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nPasiv, imperfekt (sadašnje / buduće vrijeme)\nـَوْنَ = nastavak za 3. lice množine muškog roda („oni“) kod glagola sa slabim zadnjim slovom",
       "lemma": "جَزَى",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -222,7 +222,7 @@
       "translation_en": "the jizyah"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nKonjunktiv (mensub)",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nKonjunktiv (mensub)",
       "lemma": "جَزَى",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -231,7 +231,7 @@
       "translation_en": "that Allah may reward them"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "جَزَى",
       "occurrences": 5,
       "part_of_speech": "V",
@@ -240,7 +240,7 @@
       "translation_en": "that He may reward"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nNominativ",
       "lemma": "جَزاء",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -249,7 +249,7 @@
       "translation_en": "(will be the) recompense (of) it"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nNominativ",
       "lemma": "جَزاء",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -258,7 +258,7 @@
       "translation_en": "Its recompense"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nNominativ",
       "lemma": "جَزاء",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -267,7 +267,7 @@
       "translation_en": "(will be) his recompense"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "جَزَى",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -285,7 +285,7 @@
       "translation_en": "And surely We will pay"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nلَ = čestica potvrde („zaista“, „sigurno“)\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـنَّ = nun potvrde („sigurno“, „nikako“)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“",
+      "description_bh": "وَ = veznik „i“ / „a“\nلَ = čestica potvrde („zaista“, „sigurno“)\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـنَّ = nun potvrde („sigurno“, „nikako“)\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)",
       "lemma": "جَزَى",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -294,7 +294,7 @@
       "translation_en": "and We will pay them"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nNominativ",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nNominativ",
       "lemma": "جَزاء",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -321,7 +321,7 @@
       "translation_en": "(is) a reward"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nتَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nPasiv, konjunktiv (mensub)",
+      "description_bh": "لِ = čestica „da bi“\nتَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nPasiv, konjunktiv (mensub)",
       "lemma": "جَزَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -330,7 +330,7 @@
       "translation_en": "that may be recompensed"
     },
     {
-      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "جَزَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -339,7 +339,7 @@
       "translation_en": "We will recompense"
     },
     {
-      "description_bh": "ـتُ = „ja“ (perfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتُ = nastavak za 1. lice jednine („ja“), perfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "جَزَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -348,7 +348,7 @@
       "translation_en": "have rewarded them"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـكَ = zamjenica „tebe“, „tvoj“\nKonjunktiv (mensub)",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nKonjunktiv (mensub)",
       "lemma": "جَزَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -357,7 +357,7 @@
       "translation_en": "that he may reward you"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "جَزَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -375,7 +375,7 @@
       "translation_en": "(can) avail"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "جَزَى",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -393,7 +393,7 @@
       "translation_en": "We recompense"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nKonjunktiv (mensub)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nKonjunktiv (mensub)",
       "lemma": "جَزَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -402,7 +402,7 @@
       "translation_en": "and reward them"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "جَزَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -420,7 +420,7 @@
       "translation_en": "(The) recompense"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nلِ = čestica „da bi“\nتَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nPasiv, konjunktiv (mensub)",
+      "description_bh": "وَ = veznik „i“ / „a“\nلِ = čestica „da bi“\nتَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nPasiv, konjunktiv (mensub)",
       "lemma": "جَزَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -429,7 +429,7 @@
       "translation_en": "and that may be recompensed"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "جَزَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -438,7 +438,7 @@
       "translation_en": "and recompense"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "جَزَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -456,7 +456,7 @@
       "translation_en": "the recompense"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)\nPerfekt za sigurnu budućnost.",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nPerfekt za sigurnu budućnost.",
       "lemma": "جَزَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -465,7 +465,7 @@
       "translation_en": "And will reward them"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "جَزَى",
       "occurrences": 1,
       "part_of_speech": "V",

@@ -77,7 +77,7 @@
       "translation_en": "the All-Wise"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "حَكَمَ",
       "occurrences": 10,
       "part_of_speech": "V",
@@ -113,7 +113,7 @@
       "translation_en": "All-Wise"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
       "lemma": "حَكَمَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -149,7 +149,7 @@
       "translation_en": "[the] wisdom"
     },
     {
-      "description_bh": "ـَات = ženski nastavak za množinu\nNominativ, neodređeno (tanvin)\nMisli se na ajete čije je značenje nedvosmisleno (3:7).",
+      "description_bh": "ـَات = nastavak za množinu ženskog roda\nNominativ, neodređeno (tanvin)\nMisli se na ajete čije je značenje nedvosmisleno (3:7).",
       "lemma": "مُحْكَمَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -221,7 +221,7 @@
       "translation_en": "and an arbitrator"
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)\nPerfekt se uz إِذَا prevodi prezentom.",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)\nPerfekt se uz إِذَا prevodi prezentom.",
       "lemma": "حَكَمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -230,7 +230,7 @@
       "translation_en": "you judge"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
       "lemma": "حَكَمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -239,7 +239,7 @@
       "translation_en": "judge"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
       "lemma": "يَتَحاكَمُ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -248,7 +248,7 @@
       "translation_en": "go for judgment"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nـكَ = zamjenica „tebe“, „tvoj“\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
       "lemma": "يُحَكِّمُ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -266,7 +266,7 @@
       "translation_en": "All-Wise"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
+      "description_bh": "لِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
       "lemma": "حَكَمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -275,7 +275,7 @@
       "translation_en": "so that you may judge"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "حَكَمَ",
       "occurrences": 5,
       "part_of_speech": "V",
@@ -284,7 +284,7 @@
       "translation_en": "then judge"
     },
     {
-      "description_bh": "ـتَ = „ti“ (m. r., perfekt)\nPerfekt (prošlo vrijeme)\nPerfekt se u uslovnoj rečenici prevodi prezentom.",
+      "description_bh": "ـتَ = nastavak za 2. lice jednine muškog roda („ti“), perfekt\nPerfekt (prošlo vrijeme)\nPerfekt se u uslovnoj rečenici prevodi prezentom.",
       "lemma": "حَكَمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -293,7 +293,7 @@
       "translation_en": "you judge"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nـكَ = zamjenica „tebe“, „tvoj“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يُحَكِّمُ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -311,7 +311,7 @@
       "translation_en": "(is the) Command"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nUz لَمْ: „ne sudi“.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nUz لَمْ: „ne sudi“.",
       "lemma": "حَكَمَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -320,7 +320,7 @@
       "translation_en": "judge"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nGlagol je u jednini jer stoji ispred subjekta.",
+      "description_bh": "وَ = veznik „i“ / „a“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nGlagol je u jednini jer stoji ispred subjekta.",
       "lemma": "حَكَمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -329,7 +329,7 @@
       "translation_en": "And let judge"
     },
     {
-      "description_bh": "Imperativ (zapovijed)",
+      "description_bh": "Imperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "حَكَمَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -365,7 +365,7 @@
       "translation_en": "(is) the decision"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "حَكَمَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -374,7 +374,7 @@
       "translation_en": "they judge"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
       "lemma": "حَكَمَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -383,7 +383,7 @@
       "translation_en": "judges"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv\nخَيْرُ ٱلْحَـٰكِمِينَ = „najbolji sudija“.",
+      "description_bh": "ٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nGenitiv\nخَيْرُ ٱلْحَـٰكِمِينَ = „najbolji sudija“.",
       "lemma": "حاكِم",
       "occurrences": 5,
       "part_of_speech": "N",
@@ -392,7 +392,7 @@
       "translation_en": "(of) [the] Judges"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "حَكَمَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -401,7 +401,7 @@
       "translation_en": "you judge"
     },
     {
-      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme), pasiv\nŽenski rod jer se odnosi na ajete (11:1).",
+      "description_bh": "ـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nPerfekt (prošlo vrijeme), pasiv\nŽenski rod jer se odnosi na ajete (11:1).",
       "lemma": "أُحْكِمَتْ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -437,7 +437,7 @@
       "translation_en": "(to be) a judgment of authority"
     },
     {
-      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "حُكْم",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -446,7 +446,7 @@
       "translation_en": "(of) His Judgment"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "حَكَمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -473,7 +473,7 @@
       "translation_en": "the wisdom"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\nU 18:26; drugdje i „Njegovom sudu, odredbi“.",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv\nU 18:26; drugdje i „Njegovom sudu, odredbi“.",
       "lemma": "حُكْم",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -491,7 +491,7 @@
       "translation_en": "[the] wisdom"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـَانِ = dvojina (nominativ)\nImperfekt (sadašnje / buduće vrijeme)\nImperfekt uz إِذْ opisuje prošlost.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica dvojine muškog roda („njih dvojica“), imperfekt\nـَانِ = nastavak za dvojinu (nominativ)\nImperfekt (sadašnje / buduće vrijeme)\nImperfekt uz إِذْ opisuje prošlost.",
       "lemma": "حَكَمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -500,7 +500,7 @@
       "translation_en": "they judged"
     },
     {
-      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "حُكْم",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -509,7 +509,7 @@
       "translation_en": "to their judgment"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أُحْكِمَتْ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -518,7 +518,7 @@
       "translation_en": "Allah will establish"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "حُكْم",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -536,7 +536,7 @@
       "translation_en": "and the wisdom"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "حَكَمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -554,7 +554,7 @@
       "translation_en": "So the judgment"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "حَكَمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -563,7 +563,7 @@
       "translation_en": "has judged"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nNominativ",
       "lemma": "حُكْم",
       "occurrences": 1,
       "part_of_speech": "N",

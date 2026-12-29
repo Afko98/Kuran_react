@@ -53,7 +53,7 @@
   "translation_en": "",
   "words": [
     {
-      "description_bh": "ـتَ = „ti“ (m. r., perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتَ = nastavak za 2. lice jednine muškog roda („ti“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "أَنْعَمَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -62,7 +62,7 @@
       "translation_en": "You have bestowed (Your) Favors"
     },
     {
-      "description_bh": "ـِى = zamjenica „moj“",
+      "description_bh": "ـِى = zamjenica 1. lica jednine („moj“)",
       "lemma": "نِعْمَة",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -71,7 +71,7 @@
       "translation_en": "My Favor"
     },
     {
-      "description_bh": "ـتُ = „ja“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتُ = nastavak za 1. lice jednine („ja“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "أَنْعَمَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -80,7 +80,7 @@
       "translation_en": "I bestowed"
     },
     {
-      "description_bh": "ـِى = zamjenica „moj“",
+      "description_bh": "ـِى = zamjenica 1. lica jednine („moj“)",
       "lemma": "نِعْمَة",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -125,7 +125,7 @@
       "translation_en": "and [the] cattle"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "نِعْمَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -161,7 +161,7 @@
       "translation_en": "excellently"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَنْعَمَ",
       "occurrences": 5,
       "part_of_speech": "V",
@@ -179,7 +179,7 @@
       "translation_en": "(of) the cattle"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nAkuzativ",
       "lemma": "نِعْمَة",
       "occurrences": 4,
       "part_of_speech": "N",
@@ -242,7 +242,7 @@
       "translation_en": "(are) like cattle"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)\nGlagol pohvale (ne mijenja se po licima).",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nGlagol pohvale (ne mijenja se po licima).",
       "lemma": "نِعْمَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -260,7 +260,7 @@
       "translation_en": "a favor"
     },
     {
-      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَنْعَمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -359,7 +359,7 @@
       "translation_en": "(the) Favors of Allah"
     },
     {
-      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "نِعْمَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -368,7 +368,7 @@
       "translation_en": "for His favors"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "أَنْعَمَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -377,7 +377,7 @@
       "translation_en": "We bestow favor"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nAkuzativ",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nAkuzativ",
       "lemma": "نَعَم",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -449,7 +449,7 @@
       "translation_en": "with cattle"
     },
     {
-      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nAkuzativ",
+      "description_bh": "ـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nAkuzativ",
       "lemma": "نِعْمَة",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -467,7 +467,7 @@
       "translation_en": "and in (the) Favor"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nAkuzativ",
       "lemma": "نِعْمَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -485,7 +485,7 @@
       "translation_en": "by (the) Grace"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nNominativ",
       "lemma": "نَعَم",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -494,7 +494,7 @@
       "translation_en": "their cattle"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـتَ = „ti“ (m. r., perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـتَ = nastavak za 2. lice jednine muškog roda („ti“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "أَنْعَمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -521,7 +521,7 @@
       "translation_en": "and Best"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)\nGlagol pohvale (ne mijenja se po licima).",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nGlagol pohvale (ne mijenja se po licima).",
       "lemma": "نِعْمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -620,7 +620,7 @@
       "translation_en": "blessings"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nلِ = prijedlog „za“, „radi“, „pripada“\nـكُمْ = zamjenica „vas“, „vaš“\nGenitiv",
+      "description_bh": "وَ = veznik „i“ / „a“\nلِ = prijedlog „za“, „radi“, „pripada“\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nGenitiv",
       "lemma": "نَعَم",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -647,7 +647,7 @@
       "translation_en": "(will be) joyful"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "نَعَّمَ",
       "occurrences": 1,
       "part_of_speech": "V",

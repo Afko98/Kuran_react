@@ -23,7 +23,7 @@
   "translation_en": "",
   "words": [
     {
-      "description_bh": "Perfekt (prošlo vrijeme)",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَرادَ",
       "occurrences": 18,
       "part_of_speech": "V",
@@ -32,7 +32,7 @@
       "translation_en": "(did) intend"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَرادَ",
       "occurrences": 5,
       "part_of_speech": "V",
@@ -41,7 +41,7 @@
       "translation_en": "(do) you wish"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَرادَ",
       "occurrences": 38,
       "part_of_speech": "V",
@@ -50,7 +50,7 @@
       "translation_en": "Intends"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nIza إِنْ i كُلَّمَا perfekt ima sadašnje / buduće značenje.",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)\nIza إِنْ i كُلَّمَا perfekt ima sadašnje / buduće značenje.",
       "lemma": "أَرادَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -59,7 +59,7 @@
       "translation_en": "they wish"
     },
     {
-      "description_bh": "ـَا = nastavak dvojine („njih dvojica“ / „vas dvojica“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـَا = nastavak za 3. lice dvojine muškog roda („njih dvojica“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَرادَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -68,7 +68,7 @@
       "translation_en": "they both desire"
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)\nKorijensko د stopljeno je s nastavkom تُمْ.",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)\nKorijensko د stopljeno je s nastavkom تُمْ.",
       "lemma": "أَرادَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -77,7 +77,7 @@
       "translation_en": "you want"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nJusiv (medžzum)",
       "lemma": "أَرادَ",
       "occurrences": 5,
       "part_of_speech": "V",
@@ -86,7 +86,7 @@
       "translation_en": "desires"
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)\nKorijensko د stopljeno je s nastavkom تُمْ.",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)\nKorijensko د stopljeno je s nastavkom تُمْ.",
       "lemma": "أَرادَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -95,7 +95,7 @@
       "translation_en": "you intend"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَرادَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -104,7 +104,7 @@
       "translation_en": "but wish"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـَا = nastavak dvojine („njih dvojica“ / „vas dvojica“)\nJusiv (medžzum)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica dvojine muškog roda („njih dvojica“), imperfekt\nـَا = nastavak za 3. lice dvojine muškog roda („njih dvojica“)\nJusiv (medžzum)",
       "lemma": "أَرادَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -113,7 +113,7 @@
       "translation_en": "they both wish"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَرادَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -122,7 +122,7 @@
       "translation_en": "and wishing"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَرادَ",
       "occurrences": 13,
       "part_of_speech": "V",
@@ -131,7 +131,7 @@
       "translation_en": "They wish"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "أَرادَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -140,7 +140,7 @@
       "translation_en": "we intended"
     },
     {
-      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَرادَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -158,7 +158,7 @@
       "translation_en": "wish"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)\nKesra na kraju je samo veza s narednim ٱ.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nJusiv (medžzum)\nKesra na kraju je samo veza s narednim ٱ.",
       "lemma": "أَرادَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -176,7 +176,7 @@
       "translation_en": "We wish"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nJusiv (medžzum)",
       "lemma": "أَرادَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -185,7 +185,7 @@
       "translation_en": "they intend"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nJusiv (medžzum)",
       "lemma": "أَرادَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -194,7 +194,7 @@
       "translation_en": "they intend"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nIza إِنْ i كُلَّمَا perfekt ima sadašnje / buduće značenje.",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)\nIza إِنْ i كُلَّمَا perfekt ima sadašnje / buduće značenje.",
       "lemma": "أَرادَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -203,7 +203,7 @@
       "translation_en": "they had wished"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـكَ = zamjenica „tebe“, „tvoj“\nJusiv (medžzum)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nJusiv (medžzum)",
       "lemma": "أَرادَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -212,7 +212,7 @@
       "translation_en": "He intends for you"
     },
     {
-      "description_bh": "ـتُ = „ja“ (perfekt)\nPerfekt (prošlo vrijeme)\nKorijensko د stopljeno je s nastavkom تُ („ja“).",
+      "description_bh": "ـتُ = nastavak za 1. lice jednine („ja“), perfekt\nPerfekt (prošlo vrijeme)\nKorijensko د stopljeno je s nastavkom تُ („ja“).",
       "lemma": "أَرادَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -221,7 +221,7 @@
       "translation_en": "I wish"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـَتْ = „ona“ (3. lice ž. r., perfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "راوَدُ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -230,7 +230,7 @@
       "translation_en": "And sought to seduce him"
     },
     {
-      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nـنِى = zamjenica „mene“, „me“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nـنِى = zamjenica 1. lica jednine („mene“, „me“)\nPerfekt (prošlo vrijeme)",
       "lemma": "راوَدُ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -239,7 +239,7 @@
       "translation_en": "sought to seduce me"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "راوَدُ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -248,7 +248,7 @@
       "translation_en": "(is) seeking to seduce"
     },
     {
-      "description_bh": "ـتُ = „ja“ (perfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)\nKorijensko د stopljeno je s nastavkom تُ („ja“).",
+      "description_bh": "ـتُ = nastavak za 1. lice jednine („ja“), perfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)\nKorijensko د stopljeno je s nastavkom تُ („ja“).",
       "lemma": "راوَدُ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -257,7 +257,7 @@
       "translation_en": "I sought to seduce him"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)\nـتُنَّ = „vi“ (ž. r., perfekt); korijensko د stopljeno je s تُ.",
+      "description_bh": "Perfekt (prošlo vrijeme)\nـتُنَّ = nastavak za 2. lice množine ženskog roda („vi“), perfekt; korijensko د stopljeno je s تُ",
       "lemma": "راوَدُ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -275,7 +275,7 @@
       "translation_en": "We will try to get permission"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَرادَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -293,7 +293,7 @@
       "translation_en": "We intend"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَرادَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -302,7 +302,7 @@
       "translation_en": "So he intended"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\n18:28: „želeći“; 28:19: „ti hoćeš“.",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)\n18:28: „želeći“; 28:19: „ti hoćeš“.",
       "lemma": "أَرادَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -311,7 +311,7 @@
       "translation_en": "desiring"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـتُ = „ja“ (perfekt)\nPerfekt (prošlo vrijeme)\nKorijensko د stopljeno je s nastavkom تُ („ja“).",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـتُ = nastavak za 1. lice jednine („ja“), perfekt\nPerfekt (prošlo vrijeme)\nKorijensko د stopljeno je s nastavkom تُ („ja“).",
       "lemma": "أَرادَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -320,7 +320,7 @@
       "translation_en": "So I intended"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "أَرادَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -329,7 +329,7 @@
       "translation_en": "So we intended"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nـَانِ = nastavak dvojine u imperfektu.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica dvojine muškog roda („njih dvojica“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)\nـَانِ = nastavak za 3. lice dvojine muškog roda („njih dvojica“)",
       "lemma": "أَرادَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -338,7 +338,7 @@
       "translation_en": "they intend"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَرادَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -347,7 +347,7 @@
       "translation_en": "And they intended"
     },
     {
-      "description_bh": "ـنَ = nastavak ženske množine\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـنَ = nastavak za 3. lice množine ženskog roda („one“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَرادَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -365,7 +365,7 @@
       "translation_en": "And We wanted"
     },
     {
-      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nتَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَرادَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -374,7 +374,7 @@
       "translation_en": "Do you intend"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـنَ = nastavak ženske množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine ženskog roda („vi“), imperfekt\nـنَ = nastavak za 2. lice množine ženskog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَرادَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -383,7 +383,7 @@
       "translation_en": "desire"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)\nـِ na kraju je skraćena zamjenica ـِى („meni“).",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nJusiv (medžzum)\nـِ na kraju je skraćena zamjenica 1. lica jednine ـِى („meni“).",
       "lemma": "أَرادَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -392,7 +392,7 @@
       "translation_en": "intends for me"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَرادَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -401,7 +401,7 @@
       "translation_en": "And they intended"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَرادَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -410,7 +410,7 @@
       "translation_en": "intended"
     },
     {
-      "description_bh": "ـنِى = zamjenica „mene“, „me“\nPerfekt (prošlo vrijeme)\nIza إِنْ perfekt ima buduće značenje.",
+      "description_bh": "ـنِى = zamjenica 1. lica jednine („mene“, „me“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nIza إِنْ perfekt ima buduće značenje.",
       "lemma": "أَرادَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -419,7 +419,7 @@
       "translation_en": "Allah intended for me"
     },
     {
-      "description_bh": "ـنِى = zamjenica „mene“, „me“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـنِى = zamjenica 1. lica jednine („mene“, „me“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَرادَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -428,7 +428,7 @@
       "translation_en": "if He intended for me"
     },
     {
-      "description_bh": "ـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)\n54:37: tražili su da im prepusti goste.",
+      "description_bh": "ـُو = nastavak za 3. lice množine muškog roda („oni“); alif se izostavlja ispred zamjenice\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)\n54:37: tražili su da im prepusti goste.",
       "lemma": "راوَدُ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -437,7 +437,7 @@
       "translation_en": "they demanded from him"
     },
     {
-      "description_bh": "Pasiv, perfekt (prošlo vrijeme)",
+      "description_bh": "Pasiv, perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَرادَ",
       "occurrences": 1,
       "part_of_speech": "V",

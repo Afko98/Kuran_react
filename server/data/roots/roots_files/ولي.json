@@ -63,7 +63,7 @@
   "translation_en": "",
   "words": [
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "تَوَلَّى",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -72,7 +72,7 @@
       "translation_en": "you turned away"
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "تَوَلَّى",
       "occurrences": 6,
       "part_of_speech": "V",
@@ -90,7 +90,7 @@
       "translation_en": "protector"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
       "lemma": "وَلَّى",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -99,7 +99,7 @@
       "translation_en": "you turn"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nPerfekt se u uslovnoj rečenici prevodi prezentom.",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)\nPerfekt se u uslovnoj rečenici prevodi prezentom.",
       "lemma": "تَوَلَّى",
       "occurrences": 19,
       "part_of_speech": "V",
@@ -108,7 +108,7 @@
       "translation_en": "they turn away"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)\nمَا وَلَّىٰهُمْ = „šta ih je odvratilo“.",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nمَا وَلَّىٰهُمْ = „šta ih je odvratilo“.",
       "lemma": "وَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -117,7 +117,7 @@
       "translation_en": "(has) turned them"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nلَ = čestica potvrde („zaista“, „sigurno“)\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـكَ = zamjenica „tebe“, „tvoj“\nImperfekt (sadašnje / buduće vrijeme)\nNastavak نَّ pojačava tvrdnju.",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nلَ = čestica potvrde („zaista“, „sigurno“)\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nImperfekt (sadašnje / buduće vrijeme)\nNastavak نَّ pojačava tvrdnju.",
       "lemma": "وَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -126,7 +126,7 @@
       "translation_en": "So We will surely turn you"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "وَلَّى",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -135,7 +135,7 @@
       "translation_en": "So turn"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "وَلَّى",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -144,7 +144,7 @@
       "translation_en": "[so] turn"
     },
     {
-      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nNominativ\nZamjenica se odnosi na stranu (وِجْهَة), koja je u arapskom ženskog roda.",
+      "description_bh": "ـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nNominativ\nZamjenica se odnosi na stranu (وِجْهَة), koja je u arapskom ženskog roda.",
       "lemma": "مُوَلِّي",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -153,7 +153,7 @@
       "translation_en": "turns towards it"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)\nU uslovnoj rečenici; inače „okrenuo se“.",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nU uslovnoj rečenici; inače „okrenuo se“.",
       "lemma": "تَوَلَّى",
       "occurrences": 8,
       "part_of_speech": "V",
@@ -171,7 +171,7 @@
       "translation_en": "(is the) Protecting Guardian"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nNominativ",
       "lemma": "وَلِيّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -180,7 +180,7 @@
       "translation_en": "their guardians"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nNominativ",
       "lemma": "وَلِيّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -189,7 +189,7 @@
       "translation_en": "his guardian"
     },
     {
-      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nNominativ",
+      "description_bh": "ـنَا = zamjenica 1. lica množine („nas“, „naš“)\nNominativ",
       "lemma": "مَوْلَى",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -198,7 +198,7 @@
       "translation_en": "our Protector"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "تَوَلَّى",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -225,7 +225,7 @@
       "translation_en": "the best to claim relationship"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nـكُمْ = zamjenica „vas“, „vaš“\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nMisli se: okrenut će leđa i pobjeći.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nMisli se: okrenut će leđa i pobjeći.",
       "lemma": "وَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -234,7 +234,7 @@
       "translation_en": "they will turn (towards) you"
     },
     {
-      "description_bh": "ـهُمَا = zamjenica „njih dvoje“, „njihov“\nNominativ",
+      "description_bh": "ـهُمَا = zamjenica 3. lica dvojine („njih dvoje“, „njihov“)\nNominativ",
       "lemma": "وَلِيّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -243,7 +243,7 @@
       "translation_en": "(was) their protector"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nNominativ",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nNominativ",
       "lemma": "مَوْلَى",
       "occurrences": 4,
       "part_of_speech": "N",
@@ -252,7 +252,7 @@
       "translation_en": "(is) your Protector"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ\nU 3:175 šejtan plaši svojim pristalicama.",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nAkuzativ\nU 3:175 šejtan plaši svojim pristalicama.",
       "lemma": "وَلِيّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -279,7 +279,7 @@
       "translation_en": "(as) a Protector"
     },
     {
-      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
       "lemma": "وَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -297,7 +297,7 @@
       "translation_en": "(is) nearer"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "تَوَلَّى",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -324,7 +324,7 @@
       "translation_en": "(are) allies"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
       "lemma": "تَوَلَّى",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -333,7 +333,7 @@
       "translation_en": "takes them as allies"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nNominativ",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nNominativ",
       "lemma": "وَلِيّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -342,7 +342,7 @@
       "translation_en": "your ally"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
       "lemma": "تَوَلَّى",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -360,7 +360,7 @@
       "translation_en": "(as) allies"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـَانِ = dvojina (nominativ)\nNominativ",
+      "description_bh": "ٱلْ = određeni član\nـَانِ = nastavak za dvojinu (nominativ)\nNominativ",
       "lemma": "أَوْلَيان",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -378,7 +378,7 @@
       "translation_en": "any protector"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "مَوْلَى",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -387,7 +387,7 @@
       "translation_en": "their Protector "
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "وَلِيّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -396,7 +396,7 @@
       "translation_en": "their friends"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nNominativ",
       "lemma": "وَلِيّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -405,7 +405,7 @@
       "translation_en": "(will be) their protecting friend"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nNominativ",
       "lemma": "وَلِيّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -432,7 +432,7 @@
       "translation_en": "any allies"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "تَوَلَّى",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -441,7 +441,7 @@
       "translation_en": "So he turned away"
     },
     {
-      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nNominativ",
+      "description_bh": "ـنَا = zamjenica 1. lica množine („nas“, „naš“)\nNominativ",
       "lemma": "وَلِيّ",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -450,7 +450,7 @@
       "translation_en": "(are) our Protector"
     },
     {
-      "description_bh": "ـِى = zamjenica „moj“\nNominativ",
+      "description_bh": "ـِى = zamjenica 1. lica jednine („moj“)\nNominativ",
       "lemma": "وَلِيّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -459,7 +459,7 @@
       "translation_en": "my protector"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "تَوَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -468,7 +468,7 @@
       "translation_en": "protects"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nUz لَا: „ne okrećite im leđa“.",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)\nUz لَا: „ne okrećite im leđa“.",
       "lemma": "وَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -477,7 +477,7 @@
       "translation_en": "turn to them"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
       "lemma": "وَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -486,7 +486,7 @@
       "translation_en": "turns to them"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "تَوَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -495,7 +495,7 @@
       "translation_en": "surely they would have turned away"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ\nMisli se na čuvare Časne džamije (8:34).",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nAkuzativ\nMisli se na čuvare Časne džamije (8:34).",
       "lemma": "وَلِيّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -504,7 +504,7 @@
       "translation_en": "its guardians"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ\nMisli se na čuvare Časne džamije (8:34).",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nNominativ\nMisli se na čuvare Časne džamije (8:34).",
       "lemma": "وَلِيّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -513,7 +513,7 @@
       "translation_en": "its guardians"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nNominativ",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nNominativ",
       "lemma": "مَوْلَى",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -531,7 +531,7 @@
       "translation_en": "(is) the Protector"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "وَلايَت",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -540,7 +540,7 @@
       "translation_en": "their protection"
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "وَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -549,7 +549,7 @@
       "translation_en": "you turned back"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
       "lemma": "تَوَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -558,7 +558,7 @@
       "translation_en": "And they turn away"
     },
     {
-      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nNominativ",
+      "description_bh": "ـنَا = zamjenica 1. lica množine („nas“, „naš“)\nNominativ",
       "lemma": "مَوْلَى",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -567,7 +567,7 @@
       "translation_en": "(is) our Protector"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "وَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -576,7 +576,7 @@
       "translation_en": "surely, they would turn"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
       "lemma": "تَوَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -585,7 +585,7 @@
       "translation_en": "they turn away"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "تَوَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -594,7 +594,7 @@
       "translation_en": "and turned away"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "تَوَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -603,7 +603,7 @@
       "translation_en": "They turned back"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nـكُمْ = zamjenica „vas“, „vaš“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يَلُ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -612,7 +612,7 @@
       "translation_en": "(are) close to you"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
       "lemma": "تَوَلَّى",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -621,7 +621,7 @@
       "translation_en": "turn away"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "تَوَلَّى",
       "occurrences": 5,
       "part_of_speech": "V",
@@ -630,7 +630,7 @@
       "translation_en": "And he turned away"
     },
     {
-      "description_bh": "ـِى = zamjenica „moj“\nNominativ",
+      "description_bh": "ـِى = zamjenica 1. lica jednine („moj“)\nNominativ",
       "lemma": "وَلِيّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -648,7 +648,7 @@
       "translation_en": "protector"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nNominativ",
       "lemma": "وَلِيّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -657,7 +657,7 @@
       "translation_en": "(is) their ally"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "مَوْلَى",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -666,7 +666,7 @@
       "translation_en": "his master"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "تَوَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -675,7 +675,7 @@
       "translation_en": "take him as an ally"
     },
     {
-      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\nOnaj koji ima pravo tražiti odmazdu (17:33).",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv\nOnaj koji ima pravo tražiti odmazdu (17:33).",
       "lemma": "وَلِيّ",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -684,7 +684,7 @@
       "translation_en": "for his heir"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "وَلَّى",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -693,7 +693,7 @@
       "translation_en": "they turn"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـتَ = „ti“ (m. r., perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـتَ = nastavak za 2. lice jednine muškog roda („ti“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "وَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -720,7 +720,7 @@
       "translation_en": "the successors"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "تَوَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -729,7 +729,7 @@
       "translation_en": "befriends him"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "وَلَّى",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -738,7 +738,7 @@
       "translation_en": "he turned back"
     },
     {
-      "description_bh": "Imperativ (zapovijed)",
+      "description_bh": "Imperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "تَوَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -747,7 +747,7 @@
       "translation_en": "turn away"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)\nU uslovnoj rečenici; inače „okrenuo se“.",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nU uslovnoj rečenici; inače „okrenuo se“.",
       "lemma": "تَوَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -756,7 +756,7 @@
       "translation_en": "he turned back"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـكُمْ = zamjenica „vas“, „vaš“\nNominativ",
+      "description_bh": "وَ = veznik „i“ / „a“\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nNominativ",
       "lemma": "مَوالِي",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -765,7 +765,7 @@
       "translation_en": "and your friends"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nGenitiv",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nGenitiv",
       "lemma": "وَلِيّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -774,7 +774,7 @@
       "translation_en": "your friends"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nUz لَا: „neće okretati leđa“.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)\nUz لَا: „neće okretati leđa“.",
       "lemma": "وَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -783,7 +783,7 @@
       "translation_en": "they would turn"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "تَوَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -792,7 +792,7 @@
       "translation_en": "So they turned away"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "تَوَلَّى",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -801,7 +801,7 @@
       "translation_en": "So turn away"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "تَوَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -810,7 +810,7 @@
       "translation_en": "So turn away"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "وَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -819,7 +819,7 @@
       "translation_en": "you will turn back"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nNominativ",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nNominativ",
       "lemma": "وَلِيّ",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -909,7 +909,7 @@
       "translation_en": "But more appropriate"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "وَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -918,7 +918,7 @@
       "translation_en": "surely they would turn"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "وَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -927,7 +927,7 @@
       "translation_en": "and they will turn"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nNastavak نَّ pojačava tvrdnju.",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)\nNastavak نَّ pojačava tvrdnju.",
       "lemma": "وَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -936,7 +936,7 @@
       "translation_en": "certainly they will turn"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)\nSkraćeno od تَتَوَلَّوْهُمْ.",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)\nSkraćeno od تَتَوَلَّوْهُمْ.",
       "lemma": "تَوَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -945,7 +945,7 @@
       "translation_en": "you make them allies"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
       "lemma": "تَوَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -954,7 +954,7 @@
       "translation_en": "makes them allies"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "تَوَلَّى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -972,7 +972,7 @@
       "translation_en": "and woe"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "تَوَلَّى",
       "occurrences": 2,
       "part_of_speech": "V",

@@ -65,7 +65,7 @@
       "translation_en": "and the sky"
     },
     {
-      "description_bh": "ـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru), neodređeno (tanvin)",
+      "description_bh": "ـَات = nastavak za množinu ženskog roda\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru), neodređeno (tanvin)",
       "lemma": "سَماء",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -92,7 +92,7 @@
       "translation_en": "of (the) names"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "اسْم",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -101,7 +101,7 @@
       "translation_en": "of their names"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "اسْم",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -110,7 +110,7 @@
       "translation_en": "of their names"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
+      "description_bh": "ٱلْ = određeni član\nـَات = nastavak za množinu ženskog roda\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
       "lemma": "سَماء",
       "occurrences": 174,
       "part_of_speech": "N",
@@ -119,7 +119,7 @@
       "translation_en": "(of) the heavens"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nNominativ",
       "lemma": "اسْم",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -146,7 +146,7 @@
       "translation_en": "fixed"
     },
     {
-      "description_bh": "ـتُ = „ja“ (perfekt)\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتُ = nastavak za 1. lice jednine („ja“), perfekt\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "سَمَّى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -155,7 +155,7 @@
       "translation_en": "[I] (have) named her"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nNominativ",
       "lemma": "اسْم",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -164,7 +164,7 @@
       "translation_en": "his name"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـَات = ženski nastavak za množinu\nNominativ",
+      "description_bh": "ٱلْ = određeni član\nـَات = nastavak za množinu ženskog roda\nNominativ",
       "lemma": "سَماء",
       "occurrences": 7,
       "part_of_speech": "N",
@@ -236,7 +236,7 @@
       "translation_en": "names"
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)\nSlovo و između ـتُمْ i ـهَا dodaje se radi spajanja.",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)\nSlovo و između ـتُمْ i ـهَا dodaje se radi spajanja.",
       "lemma": "سَمَّى",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -254,7 +254,7 @@
       "translation_en": "(are) the names "
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "اسْم",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -290,7 +290,7 @@
       "translation_en": "appointed"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperativ (zapovijed)",
+      "description_bh": "ـُوا = nastavak za 2. lice množine muškog roda („vi“)\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperativ (zapovijed)",
       "lemma": "سَمَّى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -299,7 +299,7 @@
       "translation_en": "Name them"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـَات = ženski nastavak za množinu\nNominativ",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـَات = nastavak za množinu ženskog roda\nNominativ",
       "lemma": "سَماء",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -317,7 +317,7 @@
       "translation_en": "(this) name"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـَات = nastavak za množinu ženskog roda\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
       "lemma": "سَماء",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -326,7 +326,7 @@
       "translation_en": "and the heavens"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "سَمَّى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -371,7 +371,7 @@
       "translation_en": "specified"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـَات = ženski nastavak za množinu\nNominativ",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـَات = nastavak za množinu ženskog roda\nNominativ",
       "lemma": "سَماء",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -380,7 +380,7 @@
       "translation_en": "and the heavens"
     },
     {
-      "description_bh": "ـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru), neodređeno (tanvin)",
+      "description_bh": "ـَات = nastavak za množinu ženskog roda\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru), neodređeno (tanvin)",
       "lemma": "سَماء",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -398,7 +398,7 @@
       "translation_en": "heaven"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
+      "description_bh": "ٱلْ = određeni član\nـَات = nastavak za množinu ženskog roda\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
       "lemma": "سَماء",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -434,7 +434,7 @@
       "translation_en": "names"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "سَمَّى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -461,7 +461,7 @@
       "translation_en": "(the) name"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nNominativ",
       "lemma": "اسْم",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -470,7 +470,7 @@
       "translation_en": "whose name (will be)"
     },
     {
-      "description_bh": "ـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru), neodređeno (tanvin)",
+      "description_bh": "ـَات = nastavak za množinu ženskog roda\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru), neodređeno (tanvin)",
       "lemma": "سَماء",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -479,7 +479,7 @@
       "translation_en": "heavens"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), pasiv",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nImperfekt (sadašnje / buduće vrijeme), pasiv",
       "lemma": "سَمَّى",
       "occurrences": 1,
       "part_of_speech": "V",

@@ -38,7 +38,7 @@
   "translation_en": "",
   "words": [
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -47,7 +47,7 @@
       "translation_en": "you have asked (for)"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\n2:108: „da tražite“; 5:101: uz لَا: „ne pitajte“.",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\n2:108: „da tražite“; 5:101: uz لَا: „ne pitajte“.",
       "lemma": "سَأَلَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -56,7 +56,7 @@
       "translation_en": "you ask"
     },
     {
-      "description_bh": "Pasiv, perfekt (prošlo vrijeme)\n2:108: „kao što je od Musaa traženo“.",
+      "description_bh": "Pasiv, perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n2:108: „kao što je od Musaa traženo“.",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -65,7 +65,7 @@
       "translation_en": "was asked"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -74,7 +74,7 @@
       "translation_en": "you will be asked"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "سَأَلَ",
       "occurrences": 5,
       "part_of_speech": "V",
@@ -83,7 +83,7 @@
       "translation_en": "you will be asked"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nAkuzativ",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nAkuzativ",
       "lemma": "سائِل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -92,7 +92,7 @@
       "translation_en": "and those who ask"
     },
     {
-      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -101,7 +101,7 @@
       "translation_en": "ask you"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nـكَ = zamjenica „tebe“, „tvoj“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "سَأَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -110,7 +110,7 @@
       "translation_en": "They ask you"
     },
     {
-      "description_bh": "Imperativ (zapovijed)\nHemze iz korijena ispada u ovom obliku imperativa.",
+      "description_bh": "Imperativ (zapovijed), 2. lice jednine muškog roda („ti“)\nHemze iz korijena ispada u ovom obliku imperativa.",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -119,7 +119,7 @@
       "translation_en": "Ask"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nـكَ = zamjenica „tebe“, „tvoj“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "سَأَلَ",
       "occurrences": 7,
       "part_of_speech": "V",
@@ -128,7 +128,7 @@
       "translation_en": "They ask you"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nـكَ = zamjenica „tebe“, „tvoj“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "سَأَلَ",
       "occurrences": 6,
       "part_of_speech": "V",
@@ -137,7 +137,7 @@
       "translation_en": "And they ask you"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\n2:273: لَا يَسْـَٔلُونَ ٱلنَّاسَ = „ne prose od ljudi“.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)\n2:273: لَا يَسْـَٔلُونَ ٱلنَّاسَ = „ne prose od ljudi“.",
       "lemma": "سَأَلَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -146,7 +146,7 @@
       "translation_en": "(do) they ask"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nJedno تَـ je izostavljeno (تَتَسَاءَلُونَ).\n4:1: „u čije ime jedni druge molite“.",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)\nJedno تَـ je izostavljeno (تَتَسَاءَلُونَ).\n4:1: „u čije ime jedni druge molite“.",
       "lemma": "يَتَساءَلُ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -155,7 +155,7 @@
       "translation_en": "you ask"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "سَأَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -164,7 +164,7 @@
       "translation_en": "And ask"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـكَ = zamjenica „tebe“, „tvoj“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "سَأَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -173,7 +173,7 @@
       "translation_en": "Ask you"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -182,7 +182,7 @@
       "translation_en": "they (had) asked"
     },
     {
-      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)\nGlagol je u jednini jer stoji ispred subjekta (narod).",
+      "description_bh": "ـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nGlagol je u jednini jer stoji ispred subjekta (narod).",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -191,7 +191,7 @@
       "translation_en": "asked them"
     },
     {
-      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nـكُمْ = zamjenica „vas“, „vaš“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "سَأَلَ",
       "occurrences": 11,
       "part_of_speech": "V",
@@ -218,7 +218,7 @@
       "translation_en": "and surely We will question"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -227,7 +227,7 @@
       "translation_en": "And ask them"
     },
     {
-      "description_bh": "ـتَ = „ti“ (m. r., perfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)\nIza إِنْ / لَئِنْ perfekt ima buduće značenje.",
+      "description_bh": "ـتَ = nastavak za 2. lice jednine muškog roda („ti“), perfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)\nIza إِنْ / لَئِنْ perfekt ima buduće značenje.",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -236,7 +236,7 @@
       "translation_en": "you ask them"
     },
     {
-      "description_bh": "ـتُ = „ja“ (perfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتُ = nastavak za 1. lice jednine („ja“), perfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nPerfekt (prošlo vrijeme)",
       "lemma": "سَأَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -245,7 +245,7 @@
       "translation_en": "I have asked you"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)\nKesra na kraju je samo veza s narednim ٱ.",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)\nKesra na kraju je samo veza s narednim ٱ.",
       "lemma": "سَأَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -254,7 +254,7 @@
       "translation_en": "then ask"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nJusiv (medžzum)\nـِ na kraju je skraćena zamjenica ـِى („Me“).",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nJusiv (medžzum)\nـِ na kraju je skraćena zamjenica 1. lica jednine ـِى („Me“).",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -263,7 +263,7 @@
       "translation_en": "ask Me"
     },
     {
-      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nـكَ = zamjenica „tebe“, „tvoj“\nKonjunktiv (mensub)",
+      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nKonjunktiv (mensub)",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -272,7 +272,7 @@
       "translation_en": "I (should) ask You"
     },
     {
-      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nGenitiv",
       "lemma": "سائِل",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -281,7 +281,7 @@
       "translation_en": "for those who ask"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -290,7 +290,7 @@
       "translation_en": "and ask him"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)\nKesra na kraju je samo veza s narednim ٱ.",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)\nKesra na kraju je samo veza s narednim ٱ.",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -299,7 +299,7 @@
       "translation_en": "And ask"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "سَأَلَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -308,7 +308,7 @@
       "translation_en": "you ask them"
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)\nIspred zamjenice dodaje se و (تُمُو).",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)\nIspred zamjenice dodaje se و (تُمُو).",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -317,7 +317,7 @@
       "translation_en": "you asked of Him"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـنَّ = nun potvrde („sigurno“, „nikako“)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـنَّ = nun potvrde („sigurno“, „nikako“)\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -326,7 +326,7 @@
       "translation_en": "surely We will question them"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "سَأَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -335,7 +335,7 @@
       "translation_en": "so ask"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـنَّ = nun potvrde („sigurno“, „nikako“)\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُنَّ = nun potvrde („sigurno“, „nikako“); ispred njega otpada množinsko و\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "سَأَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -344,7 +344,7 @@
       "translation_en": "surely you will be asked"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nلَ = čestica potvrde („zaista“, „sigurno“)\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـنَّ = nun potvrde („sigurno“, „nikako“)\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nلَ = čestica potvrde („zaista“, „sigurno“)\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُنَّ = nun potvrde („sigurno“, „nikako“); ispred njega otpada množinsko و\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -362,7 +362,7 @@
       "translation_en": "questioned"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "سَأَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -371,7 +371,7 @@
       "translation_en": "so ask"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nKonjunktiv (mensub)",
       "lemma": "يَتَساءَلُ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -380,7 +380,7 @@
       "translation_en": "that they might question"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـنِى = zamjenica „mene“, „me“\nJusiv (medžzum)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nـنِى = zamjenica 1. lica jednine („mene“, „me“)\nJusiv (medžzum)",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -389,7 +389,7 @@
       "translation_en": "ask me"
     },
     {
-      "description_bh": "ـتُ = „ja“ (perfekt)\nـكَ = zamjenica „tebe“, „tvoj“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتُ = nastavak za 1. lice jednine („ja“), perfekt\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nPerfekt (prošlo vrijeme)",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -398,7 +398,7 @@
       "translation_en": "I ask you"
     },
     {
-      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nAkuzativ",
+      "description_bh": "ـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nAkuzativ",
       "lemma": "سُؤْل",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -407,7 +407,7 @@
       "translation_en": "your request"
     },
     {
-      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـكَ = zamjenica „tebe“, „tvoj“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -416,7 +416,7 @@
       "translation_en": "We ask you"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nPasiv, imperfekt (sadašnje / buduće vrijeme)\n21:23: uz لَا: „On neće biti pitan“.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nPasiv, imperfekt (sadašnje / buduće vrijeme)\n21:23: uz لَا: „On neće biti pitan“.",
       "lemma": "سَأَلَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -425,7 +425,7 @@
       "translation_en": "He (can) be questioned"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -434,7 +434,7 @@
       "translation_en": "will be questioned"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperativ (zapovijed)",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -443,7 +443,7 @@
       "translation_en": "So ask them"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يَتَساءَلُ",
       "occurrences": 7,
       "part_of_speech": "V",
@@ -461,7 +461,7 @@
       "translation_en": "requested"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nلَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـنَّ = nun potvrde („sigurno“, „nikako“)\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nلَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُنَّ = nun potvrde („sigurno“, „nikako“); ispred njega otpada množinsko و\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -470,7 +470,7 @@
       "translation_en": "and surely they will be questioned"
     },
     {
-      "description_bh": "ـتَ = „ti“ (m. r., perfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتَ = nastavak za 2. lice jednine muškog roda („ti“), perfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "سَأَلَ",
       "occurrences": 6,
       "part_of_speech": "V",
@@ -479,7 +479,7 @@
       "translation_en": "you ask them"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -488,7 +488,7 @@
       "translation_en": "That He may ask"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPasiv, perfekt (prošlo vrijeme)",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -497,7 +497,7 @@
       "translation_en": "they had been asked"
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nـهُنَّ = zamjenica „njih“, „njihov“ (ž. r.)\nPerfekt (prošlo vrijeme)\nIspred zamjenice dodaje se و (تُمُو).",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nـهُنَّ = zamjenica 3. lica množine ženskog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)\nIspred zamjenice dodaje se و (تُمُو).",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -506,7 +506,7 @@
       "translation_en": "you ask them"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـهُنَّ = zamjenica „njih“, „njihov“ (ž. r.)\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nـهُنَّ = zamjenica 3. lica množine ženskog roda („njih“, „njihov“)\nImperativ (zapovijed)",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -524,7 +524,7 @@
       "translation_en": "we will be asked"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -533,7 +533,7 @@
       "translation_en": "ask (of) you"
     },
     {
-      "description_bh": "مَـ = prefiks pasivnog participa (مَفْعُول)\nـُونَ = nastavak muške množine\nNominativ",
+      "description_bh": "مَـ = prefiks pasivnog participa (مَفْعُول)\nـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "مَسْئُول",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -551,7 +551,7 @@
       "translation_en": "by demanding"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -560,7 +560,7 @@
       "translation_en": "and they will be questioned"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -569,7 +569,7 @@
       "translation_en": "And ask"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nJusiv (medžzum)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nJusiv (medžzum)",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -578,7 +578,7 @@
       "translation_en": "will ask you"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nJusiv (medžzum)\nIzmeđu dvije zamjenice dodaje se و (كُمُوهَا).",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nJusiv (medžzum)\nIzmeđu dvije zamjenice dodaje se و (كُمُوهَا).",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -596,7 +596,7 @@
       "translation_en": "(of) those who asked"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -605,7 +605,7 @@
       "translation_en": "Asks Him"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)",
+      "description_bh": "وَ = veznik „i“ / „a“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nJusiv (medžzum)",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -614,7 +614,7 @@
       "translation_en": "and let them ask"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)\nPerfekt za siguran budući događaj.",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nPerfekt za siguran budući događaj.",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -623,7 +623,7 @@
       "translation_en": "(will) ask them"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperativ (zapovijed)",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -632,7 +632,7 @@
       "translation_en": "Ask them"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -650,7 +650,7 @@
       "translation_en": "a questioner"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "سَأَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -659,7 +659,7 @@
       "translation_en": "will ask"
     },
     {
-      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nPasiv, perfekt (prošlo vrijeme)",
+      "description_bh": "ـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "سَأَلَ",
       "occurrences": 1,
       "part_of_speech": "V",

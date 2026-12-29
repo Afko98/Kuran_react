@@ -43,7 +43,7 @@
   "translation_en": "",
   "words": [
     {
-      "description_bh": "مُـ = prefiks participa\nـُونَ = nastavak muške množine\nNominativ",
+      "description_bh": "مُـ = prefiks participa\nـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "مُصْلِح",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -52,7 +52,7 @@
       "translation_en": "(are) reformers"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)\nU spoju وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ = „i čine dobra djela“.",
+      "description_bh": "ٱلْ = određeni član\nـَات = nastavak za množinu ženskog roda\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)\nU spoju وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ = „i čine dobra djela“.",
       "lemma": "صالِحَة",
       "occurrences": 56,
       "part_of_speech": "N",
@@ -70,7 +70,7 @@
       "translation_en": "righteous deeds"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv",
+      "description_bh": "ٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nGenitiv",
       "lemma": "صالِح",
       "occurrences": 19,
       "part_of_speech": "N",
@@ -79,7 +79,7 @@
       "translation_en": "the righteous"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَصْلَحَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -88,7 +88,7 @@
       "translation_en": "and reform[ed]"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَصْلَحَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -115,7 +115,7 @@
       "translation_en": "the amender"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)",
+      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nKonjunktiv (mensub)",
       "lemma": "أَصْلَحَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -133,7 +133,7 @@
       "translation_en": "(for) reconciliation"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـَا = nastavak dvojine („njih dvojica“ / „vas dvojica“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـَا = nastavak za 3. lice dvojine muškog roda („njih dvojica“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَصْلَحَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -142,7 +142,7 @@
       "translation_en": "and correct themselves"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nٱلْ = određeni član\nـَات = ženski nastavak za množinu\nNominativ",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nٱلْ = određeni član\nـَات = nastavak za množinu ženskog roda\nNominativ",
       "lemma": "صالِحَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -160,7 +160,7 @@
       "translation_en": "reconciliation"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nGenitiv",
       "lemma": "صالِح",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -178,7 +178,7 @@
       "translation_en": "conciliation"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـَا = nastavak dvojine („njih dvojica“ / „vas dvojica“)\nKonjunktiv (mensub)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica dvojine muškog roda („njih dvojica“), imperfekt\nـَا = nastavak za 3. lice dvojine muškog roda („njih dvojica“)\nKonjunktiv (mensub)",
       "lemma": "أَصْلَحَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -205,7 +205,7 @@
       "translation_en": "and [the] reconciliation"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nJusiv (medžzum)",
       "lemma": "أَصْلَحَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -214,7 +214,7 @@
       "translation_en": "you reconcile"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)\nU spoju وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ = „i čine dobra djela“.",
+      "description_bh": "ٱلْ = određeni član\nـَات = nastavak za množinu ženskog roda\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)\nU spoju وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ = „i čine dobra djela“.",
       "lemma": "صالِحَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -223,7 +223,7 @@
       "translation_en": "the righteous deeds "
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَصْلَحَ",
       "occurrences": 6,
       "part_of_speech": "V",
@@ -232,7 +232,7 @@
       "translation_en": "and reforms"
     },
     {
-      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nGenitiv",
+      "description_bh": "ـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nGenitiv",
       "lemma": "إِصْلاح",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -259,7 +259,7 @@
       "translation_en": "O Salih"
     },
     {
-      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nGenitiv",
+      "description_bh": "ـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nGenitiv",
       "lemma": "إِصْلاح",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -268,7 +268,7 @@
       "translation_en": "its reformation"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "أَصْلَحَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -277,7 +277,7 @@
       "translation_en": "and do right"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak muške množine\nNominativ",
+      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "صالِح",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -286,7 +286,7 @@
       "translation_en": "(are) the righteous"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv",
+      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nGenitiv",
       "lemma": "مُصْلِح",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -295,7 +295,7 @@
       "translation_en": "(of) the reformers"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "أَصْلَحَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -313,7 +313,7 @@
       "translation_en": "righteous"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَصْلَحَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -358,7 +358,7 @@
       "translation_en": "people of Salih"
     },
     {
-      "description_bh": "ـِينَ = muška množina (akuzativ / genitiv)\nNeodređeno (tanvin)",
+      "description_bh": "ـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nNeodređeno (tanvin)",
       "lemma": "صالِح",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -367,7 +367,7 @@
       "translation_en": "righteous"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nGenitiv",
       "lemma": "صالِح",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -376,7 +376,7 @@
       "translation_en": "with the righteous"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "صَلَحَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -385,7 +385,7 @@
       "translation_en": "(were) righteous"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَصْلَحَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -394,7 +394,7 @@
       "translation_en": "and corrected themselves "
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـَات = ženski nastavak za množinu\nNominativ",
+      "description_bh": "ٱلْ = određeni član\nـَات = nastavak za množinu ženskog roda\nNominativ",
       "lemma": "صالِحَة",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -403,7 +403,7 @@
       "translation_en": "good deeds"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)\n21:90: Zekerijjaovu ženu učinio je sposobnom da rodi.",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)\n21:90: Zekerijjaovu ženu učinio je sposobnom da rodi.",
       "lemma": "أَصْلَحَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -421,7 +421,7 @@
       "translation_en": "righteous (deeds)"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nGenitiv",
       "lemma": "صالِح",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -439,7 +439,7 @@
       "translation_en": "Salih"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَصْلَحَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -457,7 +457,7 @@
       "translation_en": "Salih"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nJusiv (medžzum)",
       "lemma": "أَصْلَحَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -466,7 +466,7 @@
       "translation_en": "He will amend"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)\nU spoju وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ = „i čine dobra djela“.",
+      "description_bh": "ٱلْ = određeni član\nـَات = nastavak za množinu ženskog roda\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)\nU spoju وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ = „i čine dobra djela“.",
       "lemma": "صالِحَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -484,7 +484,7 @@
       "translation_en": "righteous"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)\nU spoju وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ = „i čine dobra djela“.",
+      "description_bh": "ٱلْ = određeni član\nـَات = nastavak za množinu ženskog roda\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)\nU spoju وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ = „i čine dobra djela“.",
       "lemma": "صالِحَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -493,7 +493,7 @@
       "translation_en": "righteous deeds"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَصْلَحَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -502,7 +502,7 @@
       "translation_en": "and improve"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "أَصْلَحَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -520,7 +520,7 @@
       "translation_en": "and (the) righteous"
     },
     {
-      "description_bh": "ـَيْنِ = dvojina (akuzativ / genitiv)",
+      "description_bh": "ـَيْنِ = nastavak za dvojinu (akuzativ / genitiv)",
       "lemma": "صالِح",
       "occurrences": 1,
       "part_of_speech": "N",

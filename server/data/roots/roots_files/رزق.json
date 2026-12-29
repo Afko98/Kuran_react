@@ -28,7 +28,7 @@
   "translation_en": "",
   "words": [
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)\nمِمَّا رَزَقْنَـٰهُمْ = „od onoga čime smo ih opskrbili“.",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)\nمِمَّا رَزَقْنَـٰهُمْ = „od onoga čime smo ih opskrbili“.",
       "lemma": "رَزَقَ",
       "occurrences": 9,
       "part_of_speech": "V",
@@ -46,7 +46,7 @@
       "translation_en": "(as) provision"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPasiv, perfekt (prošlo vrijeme)",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "رَزَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -64,7 +64,7 @@
       "translation_en": "(as) provision"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nPasiv, perfekt (prošlo vrijeme)",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "رَزَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -73,7 +73,7 @@
       "translation_en": "we were provided"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nPerfekt (prošlo vrijeme)",
       "lemma": "رَزَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -91,7 +91,7 @@
       "translation_en": "(the) provision (of)"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "رَزَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -100,7 +100,7 @@
       "translation_en": "and provide"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nPerfekt (prošlo vrijeme)",
       "lemma": "رَزَقَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -109,7 +109,7 @@
       "translation_en": "We have provided you"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "رَزَقَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -118,7 +118,7 @@
       "translation_en": "provides"
     },
     {
-      "description_bh": "ـهُنَّ = zamjenica „njih“, „njihov“ (ž. r.)\nNominativ",
+      "description_bh": "ـهُنَّ = zamjenica 3. lica množine ženskog roda („njih“, „njihov“)\nNominativ",
       "lemma": "رِزْق",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -127,7 +127,7 @@
       "translation_en": "(is) their provision"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nPerfekt (prošlo vrijeme)",
       "lemma": "رَزَقَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -136,7 +136,7 @@
       "translation_en": "We (have) provided you"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "رَزَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -154,7 +154,7 @@
       "translation_en": "provision"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "رَزَقَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -163,7 +163,7 @@
       "translation_en": "they are given provision"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperativ (zapovijed)",
       "lemma": "رَزَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -172,7 +172,7 @@
       "translation_en": "(but) provide (for) them"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperativ (zapovijed)",
       "lemma": "رَزَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -181,7 +181,7 @@
       "translation_en": "then provide them"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "رَزَقَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -190,7 +190,7 @@
       "translation_en": "(has) provided them"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "رَزَقَ",
       "occurrences": 5,
       "part_of_speech": "V",
@@ -199,7 +199,7 @@
       "translation_en": "has provided you"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = zamjenica „nas“, „naš“\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = zamjenica 1. lica množine („nas“, „naš“)\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "رَزَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -208,7 +208,7 @@
       "translation_en": "And provide us"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv\n5:114: خَيْرُ ٱلرَّٰزِقِينَ = „najbolji opskrbitelj“.",
+      "description_bh": "ٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nGenitiv\n5:114: خَيْرُ ٱلرَّٰزِقِينَ = „najbolji opskrbitelj“.",
       "lemma": "رازِق",
       "occurrences": 5,
       "part_of_speech": "N",
@@ -217,7 +217,7 @@
       "translation_en": "(of) the providers"
     },
     {
-      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـكُمْ = zamjenica „vas“, „vaš“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "رَزَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -235,7 +235,7 @@
       "translation_en": "sustenance"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nPerfekt (prošlo vrijeme)",
       "lemma": "رَزَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -253,7 +253,7 @@
       "translation_en": "and a provision"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "رَزَقَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -262,7 +262,7 @@
       "translation_en": "and provided you"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "رَزَقَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -280,7 +280,7 @@
       "translation_en": "(the) provision"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "رَزَقَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -289,7 +289,7 @@
       "translation_en": "and We provided them"
     },
     {
-      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nNominativ",
+      "description_bh": "ـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nNominativ",
       "lemma": "رِزْق",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -298,7 +298,7 @@
       "translation_en": "(is) its provision"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـنِى = zamjenica „mene“, „me“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنِى = zamjenica 1. lica jednine („mene“, „me“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "رَزَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -316,7 +316,7 @@
       "translation_en": "a good provision"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPasiv, imperfekt (sadašnje / buduće vrijeme)\nـَانِ = nastavak dvojine u imperfektu.",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica dvojine („vas dvoje“), imperfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPasiv, imperfekt (sadašnje / buduće vrijeme)\nـَانِ = nastavak za 2. lice dvojine („vas dvoje“)",
       "lemma": "رَزَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -334,7 +334,7 @@
       "translation_en": "the provision"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "رَزَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -343,7 +343,7 @@
       "translation_en": "and provide them"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv\nبِ iza negacije (لَسْتُمْ) pojačava.",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nGenitiv\nبِ iza negacije (لَسْتُمْ) pojačava.",
       "lemma": "رازِق",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -352,7 +352,7 @@
       "translation_en": "providers"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)\nمِمَّا رَزَقْنَـٰهُمْ = „od onoga čime smo ih opskrbili“.",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)\nمِمَّا رَزَقْنَـٰهُمْ = „od onoga čime smo ih opskrbili“.",
       "lemma": "رَزَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -370,7 +370,7 @@
       "translation_en": "and a provision"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "رِزْق",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -379,7 +379,7 @@
       "translation_en": "their provision"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "رَزَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -388,7 +388,7 @@
       "translation_en": "We provided him"
     },
     {
-      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "رَزَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -406,7 +406,7 @@
       "translation_en": "provision"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nNominativ",
       "lemma": "رِزْق",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -424,7 +424,7 @@
       "translation_en": "And (the) provision"
     },
     {
-      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـكَ = zamjenica „tebe“, „tvoj“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "رَزَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -433,7 +433,7 @@
       "translation_en": "provide (for) you"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "رَزَقَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -442,7 +442,7 @@
       "translation_en": "He has provided them"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـنَّ = nun potvrde („sigurno“, „nikako“)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـنَّ = nun potvrde („sigurno“, „nikako“)\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)",
       "lemma": "رَزَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -460,7 +460,7 @@
       "translation_en": "a provision"
     },
     {
-      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nAkuzativ",
+      "description_bh": "ـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nAkuzativ",
       "lemma": "رِزْق",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -469,7 +469,7 @@
       "translation_en": "its provision"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "رَزَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -478,7 +478,7 @@
       "translation_en": "provides (for) it"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "رَزَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -496,7 +496,7 @@
       "translation_en": "(will be) a provision"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـنَا = zamjenica „nas“, „naš“\nNominativ",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـنَا = zamjenica 1. lica množine („nas“, „naš“)\nNominativ",
       "lemma": "رِزْق",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -514,7 +514,7 @@
       "translation_en": "provision"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nNominativ",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nNominativ",
       "lemma": "رِزْق",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -532,7 +532,7 @@
       "translation_en": "(is) the All-Provider"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nAkuzativ\n56:82: umjesto zahvale za opskrbu „vi poričete“.",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nAkuzativ\n56:82: umjesto zahvale za opskrbu „vi poričete“.",
       "lemma": "رِزْق",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -541,7 +541,7 @@
       "translation_en": "your provision"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nJusiv (medžzum)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nJusiv (medžzum)",
       "lemma": "رَزَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -550,7 +550,7 @@
       "translation_en": "And He will provide for him"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nNominativ",
       "lemma": "رِزْق",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -559,7 +559,7 @@
       "translation_en": "his provision"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "رِزْق",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -568,7 +568,7 @@
       "translation_en": "His provision"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـكُمْ = zamjenica „vas“, „vaš“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "رَزَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -577,7 +577,7 @@
       "translation_en": "to provide you"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nAkuzativ",
       "lemma": "رِزْق",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -586,7 +586,7 @@
       "translation_en": "His provision"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nAkuzativ",
       "lemma": "رِزْق",
       "occurrences": 1,
       "part_of_speech": "N",

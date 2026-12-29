@@ -78,7 +78,7 @@
       "translation_en": "better"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
+      "description_bh": "ٱلْ = određeni član\nـَات = nastavak za množinu ženskog roda\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
       "lemma": "خَيْرَة",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -141,7 +141,7 @@
       "translation_en": "the good"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
+      "description_bh": "ٱلْ = određeni član\nـَات = nastavak za množinu ženskog roda\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
       "lemma": "خَيْرَة",
       "occurrences": 4,
       "part_of_speech": "N",
@@ -177,7 +177,7 @@
       "translation_en": "(is) best"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "اخْتارَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -186,7 +186,7 @@
       "translation_en": "And chose"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـَات = ženski nastavak za množinu\nNominativ\nMisli se na blagodati i nagrade.",
+      "description_bh": "ٱلْ = određeni član\nـَات = nastavak za množinu ženskog roda\nNominativ\nMisli se na blagodati i nagrade.",
       "lemma": "خَيْرَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -258,7 +258,7 @@
       "translation_en": "and better"
     },
     {
-      "description_bh": "ـتُ = „ja“ (perfekt)\nـكَ = zamjenica „tebe“, „tvoj“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتُ = nastavak za 1. lice jednine („ja“), perfekt\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nPerfekt (prošlo vrijeme)",
       "lemma": "اخْتارَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -294,7 +294,7 @@
       "translation_en": "any good"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "اخْتارَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -339,7 +339,7 @@
       "translation_en": "(any) choice"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nـَات = ženski nastavak za množinu\nGenitiv",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nـَات = nastavak za množinu ženskog roda\nGenitiv",
       "lemma": "خَيْرَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -357,7 +357,7 @@
       "translation_en": "the best"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "اخْتارَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -375,7 +375,7 @@
       "translation_en": "of good"
     },
     {
-      "description_bh": "ـَات = ženski nastavak za množinu\nNominativ, neodređeno (tanvin)\nMisli se na džennetske žene (55:70).",
+      "description_bh": "ـَات = nastavak za množinu ženskog roda\nNominativ, neodređeno (tanvin)\nMisli se na džennetske žene (55:70).",
       "lemma": "خَيْرَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -384,7 +384,7 @@
       "translation_en": "(are) good"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يَتَخَيَّرُ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -393,7 +393,7 @@
       "translation_en": "they select"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\nSkraćeno od تَتَخَيَّرُونَ.",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)\nSkraćeno od تَتَخَيَّرُونَ.",
       "lemma": "يَتَخَيَّرُ",
       "occurrences": 1,
       "part_of_speech": "V",

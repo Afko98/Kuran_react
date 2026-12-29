@@ -1,424 +1,424 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova su: حُبّ („ljubav“), أَحَبَّ („voljeti“) i حَبّ („zrno, zrnevlje“).",
   "id": 120,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "IV glagolski oblik (أَفْعَلَ).",
       "lemma": "أَحْبَبْ",
-      "translation_bh": ""
+      "translation_bh": "voljeti"
     },
     {
       "description_bh": "",
       "lemma": "حُبّ",
-      "translation_bh": ""
+      "translation_bh": "ljubav"
     },
     {
       "description_bh": "",
       "lemma": "حَبَّة",
-      "translation_bh": ""
+      "translation_bh": "zrno (jedno)"
     },
     {
-      "description_bh": "",
+      "description_bh": "Množina od حَبِيب.",
       "lemma": "أَحِبّاؤ",
-      "translation_bh": ""
+      "translation_bh": "miljenici"
     },
     {
       "description_bh": "",
       "lemma": "حَبّ",
-      "translation_bh": ""
+      "translation_bh": "zrnevlje; žitarice"
     },
     {
-      "description_bh": "",
+      "description_bh": "X glagolski oblik (ٱسْتَفْعَلَ).",
       "lemma": "اسْتَحَبُّ",
-      "translation_bh": ""
+      "translation_bh": "više voljeti"
     },
     {
-      "description_bh": "",
+      "description_bh": "Komparativ / superlativ.",
       "lemma": "أَحَبّ",
-      "translation_bh": ""
+      "translation_bh": "draži; najdraži"
     },
     {
       "description_bh": "",
       "lemma": "مَحَبَّة",
-      "translation_bh": ""
+      "translation_bh": "ljubav"
     },
     {
-      "description_bh": "",
+      "description_bh": "II glagolski oblik (فَعَّلَ).",
       "lemma": "حَبَّبَ",
-      "translation_bh": ""
+      "translation_bh": "omiliti; učiniti dragim"
     }
   ],
   "root": "حبب",
-  "translation_bh": "",
+  "translation_bh": "voljeti; zrno",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَحْبَبْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُحِبُّونَهُمْ",
-      "translation_bh": "",
+      "translation_bh": "vole ih",
       "translation_en": "They love them"
     },
     {
-      "description_bh": "",
+      "description_bh": "كَ = prijedlog „kao“, „poput“\nGenitiv",
       "lemma": "حُبّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كَحُبِّ",
-      "translation_bh": "",
+      "translation_bh": "kao ljubav (kao što se voli)",
       "translation_en": "as (they should) love"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n2:165: أَشَدُّ حُبًّا لِلَّهِ = „još više vole Allaha“.",
       "lemma": "حُبّ",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "حُبًّۭا",
-      "translation_bh": "",
+      "translation_bh": "ljubavlju (po ljubavi)",
       "translation_en": "(in) love"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv\n2:177, 76:8: عَلَىٰ حُبِّهِ = „iako mu je drago“.",
       "lemma": "حُبّ",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "حُبِّهِۦ",
-      "translation_bh": "",
+      "translation_bh": "ljubavi (prema njemu)",
       "translation_en": "spite of his love (for it)"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَحْبَبْ",
       "occurrences": 39,
       "part_of_speech": "V",
       "text": "يُحِبُّ",
-      "translation_bh": "",
+      "translation_bh": "voli",
       "translation_en": "like"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nKonjunktiv (mensub)",
       "lemma": "أَحْبَبْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُحِبُّوا۟",
-      "translation_bh": "",
+      "translation_bh": "volite",
       "translation_en": "you love"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَحْبَبْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيُحِبُّ",
-      "translation_bh": "",
+      "translation_bh": "i voli",
       "translation_en": "and loves"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "حَبَّة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "حَبَّةٍ",
-      "translation_bh": "",
+      "translation_bh": "zrna",
       "translation_en": "a grain"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "حَبَّة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "حَبَّةٍۢ ۗ",
-      "translation_bh": "",
+      "translation_bh": "zrna",
       "translation_en": "grain(s)"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ",
       "lemma": "حُبّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "حُبُّ",
-      "translation_bh": "",
+      "translation_bh": "ljubav",
       "translation_en": "(is) love"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَحْبَبْ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "تُحِبُّونَ",
-      "translation_bh": "",
+      "translation_bh": "volite",
       "translation_en": "love"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nJusiv (medžzum)\nJusiv kao odgovor na imperativ. Dva ب se ovdje pišu odvojeno.",
       "lemma": "أَحْبَبْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُحْبِبْكُمُ",
-      "translation_bh": "",
+      "translation_bh": "voljet će vas",
       "translation_en": "will love you"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَحْبَبْ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "تُحِبُّونَ ۚ",
-      "translation_bh": "",
+      "translation_bh": "volite",
       "translation_en": "you love"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَحْبَبْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُحِبُّونَهُمْ",
-      "translation_bh": "",
+      "translation_bh": "volite ih",
       "translation_en": "you love them"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَحْبَبْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُحِبُّونَكُمْ",
-      "translation_bh": "",
+      "translation_bh": "vole vas",
       "translation_en": "they love you"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَحْبَبْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَّيُحِبُّونَ",
-      "translation_bh": "",
+      "translation_bh": "i vole",
       "translation_en": "and they love"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nNominativ",
       "lemma": "أَحِبّاؤ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَأَحِبَّـٰٓؤُهُۥ ۚ",
-      "translation_bh": "",
+      "translation_bh": "i miljenici Njegovi",
       "translation_en": "and His beloved"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَحْبَبْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُحِبُّهُمْ",
-      "translation_bh": "",
+      "translation_bh": "(koje) On voli",
       "translation_en": "whom He loves"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَحْبَبْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيُحِبُّونَهُۥٓ",
-      "translation_bh": "",
+      "translation_bh": "i (koji) Njega vole",
       "translation_en": "and they love Him"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "حَبَّة",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "حَبَّةٍۢ",
-      "translation_bh": "",
+      "translation_bh": "zrna",
       "translation_en": "a grain"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَحْبَبْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أُحِبُّ",
-      "translation_bh": "",
+      "translation_bh": "volim",
       "translation_en": "(do) I like"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "حَبّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْحَبِّ",
-      "translation_bh": "",
+      "translation_bh": "zrnja (sjemenja)",
       "translation_en": "(of) the grain"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "حَبّ",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "حَبًّۭا",
-      "translation_bh": "",
+      "translation_bh": "zrnevlje (žito)",
       "translation_en": "grain "
     },
     {
-      "description_bh": "",
+      "description_bh": "ـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "اسْتَحَبُّ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "ٱسْتَحَبُّوا۟",
-      "translation_bh": "",
+      "translation_bh": "zavole više",
       "translation_en": "they prefer"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ\nAkuzativ uz كَانَ.",
       "lemma": "أَحَبّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَحَبَّ",
-      "translation_bh": "",
+      "translation_bh": "draži",
       "translation_en": "(are) more beloved"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَحْبَبْ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "يُحِبُّونَ",
-      "translation_bh": "",
+      "translation_bh": "vole",
       "translation_en": "who love"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ",
       "lemma": "أَحَبّ",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "أَحَبُّ",
-      "translation_bh": "",
+      "translation_bh": "draži",
       "translation_en": "(are) more beloved"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n2:165: أَشَدُّ حُبًّا لِلَّهِ = „još više vole Allaha“.",
       "lemma": "حُبّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "حُبًّا ۖ",
-      "translation_bh": "",
+      "translation_bh": "ljubavlju (po ljubavi)",
       "translation_en": "(with) love"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "اسْتَحَبُّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَسْتَحِبُّونَ",
-      "translation_bh": "",
+      "translation_bh": "više vole",
       "translation_en": "love more"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "مَحَبَّة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَحَبَّةًۭ",
-      "translation_bh": "",
+      "translation_bh": "ljubav",
       "translation_en": "love"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتَ = nastavak za 2. lice jednine muškog roda („ti“), perfekt\nPerfekt (prošlo vrijeme)\n28:56: مَنْ أَحْبَبْتَ = „koga ti voliš“.",
       "lemma": "أَحْبَبْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَحْبَبْتَ",
-      "translation_bh": "",
+      "translation_bh": "voliš (koga želiš)",
       "translation_en": "you love"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُ = nastavak za 1. lice jednine („ja“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "أَحْبَبْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَحْبَبْتُ",
-      "translation_bh": "",
+      "translation_bh": "zavolio sam",
       "translation_en": "[I] preferred"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ",
       "lemma": "حُبّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "حُبَّ",
-      "translation_bh": "",
+      "translation_bh": "ljubav (prema)",
       "translation_en": "(the) love"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "اسْتَحَبُّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَٱسْتَحَبُّوا۟",
-      "translation_bh": "",
+      "translation_bh": "pa su više voljeli",
       "translation_en": "but they preferred"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "حَبَّبَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "حَبَّبَ",
-      "translation_bh": "",
+      "translation_bh": "omilio je",
       "translation_en": "has endeared"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَحْبَبْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَيُحِبُّ",
-      "translation_bh": "",
+      "translation_bh": "zar voli (iko)",
       "translation_en": "Would like"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ",
       "lemma": "حَبّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَحَبَّ",
-      "translation_bh": "",
+      "translation_bh": "i zrnje",
       "translation_en": "and grain"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nNominativ",
       "lemma": "حَبّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلْحَبُّ",
-      "translation_bh": "",
+      "translation_bh": "i žito (zrnevlje)",
       "translation_en": "And the grain"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَحْبَبْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُحِبُّونَهَا ۖ",
-      "translation_bh": "",
+      "translation_bh": "volite je",
       "translation_en": "that you love "
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَحْبَبْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَتُحِبُّونَ",
-      "translation_bh": "",
+      "translation_bh": "i volite",
       "translation_en": "And you love"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nGenitiv",
       "lemma": "حُبّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لِحُبِّ",
-      "translation_bh": "",
+      "translation_bh": "zbog ljubavi (prema)",
       "translation_en": "in (the) love"
     }
   ]

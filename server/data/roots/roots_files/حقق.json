@@ -223,7 +223,7 @@
       "translation_en": "the truth"
     },
     {
-      "description_bh": "ـَا = nastavak dvojine („njih dvojica“ / „vas dvojica“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـَا = nastavak za 3. lice dvojine muškog roda („njih dvojica“)\nPerfekt (prošlo vrijeme)",
       "lemma": "اسْتَحَقَّ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -232,7 +232,7 @@
       "translation_en": "(were) guilty"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)\nAjet 5:107 je složen i tumači ga različito razumiju.",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nAjet 5:107 je složen i tumači ga različito razumiju.",
       "lemma": "اسْتَحَقَّ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -268,7 +268,7 @@
       "translation_en": "in truth"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nAkuzativ",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nAkuzativ",
       "lemma": "حَقّ",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -277,7 +277,7 @@
       "translation_en": "its due"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)\nحَقَّ عَلَيْهِ = „postalo je neizbježno za njega, zaslužio je“.",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nحَقَّ عَلَيْهِ = „postalo je neizbježno za njega, zaslužio je“.",
       "lemma": "حَقَّ",
       "occurrences": 7,
       "part_of_speech": "V",
@@ -313,7 +313,7 @@
       "translation_en": "Obligated"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)\nUz أَن: „da utvrdi istinu“.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)\nUz أَن: „da utvrdi istinu“.",
       "lemma": "يُحِقَّ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -322,7 +322,7 @@
       "translation_en": "justify"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
       "lemma": "يُحِقَّ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -340,7 +340,7 @@
       "translation_en": "(is) true"
     },
     {
-      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "حَقَّ",
       "occurrences": 5,
       "part_of_speech": "V",
@@ -385,7 +385,7 @@
       "translation_en": "about the truth"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يُحِقَّ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -394,7 +394,7 @@
       "translation_en": "And Allah will establish"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "حَقَّ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -439,7 +439,7 @@
       "translation_en": "(is) true"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme), konjunktiv (mensub)",
       "lemma": "حَقَّ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -484,7 +484,7 @@
       "translation_en": "(is) true"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "حَقَّ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -529,7 +529,7 @@
       "translation_en": "surely (the) truth"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme), pasiv\nU 84:2 i 84:5: nebo i zemlja dužni su poslušati Gospodara.",
+      "description_bh": "وَ = veznik „i“ / „a“\nـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nPerfekt (prošlo vrijeme), pasiv\nU 84:2 i 84:5: nebo i zemlja dužni su poslušati Gospodara.",
       "lemma": "حَقَّ",
       "occurrences": 2,
       "part_of_speech": "V",

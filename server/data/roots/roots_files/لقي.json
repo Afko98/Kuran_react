@@ -88,7 +88,7 @@
   "translation_en": "",
   "words": [
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)\nIza إِذَا perfekt ima sadašnje značenje.",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)\nIza إِذَا perfekt ima sadašnje značenje.",
       "lemma": "لَقُ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -97,7 +97,7 @@
       "translation_en": "they meet"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "تَلَقَّى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -115,7 +115,7 @@
       "translation_en": "will meet"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)\n2:195: uz لَا = „i ne dovodite sami sebe u propast“.",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nJusiv (medžzum)\n2:195: uz لَا = „i ne dovodite sami sebe u propast“.",
       "lemma": "أَلْقَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -124,7 +124,7 @@
       "translation_en": "throw (yourselves)"
     },
     {
-      "description_bh": "مُـ = prefiks participa\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ\nـُو = muška množina; نَ ispada zbog genitivne veze.",
+      "description_bh": "مُـ = prefiks participa\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nNominativ\nـُو = muška množina; نَ ispada zbog genitivne veze.",
       "lemma": "مُلاقُوا",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -133,7 +133,7 @@
       "translation_en": "(will) meet Him"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)\nـَتَا = nastavak ženske dvojine (perfekt).\nـتَـ = dodatak VIII glagolskog oblika.",
+      "description_bh": "Perfekt (prošlo vrijeme)\nـَتَا = nastavak za 3. lice dvojine ženskog roda („njih dvije“), perfekt\nـتَـ = dodatak VIII glagolskog oblika.",
       "lemma": "الْتَقَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -142,7 +142,7 @@
       "translation_en": "which met "
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\n3:44: „kad su bacali pera“; 26:223: يُلْقُونَ ٱلسَّمْعَ = „prisluškuju“.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)\n3:44: „kad su bacali pera“; 26:223: يُلْقُونَ ٱلسَّمْعَ = „prisluškuju“.",
       "lemma": "أَلْقَى",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -151,7 +151,7 @@
       "translation_en": "they cast"
     },
     {
-      "description_bh": "ـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـُو = nastavak za 3. lice množine muškog roda („oni“); alif se izostavlja ispred zamjenice\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nPerfekt (prošlo vrijeme)",
       "lemma": "لَقُ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -160,7 +160,7 @@
       "translation_en": "they meet you"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nKonjunktiv (mensub)\nـَوْ = nastavak muške množine kod glagola sa slabim krajnjim slovom.\n3:143: odnosi se na smrt.",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nKonjunktiv (mensub)\nـَوْ = nastavak za 2. lice množine muškog roda („vi“) kod glagola sa slabim zadnjim slovom\n3:143: odnosi se na smrt.",
       "lemma": "لَقُ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -178,7 +178,7 @@
       "translation_en": "We will cast"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)\nـتَـ = dodatak VIII glagolskog oblika.",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nـتَـ = dodatak VIII glagolskog oblika.",
       "lemma": "الْتَقَى",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -187,7 +187,7 @@
       "translation_en": "met"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)\nـَوْا = nastavak muške množine („oni“) kod glagola sa slabim krajnjim slovom.",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)\nـَوْا = nastavak za 3. lice množine muškog roda („oni“) kod glagola sa slabim zadnjim slovom",
       "lemma": "أَلْقَى",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -196,7 +196,7 @@
       "translation_en": "and offer"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nJusiv (medžzum)",
       "lemma": "أَلْقَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -205,7 +205,7 @@
       "translation_en": "and offer"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)\n4:94: „ko vas pozdravi (ponudi selam)“; 75:15: „iznosio opravdanja“.",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n4:94: „ko vas pozdravi (ponudi selam)“; 75:15: „iznosio opravdanja“.",
       "lemma": "أَلْقَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -214,7 +214,7 @@
       "translation_en": "offers"
     },
     {
-      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)\n4:171: „Riječ koju je Merjemi uputio“.",
+      "description_bh": "ـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n4:171: „Riječ koju je Merjemi uputio“.",
       "lemma": "أَلْقَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -223,7 +223,7 @@
       "translation_en": "which He conveyed"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)\n5:64: „ubacili smo (neprijateljstvo)“; 15:19: „postavili smo (planine)“.",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)\n5:64: „ubacili smo (neprijateljstvo)“; 15:19: „postavili smo (planine)“.",
       "lemma": "أَلْقَى",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -259,7 +259,7 @@
       "translation_en": "towards"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَلْقَى",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -268,7 +268,7 @@
       "translation_en": "So he threw"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nKonjunktiv (mensub)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "أَلْقَى",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -277,7 +277,7 @@
       "translation_en": "you throw"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = muška množina (akuzativ / genitiv)\nAkuzativ",
+      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nAkuzativ",
       "lemma": "مُلْقي",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -286,7 +286,7 @@
       "translation_en": "the ones to throw"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "ـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "أَلْقَى",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -295,7 +295,7 @@
       "translation_en": "Throw"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)\nـَوْا = nastavak muške množine („oni“) kod glagola sa slabim krajnjim slovom.",
+      "description_bh": "Perfekt (prošlo vrijeme)\nـَوْا = nastavak za 3. lice množine muškog roda („oni“) kod glagola sa slabim zadnjim slovom",
       "lemma": "أَلْقَى",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -304,7 +304,7 @@
       "translation_en": "they threw"
     },
     {
-      "description_bh": "Imperativ (zapovijed)\nU imperativu ispada krajnje slovo ي.",
+      "description_bh": "Imperativ (zapovijed), 2. lice jednine muškog roda („ti“)\nU imperativu ispada krajnje slovo ي.",
       "lemma": "أَلْقَى",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -313,7 +313,7 @@
       "translation_en": "Throw"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nPasiv, perfekt (prošlo vrijeme)\n7:120: čarobnjaci „padoše na sedždu“.",
+      "description_bh": "وَ = veznik „i“ / „a“\nPasiv, perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n7:120: čarobnjaci „padoše na sedždu“.",
       "lemma": "أَلْقَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -331,7 +331,7 @@
       "translation_en": "and (the) meeting"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَلْقَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -349,7 +349,7 @@
       "translation_en": "I will cast"
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "لَقُ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -358,7 +358,7 @@
       "translation_en": "you meet"
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)\nـتَـ = dodatak VIII glagolskog oblika.",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)\nـتَـ = dodatak VIII glagolskog oblika.",
       "lemma": "الْتَقَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -367,7 +367,7 @@
       "translation_en": "you met "
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "لَقُ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -376,7 +376,7 @@
       "translation_en": "you meet"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperfekt (sadašnje / buduće vrijeme)\nـَوْنَ = nastavak muške množine kod glagola sa slabim krajnjim slovom.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperfekt (sadašnje / buduće vrijeme)\nـَوْنَ = nastavak za 3. lice množine muškog roda („oni“) kod glagola sa slabim zadnjim slovom",
       "lemma": "لَقُ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -385,7 +385,7 @@
       "translation_en": "when they will meet Him"
     },
     {
-      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nAkuzativ",
+      "description_bh": "ـنَا = zamjenica 1. lica množine („nas“, „naš“)\nAkuzativ",
       "lemma": "لِقاء",
       "occurrences": 4,
       "part_of_speech": "N",
@@ -403,7 +403,7 @@
       "translation_en": "my own accord"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "ـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "أَلْقَى",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -412,7 +412,7 @@
       "translation_en": "Throw"
     },
     {
-      "description_bh": "مُـ = prefiks participa\nـُونَ = nastavak muške množine\nNominativ",
+      "description_bh": "مُـ = prefiks participa\nـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "مُلْقي",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -421,7 +421,7 @@
       "translation_en": "(wish to) throw"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperativ (zapovijed)",
       "lemma": "أَلْقَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -430,7 +430,7 @@
       "translation_en": "but throw him"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُو = nastavak muške množine („oni“ / „vi“); alif se izostavlja ispred zamjenice\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperativ (zapovijed)\n12:93: odnosi se na košulju („stavite je“); 37:97: „bacite ga (u vatru)“.",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperativ (zapovijed)\n12:93: odnosi se na košulju („stavite je“); 37:97: „bacite ga (u vatru)“.",
       "lemma": "أَلْقَى",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -439,7 +439,7 @@
       "translation_en": "and cast it"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)\n12:96: košulju na Jakubovo lice.",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n12:96: košulju na Jakubovo lice.",
       "lemma": "أَلْقَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -448,7 +448,7 @@
       "translation_en": "he cast it"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)\n16:15, 31:10: planine na Zemlji.",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n16:15, 31:10: planine na Zemlji.",
       "lemma": "أَلْقَى",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -457,7 +457,7 @@
       "translation_en": "And He has cast"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme)\nـَوُا۟ = nastavak muške množine; damma je veza s narednim ٱ.\n16:28: „pokorit će se“.",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme)\nـَوُا۟ = nastavak za 3. lice množine muškog roda („oni“) kod glagola sa slabim zadnjim slovom\n16:28: „pokorit će se“.",
       "lemma": "أَلْقَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -466,7 +466,7 @@
       "translation_en": "then they would offer"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme)\nـَوْا = nastavak muške množine.\n16:86: „dobacit će im riječi“; 26:44: „bacili su konopce“.",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme)\nـَوْا = nastavak za 3. lice množine muškog roda („oni“) kod glagola sa slabim zadnjim slovom\n16:86: „dobacit će im riječi“; 26:44: „bacili su konopce“.",
       "lemma": "أَلْقَى",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -475,7 +475,7 @@
       "translation_en": "But they (will) throw back"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "لَقُ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -484,7 +484,7 @@
       "translation_en": "which he will find"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nPasiv, konjunktiv (mensub)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nتَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nPasiv, konjunktiv (mensub)",
       "lemma": "أَلْقَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -493,7 +493,7 @@
       "translation_en": "lest you should be thrown"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme)\n18:62: „osjetili smo umor“.",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)\n18:62: „osjetili smo umor“.",
       "lemma": "لَقُ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -502,7 +502,7 @@
       "translation_en": "we have suffered"
     },
     {
-      "description_bh": "ـَا = nastavak dvojine („njih dvojica“ / „vas dvojica“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـَا = nastavak za 3. lice dvojine muškog roda („njih dvojica“)\nPerfekt (prošlo vrijeme)",
       "lemma": "لَقُ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -511,7 +511,7 @@
       "translation_en": "they met"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "لِقاء",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -520,7 +520,7 @@
       "translation_en": "and the meeting (with) Him"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nـَوْنَ = nastavak muške množine kod glagola sa slabim krajnjim slovom.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)\nـَوْنَ = nastavak za 3. lice množine muškog roda („oni“) kod glagola sa slabim zadnjim slovom",
       "lemma": "لَقُ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -529,7 +529,7 @@
       "translation_en": "they will meet"
     },
     {
-      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nImperativ (zapovijed)\nMisli se na štap (عَصَا je u arapskom ženskog roda).",
+      "description_bh": "ـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)\nMisli se na štap (عَصَا je u arapskom ženskog roda).",
       "lemma": "أَلْقَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -538,7 +538,7 @@
       "translation_en": "Throw it down"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَلْقَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -547,7 +547,7 @@
       "translation_en": "So he threw it down"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nJusiv (medžzum)\n20:39: „neka ga more izbaci na obalu“.",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nJusiv (medžzum)\n20:39: „neka ga more izbaci na obalu“.",
       "lemma": "أَلْقَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -556,7 +556,7 @@
       "translation_en": "then let cast it"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـتُ = „ja“ (perfekt)\nPerfekt (prošlo vrijeme)\n20:39: „obasuo sam te ljubavlju“.",
+      "description_bh": "وَ = veznik „i“ / „a“\nـتُ = nastavak za 1. lice jednine („ja“), perfekt\nPerfekt (prošlo vrijeme)\n20:39: „obasuo sam te ljubavlju“.",
       "lemma": "أَلْقَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -565,7 +565,7 @@
       "translation_en": "And I cast"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)\n4:94: „ko vas pozdravi (ponudi selam)“; 75:15: „iznosio opravdanja“.",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n4:94: „ko vas pozdravi (ponudi selam)“; 75:15: „iznosio opravdanja“.",
       "lemma": "أَلْقَى",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -574,7 +574,7 @@
       "translation_en": "throws"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)\nU imperativu ispada krajnje slovo ي.",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)\nU imperativu ispada krajnje slovo ي.",
       "lemma": "أَلْقَى",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -583,7 +583,7 @@
       "translation_en": "And throw"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nPasiv, perfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPasiv, perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَلْقَى",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -592,7 +592,7 @@
       "translation_en": "So were thrown down"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)\n22:52: „šejtan ubaci“; 50:37: أَلْقَى ٱلسَّمْعَ = „pažljivo sluša“.",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n22:52: „šejtan ubaci“; 50:37: أَلْقَى ٱلسَّمْعَ = „pažljivo sluša“.",
       "lemma": "أَلْقَى",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -601,7 +601,7 @@
       "translation_en": "threw"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperfekt (sadašnje / buduće vrijeme)\nŽenski rod jer je subjekt ٱلْمَلَـٰٓئِكَةُ („meleci“).",
+      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)\nŽenski rod jer je subjekt ٱلْمَلَـٰٓئِكَةُ („meleci“).",
       "lemma": "تَلَقَّى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -610,7 +610,7 @@
       "translation_en": "and will meet them"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\n22:52: „šejtan ubacuje“; 40:15: „šalje Objavu“.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)\n22:52: „šejtan ubacuje“; 40:15: „šalje Objavu“.",
       "lemma": "أَلْقَى",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -619,7 +619,7 @@
       "translation_en": "throws"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperfekt (sadašnje / buduće vrijeme)\nJedno تَـ je izostavljeno (تَتَلَقَّوْنَهُ).",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperfekt (sadašnje / buduće vrijeme)\nJedno تَـ je izostavljeno (تَتَلَقَّوْنَهُ).",
       "lemma": "تَلَقَّى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -628,7 +628,7 @@
       "translation_en": "you received it"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nPasiv, imperfekt (sadašnje / buduće vrijeme)\n25:8: „spušteno blago“; 28:86: „objavljena Knjiga“; 41:40: „bačen u vatru“.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nPasiv, imperfekt (sadašnje / buduće vrijeme)\n25:8: „spušteno blago“; 28:86: „objavljena Knjiga“; 41:40: „bačen u vatru“.",
       "lemma": "أَلْقَى",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -637,7 +637,7 @@
       "translation_en": "is delivered"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nPasiv, perfekt (prošlo vrijeme)",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "أَلْقَى",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -646,7 +646,7 @@
       "translation_en": "they are thrown"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)\nU jusivu ispada krajnje slovo (يَلْقَى → يَلْقَ).",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nJusiv (medžzum)\nU jusivu ispada krajnje slovo (يَلْقَى → يَلْقَ).",
       "lemma": "لَقُ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -655,7 +655,7 @@
       "translation_en": "will meet"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nPasiv, imperfekt (sadašnje / buduće vrijeme)\nـَوْنَ = nastavak muške množine.",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nPasiv, imperfekt (sadašnje / buduće vrijeme)\nـَوْنَ = nastavak za 3. lice množine muškog roda („oni“) kod glagola sa slabim zadnjim slovom",
       "lemma": "لَقَّى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -664,7 +664,7 @@
       "translation_en": "and they will be met"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nتَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "لَقَّى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -673,7 +673,7 @@
       "translation_en": "surely, receive"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperativ (zapovijed)\nـهْ sa sukunom = „ga“.",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)\nـهْ = zamjenica 3. lica jednine muškog roda („ga“), sa sukunom.",
       "lemma": "أَلْقَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -682,7 +682,7 @@
       "translation_en": "and deliver it"
     },
     {
-      "description_bh": "Pasiv, perfekt (prošlo vrijeme)\n27:29: „dostavljeno mi je pismo“; 43:53: „zašto mu nisu spuštene narukvice“.",
+      "description_bh": "Pasiv, perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n27:29: „dostavljeno mi je pismo“; 43:53: „zašto mu nisu spuštene narukvice“.",
       "lemma": "أَلْقَى",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -691,7 +691,7 @@
       "translation_en": "is delivered"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperativ (zapovijed)\nـِى prije zamjenice = nastavak ženskog roda u imperativu (obraća se Musaovoj majci).",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperativ (zapovijed)\nـِى = nastavak za 2. lice jednine ženskog roda („ti“) (obraća se Musaovoj majci)",
       "lemma": "أَلْقَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -700,7 +700,7 @@
       "translation_en": "then cast him"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nNominativ",
       "lemma": "لاقِي",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -709,7 +709,7 @@
       "translation_en": "(will) meet it"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "لَقَّى",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -718,7 +718,7 @@
       "translation_en": "it is granted"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "لِقاء",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -745,7 +745,7 @@
       "translation_en": "and (the) meeting"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv\n32:23: ne sumnjaj u primanje Knjige.",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv\n32:23: ne sumnjaj u primanje Knjige.",
       "lemma": "لِقاء",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -763,7 +763,7 @@
       "translation_en": "(of) the Meeting"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nPasiv, imperfekt (sadašnje / buduće vrijeme)\n25:8: „spušteno blago“; 28:86: „objavljena Knjiga“; 41:40: „bačen u vatru“.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nPasiv, imperfekt (sadašnje / buduće vrijeme)\n25:8: „spušteno blago“; 28:86: „objavljena Knjiga“; 41:40: „bačen u vatru“.",
       "lemma": "أَلْقَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -781,7 +781,7 @@
       "translation_en": "(the) meeting"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nKonjunktiv (mensub)",
       "lemma": "يُلاقُ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -790,7 +790,7 @@
       "translation_en": "they meet"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nGlagol je u jednini jer stoji ispred subjekta u dvojini.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)\nGlagol je u jednini jer stoji ispred subjekta u dvojini.",
       "lemma": "تَلَقَّى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -799,7 +799,7 @@
       "translation_en": "receive"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nـَانِ = dvojina (nominativ)",
+      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nـَانِ = nastavak za dvojinu (nominativ)",
       "lemma": "مُتَلَقِّيان",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -808,7 +808,7 @@
       "translation_en": "the two receivers"
     },
     {
-      "description_bh": "ـَا = nastavak dvojine („njih dvojica“ / „vas dvojica“)\nImperativ (zapovijed)",
+      "description_bh": "ـَا = nastavak za 2. lice dvojine („vas dvoje“)\nImperativ (zapovijed)",
       "lemma": "أَلْقَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -817,7 +817,7 @@
       "translation_en": "Throw"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـَا = nastavak dvojine („njih dvojica“ / „vas dvojica“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـَا = nastavak za 2. lice dvojine („vas dvoje“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperativ (zapovijed)",
       "lemma": "أَلْقَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -826,7 +826,7 @@
       "translation_en": "so throw him"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme)\nـتَـ = dodatak VIII glagolskog oblika.",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nـتَـ = dodatak VIII glagolskog oblika.",
       "lemma": "الْتَقَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -835,7 +835,7 @@
       "translation_en": "so met"
     },
     {
-      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nPasiv, perfekt (prošlo vrijeme)",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nPasiv, perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَلْقَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -844,7 +844,7 @@
       "translation_en": "Has been sent"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)\nـَانِ = nastavak dvojine u imperfektu.\nـتَـ = dodatak VIII glagolskog oblika (dva mora).",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica dvojine muškog roda („njih dvojica“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)\nـَانِ = nastavak za 3. lice dvojine muškog roda („njih dvojica“)\nـتَـ = dodatak VIII glagolskog oblika (dva mora).",
       "lemma": "الْتَقَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -853,7 +853,7 @@
       "translation_en": "meeting"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)\n60:1: „pokazujete im ljubav“.",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)\n60:1: „pokazujete im ljubav“.",
       "lemma": "أَلْقَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -862,7 +862,7 @@
       "translation_en": "offering"
     },
     {
-      "description_bh": "مُـ = prefiks participa\nـكُمْ = zamjenica „vas“, „vaš“\nNominativ\nMisli se na smrt.",
+      "description_bh": "مُـ = prefiks participa\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nNominativ\nMisli se na smrt.",
       "lemma": "مُلاقِي",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -880,7 +880,7 @@
       "translation_en": "(will) meet"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)\nPerfekt za sigurnu budućnost.",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nPerfekt za sigurnu budućnost.",
       "lemma": "لَقَّى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -889,7 +889,7 @@
       "translation_en": "and will cause them to meet"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nٱلْ = određeni član\nمُـ = prefiks participa\nـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)\nZakletva: meleci koji dostavljaju Objavu.",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nٱلْ = određeni član\nمُـ = prefiks participa\nـَات = nastavak za množinu ženskog roda\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)\nZakletva: meleci koji dostavljaju Objavu.",
       "lemma": "مُلْقِيَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -898,7 +898,7 @@
       "translation_en": "And those who bring down"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـَتْ = „ona“ (3. lice ž. r., perfekt)\nPerfekt (prošlo vrijeme)\n84:4: Zemlja izbaci ono što je u njoj.",
+      "description_bh": "وَ = veznik „i“ / „a“\nـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nPerfekt (prošlo vrijeme)\n84:4: Zemlja izbaci ono što je u njoj.",
       "lemma": "أَلْقَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -907,7 +907,7 @@
       "translation_en": "And has cast out"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nمُـ = prefiks participa\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nمُـ = prefiks participa\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nNominativ",
       "lemma": "مُلاقِي",
       "occurrences": 1,
       "part_of_speech": "N",

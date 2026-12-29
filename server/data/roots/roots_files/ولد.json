@@ -43,7 +43,7 @@
   "translation_en": "",
   "words": [
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nبِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nـَيْنِ = dvojina (akuzativ / genitiv)\nUz إِحْسَانًا: „a roditeljima dobročinstvo (činite)“.",
+      "description_bh": "وَ = veznik „i“ / „a“\nبِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nـَيْنِ = nastavak za dvojinu (akuzativ / genitiv)\nUz إِحْسَانًا: „a roditeljima dobročinstvo (činite)“.",
       "lemma": "والِد",
       "occurrences": 4,
       "part_of_speech": "N",
@@ -61,7 +61,7 @@
       "translation_en": "a son"
     },
     {
-      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nـَيْنِ = dvojina (akuzativ / genitiv)",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nـَيْنِ = nastavak za dvojinu (akuzativ / genitiv)",
       "lemma": "والِد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -70,7 +70,7 @@
       "translation_en": "for the parents"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nلِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nـَيْنِ = dvojina (akuzativ / genitiv)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nلِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nـَيْنِ = nastavak za dvojinu (akuzativ / genitiv)",
       "lemma": "والِد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -79,7 +79,7 @@
       "translation_en": "(is) for parents"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـَات = ženski nastavak za množinu\nNominativ",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـَات = nastavak za množinu ženskog roda\nNominativ",
       "lemma": "والِدَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -88,7 +88,7 @@
       "translation_en": "And the mothers"
     },
     {
-      "description_bh": "ـهُنَّ = zamjenica „njih“, „njihov“ (ž. r.)\nAkuzativ",
+      "description_bh": "ـهُنَّ = zamjenica 3. lica množine ženskog roda („njih“, „njihov“)\nAkuzativ",
       "lemma": "وَلَد",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -115,7 +115,7 @@
       "translation_en": "(the) mother"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nGenitiv",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nGenitiv",
       "lemma": "وَلَد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -133,7 +133,7 @@
       "translation_en": "(the) father"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "وَلَد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -142,7 +142,7 @@
       "translation_en": "because of his child"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nAkuzativ",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nAkuzativ",
       "lemma": "وَلَد",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -151,7 +151,7 @@
       "translation_en": "your child"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nNominativ",
       "lemma": "وَلَد",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -169,7 +169,7 @@
       "translation_en": "a boy"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـَانِ = dvojina (nominativ)",
+      "description_bh": "ٱلْ = određeni član\nـَانِ = nastavak za dvojinu (nominativ)",
       "lemma": "والِد",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -178,7 +178,7 @@
       "translation_en": "(by) the parents"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nGenitiv",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nGenitiv",
       "lemma": "وَلَد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -214,7 +214,7 @@
       "translation_en": "the children"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـَيْنِ = dvojina (akuzativ / genitiv)",
+      "description_bh": "ٱلْ = određeni član\nـَيْنِ = nastavak za dvojinu (akuzativ / genitiv)",
       "lemma": "والِد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -232,7 +232,7 @@
       "translation_en": "a son"
     },
     {
-      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nGenitiv",
+      "description_bh": "ـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nGenitiv",
       "lemma": "والِدَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -241,7 +241,7 @@
       "translation_en": "your mother"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "وَلَد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -250,7 +250,7 @@
       "translation_en": "(of) their children "
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nAkuzativ",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nAkuzativ",
       "lemma": "وَلَد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -259,7 +259,7 @@
       "translation_en": "their children"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nAkuzativ",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nAkuzativ",
       "lemma": "وَلَد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -268,7 +268,7 @@
       "translation_en": "your children"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـكُمْ = zamjenica „vas“, „vaš“\nNominativ",
+      "description_bh": "وَ = veznik „i“ / „a“\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nNominativ",
       "lemma": "وَلَد",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -277,7 +277,7 @@
       "translation_en": "and your children"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nNominativ",
       "lemma": "وَلَد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -295,7 +295,7 @@
       "translation_en": "and children"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nNominativ",
       "lemma": "وَلَد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -322,7 +322,7 @@
       "translation_en": "(as) a son"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nلِ = prijedlog „za“, „radi“, „pripada“\nـَيْنِ = dvojina (akuzativ / genitiv)\nـِى = zamjenica „moj“\nـَىْ + ـِى = ـَىَّ („moja dva roditelja“); نَ dvojine ispada.",
+      "description_bh": "وَ = veznik „i“ / „a“\nلِ = prijedlog „za“, „radi“, „pripada“\nـَيْنِ = nastavak za dvojinu (akuzativ / genitiv)\nـِى = zamjenica 1. lica jednine („moj“)\nـَىْ + ـِى = ـَىَّ („moja dva roditelja“); نَ dvojine ispada.",
       "lemma": "والِدَي",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -358,7 +358,7 @@
       "translation_en": "and children"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـَيْنِ = dvojina (akuzativ / genitiv)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nنَ dvojine ispada zbog genitivne veze.",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـَيْنِ = nastavak za dvojinu (akuzativ / genitiv)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nنَ dvojine ispada zbog genitivne veze.",
       "lemma": "والِدَي",
       "occurrences": 4,
       "part_of_speech": "N",
@@ -367,7 +367,7 @@
       "translation_en": "to his parents"
     },
     {
-      "description_bh": "Pasiv, perfekt (prošlo vrijeme)",
+      "description_bh": "Pasiv, perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "وَلَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -376,7 +376,7 @@
       "translation_en": "he was born"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـِى = zamjenica „moj“\nGenitiv",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـِى = zamjenica 1. lica jednine („moj“)\nGenitiv",
       "lemma": "والِد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -385,7 +385,7 @@
       "translation_en": "to my mother"
     },
     {
-      "description_bh": "ـتُ = „ja“ (perfekt)\nPasiv, perfekt (prošlo vrijeme)\nKorijensko د stopljeno je s nastavkom تُ.",
+      "description_bh": "ـتُ = nastavak za 1. lice jednine („ja“), perfekt\nPasiv, perfekt (prošlo vrijeme)\nKorijensko د stopljeno je s nastavkom تُ.",
       "lemma": "وَلَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -439,7 +439,7 @@
       "translation_en": "(as) a child"
     },
     {
-      "description_bh": "ـَيْنِ = dvojina (akuzativ / genitiv)\nـِى = zamjenica „moj“\nـَىْ + ـِى = ـَىَّ; نَ dvojine ispada.",
+      "description_bh": "ـَيْنِ = nastavak za dvojinu (akuzativ / genitiv)\nـِى = zamjenica 1. lica jednine („moj“)\nـَىْ + ـِى = ـَىَّ; نَ dvojine ispada.",
       "lemma": "والِدَي",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -448,7 +448,7 @@
       "translation_en": "my parents"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nلِ = prijedlog „za“, „radi“, „pripada“\nـَيْنِ = dvojina (akuzativ / genitiv)\nـكَ = zamjenica „tebe“, „tvoj“\nنَ dvojine ispada zbog genitivne veze.",
+      "description_bh": "وَ = veznik „i“ / „a“\nلِ = prijedlog „za“, „radi“, „pripada“\nـَيْنِ = nastavak za dvojinu (akuzativ / genitiv)\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nنَ dvojine ispada zbog genitivne veze.",
       "lemma": "والِدَي",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -466,7 +466,7 @@
       "translation_en": "a father"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "وَلَد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -484,7 +484,7 @@
       "translation_en": "a son"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "والِد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -493,7 +493,7 @@
       "translation_en": "his father"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nNominativ",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nNominativ",
       "lemma": "وَلَد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -502,7 +502,7 @@
       "translation_en": "your children"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "وَلَدَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -511,7 +511,7 @@
       "translation_en": "Allah has begotten"
     },
     {
-      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـَيْنِ = dvojina (akuzativ / genitiv)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nنَ dvojine ispada zbog genitivne veze.",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـَيْنِ = nastavak za dvojinu (akuzativ / genitiv)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nنَ dvojine ispada zbog genitivne veze.",
       "lemma": "والِدَي",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -538,7 +538,7 @@
       "translation_en": "and the children"
     },
     {
-      "description_bh": "ـنَ = nastavak ženske množine\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـنَ = nastavak za 3. lice množine ženskog roda („one“)\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "وَلَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -547,7 +547,7 @@
       "translation_en": "gave them birth"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nNominativ",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nNominativ",
       "lemma": "وَلَد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -556,7 +556,7 @@
       "translation_en": "your children"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nNominativ",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nNominativ",
       "lemma": "وَلَد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -565,7 +565,7 @@
       "translation_en": "your children"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـكُمْ = zamjenica „vas“, „vaš“\nGenitiv",
+      "description_bh": "وَ = veznik „i“ / „a“\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nGenitiv",
       "lemma": "وَلَد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -574,7 +574,7 @@
       "translation_en": "and your children"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nNominativ",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nNominativ",
       "lemma": "وَلَد",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -583,7 +583,7 @@
       "translation_en": "and his children"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)\n71:27: وَلَا يَلِدُوا إِلَّا ... = „i rađat će samo ...“.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nJusiv (medžzum)\n71:27: وَلَا يَلِدُوا إِلَّا ... = „i rađat će samo ...“.",
       "lemma": "وَلَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -610,7 +610,7 @@
       "translation_en": "And the begetter"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)\nUz لَمْ: prošlo vrijeme. Korijensko و ispada u imperfektu aktiva.",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nJusiv (medžzum)\nUz لَمْ: prošlo vrijeme. Korijensko و ispada u imperfektu aktiva.",
       "lemma": "وَلَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -619,7 +619,7 @@
       "translation_en": "He begets"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nPasiv, jusiv (medžzum)\nUz لَمْ: prošlo vrijeme. U pasivu se korijensko و vraća (يُولَدْ).",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nPasiv, jusiv (medžzum)\nUz لَمْ: prošlo vrijeme. U pasivu se korijensko و vraća (يُولَدْ).",
       "lemma": "وَلَدَ",
       "occurrences": 1,
       "part_of_speech": "V",

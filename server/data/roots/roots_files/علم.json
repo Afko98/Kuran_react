@@ -132,7 +132,7 @@
       "translation_en": "[I] know"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "عَلَّمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -339,7 +339,7 @@
       "translation_en": "All-Knowing"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "عَلِمَ",
       "occurrences": 17,
       "part_of_speech": "V",
@@ -348,7 +348,7 @@
       "translation_en": "and know"
     },
     {
-      "description_bh": "مَـ = prefiks pasivnog participa\nـَات = ženski nastavak za množinu\nNominativ, neodređeno (tanvin)",
+      "description_bh": "مَـ = prefiks pasivnog participa\nـَات = nastavak za množinu ženskog roda\nNominativ, neodređeno (tanvin)",
       "lemma": "مَعْلُومَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -375,7 +375,7 @@
       "translation_en": "then know"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "عَلَّمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -393,7 +393,7 @@
       "translation_en": "[the] knowledge"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "عَلَّمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -402,7 +402,7 @@
       "translation_en": "and taught him"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "عِلْم",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -411,7 +411,7 @@
       "translation_en": "His Knowledge"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "عَلِمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -420,7 +420,7 @@
       "translation_en": "And know"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَلِمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -429,7 +429,7 @@
       "translation_en": "knows it"
     },
     {
-      "description_bh": "U Kur’anu, perfekt (prošlo vrijeme) ponekad se prevodi u sadašnjosti zbog specifičnog značenja konteksta:\n1. Opća ili univerzalna istina\n2. Naglašavanje učinjenog djela s trajnim efektom",
+      "description_bh": "U Kur’anu, perfekt (prošlo vrijeme) ponekad se prevodi u sadašnjosti zbog specifičnog značenja konteksta:, 3. lice jednine muškog roda („on“)\n1. Opća ili univerzalna istina\n2. Naglašavanje učinjenog djela s trajnim efektom",
       "lemma": "عَلَّمَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -447,7 +447,7 @@
       "translation_en": "[the] knowledge"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَلِمَ",
       "occurrences": 10,
       "part_of_speech": "V",
@@ -456,7 +456,7 @@
       "translation_en": "And He knows"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَلَّمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -483,7 +483,7 @@
       "translation_en": "(any) knowledge"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَلَّمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -492,7 +492,7 @@
       "translation_en": "teaching"
     },
     {
-      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)\nMnožina od عَالَم („svijet“), a ne od عِلْم („znanje“).",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nMnožina od عَالَم („svijet“), a ne od عِلْم („znanje“).",
       "lemma": "عالَم",
       "occurrences": 9,
       "part_of_speech": "N",
@@ -501,7 +501,7 @@
       "translation_en": "for the worlds"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nلِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)",
+      "description_bh": "وَ = veznik „i“ / „a“\nلِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "عَلِمَ",
       "occurrences": 6,
       "part_of_speech": "V",
@@ -510,7 +510,7 @@
       "translation_en": "[and] so that makes evident"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nJusiv (medžzum)",
       "lemma": "عَلِمَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -519,7 +519,7 @@
       "translation_en": "made evident"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "عَلِمَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -555,7 +555,7 @@
       "translation_en": "All-Knower"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nJusiv (medžzum)",
       "lemma": "عَلِمَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -564,7 +564,7 @@
       "translation_en": "you know"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "عَلِمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -573,7 +573,7 @@
       "translation_en": "surely would have known it"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـكَ = zamjenica „tebe“, „tvoj“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "عَلَّمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -582,7 +582,7 @@
       "translation_en": "and taught you"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَلِمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -600,7 +600,7 @@
       "translation_en": "(any) knowledge"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "عِلْم",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -609,7 +609,7 @@
       "translation_en": "with His Knowledge"
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "عَلَّمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -618,7 +618,7 @@
       "translation_en": "you have taught"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nـهُنَّ = zamjenica „njih“, „njihov“ (ž. r.)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nـهُنَّ = zamjenica 3. lica množine ženskog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَلَّمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -627,7 +627,7 @@
       "translation_en": "you teach them"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "عَلَّمَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -636,7 +636,7 @@
       "translation_en": "has taught you"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "عَلِمَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -645,7 +645,7 @@
       "translation_en": "then know that"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "عَلِمَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -654,7 +654,7 @@
       "translation_en": "that may make evident"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)",
+      "description_bh": "لِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nKonjunktiv (mensub)",
       "lemma": "عَلِمَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -663,7 +663,7 @@
       "translation_en": "so that you may know"
     },
     {
-      "description_bh": "ـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "ـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "عَلِمَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -681,7 +681,7 @@
       "translation_en": "(are the) Knower"
     },
     {
-      "description_bh": "ـتُ = „ja“ (perfekt)\nـكَ = zamjenica „tebe“, „tvoj“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتُ = nastavak za 1. lice jednine („ja“), perfekt\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nPerfekt (prošlo vrijeme)",
       "lemma": "عَلَّمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -699,7 +699,7 @@
       "translation_en": "and we know"
     },
     {
-      "description_bh": "ـتَ = „ti“ (m. r., perfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتَ = nastavak za 2. lice jednine muškog roda („ti“), perfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "عَلِمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -708,7 +708,7 @@
       "translation_en": "You would have known it"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَلِمَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -726,7 +726,7 @@
       "translation_en": "most knowing"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَلِمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -735,7 +735,7 @@
       "translation_en": "knows them"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَلِمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -762,7 +762,7 @@
       "translation_en": "(in) knowledge"
     },
     {
-      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "عالَم",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -771,7 +771,7 @@
       "translation_en": "for the worlds"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme), pasiv",
+      "description_bh": "وَ = veznik „i“ / „a“\nـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme), pasiv",
       "lemma": "عَلَّمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -780,7 +780,7 @@
       "translation_en": "And you were taught"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nJusiv (medžzum)",
       "lemma": "عَلِمَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -852,7 +852,7 @@
       "translation_en": "with knowledge"
     },
     {
-      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَلِمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -879,7 +879,7 @@
       "translation_en": "learned"
     },
     {
-      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nNominativ",
+      "description_bh": "ـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nNominativ",
       "lemma": "عِلْم",
       "occurrences": 4,
       "part_of_speech": "N",
@@ -888,7 +888,7 @@
       "translation_en": "its knowledge"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak muške množine („oni“ / „vi“)\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "عَلِمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -897,7 +897,7 @@
       "translation_en": "And know"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَلِمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -906,7 +906,7 @@
       "translation_en": "(do) you know them"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَلِمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -924,7 +924,7 @@
       "translation_en": "and He knows"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nKonjunktiv (mensub)",
+      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "عَلِمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -933,7 +933,7 @@
       "translation_en": "and you knew"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nJusiv (medžzum)",
       "lemma": "عَلِمَ",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -951,7 +951,7 @@
       "translation_en": "(the) Knower"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nJusiv (medžzum)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nJusiv (medžzum)",
       "lemma": "عَلِمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -960,7 +960,7 @@
       "translation_en": "they know"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَلِمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -969,7 +969,7 @@
       "translation_en": "you know them"
     },
     {
-      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَلِمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -987,7 +987,7 @@
       "translation_en": "that you may know"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "عِلْم",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1032,7 +1032,7 @@
       "translation_en": "knowledge"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَلِمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1041,7 +1041,7 @@
       "translation_en": "knowing it"
     },
     {
-      "description_bh": "ـتَ = „ti“ (m. r., perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتَ = nastavak za 2. lice jednine muškog roda („ti“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "عَلِمَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -1050,7 +1050,7 @@
       "translation_en": "you know"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nتَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَلِمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1059,7 +1059,7 @@
       "translation_en": "surely know"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـكَ = zamjenica „tebe“, „tvoj“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَلَّمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1068,7 +1068,7 @@
       "translation_en": "and will teach you"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nلِ = čestica „da bi“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nKonjunktiv (mensub)",
+      "description_bh": "وَ = veznik „i“ / „a“\nلِ = čestica „da bi“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nKonjunktiv (mensub)",
       "lemma": "عَلَّمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1086,7 +1086,7 @@
       "translation_en": "and knowledge"
     },
     {
-      "description_bh": "ـنِى = zamjenica „mene“, „me“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـنِى = zamjenica 1. lica jednine („mene“, „me“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "عَلَّمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1095,7 +1095,7 @@
       "translation_en": "has taught me"
     },
     {
-      "description_bh": "بِ = prijedlog koji pojačava negaciju (ne prevodi se)\nـِينَ = muška množina (akuzativ / genitiv)\nGenitiv",
+      "description_bh": "بِ = prijedlog koji pojačava negaciju (ne prevodi se)\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nGenitiv",
       "lemma": "عالِم",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1113,7 +1113,7 @@
       "translation_en": "we know"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "عَلَّمَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -1122,7 +1122,7 @@
       "translation_en": "We had taught him"
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "عَلِمَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -1131,7 +1131,7 @@
       "translation_en": "you know"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـتَ = „ti“ (m. r., perfekt)\nـنِى = zamjenica „mene“, „me“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـتَ = nastavak za 2. lice jednine muškog roda („ti“), perfekt\nـنِى = zamjenica 1. lica jednine („mene“, „me“)\nPerfekt (prošlo vrijeme)",
       "lemma": "عَلَّمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1158,7 +1158,7 @@
       "translation_en": "knowledge"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَلِمَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -1167,7 +1167,7 @@
       "translation_en": "knows them"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nلِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)",
+      "description_bh": "وَ = veznik „i“ / „a“\nلِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nKonjunktiv (mensub)",
       "lemma": "عَلِمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1203,7 +1203,7 @@
       "translation_en": "well-known"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـَات = ženski nastavak za množinu\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru), neodređeno (tanvin)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـَات = nastavak za množinu ženskog roda\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru), neodređeno (tanvin)",
       "lemma": "عَلامَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1230,7 +1230,7 @@
       "translation_en": "he will know"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَلَّمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1239,7 +1239,7 @@
       "translation_en": "teaches him"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nلِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)",
+      "description_bh": "وَ = veznik „i“ / „a“\nلِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nKonjunktiv (mensub)",
       "lemma": "عَلِمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1257,7 +1257,7 @@
       "translation_en": "any knowledge"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُوا = nastavak muške množine („oni“ / „vi“)\nKonjunktiv (mensub)",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nKonjunktiv (mensub)",
       "lemma": "عَلِمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1266,7 +1266,7 @@
       "translation_en": "that they might know"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = „mi“ (perfekt)\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "عَلَّمَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -1284,7 +1284,7 @@
       "translation_en": "a knowledge"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nKonjunktiv (mensub)\nـنِ = „mene“: krajnje ـِى je ispušteno, ostaje kesra.",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nKonjunktiv (mensub)\nـنِ = zamjenica 1. lica jednine („mene“); krajnje ـِى je ispušteno, ostaje kesra.",
       "lemma": "عَلَّمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1311,7 +1311,7 @@
       "translation_en": "then they will know"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nلَ = čestica potvrde („zaista“, „sigurno“)\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُنَّ = nun potvrde; nastavak množine ـُو otpada ispred njega\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nلَ = čestica potvrde („zaista“, „sigurno“)\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُنَّ = nun potvrde; nastavak množine ـُو otpada ispred njega\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَلِمَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -1320,7 +1320,7 @@
       "translation_en": "and surely you will know"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nسَ = čestica budućeg vremena („će“)\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nسَ = čestica budućeg vremena („će“)\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَلِمَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -1329,7 +1329,7 @@
       "translation_en": "Then you will know"
     },
     {
-      "description_bh": "ـِينَ = muška množina (akuzativ / genitiv)",
+      "description_bh": "ـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "عالِم",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -1347,7 +1347,7 @@
       "translation_en": "and knowledge"
     },
     {
-      "description_bh": "مَـ = prefiks pasivnog participa\nـَات = ženski nastavak za množinu\nGenitiv, neodređeno (tanvin)",
+      "description_bh": "مَـ = prefiks pasivnog participa\nـَات = nastavak za množinu ženskog roda\nGenitiv, neodređeno (tanvin)",
       "lemma": "مَعْلُومَة",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1374,7 +1374,7 @@
       "translation_en": "any knowledge"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَلِمَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -1383,7 +1383,7 @@
       "translation_en": "and they will know"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nPasiv, konjunktiv (mensub)",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nPasiv, konjunktiv (mensub)",
       "lemma": "عَلِمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1392,7 +1392,7 @@
       "translation_en": "to make known"
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "عَلِمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1410,7 +1410,7 @@
       "translation_en": "you will know"
     },
     {
-      "description_bh": "ـِى = zamjenica „moj“",
+      "description_bh": "ـِى = zamjenica 1. lica jednine („moj“)",
       "lemma": "عِلْم",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1455,7 +1455,7 @@
       "translation_en": "knowledge"
     },
     {
-      "description_bh": "ـنَا = „mi“ (perfekt)\nPerfekt (prošlo vrijeme), pasiv",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme), pasiv",
       "lemma": "عَلَّمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1464,7 +1464,7 @@
       "translation_en": "We have been taught"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nNominativ",
       "lemma": "عِلْم",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1473,7 +1473,7 @@
       "translation_en": "their knowledge"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَلِمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1491,7 +1491,7 @@
       "translation_en": "(in) knowledge"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nلِ = čestica „da bi“\nتَـ / تُـ = prefiks 3. lica ženskog roda (imperfekt)\nKonjunktiv (mensub)\n28:13: odnosi se na Musaovu majku.",
+      "description_bh": "وَ = veznik „i“ / „a“\nلِ = čestica „da bi“\nتَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nKonjunktiv (mensub)\n28:13: odnosi se na Musaovu majku.",
       "lemma": "عَلِمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1500,7 +1500,7 @@
       "translation_en": "and that she would know"
     },
     {
-      "description_bh": "ـتُ = „ja“ (perfekt)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتُ = nastavak za 1. lice jednine („ja“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "عَلِمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1509,7 +1509,7 @@
       "translation_en": "I know"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak muške množine („oni“ / „vi“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "عَلِمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1518,7 +1518,7 @@
       "translation_en": "Then they will know"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica (imperfekt)\nJusiv (medžzum)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nJusiv (medžzum)",
       "lemma": "عَلِمَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -1527,7 +1527,7 @@
       "translation_en": "he know"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nلَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nـنَّ = nun potvrde („sigurno“, „nikako“)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nلَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـنَّ = nun potvrde („sigurno“, „nikako“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَلِمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1545,7 +1545,7 @@
       "translation_en": "and He will surely make evident"
     },
     {
-      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak muške množine",
+      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak za množinu muškog roda (nominativ)",
       "lemma": "عالِم",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1563,7 +1563,7 @@
       "translation_en": "the knowledge"
     },
     {
-      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nـِينَ = muška množina (akuzativ / genitiv)",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "عالِم",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -1581,7 +1581,7 @@
       "translation_en": "knowledge"
     },
     {
-      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "عِلْم",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -1599,7 +1599,7 @@
       "translation_en": "those who have knowledge"
     },
     {
-      "description_bh": "ـَتْ = „ona“ (3. lice ž. r., perfekt); kesra na kraju je zbog spajanja\nPerfekt (prošlo vrijeme)\nOdnosi se na ٱلْجِنَّةُ („džini“, zbirna imenica ž. r.): 37:158.",
+      "description_bh": "ـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nPerfekt (prošlo vrijeme)\nOdnosi se na ٱلْجِنَّةُ („džini“, zbirna imenica ž. r.): 37:158.",
       "lemma": "عَلِمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1698,7 +1698,7 @@
       "translation_en": "and He knew"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nJusiv (medžzum)\nـُو = nastavak muške množine (ن otpada).",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nJusiv (medžzum)\nـُو = nastavak za 2. lice množine muškog roda („vi“); ن otpada (jusiv / konjunktiv)",
       "lemma": "عَلِمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1707,7 +1707,7 @@
       "translation_en": "you knew them"
     },
     {
-      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nتَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَلَّمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1725,7 +1725,7 @@
       "translation_en": "and We know"
     },
     {
-      "description_bh": "U Kur’anu, perfekt (prošlo vrijeme) ponekad se prevodi u sadašnjosti zbog specifičnog značenja konteksta:\n1. Opća ili univerzalna istina\n2. Naglašavanje učinjenog djela s trajnim efektom",
+      "description_bh": "U Kur’anu, perfekt (prošlo vrijeme) ponekad se prevodi u sadašnjosti zbog specifičnog značenja konteksta:, 3. lice jednine muškog roda („on“)\n1. Opća ili univerzalna istina\n2. Naglašavanje učinjenog djela s trajnim efektom",
       "lemma": "عَلَّمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1743,7 +1743,7 @@
       "translation_en": "knowledge"
     },
     {
-      "description_bh": "سَـ\tprefiks budućeg vremena\t“će” / označava buduću radnju\nيَ\tprefiks 3. lice jednina muški rod za sadašnje vrijeme\t“oni …” (u množini se spaja sa sufiksom)\nعَلْم\tglagol\t“znati / saznati”\nونَ\tsufiks 3. lice množina muški rod\t“oni”",
+      "description_bh": "سَـ\tprefiks budućeg vremena\t“će” / označava buduću radnju\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nعَلْم\tglagol\t“znati / saznati”\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)",
       "lemma": "عَلِمَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -1752,7 +1752,7 @@
       "translation_en": "They will know"
     },
     {
-      "description_bh": "Perfekt (prošlo vrijeme)",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "عَلَّمَ",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -1761,7 +1761,7 @@
       "translation_en": "He taught"
     },
     {
-      "description_bh": "ـتُمْ = „vi“ (perfekt)\nـهُنَّ = zamjenica „njih“, „njihov“ (ž. r.)\nPerfekt (prošlo vrijeme)\nـتُمُو = „vi“ (perfekt) sa veznim و ispred zamjenice.",
+      "description_bh": "ـتُمُو = nastavak za 2. lice množine muškog roda („vi“), perfekt; و je vezno ispred zamjenice\nـهُنَّ = zamjenica 3. lica množine ženskog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "عَلِمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1770,7 +1770,7 @@
       "translation_en": "you know them"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica (imperfekt)\nـُونَ = nastavak muške množine\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَلِمَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1797,7 +1797,7 @@
       "translation_en": "surely know"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica (imperfekt)\nKonjunktiv (mensub)",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "عَلِمَ",
       "occurrences": 1,
       "part_of_speech": "V",

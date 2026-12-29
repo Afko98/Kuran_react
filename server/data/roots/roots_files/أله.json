@@ -122,7 +122,7 @@
       "translation_en": "And for Allah"
     },
     {
-      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nAkuzativ",
+      "description_bh": "ـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nAkuzativ",
       "lemma": "إِلٰه",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -374,7 +374,7 @@
       "translation_en": "With Allah"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـكَ = zamjenica „tebe“, „tvoj“\nAkuzativ",
+      "description_bh": "وَ = veznik „i“ / „a“\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nAkuzativ",
       "lemma": "إِلٰه",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -428,7 +428,7 @@
       "translation_en": "Has Allah"
     },
     {
-      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nGenitiv",
+      "description_bh": "ـنَا = zamjenica 1. lica množine („nas“, „naš“)\nGenitiv",
       "lemma": "إِلٰه",
       "occurrences": 5,
       "part_of_speech": "N",
@@ -437,7 +437,7 @@
       "translation_en": "our gods"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nNominativ",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nNominativ",
       "lemma": "إِلٰه",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -500,7 +500,7 @@
       "translation_en": "gods"
     },
     {
-      "description_bh": "ـِى = zamjenica „moj“\nUz ovu zamjenicu padež se ne vidi: nominativ, genitiv i akuzativ izgledaju isto.",
+      "description_bh": "ـِى = zamjenica 1. lica jednine („moj“)\nUz ovu zamjenicu padež se ne vidi: nominativ, genitiv i akuzativ izgledaju isto.",
       "lemma": "إِلٰه",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -527,7 +527,7 @@
       "translation_en": "and the god"
     },
     {
-      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nGenitiv (kesra), npr. iza prijedloga إِلَىٰٓ („ka“).",
+      "description_bh": "ـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nGenitiv (kesra), npr. iza prijedloga إِلَىٰٓ („ka“).",
       "lemma": "إِلٰه",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -536,7 +536,7 @@
       "translation_en": "your god"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nNominativ (damma ispred zamjenice).",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nNominativ (damma ispred zamjenice).",
       "lemma": "إِلٰه",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -554,7 +554,7 @@
       "translation_en": "gods"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nAkuzativ",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nAkuzativ",
       "lemma": "إِلٰه",
       "occurrences": 3,
       "part_of_speech": "N",
@@ -590,7 +590,7 @@
       "translation_en": "to our gods"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـكُمْ = zamjenica „vas“, „vaš“\nNominativ",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nNominativ",
       "lemma": "إِلٰه",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -662,7 +662,7 @@
       "translation_en": "(the) God"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = zamjenica „nas“, „naš“\nNominativ",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = zamjenica 1. lica množine („nas“, „naš“)\nNominativ",
       "lemma": "إِلٰه",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -689,7 +689,7 @@
       "translation_en": "Allah"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nAkuzativ",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nAkuzativ",
       "lemma": "إِلٰه",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -698,7 +698,7 @@
       "translation_en": "your Lord"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "إِلٰه",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -716,7 +716,7 @@
       "translation_en": "the gods"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nGenitiv",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nGenitiv",
       "lemma": "إِلٰه",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -725,7 +725,7 @@
       "translation_en": "your gods"
     },
     {
-      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nـنَا = zamjenica „nas“, „naš“\nNominativ\nءَأَـٰ = upitno أَ ispred hemzeta riječi.",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nـنَا = zamjenica 1. lica množine („nas“, „naš“)\nNominativ\nءَأَـٰ = upitno أَ ispred hemzeta riječi.",
       "lemma": "إِلٰه",
       "occurrences": 1,
       "part_of_speech": "N",

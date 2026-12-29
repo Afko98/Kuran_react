@@ -22,7 +22,7 @@
       "translation_en": "other than"
     },
     {
-      "description_bh": "ـكُمْ = zamjenica „vas“, „vaš“\nGenitiv\n3:118: „bliske prijatelje izvan svojih redova“.",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nGenitiv\n3:118: „bliske prijatelje izvan svojih redova“.",
       "lemma": "دُون",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -40,7 +40,7 @@
       "translation_en": "other than"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "دُون",
       "occurrences": 14,
       "part_of_speech": "N",
@@ -49,7 +49,7 @@
       "translation_en": "besides Him"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "دُون",
       "occurrences": 17,
       "part_of_speech": "N",
@@ -67,7 +67,7 @@
       "translation_en": "and without"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "دُون",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -76,7 +76,7 @@
       "translation_en": "besides them"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "دُون",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -85,7 +85,7 @@
       "translation_en": "Other than Him"
     },
     {
-      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nGenitiv",
+      "description_bh": "ـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nGenitiv",
       "lemma": "دُون",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -94,7 +94,7 @@
       "translation_en": "besides You"
     },
     {
-      "description_bh": "ـِى = zamjenica „mene“ (uz prijedlog)",
+      "description_bh": "ـِى = zamjenica 1. lica jednine („mene“, uz prijedlog)",
       "lemma": "دُون",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -103,7 +103,7 @@
       "translation_en": "other than Me"
     },
     {
-      "description_bh": "ـهَا = zamjenica „nju“, „njen“ (za stvari i množinu: „ih“, „njihov“)\nGenitiv\n18:90: zaklon od Sunca (ٱلشَّمْس je u arapskom ženskog roda).",
+      "description_bh": "ـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nGenitiv\n18:90: zaklon od Sunca (ٱلشَّمْس je u arapskom ženskog roda).",
       "lemma": "دُون",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -112,7 +112,7 @@
       "translation_en": "against it"
     },
     {
-      "description_bh": "ـهُمَا = zamjenica „njih dvoje“, „njihov“\nGenitiv\n55:62: „a osim ta dva vrta, još dva“.",
+      "description_bh": "ـهُمَا = zamjenica 3. lica dvojine („njih dvoje“, „njihov“)\nGenitiv\n55:62: „a osim ta dva vrta, još dva“.",
       "lemma": "دُون",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -121,7 +121,7 @@
       "translation_en": "besides them"
     },
     {
-      "description_bh": "ـِى = zamjenica „mene“ (uz prijedlog)",
+      "description_bh": "ـِى = zamjenica 1. lica jednine („mene“, uz prijedlog)",
       "lemma": "دُون",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -130,7 +130,7 @@
       "translation_en": "besides Me"
     },
     {
-      "description_bh": "ـنَا = zamjenica „nas“, „naš“\nGenitiv\n21:43: „(bogovi koji bi ih branili) od Nas“.",
+      "description_bh": "ـنَا = zamjenica 1. lica množine („nas“, „naš“)\nGenitiv\n21:43: „(bogovi koji bi ih branili) od Nas“.",
       "lemma": "دُون",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -139,7 +139,7 @@
       "translation_en": "Us"
     },
     {
-      "description_bh": "ـكَ = zamjenica „tebe“, „tvoj“\nGenitiv",
+      "description_bh": "ـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nGenitiv",
       "lemma": "دُون",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -148,7 +148,7 @@
       "translation_en": "besides You"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv\n28:23: Musa je našao dvije djevojke podalje od ostalih.",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv\n28:23: Musa je našao dvije djevojke podalje od ostalih.",
       "lemma": "دُون",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -157,7 +157,7 @@
       "translation_en": "besides them"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "دُون",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -166,7 +166,7 @@
       "translation_en": "besides Him"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "دُون",
       "occurrences": 2,
       "part_of_speech": "N",
@@ -175,7 +175,7 @@
       "translation_en": "besides Him"
     },
     {
-      "description_bh": "ـهُمْ / ـهِمْ = zamjenica „njih“, „njihov“\nGenitiv\n34:41: „Ti si naš Zaštitnik, a ne oni“.",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv\n34:41: „Ti si naš Zaštitnik, a ne oni“.",
       "lemma": "دُون",
       "occurrences": 1,
       "part_of_speech": "N",
@@ -184,7 +184,7 @@
       "translation_en": "not them"
     },
     {
-      "description_bh": "ـهُ / ـهِ = zamjenica „njega“, „njegov“\nGenitiv",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "دُون",
       "occurrences": 1,
       "part_of_speech": "N",

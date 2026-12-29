@@ -1,563 +1,563 @@
 {
-  "description_bh": "",
+  "description_bh": "Osnovno značenje: tražiti, težiti za nečim; kada se pretjera: prelaziti granicu i činiti nasilje.",
   "id": 118,
   "lemmas": [
     {
       "description_bh": "",
       "lemma": "بَغْي",
-      "translation_bh": ""
+      "translation_bh": "nepravda; nasilje; zavist"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip.",
       "lemma": "باغ",
-      "translation_bh": ""
+      "translation_bh": "koji (to) želi; koji prelazi granicu"
     },
     {
-      "description_bh": "",
+      "description_bh": "VIII glagolski oblik (ٱفْتَعَلَ).",
       "lemma": "ابْتَغَى",
-      "translation_bh": ""
+      "translation_bh": "tražiti; željeti"
     },
     {
-      "description_bh": "",
+      "description_bh": "Glagolska imenica VIII oblika.",
       "lemma": "ابْتِغاء",
-      "translation_bh": ""
+      "translation_bh": "traženje; želja (za)"
     },
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik. بَغَى عَلَى = „činiti nepravdu kome“.",
       "lemma": "بَغَى",
-      "translation_bh": ""
+      "translation_bh": "tražiti; činiti nasilje"
     },
     {
       "description_bh": "",
       "lemma": "بَغِيّ",
-      "translation_bh": ""
+      "translation_bh": "bludnica"
     },
     {
-      "description_bh": "",
+      "description_bh": "VII glagolski oblik (ٱنْفَعَلَ).",
       "lemma": "يَنۢبَغِي",
-      "translation_bh": ""
+      "translation_bh": "priličiti"
     },
     {
       "description_bh": "",
       "lemma": "بِغاء",
-      "translation_bh": ""
+      "translation_bh": "blud (prostitucija)"
     }
   ],
   "root": "بغي",
-  "translation_bh": "",
+  "translation_bh": "tražiti; činiti nepravdu",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n10:90: „nasilno“.",
       "lemma": "بَغْي",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَغْيًا",
-      "translation_bh": "",
+      "translation_bh": "iz zavisti (zlobe)",
       "translation_en": "grudging"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\nIspala je slaba završna ـِى.",
       "lemma": "باغ",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "بَاغٍۢ",
-      "translation_bh": "",
+      "translation_bh": "koji (to) želi",
       "translation_en": "(being) disobedient"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "ابْتَغَى",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "وَٱبْتَغُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i tražite!",
       "translation_en": "and seek"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nKonjunktiv (mensub)",
       "lemma": "ابْتَغَى",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "تَبْتَغُوا۟",
-      "translation_bh": "",
+      "translation_bh": "tražite",
       "translation_en": "you seek"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ",
       "lemma": "ابْتِغاء",
       "occurrences": 10,
       "part_of_speech": "N",
       "text": "ٱبْتِغَآءَ",
-      "translation_bh": "",
+      "translation_bh": "tražeći (radi traženja)",
       "translation_en": "seeking"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n10:90: „nasilno“.",
       "lemma": "بَغْي",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "بَغْيًۢا",
-      "translation_bh": "",
+      "translation_bh": "iz zavisti (zlobe)",
       "translation_en": "(out of) jealousy"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ",
       "lemma": "ابْتِغاء",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَٱبْتِغَآءَ",
-      "translation_bh": "",
+      "translation_bh": "i radi traženja",
       "translation_en": "and seeking"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "بَغَى",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "يَبْغُونَ",
-      "translation_bh": "",
+      "translation_bh": "žele (traže)",
       "translation_en": "they seek"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nJusiv (medžzum)",
       "lemma": "ابْتَغَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَبْتَغِ",
-      "translation_bh": "",
+      "translation_bh": "(ko) želi",
       "translation_en": "seeks"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)\nتَبْغُونَهَا عِوَجًا = „želite ga učiniti krivim“ (ـهَا = put).",
       "lemma": "بَغَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَبْغُونَهَا",
-      "translation_bh": "",
+      "translation_bh": "želeći ga (iskriviti)",
       "translation_en": "seeking (to make) it"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nJusiv (medžzum)",
       "lemma": "بَغَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَبْغُوا۟",
-      "translation_bh": "",
+      "translation_bh": "(ne) tražite",
       "translation_en": "seek"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "ابْتَغَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَبْتَغُونَ",
-      "translation_bh": "",
+      "translation_bh": "tražite (težeći)",
       "translation_en": "seeking"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv",
       "lemma": "ابْتِغاء",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱبْتِغَآءِ",
-      "translation_bh": "",
+      "translation_bh": "traženju (gonjenju)",
       "translation_en": "pursuit"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "ابْتَغَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَيَبْتَغُونَ",
-      "translation_bh": "",
+      "translation_bh": "zar traže",
       "translation_en": "Do they seek"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "ابْتَغَى",
       "occurrences": 6,
       "part_of_speech": "V",
       "text": "يَبْتَغُونَ",
-      "translation_bh": "",
+      "translation_bh": "traže (žele)",
       "translation_en": "seeking"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "ابْتَغَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَٱبْتَغُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "i tražite!",
       "translation_en": "and seek"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "بَغَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَبْغُونَ ۚ",
-      "translation_bh": "",
+      "translation_bh": "žele (traže)",
       "translation_en": "they seek"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "ابْتَغَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَبْتَغِىَ",
-      "translation_bh": "",
+      "translation_bh": "(da) tražiš",
       "translation_en": "seek"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "ابْتَغَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَبْتَغِى",
-      "translation_bh": "",
+      "translation_bh": "da tražim",
       "translation_en": "I seek"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "بَغْي",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِبَغْيِهِمْ ۖ",
-      "translation_bh": "",
+      "translation_bh": "zbog nepravde njihove",
       "translation_en": "for their rebellion"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "بَغَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَبْغِى",
-      "translation_bh": "",
+      "translation_bh": "da tražim",
       "translation_en": "I (should) seek"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nAkuzativ",
       "lemma": "بَغْي",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلْبَغْىَ",
-      "translation_bh": "",
+      "translation_bh": "i nasilje",
       "translation_en": "and the oppression"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "بَغَى",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "وَيَبْغُونَهَا",
-      "translation_bh": "",
+      "translation_bh": "i žele ga (iskriviti)",
       "translation_en": "and seek in it"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "بَغَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَتَبْغُونَهَا",
-      "translation_bh": "",
+      "translation_bh": "i želite ga (iskriviti)",
       "translation_en": "and seeking (to make) it"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "بَغَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَبْغِيكُمْ",
-      "translation_bh": "",
+      "translation_bh": "da vam tražim",
       "translation_en": "I seek for you"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "بَغَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَبْغُونَكُمُ",
-      "translation_bh": "",
+      "translation_bh": "želeći vam (smutnju)",
       "translation_en": "seeking (for) you"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme)\nـَوُا = nastavak za 3. lice množine muškog roda („oni“) kod glagola sa slabim zadnjim slovom",
       "lemma": "ابْتَغَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱبْتَغَوُا۟",
-      "translation_bh": "",
+      "translation_bh": "tražili su",
       "translation_en": "they had sought"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nNominativ",
       "lemma": "بَغْي",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَغْيُكُمْ",
-      "translation_bh": "",
+      "translation_bh": "nasilje vaše",
       "translation_en": "your rebellion"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n10:90: „nasilno“.",
       "lemma": "بَغْي",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَغْيًۭا",
-      "translation_bh": "",
+      "translation_bh": "iz zavisti (zlobe)",
       "translation_en": "(in) rebellion"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "بَغَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَبْغِى ۖ",
-      "translation_bh": "",
+      "translation_bh": "(šta) želimo",
       "translation_en": "(could) we desire"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nلِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nKonjunktiv (mensub)",
       "lemma": "ابْتَغَى",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "وَلِتَبْتَغُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i da biste tražili",
       "translation_en": "and that you may seek"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nGenitiv",
       "lemma": "بَغْي",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلْبَغْىِ ۚ",
-      "translation_bh": "",
+      "translation_bh": "i nasilja",
       "translation_en": "and the oppression"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nKonjunktiv (mensub)",
       "lemma": "ابْتَغَى",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "لِّتَبْتَغُوا۟",
-      "translation_bh": "",
+      "translation_bh": "da biste tražili",
       "translation_en": "that you may seek"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nPerfekt (prošlo vrijeme)\nـَوْا = nastavak za 3. lice množine muškog roda („oni“) kod glagola sa slabim zadnjim slovom",
       "lemma": "ابْتَغَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَّٱبْتَغَوْا۟",
-      "translation_bh": "",
+      "translation_bh": "sigurno bi tražili",
       "translation_en": "surely they (would) have sought"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nKonjunktiv (mensub)",
       "lemma": "ابْتَغَى",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "لِتَبْتَغُوا۟",
-      "translation_bh": "",
+      "translation_bh": "da biste tražili",
       "translation_en": "that you may seek"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)\nJusiv/imperativ: završno ـِى ispada.",
       "lemma": "ابْتَغَى",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "وَٱبْتَغِ",
-      "translation_bh": "",
+      "translation_bh": "i traži!",
       "translation_en": "but seek"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)\nZavršno ـِى je izostavljeno. Uz كُنَّا: „to smo tražili“.",
       "lemma": "بَغَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَبْغِ ۚ",
-      "translation_bh": "",
+      "translation_bh": "tražimo (željeli smo)",
       "translation_en": "seeking"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "بَغِيّ",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بَغِيًّۭا",
-      "translation_bh": "",
+      "translation_bh": "bludnica",
       "translation_en": "unchaste"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـنْـ = dodatak VII glagolskog oblika (ٱنْفَعَلَ)\nImperfekt (sadašnje / buduće vrijeme)\nUz مَا ili لَا: „ne priliči“.",
       "lemma": "يَنۢبَغِي",
       "occurrences": 6,
       "part_of_speech": "V",
       "text": "يَنۢبَغِى",
-      "translation_bh": "",
+      "translation_bh": "priliči",
       "translation_en": "is appropriate"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasiv, perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "بَغَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "بُغِىَ",
-      "translation_bh": "",
+      "translation_bh": "bude mu učinjena nepravda",
       "translation_en": "he was oppressed"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nIza مَنْ perfekt ima uvjetno značenje.",
       "lemma": "ابْتَغَى",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "ٱبْتَغَىٰ",
-      "translation_bh": "",
+      "translation_bh": "zatraži (poželi)",
       "translation_en": "seeks"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "بِغاء",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْبِغَآءِ",
-      "translation_bh": "",
+      "translation_bh": "blud (prostituciju)",
       "translation_en": "[the] prostitution"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)\nUz لَا: „nećemo (s neznalicama)“.",
       "lemma": "ابْتَغَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَبْتَغِى",
-      "translation_bh": "",
+      "translation_bh": "tražimo (želimo)",
       "translation_en": "we seek"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "بَغَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَبَغَىٰ",
-      "translation_bh": "",
+      "translation_bh": "pa je tlačio",
       "translation_en": "but he oppressed"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nJusiv (medžzum)\nJusiv: završno ـِى ispada.",
       "lemma": "بَغَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَبْغِ",
-      "translation_bh": "",
+      "translation_bh": "(ne) traži",
       "translation_en": "seek"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "ابْتَغَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَٱبْتَغُوا۟",
-      "translation_bh": "",
+      "translation_bh": "pa tražite!",
       "translation_en": "So seek"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nNominativ",
       "lemma": "ابْتِغاء",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱبْتِغَآؤُكُم",
-      "translation_bh": "",
+      "translation_bh": "i vaše traženje",
       "translation_en": "[and] your seeking"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتَ = nastavak za 2. lice jednine muškog roda („ti“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "ابْتَغَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱبْتَغَيْتَ",
-      "translation_bh": "",
+      "translation_bh": "zaželiš",
       "translation_en": "you desire"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "بَغَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "بَغَىٰ",
-      "translation_bh": "",
+      "translation_bh": "učinio je nepravdu",
       "translation_en": "has wronged"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)\nGlagol je u jednini jer stoji ispred subjekta.",
       "lemma": "بَغَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَيَبْغِى",
-      "translation_bh": "",
+      "translation_bh": "doista čine nepravdu",
       "translation_en": "certainly oppress"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nPerfekt (prošlo vrijeme)\nـَوْا = nastavak za 3. lice množine muškog roda („oni“) kod glagola sa slabim zadnjim slovom",
       "lemma": "بَغَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَبَغَوْا۟",
-      "translation_bh": "",
+      "translation_bh": "sigurno bi se osilili",
       "translation_en": "surely they would rebel"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "بَغْي",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْبَغْىُ",
-      "translation_bh": "",
+      "translation_bh": "nasilje",
       "translation_en": "tyranny"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "بَغَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيَبْغُونَ",
-      "translation_bh": "",
+      "translation_bh": "i čine nasilje",
       "translation_en": "and rebel"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nPerfekt (prošlo vrijeme)\nKorijensko slabo slovo ispada ispred ـَتْ. Iza إِنْ: uvjetno značenje.",
       "lemma": "بَغَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "بَغَتْ",
-      "translation_bh": "",
+      "translation_bh": "počini nasilje",
       "translation_en": "oppresses"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "بَغَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَبْغِى",
-      "translation_bh": "",
+      "translation_bh": "(koja) čini nasilje",
       "translation_en": "oppresses"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica dvojine muškog roda („njih dvojica“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)\nـَانِ = nastavak za 3. lice dvojine muškog roda („njih dvojica“) (dva mora)\n55:20: „da se ne miješaju“.",
       "lemma": "بَغَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَبْغِيَانِ",
-      "translation_bh": "",
+      "translation_bh": "(da) prelaze (granicu)",
       "translation_en": "they transgress"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "ابْتَغَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَبْتَغِى",
-      "translation_bh": "",
+      "translation_bh": "tražeći (tražiš)",
       "translation_en": "seeking"
     }
   ]

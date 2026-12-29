@@ -1,372 +1,372 @@
 {
-  "description_bh": "",
+  "description_bh": "Osnovno značenje: ponizno se pokloniti, spustiti čelo na tlo.",
   "id": 122,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik.",
       "lemma": "سَجَدَ",
-      "translation_bh": ""
+      "translation_bh": "činiti sedždu; pasti ničice"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip. Množina: سَاجِدُونَ, سُجَّد, سُجُود.",
       "lemma": "ساجِد",
-      "translation_bh": ""
+      "translation_bh": "koji čini sedždu"
     },
     {
-      "description_bh": "",
+      "description_bh": "Mjesto činjenja sedžde. Množina: مَسَاجِد.",
       "lemma": "مَسْجِد",
-      "translation_bh": ""
+      "translation_bh": "mesdžid; džamija"
     },
     {
-      "description_bh": "",
+      "description_bh": "Glagolska imenica.",
       "lemma": "سُجُود",
-      "translation_bh": ""
+      "translation_bh": "sedžda"
     }
   ],
   "root": "سجد",
-  "translation_bh": "",
+  "translation_bh": "činiti sedždu (padati ničice)",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "سَجَدَ",
       "occurrences": 6,
       "part_of_speech": "V",
       "text": "ٱسْجُدُوا۟",
-      "translation_bh": "",
+      "translation_bh": "učinite sedždu!",
       "translation_en": "Prostrate"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "سَجَدَ",
       "occurrences": 5,
       "part_of_speech": "V",
       "text": "فَسَجَدُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "pa su učinili sedždu",
       "translation_en": "[so] they prostrated"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nMnožina od سَاجِد; akuzativ stanja.",
       "lemma": "ساجِد",
       "occurrences": 10,
       "part_of_speech": "N",
       "text": "سُجَّدًۭا",
-      "translation_bh": "",
+      "translation_bh": "padajući ničice",
       "translation_en": "prostrating"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ",
       "lemma": "مَسْجِد",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "مَسَـٰجِدَ",
-      "translation_bh": "",
+      "translation_bh": "mesdžide",
       "translation_en": "(the) masajid"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\n2:125, 22:26: ٱلسُّجُودِ = „onima koji čine sedždu“.",
       "lemma": "سُجُود",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "ٱلسُّجُودِ",
-      "translation_bh": "",
+      "translation_bh": "sedžde",
       "translation_en": "and those who prostrate"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "مَسْجِد",
       "occurrences": 12,
       "part_of_speech": "N",
       "text": "ٱلْمَسْجِدِ",
-      "translation_bh": "",
+      "translation_bh": "mesdžida",
       "translation_en": "(of) Al-Masjid"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "مَسْجِد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْمَسَـٰجِدِ ۗ",
-      "translation_bh": "",
+      "translation_bh": "mesdžidima",
       "translation_en": "the masajid"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nGenitiv",
       "lemma": "مَسْجِد",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَٱلْمَسْجِدِ",
-      "translation_bh": "",
+      "translation_bh": "i (od) mesdžida",
       "translation_en": "and (preventing access to) Al-Masjid"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed)\nـِى = nastavak za 2. lice jednine ženskog roda („ti“) (obraća se Merjemi)",
       "lemma": "سَجَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَٱسْجُدِى",
-      "translation_bh": "",
+      "translation_bh": "i padaj ničice!",
       "translation_en": "and prostrate"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "سَجَدَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يَسْجُدُونَ",
-      "translation_bh": "",
+      "translation_bh": "čine sedždu",
       "translation_en": "prostrate"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)\nIza إِذَا perfekt ima značenje budućnosti.",
       "lemma": "سَجَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "سَجَدُوا۟",
-      "translation_bh": "",
+      "translation_bh": "učine sedždu",
       "translation_en": "they have prostrated"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "ساجِد",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "ٱلسَّـٰجِدِينَ",
-      "translation_bh": "",
+      "translation_bh": "onih koji su učinili sedždu",
       "translation_en": "those who prostrated"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "سَجَدَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "تَسْجُدَ",
-      "translation_bh": "",
+      "translation_bh": "da učiniš sedždu",
       "translation_en": "you prostrate"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "مَسْجِد",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "مَسْجِدٍۢ",
-      "translation_bh": "",
+      "translation_bh": "mesdžidu (molitvi)",
       "translation_en": "masjid"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "ساجِد",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "سَـٰجِدِينَ",
-      "translation_bh": "",
+      "translation_bh": "padajući ničice",
       "translation_en": "prostrate"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "سَجَدَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يَسْجُدُونَ ۩",
-      "translation_bh": "",
+      "translation_bh": "čine sedždu",
       "translation_en": "they prostrate"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "مَسْجِد",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "ٱلْمَسْجِدَ",
-      "translation_bh": "",
+      "translation_bh": "mesdžid",
       "translation_en": "Al-Masjid Al-Haraam"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "مَسْجِد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَسْجِدًۭا",
-      "translation_bh": "",
+      "translation_bh": "mesdžid",
       "translation_en": "a masjid"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nNominativ, neodređeno (tanvin)",
       "lemma": "مَسْجِد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لَّمَسْجِدٌ",
-      "translation_bh": "",
+      "translation_bh": "doista mesdžid",
       "translation_en": "A masjid"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "ساجِد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلسَّـٰجِدُونَ",
-      "translation_bh": "",
+      "translation_bh": "koji čine sedždu",
       "translation_en": "those who prostrate"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nMnožina od سَاجِد; akuzativ stanja.",
       "lemma": "ساجِد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "سُجَّدًۭا ۖ",
-      "translation_bh": "",
+      "translation_bh": "padajući ničice",
       "translation_en": "prostrate"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "سَجَدَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "يَسْجُدُ",
-      "translation_bh": "",
+      "translation_bh": "čini sedždu",
       "translation_en": "prostrates"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "سَجَدَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "فَسَجَدَ",
-      "translation_bh": "",
+      "translation_bh": "pa je učinio sedždu",
       "translation_en": "So prostrated"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nأَ / أُ = prefiks 1. lica jednine („ja“)\nKonjunktiv (mensub)",
       "lemma": "سَجَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِّأَسْجُدَ",
-      "translation_bh": "",
+      "translation_bh": "da učinim sedždu",
       "translation_en": "(one) to prostrate"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nأَ / أُ = prefiks 1. lica jednine („ja“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "سَجَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ءَأَسْجُدُ",
-      "translation_bh": "",
+      "translation_bh": "zar da učinim sedždu",
       "translation_en": "Shall I prostrate"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "مَسْجِد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَّسْجِدًۭا",
-      "translation_bh": "",
+      "translation_bh": "mesdžid",
       "translation_en": "a place of worship"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nNominativ",
       "lemma": "مَسْجِد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَمَسَـٰجِدُ",
-      "translation_bh": "",
+      "translation_bh": "i mesdžidi",
       "translation_en": "and masajid "
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "سَجَدَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "وَٱسْجُدُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i činite sedždu!",
       "translation_en": "and prostrate"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "سَجَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَنَسْجُدُ",
-      "translation_bh": "",
+      "translation_bh": "zar da činimo sedždu",
       "translation_en": "Should we prostrate"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nKonjunktiv (mensub)\n27:25: أَلَّا = أَنْ + لَا.",
       "lemma": "سَجَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَسْجُدُوا۟",
-      "translation_bh": "",
+      "translation_bh": "da čine sedždu",
       "translation_en": "they prostrate"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "ساجِد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "سَاجِدًۭا",
-      "translation_bh": "",
+      "translation_bh": "čineći sedždu",
       "translation_en": "prostrating"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nJusiv (medžzum)",
       "lemma": "سَجَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَسْجُدُوا۟",
-      "translation_bh": "",
+      "translation_bh": "(ne) činite sedždu",
       "translation_en": "prostrate"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\n2:125, 22:26: ٱلسُّجُودِ = „onima koji čine sedždu“.",
       "lemma": "سُجُود",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلسُّجُودِ ۚ",
-      "translation_bh": "",
+      "translation_bh": "sedžde",
       "translation_en": "(of) the prostration"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "سَجَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَٱسْجُدُوا۟",
-      "translation_bh": "",
+      "translation_bh": "pa činite sedždu!",
       "translation_en": "So prostrate"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica dvojine muškog roda („njih dvojica“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)\nـَانِ = nastavak za 3. lice dvojine muškog roda („njih dvojica“)",
       "lemma": "سَجَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَسْجُدَانِ",
-      "translation_bh": "",
+      "translation_bh": "padaju ničice (oboje)",
       "translation_en": "both prostrate"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ\nAkuzativ iza أَنَّ.",
       "lemma": "مَسْجِد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْمَسَـٰجِدَ",
-      "translation_bh": "",
+      "translation_bh": "mesdžidi",
       "translation_en": "the masjids"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "سَجَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَٱسْجُدْ",
-      "translation_bh": "",
+      "translation_bh": "i čini sedždu!",
       "translation_en": "prostrate"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "سَجَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَٱسْجُدْ",
-      "translation_bh": "",
+      "translation_bh": "i padni ničice!",
       "translation_en": "But prostrate"
     }
   ]
