@@ -2,20 +2,24 @@ import React, { useState, useEffect } from 'react';
 import './verse.css';
 import { Play, Pause, BookType, StepForward, Bookmark, Columns3Cog } from 'lucide-react';
 import  { api_git } from '../../api';
+import { useQuranFont, loadQuranFont, fontFamily } from './quranFont';
 
 // Global audio instance shared across all Verse components
 const globalAudio = new Audio();
 
-function Word({ word, showWordTranslation, pageNumber }) {
+function Word({ word, showWordTranslation, pageNumber, fontReady }) {
   const isEnd = word.char_type_name === "end";
 
   return (
     <div className="word_container">
-      <div className="arabic"
-     
-      >
-          <span  style={{ fontFamily: `QuranPage${pageNumber}` }}>{word.text}</span>
-
+      <div className="arabic">
+        {/* new key = new DOM node once the font exists, so Safari repaints it */}
+        <span
+          key={fontReady ? 'ready' : 'pending'}
+          style={fontReady ? { fontFamily: fontFamily(pageNumber) } : { visibility: 'hidden' }}
+        >
+          {word.text}
+        </span>
       </div>
       {showWordTranslation &&
         <div className="translation">
@@ -33,6 +37,7 @@ export default function Verse({ scrollToVerse, tefsirMap, verse, booked, removeV
   const [isPlaying, setIsPlaying] = useState(false);
   const [progress, setProgress] = useState(0);
   const [duration, setDuration] = useState(0);
+  const fontStatus = useQuranFont(verse.page_number);
 
 
   useEffect(() => {
@@ -170,9 +175,20 @@ const canPlayOpus = (() => {
   };
   return (
     <div className="verse_container">
+      {fontStatus === 'error' && (
+        <button type="button" onClick={() => loadQuranFont(verse.page_number)}>
+          Font se nije učitao. Pokušaj ponovo.
+        </button>
+      )}
       <div className='verse_words_container'>
         {verse.words.map((word) => (
-          <Word pageNumber={verse.page_number} key={word.id} word={word} showWordTranslation={showWordTranslation} />
+          <Word
+            key={word.id}
+            word={word}
+            pageNumber={verse.page_number}
+            fontReady={fontStatus === 'ready'}
+            showWordTranslation={showWordTranslation}
+          />
         ))}
       </div>
       <span className='verse_translation'>{verse.translation}</span>

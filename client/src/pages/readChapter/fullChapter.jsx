@@ -1,8 +1,9 @@
-import React, { useState, useEffect, useRef, useCallback, useMemo, use } from 'react';
+import React, { useState, useEffect, useRef, useCallback, useMemo } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
 import { api_git } from '../../api';
 import './fullChapter.css';
 import Verse from './verse';
+import { loadQuranFont } from './quranFont';
 import ChapterHeader from './chapterHeader';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
 
@@ -20,13 +21,11 @@ function FullChapter() {
   const isLoadingRef = useRef({ top: false, bottom: false });
   const PAGES_PER_LOAD = 1;
   const MAX_PAGES_IN_MEMORY = 3;
-  const [loadedFonts, setLoadedFonts] = useState(new Set());
   const [tefsirMap, setTefsirMap] = useState([]);
   
   // Caches
   const chapterCache = useRef({});
   const tefsirCache = useRef({});
-  const fontLoadingPromises = useRef({});
   
   const [verses_l, setVerses_l] = useState(
     () => JSON.parse(localStorage.getItem('bookmarkVerses')) || []
@@ -40,72 +39,22 @@ function FullChapter() {
     return localStorage.getItem('showWordTranslation') === 'true';
   });
 
-  // Optimized font preloading with caching
-  const preloadFont = useCallback((pageNum) => {
-    if (pageNum < 1 || pageNum > 604) return Promise.resolve();
-    
-    // Return existing promise if already loading
-    if (fontLoadingPromises.current[pageNum]) {
-      return fontLoadingPromises.current[pageNum];
-    }
-    
-    // Return resolved promise if already loaded
-    if (loadedFonts.has(pageNum)) {
-      return Promise.resolve();
-    }
-
-    const formatted = pageNum.toString().padStart(3, '0');
-    const fontFace = new FontFace(
-      `QuranPage${pageNum}`,
-      `url(https://raw.githubusercontent.com/mustafa0x/qpc-fonts/f93bf5f3/mushaf-woff2/QCF_P${formatted}.woff2)`,
-      { display: 'swap' }
-    );
-    
-    const promise = fontFace.load()
-      .then((loadedFace) => {
-        document.fonts.add(loadedFace);
-        setLoadedFonts(prev => new Set([...prev, pageNum]));
-        delete fontLoadingPromises.current[pageNum];
-      })
-      .catch(err => {
-        console.error(`Failed to load font for page ${pageNum}:`, err);
-        delete fontLoadingPromises.current[pageNum];
-      });
-    
-    fontLoadingPromises.current[pageNum] = promise;
-    return promise;
-  }, [loadedFonts]);
-
-  // Preload adjacent fonts
-  const preloadAdjacentFonts = useCallback((currentPages) => {
-    const pagesToPreload = new Set();
-    
-    currentPages.forEach(pageNum => {
-      // Preload current + 1 page ahead and behind
-      pagesToPreload.add(pageNum - 1);
-      pagesToPreload.add(pageNum);
-      pagesToPreload.add(pageNum + 1);
-    });
-
-    pagesToPreload.forEach(pageNum => {
-      if (pageNum > 0 && pageNum <= 604) {
-        preloadFont(pageNum);
-      }
-    });
-  }, [preloadFont]);
-
-
   useEffect(() => {
-  const fetchTefsirMap = async () => {
-    try {
-      const response = await api_git.get(`/tefsir/chapters/chapter_${chapter_id}.json`);
-      setTefsirMap(response.data);
-    } catch (err) {
-      console.error(err);
-    }
-  };
-  fetchTefsirMap();
-}, []);
+    let active = true;
+    setTefsirMap([]);
+
+    const fetchTefsirMap = async () => {
+      try {
+        const response = await api_git.get(`/tefsir/chapters/chapter_${chapter_id}.json`);
+        if (active) setTefsirMap(response.data);
+      } catch (err) {
+        console.error(err);
+      }
+    };
+    fetchTefsirMap();
+
+    return () => { active = false; };
+  }, [chapter_id]);
 
   useEffect(() => {
     localStorage.setItem('showWordTranslation', showWordTranslation);
@@ -169,35 +118,6 @@ function FullChapter() {
     setCurrentPageRange({ start: startPage, end: endPage });
     isLoadingRef.current = { top: false, bottom: false };
   }, []);
-
-  // Unload pages that are too far from current range
-  const cleanupDistantPages = useCallback(() => {
-    if (!currentPageRange.start || !currentPageRange.end) return;
-
-    const currentPages = new Set();
-    for (let i = currentPageRange.start; i <= currentPageRange.end; i++) {
-      currentPages.add(i);
-    }
-
-    // Remove fonts that are not in current page range
-    setLoadedFonts(prev => {
-      const newSet = new Set();
-      prev.forEach(pageNum => {
-        if (currentPages.has(pageNum)) {
-          newSet.add(pageNum);
-        } else {
-          // Unload font from memory
-          const fontName = `QuranPage${pageNum}`;
-          document.fonts.forEach(font => {
-            if (font.family === fontName) {
-              document.fonts.delete(font);
-            }
-          });
-        }
-      });
-      return newSet;
-    });
-  }, [currentPageRange]);
 
   const loadMoreTop = useCallback(() => {
     if (!chapter || !currentPageRange.start || isLoadingRef.current.top) return;
@@ -276,9 +196,7 @@ function FullChapter() {
              v.page_number <= currentPageRange.end
       );
     });
-    
-    cleanupDistantPages();
-  }, [currentPageRange, chapter, cleanupDistantPages]);
+  }, [currentPageRange, chapter]);
 
   useEffect(() => {
     setChapter(null);
@@ -318,16 +236,12 @@ function FullChapter() {
 
   // Load fonts for current pages and preload adjacent
   useEffect(() => {
-    if (!pageNumbers.length) return;
-    
-    // Load current page fonts
     pageNumbers.forEach(pageNum => {
-      preloadFont(pageNum);
+      loadQuranFont(pageNum - 1);
+      loadQuranFont(pageNum);
+      loadQuranFont(pageNum + 1);
     });
-    
-    // Preload adjacent fonts
-    preloadAdjacentFonts(pageNumbers);
-  }, [pageNumbers, preloadFont, preloadAdjacentFonts]);
+  }, [pageNumbers]);
 
   useEffect(() => {
     if (!chapter || !loadMoreTopRef.current) return;
