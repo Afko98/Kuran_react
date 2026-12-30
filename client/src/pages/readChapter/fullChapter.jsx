@@ -1,417 +1,236 @@
-import React, { useState, useEffect, useRef, useCallback, useMemo } from 'react';
+import React, { useState, useEffect, useLayoutEffect, useRef, useCallback, useMemo } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
+import { ChevronLeft, ChevronRight } from 'lucide-react';
 import { api_git } from '../../api';
+import { loadQuranFont } from '../../quranFont';
+import { playAyah, stopAudio, onAudioEnded } from '../../quranAudio';
 import './fullChapter.css';
 import Verse from './verse';
-import { loadQuranFont } from './quranFont';
 import ChapterHeader from './chapterHeader';
-import { ChevronLeft, ChevronRight } from 'lucide-react';
+
+const MAX_PAGES = 6; // pages kept in the DOM
+
+// First mushaf page of every surah, so its font downloads together with the text.
+const FIRST_PAGE = [
+  1, 2, 50, 77, 106, 128, 151, 177, 187, 208, 221, 235, 249, 255, 262, 267, 282, 293, 305, 312,
+  322, 332, 342, 350, 359, 367, 377, 385, 396, 404, 411, 415, 418, 428, 434, 440, 446, 453, 458, 467,
+  477, 483, 489, 496, 499, 502, 507, 511, 515, 518, 520, 523, 526, 528, 531, 534, 537, 542, 545, 549,
+  551, 553, 554, 556, 558, 560, 562, 564, 566, 568, 570, 572, 574, 575, 577, 578, 580, 582, 583, 585,
+  586, 587, 587, 589, 590, 591, 591, 592, 593, 594, 595, 595, 596, 596, 597, 597, 598, 598, 599, 599,
+  600, 600, 601, 601, 601, 602, 602, 602, 603, 603, 603, 604, 604, 604,
+];
+
+// Kept outside the component, so going back to a surah is instant.
+const chapterCache = new Map();
+
+async function loadChapter(id) {
+  if (!chapterCache.has(id)) {
+    const response = await api_git.get(`/chapters/${id}.json`);
+    chapterCache.set(id, response.data.chapter);
+  }
+  return chapterCache.get(id);
+}
+
+function BismillahText() {
+  return (
+    <span className='arabic' style={{ fontSize: 'min(calc(var(--font-size-arabic, 16px) + 10px), 58px)', fontFamily: 'Bismillah', display: 'flex', justifyContent: 'center', alignContent: 'top' }}>
+      {String.fromCharCode(0xfc21)}
+    </span>
+  );
+}
+
+function SurahName({ number }) {
+  return (
+    <div className='arabic' style={{ fontSize: 'calc(var(--font-size-arabic, 16px) + 10px)', display: 'flex', justifyContent: 'center', alignItems: 'center' }}>
+      <span style={{ fontFamily: 'Bismillah' }}>{String.fromCharCode(0x004f)}</span>
+      <span style={{ fontFamily: 'SurahNames' }}>{String.fromCharCode(0xe000)}</span>
+      <span style={{ fontFamily: 'SurahNames' }}>surah{String(number).padStart(3, '0')}</span>
+      <span style={{ fontFamily: 'Bismillah' }}>{String.fromCharCode(0x004e)}</span>
+    </div>
+  );
+}
 
 function FullChapter() {
   const navigate = useNavigate();
   const { chapter_id } = useParams();
-  const [chapter, setChapter] = useState(null);
-  const [loadedVerses, setLoadedVerses] = useState([]);
-  const [currentPageRange, setCurrentPageRange] = useState({ start: null, end: null });
-  const headerRef = useRef(null);
-  const lastScrollYRef = useRef(0);
-  const verseRefs = useRef({});
-  const loadMoreTopRef = useRef(null);
-  const loadMoreBottomRef = useRef(null);
-  const isLoadingRef = useRef({ top: false, bottom: false });
-  const PAGES_PER_LOAD = 1;
-  const MAX_PAGES_IN_MEMORY = 3;
-  const [tefsirMap, setTefsirMap] = useState([]);
-  
-  // Caches
-  const chapterCache = useRef({});
-  const tefsirCache = useRef({});
-  
-  const [verses_l, setVerses_l] = useState(
+  const number = Number(chapter_id);
+
+  const [view, setView] = useState(null); // { id, chapter, start, end } pages on screen
+  const [bookmarks, setBookmarks] = useState(
     () => JSON.parse(localStorage.getItem('bookmarkVerses')) || []
   );
   const [audioEdition, setAudioEdition] = useState(
-    localStorage.getItem('audioEdition') || `ar.alafasy`
+    () => localStorage.getItem('audioEdition') || 'ar.alafasy'
+  );
+  const [isAutoplayEnabled, setIsAutoplayEnabled] = useState(false);
+  const [showWordTranslation, setShowWordTranslation] = useState(
+    () => localStorage.getItem('showWordTranslation') === 'true'
   );
 
-  const [isAutoplayEnabled, setIsAutoplayEnabled] = useState(false);
-  const [showWordTranslation, setShowWordTranslation] = useState(() => {
-    return localStorage.getItem('showWordTranslation') === 'true';
-  });
+  const containerRef = useRef(null);
+  const headerRef = useRef(null);
+  const topRef = useRef(null);
+  const bottomRef = useRef(null);
+  const lastScrollYRef = useRef(0);
+  const anchorRef = useRef(null); // verse that must not move when pages change
+  const jumpRef = useRef(null); // verse to scroll to after the next render
+  const editionRef = useRef(audioEdition);
 
-  useEffect(() => {
+  const current = view?.id === chapter_id ? view : null;
+  const chapter = current?.chapter || null;
+
+  const findVerse = useCallback(
+    (id) => containerRef.current?.querySelector(`[data-verse="${id}"]`),
+    []
+  );
+
+  useLayoutEffect(() => {
     let active = true;
-    setTefsirMap([]);
+    window.scrollTo(0, 0);
+    loadQuranFont(FIRST_PAGE[number - 1]);
 
-    const fetchTefsirMap = async () => {
-      try {
-        const response = await api_git.get(`/tefsir/chapters/chapter_${chapter_id}.json`);
-        if (active) setTefsirMap(response.data);
-      } catch (err) {
-        console.error(err);
-      }
+    const show = (data) => {
+      if (!active || !data.verses.length) return;
+      const firstPage = data.verses[0].page_number;
+      setView({ id: chapter_id, chapter: data, start: firstPage, end: firstPage });
+      localStorage.setItem('lastReadChapter', chapter_id);
+      localStorage.setItem('prevReadPage', firstPage);
     };
-    fetchTefsirMap();
+
+    if (chapterCache.has(chapter_id)) show(chapterCache.get(chapter_id));
+    else loadChapter(chapter_id).then(show).catch((err) => console.error(err));
 
     return () => { active = false; };
-  }, [chapter_id]);
+  }, [chapter_id, number]);
+
+  const verses = useMemo(
+    () => (current
+      ? current.chapter.verses.filter(v => v.page_number >= current.start && v.page_number <= current.end)
+      : []),
+    [current]
+  );
+
+  const firstPage = chapter?.verses[0].page_number;
+  const lastPage = chapter?.verses[chapter.verses.length - 1].page_number;
+  const hasMoreTop = Boolean(current) && current.start > firstPage;
+  const hasMoreBottom = Boolean(current) && current.end < lastPage;
+
+  // Add a page above (-1) or below (+1), dropping far away pages.
+  const grow = useCallback((direction) => {
+    const rows = containerRef.current.querySelectorAll('[data-verse]');
+    const anchor = direction < 0 ? rows[0] : rows[rows.length - 1];
+    if (anchor) anchorRef.current = { id: anchor.dataset.verse, top: anchor.getBoundingClientRect().top };
+
+    if (direction > 0) {
+      localStorage.setItem('lastReadChapter', chapter_id);
+      localStorage.setItem('prevReadPage', current.end + 1);
+    }
+
+    setView((v) => {
+      if (direction < 0) {
+        const start = v.start - 1;
+        return { ...v, start, end: Math.min(v.end, start + MAX_PAGES - 1) };
+      }
+      const end = v.end + 1;
+      return { ...v, end, start: end - v.start + 1 > MAX_PAGES ? v.start + 2 : v.start };
+    });
+  }, [chapter_id, current]);
+
+  // Runs before paint: keep the screen still, or jump to the chosen verse.
+  useLayoutEffect(() => {
+    if (jumpRef.current) {
+      findVerse(jumpRef.current)?.scrollIntoView({ behavior: 'instant', block: 'start' });
+      jumpRef.current = null;
+    } else if (anchorRef.current) {
+      const el = findVerse(anchorRef.current.id);
+      const diff = el ? el.getBoundingClientRect().top - anchorRef.current.top : 0;
+      if (Math.abs(diff) > 1) window.scrollBy({ top: diff, behavior: 'instant' });
+      lastScrollYRef.current = window.scrollY;
+    }
+    anchorRef.current = null;
+  }, [current, findVerse]);
+
+  useEffect(() => {
+    if (!current) return;
+    const observer = new IntersectionObserver((entries) => {
+      const hit = entries.find(entry => entry.isIntersecting);
+      if (!hit) return;
+      observer.disconnect(); // a new observer is made after the next render
+      grow(hit.target === topRef.current ? -1 : 1);
+    }, { rootMargin: '600px' });
+
+    if (topRef.current) observer.observe(topRef.current);
+    if (bottomRef.current) observer.observe(bottomRef.current);
+    return () => observer.disconnect();
+  }, [current, grow]);
+
+  // Fonts for neighbouring pages, so they are ready before the user gets there.
+  useEffect(() => {
+    if (!current) return;
+    loadQuranFont(current.end + 1, 'low');
+    loadQuranFont(current.start - 1, 'low');
+  }, [current]);
+
+  useEffect(() => {
+    const header = headerRef.current;
+    if (!header) return;
+
+    const handleScroll = () => {
+      const y = window.scrollY;
+      if (y < lastScrollYRef.current) header.style.transform = 'translateY(0)';
+      else if (y > lastScrollYRef.current && y > 10) header.style.transform = 'translateY(-100%)';
+      lastScrollYRef.current = y;
+    };
+
+    window.addEventListener('scroll', handleScroll, { passive: true });
+    return () => window.removeEventListener('scroll', handleScroll);
+  }, []);
 
   useEffect(() => {
     localStorage.setItem('showWordTranslation', showWordTranslation);
   }, [showWordTranslation]);
 
-  // Cached chapter fetching
-  const fetchChapter = async () => {
-    // Check cache first
-    if (chapterCache.current[chapter_id]) {
-      const cachedChapter = chapterCache.current[chapter_id];
-      setChapter(cachedChapter);
-      
-      if (cachedChapter.verses.length > 0) {
-        const firstPage = cachedChapter.verses[0].page_number;
-        localStorage.setItem('lastReadChapter', chapter_id);
-        localStorage.setItem('prevReadPage', firstPage);
-        loadVersesByPageRange(cachedChapter, firstPage, firstPage + PAGES_PER_LOAD - 1);
-      }
-      return;
-    }
-    
-    try {
-      const response = await api_git.get(`/chapters/${chapter_id}.json`);
-      const chapterData = response.data.chapter;
-      
-      // Cache the chapter data
-      chapterCache.current[chapter_id] = chapterData;
-      setChapter(chapterData);
-      
-      // Load first pages initially
-      if (chapterData.verses.length > 0) {
-        const firstPage = chapterData.verses[0].page_number;
-        localStorage.setItem('lastReadChapter', chapter_id);
-        localStorage.setItem('prevReadPage', firstPage);
-        loadVersesByPageRange(chapterData, firstPage, firstPage + PAGES_PER_LOAD - 1);
-      }
-    } catch (err) {
-      console.error(err);
-    }
-  };
+  // Changing the reciter stops the current audio.
+  useEffect(() => {
+    if (editionRef.current === audioEdition) return;
+    editionRef.current = audioEdition;
+    stopAudio();
+  }, [audioEdition]);
 
-  const saveVerses = (list) => {
-    setVerses_l(list);
-    localStorage.setItem('bookmarkVerses', JSON.stringify(list));
-  };
+  useEffect(() => onAudioEnded((id) => {
+    if (!isAutoplayEnabled) return;
+    const next = chapter?.verses.find(v => v.id === id + 1);
+    if (!next) return;
+    playAyah(next.id, audioEdition, 1);
+    findVerse(next.id)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }), [isAutoplayEnabled, chapter, audioEdition, findVerse]);
 
-  const addVerse = (verse_key) => {
-    if (!verses_l.includes(verse_key)) saveVerses([...verses_l, verse_key]);
-  };
-
-  const removeVerse = (verse_key) => {
-    const updated = verses_l.filter(p => p !== verse_key);
-    saveVerses(updated);
-  };
-
-  const loadVersesByPageRange = useCallback((chapterData, startPage, endPage) => {
-    const verses = chapterData.verses.filter(
-      v => v.page_number >= startPage && v.page_number <= endPage
-    );
-    setLoadedVerses(verses);
-    setCurrentPageRange({ start: startPage, end: endPage });
-    isLoadingRef.current = { top: false, bottom: false };
+  // These stay the same between renders, so unchanged verses are not re-rendered.
+  const toggleBookmark = useCallback((key) => {
+    setBookmarks((list) => {
+      const next = list.includes(key) ? list.filter(k => k !== key) : [...list, key];
+      localStorage.setItem('bookmarkVerses', JSON.stringify(next));
+      return next;
+    });
   }, []);
 
-  const loadMoreTop = useCallback(() => {
-    if (!chapter || !currentPageRange.start || isLoadingRef.current.top) return;
-    
-    const firstVerse = chapter.verses[0];
-    if (currentPageRange.start <= firstVerse.page_number) return;
-    
-    isLoadingRef.current.top = true;
-    
-    const prevEndPage = currentPageRange.start - 1;
-    const prevStartPage = Math.max(firstVerse.page_number, prevEndPage - PAGES_PER_LOAD + 1);
-    
-    const newVerses = chapter.verses.filter(
-      v => v.page_number >= prevStartPage && v.page_number <= prevEndPage
-    );
-    
-    if (newVerses.length > 0) {
-      const scrollPos = window.scrollY;
-      const containerHeight = document.documentElement.scrollHeight;
-      
-      setLoadedVerses(prev => [...newVerses, ...prev]);
-      setCurrentPageRange(prev => ({ start: prevStartPage, end: prev.end }));
-      
-      requestAnimationFrame(() => {
-        const newHeight = document.documentElement.scrollHeight;
-        window.scrollTo(0, scrollPos + (newHeight - containerHeight));
-        isLoadingRef.current.top = false;
-      });
-    } else {
-      isLoadingRef.current.top = false;
-    }
-  }, [chapter, currentPageRange, PAGES_PER_LOAD]);
-
-  const loadMoreBottom = useCallback(() => {
-    if (!chapter || !currentPageRange.end || isLoadingRef.current.bottom) return;
-    
-    const lastVerse = chapter.verses[chapter.verses.length - 1];
-    if (currentPageRange.end >= lastVerse.page_number) return;
-    
-    isLoadingRef.current.bottom = true;
-    
-    const nextStartPage = currentPageRange.end + 1;
-    const nextEndPage = Math.min(lastVerse.page_number, nextStartPage + PAGES_PER_LOAD - 1);
-    
-    const newVerses = chapter.verses.filter(
-      v => v.page_number >= nextStartPage && v.page_number <= nextEndPage
-    );
-    
-    if (newVerses.length > 0) {
-      setLoadedVerses(prev => [...prev, ...newVerses]);
-      setCurrentPageRange(prev => {
-        const newRange = { start: prev.start, end: nextEndPage };
-        
-        const totalPages = newRange.end - newRange.start + 1;
-        if (totalPages > MAX_PAGES_IN_MEMORY) {
-          newRange.start = newRange.end - MAX_PAGES_IN_MEMORY + 1;
-        }
-        
-        return newRange;
-      });
-      
-      localStorage.setItem('lastReadChapter', chapter_id);
-      localStorage.setItem('prevReadPage', nextEndPage);
-    }
-    
-    isLoadingRef.current.bottom = false;
-  }, [chapter, currentPageRange, PAGES_PER_LOAD, chapter_id, MAX_PAGES_IN_MEMORY]);
-
-  // Trim verses when page range changes
-  useEffect(() => {
-    if (!chapter || !currentPageRange.start || !currentPageRange.end) return;
-    
-    setLoadedVerses(prev => {
-      return prev.filter(
-        v => v.page_number >= currentPageRange.start && 
-             v.page_number <= currentPageRange.end
-      );
-    });
-  }, [currentPageRange, chapter]);
-
-  useEffect(() => {
-    setChapter(null);
-    setLoadedVerses([]);
-    setCurrentPageRange({ start: null, end: null });
-    isLoadingRef.current = { top: false, bottom: false };
-    fetchChapter();
-    window.scrollTo({ top: 0, behavior: 'auto' });
-    
-    const header = headerRef.current;
-    if (!header) return;
-    
-    const handleScroll = () => {
-      const currentScrollY = window.scrollY;
-      
-      if (currentScrollY < lastScrollYRef.current) {
-        header.style.transform = 'translateY(0)';
-      } else if (currentScrollY > lastScrollYRef.current && currentScrollY > 10) {
-        header.style.transform = 'translateY(-100%)';
-      }
-      
-      lastScrollYRef.current = currentScrollY;
-    };
-
-    window.addEventListener('scroll', handleScroll, { passive: true });
-    
-    return () => {
-      window.removeEventListener('scroll', handleScroll);
-    };
-  }, [chapter_id]);
-
-  // Memoize page numbers to prevent recalculation
-  const pageNumbers = useMemo(() => 
-    [...new Set(loadedVerses.map(v => v.page_number))],
-    [loadedVerses]
-  );
-
-  // Load fonts for current pages and preload adjacent
-  useEffect(() => {
-    pageNumbers.forEach(pageNum => {
-      loadQuranFont(pageNum - 1);
-      loadQuranFont(pageNum);
-      loadQuranFont(pageNum + 1);
-    });
-  }, [pageNumbers]);
-
-  useEffect(() => {
-    if (!chapter || !loadMoreTopRef.current) return;
-
-    const observer = new IntersectionObserver(
-      (entries) => {
-        if (entries[0].isIntersecting && !isLoadingRef.current.top) {
-          loadMoreTop();
-        }
-      },
-      { 
-        threshold: 0,
-        rootMargin: '400px' // Reduced from 800px
-      }
-    );
-
-    observer.observe(loadMoreTopRef.current);
-    return () => observer.disconnect();
-  }, [chapter, loadMoreTop]);
-
-  useEffect(() => {
-    if (!chapter || !loadMoreBottomRef.current) return;
-
-    const observer = new IntersectionObserver(
-      (entries) => {
-        if (entries[0].isIntersecting && !isLoadingRef.current.bottom) {
-          loadMoreBottom();
-        }
-      },
-      { 
-        threshold: 0,
-        rootMargin: '400px' // Reduced from 800px
-      }
-    );
-
-    observer.observe(loadMoreBottomRef.current);
-    return () => observer.disconnect();
-  }, [chapter, loadMoreBottom]);
-
-  const BismillahText = () => {
-    const bismillah = String.fromCharCode(0xFC21);
-    return (
-      <span className='arabic' style={{ fontSize: `min(calc(var(--font-size-arabic, 16px) + 10px), 58px)`,fontFamily: 'Bismillah', display:'flex', justifyContent:'center', alignContent:'top'}}>
-        {bismillah}
-      </span>
-    );
-  };
-
-  const SurahName = ({ number }) => {
-    const paddedNumber = String(number).padStart(3, '0');
-    const surah = String.fromCharCode(0xe000);
-    const left_effect = String.fromCharCode(0x004f);
-    const right_effect = String.fromCharCode(0x004E);
-    return (
-      <div className='arabic' style={{fontSize: `calc(var(--font-size-arabic, 16px) + 10px)`,display:'flex', justifyContent:'center', alignItems:'center'}}>
-        <span style={{ fontFamily: 'Bismillah'}}>
-          {left_effect}
-        </span>
-        <span style={{ fontFamily: 'SurahNames' }}>
-          {surah}
-        </span>
-        <span style={{ fontFamily: 'SurahNames'}}>
-          surah{paddedNumber}
-        </span>
-        <span style={{ fontFamily: 'Bismillah'}}>
-          {right_effect}
-        </span>
-      </div>
-    );
-  };
+  const toggleAutoplay = useCallback(() => setIsAutoplayEnabled(value => !value), []);
 
   const handleNavigate = useCallback((type, value) => {
     if (!chapter || !value) return;
+    const key = type === 'page' ? 'page_number' : type === 'juz' ? 'juz_number' : 'verse_number';
+    const target = chapter.verses.find(v => v[key] === parseInt(value, 10));
+    if (!target) return;
 
-    let targetPage;
-    let targetVerse;
-    
-    if (type === 'page') {
-      targetPage = parseInt(value);
-      targetVerse = chapter.verses.find(v => v.page_number === targetPage);
-    } else if (type === 'juz') {
-      targetVerse = chapter.verses.find(v => v.juz_number === parseInt(value));
-      targetPage = targetVerse?.page_number;
-    } else if (type === 'ayet') {
-      targetVerse = chapter.verses.find(v => v.verse_number === parseInt(value));
-      targetPage = targetVerse?.page_number;
-    }
-
-    if (targetPage && targetVerse) {
-      const startPage = Math.max(
-        chapter.verses[0].page_number,
-        targetPage - Math.floor(PAGES_PER_LOAD / 2)
-      );
-      
-      loadVersesByPageRange(chapter, startPage , startPage);
-      
-      setTimeout(() => {
-        const verseEl = verseRefs.current[targetVerse.id];
-        if (verseEl) {
-          const headerHeight = headerRef.current?.offsetHeight || 0;
-          const verseTop = verseEl.getBoundingClientRect().top + window.scrollY;
-          window.scrollTo({
-            top: verseTop,
-            behavior: 'smooth',
-          });
-        }
-      }, 150);
-    }
-  }, [chapter, loadVersesByPageRange, PAGES_PER_LOAD]);
-
-  const scrollToVerse = useCallback((verseId) => {
-    const verseEl = verseRefs.current[verseId];
-    if (verseEl) {
-      verseEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }
-  }, []);
-
-  const hasMoreTop = useMemo(() => {
-    if (!chapter || !currentPageRange.start) return false;
-    const firstVerse = chapter.verses[0];
-    return currentPageRange.start > firstVerse.page_number;
-  }, [chapter, currentPageRange]);
-
-  const hasMoreBottom = useMemo(() => {
-    if (!chapter || !currentPageRange.end) return false;
-    const lastVerse = chapter.verses[chapter.verses.length - 1];
-    return currentPageRange.end < lastVerse.page_number;
-  }, [chapter, currentPageRange]);
-
-  const renderedVerses = useMemo(() => {
-    return loadedVerses.map((verse, index) => {
-      const prevPage = index > 0 ? loadedVerses[index - 1].page_number : null;
-      const currentPage = verse.page_number;
-      const currentJuz = verse.juz_number;
-      const showPageNumber = prevPage !== currentPage;
-      const booked = verses_l.includes(verse.verse_key);
-
-      return (
-        <React.Fragment key={verse.id}>
-          {showPageNumber && (
-            <div className="page_number_label">
-              Page {currentPage} / Juz {currentJuz}
-            </div>
-          )}
-          <div ref={el => verseRefs.current[verse.id] = el}>
-            <Verse 
-              verse={verse} 
-              headerRef={headerRef} 
-              showWordTranslation={showWordTranslation} 
-              audioEdition={audioEdition}
-              isAutoplayEnabled={isAutoplayEnabled}
-              setIsAutoplayEnabled={setIsAutoplayEnabled}
-              scrollToVerse={scrollToVerse}
-              addVerse={addVerse}
-              removeVerse={removeVerse}
-              booked={booked}
-              tefsirMap={tefsirMap}
-            />
-          </div>
-          <div className="h_line"></div>
-        </React.Fragment>
-      );
-    });
-  }, [loadedVerses, tefsirMap, verses_l, showWordTranslation, audioEdition, isAutoplayEnabled, scrollToVerse]);
+    jumpRef.current = target.id;
+    setView((v) => ({ ...v, start: target.page_number, end: target.page_number }));
+  }, [chapter]);
 
   return (
     <>
-      <ChapterHeader 
-        headerRef={headerRef} 
-        chapter={chapter} 
+      <ChapterHeader
+        headerRef={headerRef}
+        chapter={chapter}
         onNavigate={handleNavigate}
         showWordTranslation={showWordTranslation}
         setShowWordTranslation={setShowWordTranslation}
@@ -419,79 +238,80 @@ function FullChapter() {
         setAudioEdition={setAudioEdition}
       />
 
-      <div className="chapter_page_container">
-        {chapter ? (
+      <div className="chapter_page_container" ref={containerRef}>
+        {current ? (
           <>
-            <div className={`chapter_page_button_container ${
-              Number(chapter_id) === 114 ? "reverse" : ""
-            }`}
+            <div
+              className={`chapter_page_button_container ${number === 114 ? 'reverse' : ''}`}
               style={{ marginTop: '40px' }}
-            >
-            </div>
+            ></div>
 
-            {loadedVerses.length > 0 && (
+            {current.start === firstPage && (
               <>
-                {loadedVerses[0].page_number === chapter.verses[0].page_number && (
-                  <>
-                    <div
-                      style={{
-                        display: "flex",
-                        flexDirection: "row",
-                        justifyContent: "space-between",
-                        alignItems: "center",
-                      }}
-                    >
-                      <button
-                        className="btn"
-                        onClick={() => navigate(`/chapter/${Number(chapter_id) + 1}`)}
-                        disabled={Number(chapter_id) === 114}
-                        style={{ visibility: Number(chapter_id) === 114 ? "hidden" : "visible" }}
-                      >
-                        <ChevronLeft />
-                      </button>
+                <div style={{ display: 'flex', flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+                  <button
+                    className="btn"
+                    onClick={() => navigate(`/chapter/${number + 1}`)}
+                    disabled={number === 114}
+                    style={{ visibility: number === 114 ? 'hidden' : 'visible' }}
+                  >
+                    <ChevronLeft />
+                  </button>
 
-                      <SurahName number={chapter_id} />
+                  <SurahName number={number} />
 
-                      <button
-                        className="btn"
-                        onClick={() => navigate(`/chapter/${Number(chapter_id) - 1}`)}
-                        disabled={Number(chapter_id) === 1}
-                        style={{ visibility: Number(chapter_id) === 1 ? "hidden" : "visible" }}
-                      >
-                        <ChevronRight />
-                      </button>
-                    </div>
-                    
-                    {chapter_id != 1 && chapter_id != 9 && <BismillahText />}
-                  </>
-                )}
+                  <button
+                    className="btn"
+                    onClick={() => navigate(`/chapter/${number - 1}`)}
+                    disabled={number === 1}
+                    style={{ visibility: number === 1 ? 'hidden' : 'visible' }}
+                  >
+                    <ChevronRight />
+                  </button>
+                </div>
+
+                {number !== 1 && number !== 9 && <BismillahText />}
               </>
             )}
 
-            {hasMoreTop && (
-              <div ref={loadMoreTopRef} style={{ height: '1px', margin: '10px 0' }} />
-            )}
-     
-            {renderedVerses}
+            {hasMoreTop && <div ref={topRef} style={{ height: '1px', margin: '10px 0' }} />}
 
-            {hasMoreBottom && (
-              <div ref={loadMoreBottomRef} style={{ height: '1px', margin: '40px 0' }} />
-            )}
+            {verses.map((verse, index) => (
+              <React.Fragment key={verse.id}>
+                {(index === 0 || verses[index - 1].page_number !== verse.page_number) && (
+                  <div className="page_number_label">
+                    Page {verse.page_number} / Juz {verse.juz_number}
+                  </div>
+                )}
+                <div data-verse={verse.id}>
+                  <Verse
+                    verse={verse}
+                    booked={bookmarks.includes(verse.verse_key)}
+                    showWordTranslation={showWordTranslation}
+                    audioEdition={audioEdition}
+                    isAutoplayEnabled={isAutoplayEnabled}
+                    onToggleAutoplay={toggleAutoplay}
+                    onToggleBookmark={toggleBookmark}
+                  />
+                </div>
+                <div className="h_line"></div>
+              </React.Fragment>
+            ))}
+
+            {hasMoreBottom && <div ref={bottomRef} style={{ height: '1px', margin: '40px 0' }} />}
 
             <div
-              className={`chapter_page_button_container ${
-              Number(chapter_id) === 114 ? "reverse" : ""
-            }`}
+              className={`chapter_page_button_container ${number === 114 ? 'reverse' : ''}`}
               style={{ marginTop: '12px' }}
             >
-              {Number(chapter_id) < 114 && (
-                <button className='btn' onClick={() => navigate(`/chapter/${Number(chapter_id) + 1}`)}>
-                  <ChevronLeft/>
+              {number < 114 && (
+                <button className='btn' onClick={() => navigate(`/chapter/${number + 1}`)}>
+                  <ChevronLeft />
                 </button>
               )}
-              {Number(chapter_id) > 1 && (
-                <button className='btn' onClick={() => navigate(`/chapter/${Number(chapter_id) - 1}`)}>
-                  <ChevronRight/>
+              {number > 1 && (
+                <button className='btn' onClick={() => navigate(`/chapter/${number - 1}`)}>
+                  <ChevronRight />
                 </button>
               )}
             </div>

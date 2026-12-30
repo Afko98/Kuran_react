@@ -44,7 +44,7 @@
 }
 .word_container .translation {
     font-size: var(--font-size-word-translation); 
-    padding: 0px 2px;
+    padding: 0px 4px;
     line-height: 1.1;
 }
 .verse_footer {
