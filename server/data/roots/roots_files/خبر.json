@@ -1,165 +1,165 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: خَبَر („vijest“), خُبْر („znanje, iskustvo“) i خَبِير („koji je o svemu obaviješten“).",
   "id": 196,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "Za Allaha: Onaj koji zna sve, i ono najskrivenije.",
       "lemma": "خَبِير",
-      "translation_bh": ""
+      "translation_bh": "obaviješten; Sveznajući"
     },
     {
-      "description_bh": "",
+      "description_bh": "Množina od خَبَر.",
       "lemma": "أَخْبار",
-      "translation_bh": ""
+      "translation_bh": "vijesti"
     },
     {
       "description_bh": "",
       "lemma": "خُبْر",
-      "translation_bh": ""
+      "translation_bh": "znanje; iskustvo"
     },
     {
       "description_bh": "",
       "lemma": "خَبَر",
-      "translation_bh": ""
+      "translation_bh": "vijest"
     }
   ],
   "root": "خبر",
-  "translation_bh": "",
+  "translation_bh": "vijest; obaviještenost",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "خَبِير",
       "occurrences": 12,
       "part_of_speech": "N",
       "text": "خَبِيرٌۭ",
-      "translation_bh": "",
+      "translation_bh": "obaviješten (zna sve)",
       "translation_en": "(is) All-Aware"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "خَبِير",
       "occurrences": 11,
       "part_of_speech": "N",
       "text": "خَبِيرٌۢ",
-      "translation_bh": "",
+      "translation_bh": "obaviješten (zna sve)",
       "translation_en": "(is) All-Aware"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "خَبِير",
       "occurrences": 6,
       "part_of_speech": "N",
       "text": "خَبِيرًۭا",
-      "translation_bh": "",
+      "translation_bh": "obaviješten",
       "translation_en": "All-Aware"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "خَبِير",
       "occurrences": 6,
       "part_of_speech": "N",
       "text": "ٱلْخَبِيرُ",
-      "translation_bh": "",
+      "translation_bh": "Sveobaviješteni",
       "translation_en": "the All-Aware"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nGenitiv",
       "lemma": "أَخْبار",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَخْبَارِكُمْ ۚ",
-      "translation_bh": "",
+      "translation_bh": "vijestima vašim (o vama)",
       "translation_en": "your news"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "خَبِير",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "خَبِيرٍ",
-      "translation_bh": "",
+      "translation_bh": "Obaviještenog",
       "translation_en": "All-Aware"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "خَبِير",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "خَبِيرًۢا",
-      "translation_bh": "",
+      "translation_bh": "obaviješten",
       "translation_en": "All-Aware"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "خُبْر",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "خُبْرًۭا",
-      "translation_bh": "",
+      "translation_bh": "znanja (iskustva)",
       "translation_en": "any knowledge"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "خَبِير",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "خَبِيرًا",
-      "translation_bh": "",
+      "translation_bh": "obaviješten",
       "translation_en": "All-Aware"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)\nUz ءَاتِيكُمْ: „donijet ću vam vijest“.",
       "lemma": "خَبَر",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بِخَبَرٍ",
-      "translation_bh": "",
+      "translation_bh": "vijest",
       "translation_en": "some information"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "خَبِير",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "خَبِيرٍۢ",
-      "translation_bh": "",
+      "translation_bh": "Obaviještenog",
       "translation_en": "(the) All-Aware"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nNominativ, neodređeno (tanvin)",
       "lemma": "خَبِير",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لَخَبِيرٌۢ",
-      "translation_bh": "",
+      "translation_bh": "doista potpuno obaviješten",
       "translation_en": "surely, (is) All-Aware"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nAkuzativ\n47:31: „i provjerit ćemo vijesti o vama“.",
       "lemma": "أَخْبار",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَخْبَارَكُمْ",
-      "translation_bh": "",
+      "translation_bh": "vijesti vaše",
       "translation_en": "your affairs"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nAkuzativ\n99:4: Zemlja će vijesti svoje kazivati.",
       "lemma": "أَخْبار",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَخْبَارَهَا",
-      "translation_bh": "",
+      "translation_bh": "vijesti svoje",
       "translation_en": "its news"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nNominativ, neodređeno (tanvin)",
       "lemma": "خَبِير",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لَّخَبِيرٌۢ",
-      "translation_bh": "",
+      "translation_bh": "doista potpuno obaviješten",
       "translation_en": "(is) surely All-Aware"
     }
   ]

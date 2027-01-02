@@ -1,193 +1,193 @@
 {
-  "description_bh": "",
+  "description_bh": "Osnovno značenje: trajati, ostati zauvijek.",
   "id": 127,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip I oblika.",
       "lemma": "خالِد",
-      "translation_bh": ""
+      "translation_bh": "koji vječno boravi"
     },
     {
-      "description_bh": "",
+      "description_bh": "IV glagolski oblik (أَفْعَلَ). أَخْلَدَ إِلَى = „prikloniti se, priljubiti se uz“.",
       "lemma": "أَخْلَدَ",
-      "translation_bh": ""
+      "translation_bh": "prikloniti se; ovjekovječiti"
     },
     {
       "description_bh": "",
       "lemma": "خُلْد",
-      "translation_bh": ""
+      "translation_bh": "vječnost"
     },
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik.",
       "lemma": "يَخْلُدْ",
-      "translation_bh": ""
+      "translation_bh": "vječno ostati"
     },
     {
       "description_bh": "",
       "lemma": "خُلُود",
-      "translation_bh": ""
+      "translation_bh": "vječnost; vječni boravak"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasivni particip II oblika.",
       "lemma": "مُخَلَّد",
-      "translation_bh": ""
+      "translation_bh": "vječno mlad; besmrtan"
     }
   ],
   "root": "خلد",
-  "translation_bh": "",
+  "translation_bh": "vječnost; vječno boraviti",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "ـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "خالِد",
       "occurrences": 24,
       "part_of_speech": "N",
       "text": "خَـٰلِدُونَ",
-      "translation_bh": "",
+      "translation_bh": "vječno će boraviti",
       "translation_en": "(will) abide forever"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nAkuzativ stanja: „ostajući vječno“.",
       "lemma": "خالِد",
       "occurrences": 42,
       "part_of_speech": "N",
       "text": "خَـٰلِدِينَ",
-      "translation_bh": "",
+      "translation_bh": "vječno boraveći",
       "translation_en": "(Will) abide forever"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nAkuzativ stanja.",
       "lemma": "خالِد",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "خَـٰلِدًۭا",
-      "translation_bh": "",
+      "translation_bh": "vječno (boraveći)",
       "translation_en": "(will) abide forever"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "خالِد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْخَـٰلِدِينَ",
-      "translation_bh": "",
+      "translation_bh": "vječnih (besmrtnih)",
       "translation_en": "the immortals"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَخْلَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَخْلَدَ",
-      "translation_bh": "",
+      "translation_bh": "priklonio se (priljubio se uz zemlju)",
       "translation_en": "adhered"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\nعَذَابَ ٱلْخُلْدِ = „vječnu kaznu“.",
       "lemma": "خُلْد",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "ٱلْخُلْدِ",
-      "translation_bh": "",
+      "translation_bh": "vječnosti",
       "translation_en": "the everlasting"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "خُلْد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْخُلْدَ ۖ",
-      "translation_bh": "",
+      "translation_bh": "vječni život",
       "translation_en": "[the] immortality"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "خالِد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْخَـٰلِدُونَ",
-      "translation_bh": "",
+      "translation_bh": "vječno živjeti",
       "translation_en": "live forever"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nAkuzativ stanja: „ostajući vječno“.",
       "lemma": "خالِد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "خَـٰلِدِينَ ۚ",
-      "translation_bh": "",
+      "translation_bh": "vječno boraveći",
       "translation_en": "they will abide forever"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nJusiv (medžzum)",
       "lemma": "يَخْلُدْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيَخْلُدْ",
-      "translation_bh": "",
+      "translation_bh": "i ostat će vječno",
       "translation_en": "and he will abide forever"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يَخْلُدْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَخْلُدُونَ",
-      "translation_bh": "",
+      "translation_bh": "živjet ćete vječno",
       "translation_en": "live forever"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\nعَذَابَ ٱلْخُلْدِ = „vječnu kaznu“.",
       "lemma": "خُلْد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْخُلْدِ ۖ",
-      "translation_bh": "",
+      "translation_bh": "vječnosti",
       "translation_en": "(of) the eternity"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "خالِد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "خَـٰلِدٌۭ",
-      "translation_bh": "",
+      "translation_bh": "vječno boravi",
       "translation_en": "(will) abide forever"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "خُلُود",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْخُلُودِ",
-      "translation_bh": "",
+      "translation_bh": "vječnosti",
       "translation_en": "(of) Eternity"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ\nPasivni particip.",
       "lemma": "مُخَلَّد",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "مُّخَلَّدُونَ",
-      "translation_bh": "",
+      "translation_bh": "vječno mladi",
       "translation_en": "immortal"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَيْنِ = nastavak za dvojinu (akuzativ / genitiv)\nAkuzativ stanja.",
       "lemma": "خالِد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "خَـٰلِدَيْنِ",
-      "translation_bh": "",
+      "translation_bh": "(obojica) vječno boraveći",
       "translation_en": "abiding forever"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n104:3: „da ga je (imetak) ovjekovječio“.",
       "lemma": "أَخْلَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَخْلَدَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "učinit će ga besmrtnim",
       "translation_en": "will make him immortal"
     }
   ]

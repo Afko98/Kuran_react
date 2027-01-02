@@ -1,241 +1,241 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: تَلَا („čitati, učiti, kazivati“; također „slijediti“) i تِلَاوَة („učenje, čitanje“).",
   "id": 172,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik.",
       "lemma": "تَلَى",
-      "translation_bh": ""
+      "translation_bh": "čitati; kazivati; slijediti"
     },
     {
       "description_bh": "",
       "lemma": "تِلاوَت",
-      "translation_bh": ""
+      "translation_bh": "učenje; čitanje"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip, ženski rod množine.",
       "lemma": "تالِيَة",
-      "translation_bh": ""
+      "translation_bh": "oni koji uče (čitaju)"
     }
   ],
   "root": "تلو",
-  "translation_bh": "",
+  "translation_bh": "čitati (učiti); slijediti",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "تَلَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَتْلُونَ",
-      "translation_bh": "",
+      "translation_bh": "učite (čitate)",
       "translation_en": "[you] recite"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ = prefiks: u 2:102 „ona“ (šejtani, ženski rod glagola), u 10:61 i 29:48 „ti“.\nImperfekt (sadašnje / buduće vrijeme)\nAlif iza و je pravopisna osobenost i ne označava množinu.",
       "lemma": "تَلَى",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "تَتْلُوا۟",
-      "translation_bh": "",
+      "translation_bh": "kazuje; uči",
       "translation_en": "recite(d)"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "تَلَى",
       "occurrences": 5,
       "part_of_speech": "V",
       "text": "يَتْلُونَ",
-      "translation_bh": "",
+      "translation_bh": "uče (čitaju)",
       "translation_en": "recite"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "تَلَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَتْلُونَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "čitaju ga",
       "translation_en": "recite it"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv\n2:121: حَقَّ تِلَاوَتِهِ = „onako kako ga treba učiti“.",
       "lemma": "تِلاوَت",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "تِلَاوَتِهِۦٓ",
-      "translation_bh": "",
+      "translation_bh": "učenja njegova",
       "translation_en": "(of) its recitation"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)\nAlif iza و je pravopisna osobenost i ne označava množinu.",
       "lemma": "تَلَى",
       "occurrences": 7,
       "part_of_speech": "V",
       "text": "يَتْلُوا۟",
-      "translation_bh": "",
+      "translation_bh": "koji će kazivati (učiti)",
       "translation_en": "(who) will recite"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "تَلَى",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "نَتْلُوهَا",
-      "translation_bh": "",
+      "translation_bh": "kazujemo ih",
       "translation_en": "We recite them"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "تَلَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَتْلُوهُ",
-      "translation_bh": "",
+      "translation_bh": "kazujemo ga",
       "translation_en": "(is what) We recite [it]"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nImperativ (zapovijed)",
       "lemma": "تَلَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَٱتْلُوهَآ",
-      "translation_bh": "",
+      "translation_bh": "pa ga pročitajte!",
       "translation_en": "and recite it"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nPasiv, imperfekt (sadašnje / buduće vrijeme)\nSubjekat su ajeti (ženski rod jednine).",
       "lemma": "تَلَى",
       "occurrences": 16,
       "part_of_speech": "V",
       "text": "تُتْلَىٰ",
-      "translation_bh": "",
+      "translation_bh": "kazuju se (uče se)",
       "translation_en": "is recited"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "تَلَى",
       "occurrences": 7,
       "part_of_speech": "V",
       "text": "يُتْلَىٰ",
-      "translation_bh": "",
+      "translation_bh": "kazuje se (uči se)",
       "translation_en": "is recited"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "تَلَى",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "۞ وَٱتْلُ",
-      "translation_bh": "",
+      "translation_bh": "i kazuj!",
       "translation_en": "And recite"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nJusiv (medžzum)\n6:151: jusiv u odgovoru na „dođite“; krajnje و otpada.",
       "lemma": "تَلَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَتْلُ",
-      "translation_bh": "",
+      "translation_bh": "kazat ću",
       "translation_en": "I will recite"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "تَلَى",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "وَٱتْلُ",
-      "translation_bh": "",
+      "translation_bh": "i kazuj!",
       "translation_en": "And recite"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "تَلَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُلِيَتْ",
-      "translation_bh": "",
+      "translation_bh": "budu proučeni",
       "translation_en": "are recited"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُ = nastavak za 1. lice jednine („ja“), perfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)\n10:16: „ne bih vam ga ja kazivao“.",
       "lemma": "تَلَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَلَوْتُهُۥ",
-      "translation_bh": "",
+      "translation_bh": "ga kazivao (učio)",
       "translation_en": "I (would) have recited it"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperfekt (sadašnje / buduće vrijeme)\n11:17: „i slijedi ga svjedok od Njega“.",
       "lemma": "تَلَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيَتْلُوهُ",
-      "translation_bh": "",
+      "translation_bh": "i slijedi ga",
       "translation_en": "and recites it"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nKonjunktiv (mensub)\nAlif iza و je pravopisna osobenost i ne označava množinu.",
       "lemma": "تَلَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِّتَتْلُوَا۟",
-      "translation_bh": "",
+      "translation_bh": "da bi kazivao",
       "translation_en": "so that you might recite"
     },
     {
-      "description_bh": "",
+      "description_bh": "سَ = čestica budućeg vremena („će“)\nأَ / أُ = prefiks 1. lica jednine („ja“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "تَلَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "سَأَتْلُوا۟",
-      "translation_bh": "",
+      "translation_bh": "kazat ću",
       "translation_en": "I will recite"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nKonjunktiv (mensub)",
       "lemma": "تَلَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَتْلُوَا۟",
-      "translation_bh": "",
+      "translation_bh": "da učim",
       "translation_en": "I recite"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "تَلَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَتْلُوا۟",
-      "translation_bh": "",
+      "translation_bh": "kazujemo",
       "translation_en": "We recite"
     },
     {
-      "description_bh": "",
+      "description_bh": "Imperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "تَلَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱتْلُ",
-      "translation_bh": "",
+      "translation_bh": "uči! (kazuj)",
       "translation_en": "Recite"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nٱلْ = određeni član\nـَات = nastavak za množinu ženskog roda\nGenitiv\n37:3: dio zakletve.",
       "lemma": "تالِيَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "فَٱلتَّـٰلِيَـٰتِ",
-      "translation_bh": "",
+      "translation_bh": "pa onih koji uče",
       "translation_en": "And those who recite"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n91:2: „i Mjeseca kad ga slijedi“.",
       "lemma": "تَلَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَلَىٰهَا",
-      "translation_bh": "",
+      "translation_bh": "slijedi ga",
       "translation_en": "it follows it"
     }
   ]

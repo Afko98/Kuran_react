@@ -1,301 +1,301 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: شَكَرَ („zahvaliti“), شُكْر („zahvalnost“) i شَاكِر / شَكُور („zahvalan“). Kada se odnose na Allaha, znače „Onaj koji nagrađuje dobra djela“.",
   "id": 145,
   "lemmas": [
     {
       "description_bh": "",
       "lemma": "شَكَرَ",
-      "translation_bh": ""
+      "translation_bh": "zahvaliti; biti zahvalan"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip.",
       "lemma": "شاكِر",
-      "translation_bh": ""
+      "translation_bh": "zahvalan; koji nagrađuje"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pojačani oblik (فَعُول).",
       "lemma": "شَكُور",
-      "translation_bh": ""
+      "translation_bh": "veoma zahvalan; koji obilato nagrađuje"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasivni particip.",
       "lemma": "مَشْكُور",
-      "translation_bh": ""
+      "translation_bh": "priznat; nagrađen"
     },
     {
-      "description_bh": "",
+      "description_bh": "Glagolska imenica.",
       "lemma": "شُكُور",
-      "translation_bh": ""
+      "translation_bh": "zahvaljivanje"
     },
     {
       "description_bh": "",
       "lemma": "شُكْر",
-      "translation_bh": ""
+      "translation_bh": "zahvalnost"
     }
   ],
   "root": "شكر",
-  "translation_bh": "",
+  "translation_bh": "zahvaljivati; zahvalnost",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "شَكَرَ",
       "occurrences": 19,
       "part_of_speech": "V",
       "text": "تَشْكُرُونَ",
-      "translation_bh": "",
+      "translation_bh": "zahvaljujete",
       "translation_en": "(be) grateful"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "شَكَرَ",
       "occurrences": 5,
       "part_of_speech": "V",
       "text": "وَٱشْكُرُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i zahvaljujte!",
       "translation_en": "and be grateful"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\n2:158: za Allaha.",
       "lemma": "شاكِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "شَاكِرٌ",
-      "translation_bh": "",
+      "translation_bh": "Onaj koji nagrađuje (zahvalnost)",
       "translation_en": "(is) All-Appreciative"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "شَكَرَ",
       "occurrences": 9,
       "part_of_speech": "V",
       "text": "يَشْكُرُونَ",
-      "translation_bh": "",
+      "translation_bh": "zahvaljuju",
       "translation_en": "grateful"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "شاكِر",
       "occurrences": 7,
       "part_of_speech": "N",
       "text": "ٱلشَّـٰكِرِينَ",
-      "translation_bh": "",
+      "translation_bh": "zahvalne",
       "translation_en": "the grateful ones"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)\nUz إِنْ / لَئِنْ ima buduće značenje.",
       "lemma": "شَكَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "شَكَرْتُمْ",
-      "translation_bh": "",
+      "translation_bh": "budete zahvalni",
       "translation_en": "you are grateful"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n4:147: za Allaha. 16:121 i 76:3: „zahvalan“ (čovjek).",
       "lemma": "شاكِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "شَاكِرًا",
-      "translation_bh": "",
+      "translation_bh": "zahvalan; Onaj koji nagrađuje",
       "translation_en": "All-Appreciative"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\n6:53: أَعْلَمَ بِـ = „bolje zna za“.",
       "lemma": "شاكِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِٱلشَّـٰكِرِينَ",
-      "translation_bh": "",
+      "translation_bh": "zahvalne",
       "translation_en": "of those who are grateful"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "شاكِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "شَـٰكِرِينَ",
-      "translation_bh": "",
+      "translation_bh": "zahvalni",
       "translation_en": "grateful"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "شَكُور",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "شَكُورٍۢ",
-      "translation_bh": "",
+      "translation_bh": "zahvalnog",
       "translation_en": "and thankful"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n4:147: za Allaha. 16:121 i 76:3: „zahvalan“ (čovjek).",
       "lemma": "شاكِر",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "شَاكِرًۭا",
-      "translation_bh": "",
+      "translation_bh": "zahvalan; Onaj koji nagrađuje",
       "translation_en": "Thankful"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "شَكُور",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "شَكُورًۭا",
-      "translation_bh": "",
+      "translation_bh": "zahvalan",
       "translation_en": "grateful"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "مَشْكُور",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَّشْكُورًۭا",
-      "translation_bh": "",
+      "translation_bh": "nagrađen (priznat)",
       "translation_en": "(is) appreciated"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "شاكِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "شَـٰكِرُونَ",
-      "translation_bh": "",
+      "translation_bh": "zahvalni",
       "translation_en": "(be) grateful"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "شُكُور",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "شُكُورًۭا",
-      "translation_bh": "",
+      "translation_bh": "zahvalnost",
       "translation_en": "to be thankful"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nKonjunktiv (mensub)",
       "lemma": "شَكَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "أَشْكُرَ",
-      "translation_bh": "",
+      "translation_bh": "da zahvalim",
       "translation_en": "I may thank You"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nأَ / أُ = prefiks 1. lica jednine („ja“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "شَكَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ءَأَشْكُرُ",
-      "translation_bh": "",
+      "translation_bh": "da li ću zahvaljivati",
       "translation_en": "whether I am grateful"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nIza مَنْ perfekt ima uvjetno značenje.",
       "lemma": "شَكَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "شَكَرَ",
-      "translation_bh": "",
+      "translation_bh": "zahvali (bude zahvalan)",
       "translation_en": "(is) grateful"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "شَكَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يَشْكُرُ",
-      "translation_bh": "",
+      "translation_bh": "zahvaljuje",
       "translation_en": "he is grateful"
     },
     {
-      "description_bh": "",
+      "description_bh": "Imperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "شَكَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "ٱشْكُرْ",
-      "translation_bh": "",
+      "translation_bh": "budi zahvalan!",
       "translation_en": "Be grateful"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nJusiv (medžzum)",
       "lemma": "شَكَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَشْكُرْ",
-      "translation_bh": "",
+      "translation_bh": "bude zahvalan",
       "translation_en": "(is) grateful"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n34:13: „radite, porodico Davudova, zahvalno“.",
       "lemma": "شُكْر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "شُكْرًۭا ۚ",
-      "translation_bh": "",
+      "translation_bh": "iz zahvalnosti",
       "translation_en": "(in) gratitude"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "شَكُور",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلشَّكُورُ",
-      "translation_bh": "",
+      "translation_bh": "zahvalnih",
       "translation_en": "(are) grateful"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\nZa Allaha: cijeni i mnogostruko nagrađuje i malo dobro djelo.",
       "lemma": "شَكُور",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "شَكُورٌۭ",
-      "translation_bh": "",
+      "translation_bh": "Onaj koji obilato nagrađuje",
       "translation_en": "Most Appreciative"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\nZa Allaha: cijeni i mnogostruko nagrađuje i malo dobro djelo.",
       "lemma": "شَكُور",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "شَكُورٌ",
-      "translation_bh": "",
+      "translation_bh": "Onaj koji obilato nagrađuje",
       "translation_en": "Most Appreciative"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nJusiv (medžzum)",
       "lemma": "شَكَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَشْكُرُوا۟",
-      "translation_bh": "",
+      "translation_bh": "budete zahvalni",
       "translation_en": "you are grateful"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "شَكُور",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "شَكُورٍ",
-      "translation_bh": "",
+      "translation_bh": "zahvalnog",
       "translation_en": "(and) grateful"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "شُكُور",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "شُكُورًا",
-      "translation_bh": "",
+      "translation_bh": "zahvalnost",
       "translation_en": "thanks"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "مَشْكُور",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَّشْكُورًا",
-      "translation_bh": "",
+      "translation_bh": "nagrađen (priznat)",
       "translation_en": "appreciated"
     }
   ]

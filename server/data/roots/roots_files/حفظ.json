@@ -1,356 +1,356 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: حَفِظَ („čuvati; pamtiti“), حَافَظَ („brižljivo čuvati, redovno obavljati“), حَفِيظ i حَافِظ („čuvar“) i مَحْفُوظ („sačuvan“).",
   "id": 221,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "III glagolski oblik (فَاعَلَ).",
       "lemma": "يُحافِظُ",
-      "translation_bh": ""
+      "translation_bh": "brižljivo čuvati; redovno obavljati"
     },
     {
       "description_bh": "",
       "lemma": "حِفْظ",
-      "translation_bh": ""
+      "translation_bh": "čuvanje"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip, ženski rod.",
       "lemma": "حافِظَة",
-      "translation_bh": ""
+      "translation_bh": "ona koja čuva"
     },
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik.",
       "lemma": "حَفِظَ",
-      "translation_bh": ""
+      "translation_bh": "čuvati"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْحَفِيظ je i jedno od Allahovih imena.",
       "lemma": "حَفِيظ",
-      "translation_bh": ""
+      "translation_bh": "čuvar; koji bdije"
     },
     {
-      "description_bh": "",
+      "description_bh": "X glagolski oblik (ٱسْتَفْعَلَ).",
       "lemma": "اسْتُحْفِظُ",
-      "translation_bh": ""
+      "translation_bh": "povjeriti na čuvanje"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip.",
       "lemma": "حافِظ",
-      "translation_bh": ""
+      "translation_bh": "čuvar; koji čuva"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasivni particip.",
       "lemma": "مَحْفُوظ",
-      "translation_bh": ""
+      "translation_bh": "sačuvan"
     }
   ],
   "root": "حفظ",
-  "translation_bh": "",
+  "translation_bh": "čuvati",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)\n2:238: namaze.",
       "lemma": "يُحافِظُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "حَـٰفِظُوا۟",
-      "translation_bh": "",
+      "translation_bh": "brižljivo čuvajte",
       "translation_en": "Guard strictly"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمَا = zamjenica 3. lica dvojine („njih dvoje“, „njihov“)\nNominativ\n2:255: nebesa i Zemlje.",
       "lemma": "حِفْظ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "حِفْظُهُمَا ۚ",
-      "translation_bh": "",
+      "translation_bh": "čuvanje njih (dvoga)",
       "translation_en": "(the) guarding of both of them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَات = nastavak za množinu ženskog roda\nNominativ, neodređeno (tanvin)",
       "lemma": "حافِظَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "حَـٰفِظَـٰتٌۭ",
-      "translation_bh": "",
+      "translation_bh": "(žene) koje čuvaju",
       "translation_en": "guarding"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n4:34: „onako kako Allah čuva (i naređuje)“.",
       "lemma": "حَفِظَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "حَفِظَ",
-      "translation_bh": "",
+      "translation_bh": "čuva (Allah)",
       "translation_en": "(orders) them to guard"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "حَفِيظ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "حَفِيظًۭا",
-      "translation_bh": "",
+      "translation_bh": "čuvarom",
       "translation_en": "(as) a guardian"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "اسْتُحْفِظُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱسْتُحْفِظُوا۟",
-      "translation_bh": "",
+      "translation_bh": "povjereno im je da čuvaju",
       "translation_en": "they were entrusted"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "حَفِظَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَٱحْفَظُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "i čuvajte",
       "translation_en": "And guard"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n6:61: meleke. Množina od حَافِظ.",
       "lemma": "حَفِيظ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "حَفَظَةً",
-      "translation_bh": "",
+      "translation_bh": "čuvare",
       "translation_en": "guardians"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يُحافِظُ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "يُحَافِظُونَ",
-      "translation_bh": "",
+      "translation_bh": "brižljivo čuvaju",
       "translation_en": "(are) guarding"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)\nUz مَا: „nisam čuvar“.",
       "lemma": "حَفِيظ",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بِحَفِيظٍۢ",
-      "translation_bh": "",
+      "translation_bh": "čuvar",
       "translation_en": "a guardian"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "حَفِيظ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "حَفِيظًۭا ۖ",
-      "translation_bh": "",
+      "translation_bh": "čuvarom",
       "translation_en": "a guardian"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "حافِظ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلْحَـٰفِظُونَ",
-      "translation_bh": "",
+      "translation_bh": "i koji čuvaju",
       "translation_en": "and those who observe"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\nZa Allaha: „Koji bdije nad svim“; 50:4: كِتَـٰبٌ حَفِيظٌ = „knjiga koja sve čuva“.",
       "lemma": "حَفِيظ",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "حَفِيظٌۭ",
-      "translation_bh": "",
+      "translation_bh": "čuvar; Koji bdije",
       "translation_en": "a Guardian"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "حافِظ",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "لَحَـٰفِظُونَ",
-      "translation_bh": "",
+      "translation_bh": "sigurno čuvari (čuvat ćemo)",
       "translation_en": "(will) surely (be) guardians"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "حَفِيظ",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "حَفِيظٌ",
-      "translation_bh": "",
+      "translation_bh": "Koji bdije",
       "translation_en": "(will be) a guardian"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n12:64: „Allah je najbolji čuvar“. Akuzativ specifikacije.",
       "lemma": "حافِظ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "حَـٰفِظًۭا ۖ",
-      "translation_bh": "",
+      "translation_bh": "čuvar",
       "translation_en": "Guardian"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "حَفِظَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَنَحْفَظُ",
-      "translation_bh": "",
+      "translation_bh": "i čuvat ćemo",
       "translation_en": "and we will protect"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nAkuzativ",
       "lemma": "حافِظ",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "حَـٰفِظِينَ",
-      "translation_bh": "",
+      "translation_bh": "čuvari",
       "translation_en": "guardians"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "حَفِظَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَحْفَظُونَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "čuvaju ga",
       "translation_en": "who guard him"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)\n15:17: nebo (u arapskom ženski rod).",
       "lemma": "حَفِظَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَحَفِظْنَـٰهَا",
-      "translation_bh": "",
+      "translation_bh": "i sačuvali smo ga",
       "translation_en": "And We have protected it"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n21:32: nebo kao svod.",
       "lemma": "مَحْفُوظ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَّحْفُوظًۭا ۖ",
-      "translation_bh": "",
+      "translation_bh": "sačuvan; zaštićen",
       "translation_en": "protected"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "حافِظ",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "حَـٰفِظُونَ",
-      "translation_bh": "",
+      "translation_bh": "čuvaju (koji čuvaju)",
       "translation_en": "(are) guardians"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nJusiv (medžzum)",
       "lemma": "حَفِظَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيَحْفَظُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i neka čuvaju",
       "translation_en": "and they should guard"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica množine ženskog roda („one“), imperfekt\nـنَ = nastavak za 3. lice množine ženskog roda („one“)\nJusiv; oblik s نَ se ne mijenja.",
       "lemma": "حَفِظَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيَحْفَظْنَ",
-      "translation_bh": "",
+      "translation_bh": "i neka čuvaju (ž.)",
       "translation_en": "and they should guard"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "حافِظ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلْحَـٰفِظِينَ",
-      "translation_bh": "",
+      "translation_bh": "i muškarce koji čuvaju",
       "translation_en": "and the men who guard"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـَات = nastavak za množinu ženskog roda\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
       "lemma": "حافِظَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلْحَـٰفِظَـٰتِ",
-      "translation_bh": "",
+      "translation_bh": "i žene koje čuvaju",
       "translation_en": "and the women who guard (it)"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ, neodređeno (tanvin)",
       "lemma": "حِفْظ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَحِفْظًۭا",
-      "translation_bh": "",
+      "translation_bh": "i (radi) čuvanja",
       "translation_en": "And (to) guard"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ, neodređeno (tanvin)",
       "lemma": "حِفْظ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَحِفْظًۭا ۚ",
-      "translation_bh": "",
+      "translation_bh": "i (radi) čuvanja",
       "translation_en": "and (to) guard"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "حَفِيظ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "حَفِيظًا ۖ",
-      "translation_bh": "",
+      "translation_bh": "čuvarom",
       "translation_en": "(as) a guardian"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "حَفِيظ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "حَفِيظٌۢ",
-      "translation_bh": "",
+      "translation_bh": "Koji bdije",
       "translation_en": "guarded"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "حَفِيظ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "حَفِيظٍۢ",
-      "translation_bh": "",
+      "translation_bh": "koji čuva (propise)",
       "translation_en": "(and) who keeps"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nAkuzativ\n82:10: meleci pisari.",
       "lemma": "حافِظ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لَحَـٰفِظِينَ",
-      "translation_bh": "",
+      "translation_bh": "čuvari",
       "translation_en": "(are) surely guardians"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\n85:22: فِى لَوْحٍ مَّحْفُوظٍ.",
       "lemma": "مَحْفُوظ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَّحْفُوظٍۭ",
-      "translation_bh": "",
+      "translation_bh": "(ploči) sačuvanoj",
       "translation_en": "Guarded"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "حافِظ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "حَافِظٌۭ",
-      "translation_bh": "",
+      "translation_bh": "čuvar",
       "translation_en": "(is) a protector"
     }
   ]

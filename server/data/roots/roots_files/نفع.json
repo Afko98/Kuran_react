@@ -1,268 +1,268 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: نَفَعَ („koristiti“), نَفْع („korist“) i مَنَافِع („koristi“).",
   "id": 202,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik.",
       "lemma": "نَفَعَ",
-      "translation_bh": ""
+      "translation_bh": "koristiti"
     },
     {
-      "description_bh": "",
+      "description_bh": "Množina od مَنْفَعَة.",
       "lemma": "مَنافِع",
-      "translation_bh": ""
+      "translation_bh": "koristi"
     },
     {
       "description_bh": "",
       "lemma": "نَفْع",
-      "translation_bh": ""
+      "translation_bh": "korist"
     }
   ],
   "root": "نفع",
-  "translation_bh": "",
+  "translation_bh": "korist",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)\nUz لَا: „ne koristi im“.",
       "lemma": "نَفَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَنفَعُهُمْ ۚ",
-      "translation_bh": "",
+      "translation_bh": "koristi im",
       "translation_en": "profits them"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)\nUz لَا: „niti će joj koristiti“.",
       "lemma": "نَفَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَنفَعُهَا",
-      "translation_bh": "",
+      "translation_bh": "koristit će joj",
       "translation_en": "will benefit it"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "نَفَعَ",
       "occurrences": 8,
       "part_of_speech": "V",
       "text": "يَنفَعُ",
-      "translation_bh": "",
+      "translation_bh": "koristi",
       "translation_en": "benefits"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nNominativ",
       "lemma": "مَنافِع",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "وَمَنَـٰفِعُ",
-      "translation_bh": "",
+      "translation_bh": "i koristi",
       "translation_en": "and (some) benefits"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمَا = zamjenica 3. lica dvojine („njih dvoje“, „njihov“)\nGenitiv\n2:219: od vina i kocke.",
       "lemma": "نَفْع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نَّفْعِهِمَا ۗ",
-      "translation_bh": "",
+      "translation_bh": "koristi od njih (dvoga)",
       "translation_en": "(the) benefit of (the) two"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "نَفْع",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "نَفْعًۭا ۚ",
-      "translation_bh": "",
+      "translation_bh": "korist",
       "translation_en": "(in) benefit"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـنَا = zamjenica 1. lica množine („nas“, „naš“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "نَفَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَنفَعُنَا",
-      "translation_bh": "",
+      "translation_bh": "koristi nam",
       "translation_en": "benefits us"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "نَفْع",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "نَفْعًۭا",
-      "translation_bh": "",
+      "translation_bh": "korist",
       "translation_en": "(to) benefit"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)\nUz لَا: „ne koristi im“.",
       "lemma": "نَفَعَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "يَنفَعُهُمْ",
-      "translation_bh": "",
+      "translation_bh": "koristi im",
       "translation_en": "benefit them"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "نَفْع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نَفْعًا",
-      "translation_bh": "",
+      "translation_bh": "korist",
       "translation_en": "(for) any profit"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n10:98: „pa mu je (gradu) vjerovanje koristilo“.",
       "lemma": "نَفَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَنَفَعَهَآ",
-      "translation_bh": "",
+      "translation_bh": "pa joj je koristilo",
       "translation_en": "and benefited it"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "نَفَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَنفَعُكَ",
-      "translation_bh": "",
+      "translation_bh": "koristi ti",
       "translation_en": "benefit you"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "نَفَعَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يَنفَعُكُمْ",
-      "translation_bh": "",
+      "translation_bh": "koristi vam",
       "translation_en": "benefit you"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـنَا = zamjenica 1. lica množine („nas“, „naš“)\nKonjunktiv (mensub)",
       "lemma": "نَفَعَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يَنفَعَنَآ",
-      "translation_bh": "",
+      "translation_bh": "da nam koristi",
       "translation_en": "(he) will benefit us"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "نَفَعَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "تَنفَعُ",
-      "translation_bh": "",
+      "translation_bh": "koristit će",
       "translation_en": "will benefit"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "نَفَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَنفَعُهُۥ ۚ",
-      "translation_bh": "",
+      "translation_bh": "koristi mu",
       "translation_en": "benefits him"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "نَفْع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نَّفْعِهِۦ ۚ",
-      "translation_bh": "",
+      "translation_bh": "koristi njegove",
       "translation_en": "his benefit"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ",
       "lemma": "مَنافِع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَنَـٰفِعَ",
-      "translation_bh": "",
+      "translation_bh": "koristi",
       "translation_en": "benefits"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ",
       "lemma": "مَنافِع",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "مَنَـٰفِعُ",
-      "translation_bh": "",
+      "translation_bh": "koristi",
       "translation_en": "(are) benefits"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "نَفَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَنفَعُونَكُمْ",
-      "translation_bh": "",
+      "translation_bh": "koriste vam",
       "translation_en": "(do) they benefit you"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nKonjunktiv (mensub)\nUz لَنْ: „neće vam koristiti“.",
       "lemma": "نَفَعَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يَنفَعَكُمُ",
-      "translation_bh": "",
+      "translation_bh": "koristit će vam",
       "translation_en": "will benefit you"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "نَفْع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نَّفْعًۭا",
-      "translation_bh": "",
+      "translation_bh": "korist",
       "translation_en": "to benefit"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "نَفْع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نَفْعًۢا ۚ",
-      "translation_bh": "",
+      "translation_bh": "korist",
       "translation_en": "a benefit"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nKonjunktiv (mensub)\nUz لَنْ: „neće vam koristiti“.",
       "lemma": "نَفَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَنفَعَكُمْ",
-      "translation_bh": "",
+      "translation_bh": "koristit će vam",
       "translation_en": "will benefit you"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)\n74:48: uz مَا: „neće im koristiti“.",
       "lemma": "نَفَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَنفَعُهُمْ",
-      "translation_bh": "",
+      "translation_bh": "koristit će im",
       "translation_en": "will benefit them"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nتَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nKonjunktiv (mensub)",
       "lemma": "نَفَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَتَنفَعَهُ",
-      "translation_bh": "",
+      "translation_bh": "pa da mu koristi",
       "translation_en": "so would benefit him"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nPerfekt (prošlo vrijeme)\n87:9: uz إِنْ: „ako opomena bude od koristi“.",
       "lemma": "نَفَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَّفَعَتِ",
-      "translation_bh": "",
+      "translation_bh": "bude od koristi",
       "translation_en": "benefits"
     }
   ]

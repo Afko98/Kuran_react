@@ -1,275 +1,275 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: ٱفْتَرَى („izmisliti laž, potvoriti“) i فَرِيّ („nečuveno djelo“).",
   "id": 181,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "VIII glagolski oblik (ٱفْتَعَلَ).",
       "lemma": "افْتَرَى",
-      "translation_bh": ""
+      "translation_bh": "izmisliti; potvoriti"
     },
     {
-      "description_bh": "",
+      "description_bh": "Glagolska imenica VIII oblika.",
       "lemma": "افْتِراء",
-      "translation_bh": ""
+      "translation_bh": "izmišljanje; potvora"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip VIII oblika.",
       "lemma": "مُفْتَري",
-      "translation_bh": ""
+      "translation_bh": "koji izmišlja"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasivni particip, ženski rod.",
       "lemma": "مُفْتَرَيَة",
-      "translation_bh": ""
+      "translation_bh": "izmišljena"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip VIII oblika.",
       "lemma": "مُفْتَر",
-      "translation_bh": ""
+      "translation_bh": "izmišljač"
     },
     {
       "description_bh": "",
       "lemma": "فَرِيّ",
-      "translation_bh": ""
+      "translation_bh": "nečuveno; strašno"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasivni particip VIII oblika.",
       "lemma": "مُفْتَرًى",
-      "translation_bh": ""
+      "translation_bh": "izmišljen"
     },
     {
-      "description_bh": "",
+      "description_bh": "VIII glagolski oblik (ٱفْتَعَلَ).",
       "lemma": "يَفْتَرِي",
-      "translation_bh": ""
+      "translation_bh": "izmisliti"
     }
   ],
   "root": "فري",
-  "translation_bh": "",
+  "translation_bh": "izmišljati (laž)",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "افْتَرَى",
       "occurrences": 17,
       "part_of_speech": "V",
       "text": "يَفْتَرُونَ",
-      "translation_bh": "",
+      "translation_bh": "izmišljaju",
       "translation_en": "inventing"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nIza مَنْ ima uvjetno značenje.",
       "lemma": "افْتَرَى",
       "occurrences": 13,
       "part_of_speech": "V",
       "text": "ٱفْتَرَىٰ",
-      "translation_bh": "",
+      "translation_bh": "izmisli",
       "translation_en": "fabricates"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nIza مَنْ ima uvjetno značenje.",
       "lemma": "افْتَرَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱفْتَرَىٰٓ",
-      "translation_bh": "",
+      "translation_bh": "izmisli",
       "translation_en": "he has fabricated"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "افْتِراء",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱفْتِرَآءً",
-      "translation_bh": "",
+      "translation_bh": "izmišljajući (kao potvoru)",
       "translation_en": "(as) an invention"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)\n7:89: „slagali bismo na Allaha ako bismo se vratili“.",
       "lemma": "افْتَرَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱفْتَرَيْنَا",
-      "translation_bh": "",
+      "translation_bh": "izmislili smo",
       "translation_en": "we would have fabricated"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "مُفْتَري",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْمُفْتَرِينَ",
-      "translation_bh": "",
+      "translation_bh": "one koji izmišljaju",
       "translation_en": "the ones who invent (falsehood)"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nPasiv, konjunktiv (mensub)",
       "lemma": "افْتَرَى",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يُفْتَرَىٰ",
-      "translation_bh": "",
+      "translation_bh": "da bude izmišljen",
       "translation_en": "(it could be) produced"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "افْتَرَى",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "ٱفْتَرَىٰهُ ۖ",
-      "translation_bh": "",
+      "translation_bh": "izmislio ga je",
       "translation_en": "He has invented it"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "افْتَرَى",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "تَفْتَرُونَ",
-      "translation_bh": "",
+      "translation_bh": "izmišljate",
       "translation_en": "you invent (lies)"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "افْتَرَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "افْتَرَاهُ ۖ",
-      "translation_bh": "",
+      "translation_bh": "izmislio ga je",
       "translation_en": "He has fabricated it"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "مُفْتَرَيَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُفْتَرَيَـٰتٍۢ",
-      "translation_bh": "",
+      "translation_bh": "izmišljenih",
       "translation_en": "fabricated"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُ = nastavak za 1. lice jednine („ja“), perfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)\nUz إِنْ: „ako sam ga izmislio“.",
       "lemma": "افْتَرَى",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "ٱفْتَرَيْتُهُۥ",
-      "translation_bh": "",
+      "translation_bh": "sam ga izmislio",
       "translation_en": "I have invented it"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "مُفْتَري",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُفْتَرُونَ",
-      "translation_bh": "",
+      "translation_bh": "izmišljači",
       "translation_en": "inventors"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\nKrajnje ـِى otpada uz tanvin.",
       "lemma": "مُفْتَر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُفْتَرٍۭ ۚ",
-      "translation_bh": "",
+      "translation_bh": "izmišljač",
       "translation_en": "(are) an inventor"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "افْتَرَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَفْتَرِى",
-      "translation_bh": "",
+      "translation_bh": "izmišlja",
       "translation_en": "they invent"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nKonjunktiv (mensub)",
       "lemma": "افْتَرَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِّتَفْتَرُوا۟",
-      "translation_bh": "",
+      "translation_bh": "da izmišljate",
       "translation_en": "so that you invent"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "افْتَرَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِتَفْتَرِىَ",
-      "translation_bh": "",
+      "translation_bh": "da izmisliš",
       "translation_en": "that you invent"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "فَرِيّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "فَرِيًّۭا",
-      "translation_bh": "",
+      "translation_bh": "nečuveno (nešto strašno)",
       "translation_en": "an amazing thing"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nJusiv (medžzum)\nUz لَا: „ne izmišljajte“.",
       "lemma": "افْتَرَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَفْتَرُوا۟",
-      "translation_bh": "",
+      "translation_bh": "izmišljajte",
       "translation_en": "invent"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "افْتَرَى",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "ٱفْتَرَىٰهُ",
-      "translation_bh": "",
+      "translation_bh": "izmislio ga je",
       "translation_en": "he (has) invented it"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "مُفْتَرًى",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُّفْتَرًۭى",
-      "translation_bh": "",
+      "translation_bh": "izmišljen",
       "translation_en": "invented"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "افْتَرَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱفْتَرَىٰهُ ۚ",
-      "translation_bh": "",
+      "translation_bh": "izmislio ga je",
       "translation_en": "He invented it"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nUpitni hemze أَ stopio se sa početnim hemzetom.",
       "lemma": "افْتَرَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَفْتَرَىٰ",
-      "translation_bh": "",
+      "translation_bh": "zar je izmislio",
       "translation_en": "Has he invented"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "مُفْتَرًى",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُّفْتَرًۭى ۚ",
-      "translation_bh": "",
+      "translation_bh": "izmišljen",
       "translation_en": "invented"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine ženskog roda („one“), imperfekt\nـنَ = nastavak za 3. lice množine ženskog roda („one“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يَفْتَرِي",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَفْتَرِينَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "ga izmišljaju (žene)",
       "translation_en": "they invent it"
     }
   ]

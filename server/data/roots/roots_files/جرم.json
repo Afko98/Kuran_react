@@ -1,206 +1,206 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: أَجْرَمَ („počiniti zločin, griješiti“) i مُجْرِم („grešnik, zločinac“).",
   "id": 166,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik.",
       "lemma": "يَجْرِمَ",
-      "translation_bh": ""
+      "translation_bh": "navesti (na grijeh)"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip IV oblika.",
       "lemma": "مُجْرِم",
-      "translation_bh": ""
+      "translation_bh": "grešnik; zločinac"
     },
     {
-      "description_bh": "",
+      "description_bh": "IV glagolski oblik (أَفْعَلَ).",
       "lemma": "أَجْرَمُ",
-      "translation_bh": ""
+      "translation_bh": "griješiti; počiniti zločin"
     },
     {
       "description_bh": "",
       "lemma": "جَرَم",
-      "translation_bh": ""
+      "translation_bh": "sumnja (لَا جَرَمَ: nema sumnje)"
     },
     {
-      "description_bh": "",
+      "description_bh": "Glagolska imenica IV oblika.",
       "lemma": "إِجْرام",
-      "translation_bh": ""
+      "translation_bh": "grijeh; zločin"
     }
   ],
   "root": "جرم",
-  "translation_bh": "",
+  "translation_bh": "grijeh; zločin",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـنَّ = nun potvrde („sigurno“, „nikako“)\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nUz لَا: zabrana.",
       "lemma": "يَجْرِمَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "يَجْرِمَنَّكُمْ",
-      "translation_bh": "",
+      "translation_bh": "neka vas (nikako) ne navede",
       "translation_en": "incite you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "مُجْرِم",
       "occurrences": 18,
       "part_of_speech": "N",
       "text": "ٱلْمُجْرِمِينَ",
-      "translation_bh": "",
+      "translation_bh": "grešnika; grešnike",
       "translation_en": "(of) the criminals"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِى = množina ـِينَ kojoj je ن otpao u genitivnoj vezi.\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nGenitiv\n6:123: „glavešine grešnika njegovih“.",
       "lemma": "مُجْرِم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُجْرِمِيهَا",
-      "translation_bh": "",
+      "translation_bh": "grešnika njegovih",
       "translation_en": "(of) its criminals"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَجْرَمُ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "أَجْرَمُوا۟",
-      "translation_bh": "",
+      "translation_bh": "počinili su zločin",
       "translation_en": "committed crimes"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "مُجْرِم",
       "occurrences": 6,
       "part_of_speech": "N",
       "text": "مُّجْرِمِينَ",
-      "translation_bh": "",
+      "translation_bh": "grešnici",
       "translation_en": "criminal"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "مُجْرِم",
       "occurrences": 13,
       "part_of_speech": "N",
       "text": "ٱلْمُجْرِمُونَ",
-      "translation_bh": "",
+      "translation_bh": "grešnici",
       "translation_en": "the criminals"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "مُجْرِم",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "مُجْرِمِينَ",
-      "translation_bh": "",
+      "translation_bh": "grešnici",
       "translation_en": "criminals"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَا جَرَمَ = „nema sumnje, doista“.",
       "lemma": "جَرَم",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "جَرَمَ",
-      "translation_bh": "",
+      "translation_bh": "sumnje",
       "translation_en": "doubt"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِى = zamjenica 1. lica jednine („moj“)\nNominativ",
       "lemma": "إِجْرام",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "إِجْرَامِى",
-      "translation_bh": "",
+      "translation_bh": "grijeh moj",
       "translation_en": "(is) my crime"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَجْرَمُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُجْرِمُونَ",
-      "translation_bh": "",
+      "translation_bh": "griješite",
       "translation_en": "crimes you commit"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "مُجْرِم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُجْرِمًۭا",
-      "translation_bh": "",
+      "translation_bh": "kao grešnik",
       "translation_en": "(as) a criminal"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "مُجْرِم",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "لِّلْمُجْرِمِينَ",
-      "translation_bh": "",
+      "translation_bh": "grešnicima",
       "translation_en": "for the criminals"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "مُجْرِم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْمُجْرِمِينَ ۗ",
-      "translation_bh": "",
+      "translation_bh": "grešnika; grešnike",
       "translation_en": "the criminals"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَجْرَمُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَجْرَمُوا۟ ۖ",
-      "translation_bh": "",
+      "translation_bh": "počinili su zločin",
       "translation_en": "committed crimes"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "أَجْرَمُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَجْرَمْنَا",
-      "translation_bh": "",
+      "translation_bh": "griješili smo",
       "translation_en": "sins we committed"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "مُجْرِم",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بِٱلْمُجْرِمِينَ",
-      "translation_bh": "",
+      "translation_bh": "s grešnicima",
       "translation_en": "with the criminals"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "مُجْرِم",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "مُّجْرِمُونَ",
-      "translation_bh": "",
+      "translation_bh": "grešnici",
       "translation_en": "criminals"
     },
     {
-      "description_bh": "",
+      "description_bh": "كَ = prijedlog „kao“, „poput“\nٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "مُجْرِم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كَٱلْمُجْرِمِينَ",
-      "translation_bh": "",
+      "translation_bh": "kao grešnike",
       "translation_en": "like the criminals"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "مُجْرِم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْمُجْرِمُ",
-      "translation_bh": "",
+      "translation_bh": "grešnik",
       "translation_en": "the criminal"
     }
   ]

@@ -1,155 +1,155 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: جَبَل („brdo, planina“; množina جِبَال) i جِبِلَّة / جِبِلّ („naraštaj, mnoštvo ljudi“).",
   "id": 238,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "Množina: جِبَال.",
       "lemma": "جَبَل",
-      "translation_bh": ""
+      "translation_bh": "brdo; planina"
     },
     {
       "description_bh": "",
       "lemma": "جِبِلَّة",
-      "translation_bh": ""
+      "translation_bh": "naraštaj; mnoštvo"
     }
   ],
   "root": "جبل",
-  "translation_bh": "",
+  "translation_bh": "planina; naraštaj",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "جَبَل",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "جَبَلٍۢ",
-      "translation_bh": "",
+      "translation_bh": "brdo",
       "translation_en": "hill"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "جَبَل",
       "occurrences": 6,
       "part_of_speech": "N",
       "text": "ٱلْجِبَالَ",
-      "translation_bh": "",
+      "translation_bh": "planine",
       "translation_en": "the mountains"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "جَبَل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْجَبَلِ",
-      "translation_bh": "",
+      "translation_bh": "brdo",
       "translation_en": "the mountain"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nGenitiv",
       "lemma": "جَبَل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لِلْجَبَلِ",
-      "translation_bh": "",
+      "translation_bh": "brdu",
       "translation_en": "to the mountain"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ\n7:171: brdo podignuto nad njima.",
       "lemma": "جَبَل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْجَبَلَ",
-      "translation_bh": "",
+      "translation_bh": "brdo",
       "translation_en": "the mountain"
     },
     {
-      "description_bh": "",
+      "description_bh": "كَ = prijedlog „kao“, „poput“\nٱلْ = određeni član\nGenitiv",
       "lemma": "جَبَل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كَٱلْجِبَالِ",
-      "translation_bh": "",
+      "translation_bh": "kao planine",
       "translation_en": "like mountains"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "جَبَل",
       "occurrences": 11,
       "part_of_speech": "N",
       "text": "ٱلْجِبَالُ",
-      "translation_bh": "",
+      "translation_bh": "planine",
       "translation_en": "the mountains"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "جَبَل",
       "occurrences": 7,
       "part_of_speech": "N",
       "text": "ٱلْجِبَالِ",
-      "translation_bh": "",
+      "translation_bh": "planina (planine)",
       "translation_en": "the mountains"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nNominativ",
       "lemma": "جَبَل",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "وَٱلْجِبَالُ",
-      "translation_bh": "",
+      "translation_bh": "i planine",
       "translation_en": "and the mountains"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\n24:43: oblaci poput planina.",
       "lemma": "جَبَل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "جِبَالٍۢ",
-      "translation_bh": "",
+      "translation_bh": "planina (gora)",
       "translation_en": "mountains"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nAkuzativ",
       "lemma": "جِبِلَّة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلْجِبِلَّةَ",
-      "translation_bh": "",
+      "translation_bh": "i naraštaje",
       "translation_en": "and the generations"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nGenitiv",
       "lemma": "جَبَل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلْجِبَالِ",
-      "translation_bh": "",
+      "translation_bh": "i planinama",
       "translation_en": "and the mountains"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَا = čestica dozivanja („o“)\nNominativ",
       "lemma": "جَبَل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "يَـٰجِبَالُ",
-      "translation_bh": "",
+      "translation_bh": "o planine",
       "translation_en": "O mountains"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "جِبِلَّة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "جِبِلًّۭا",
-      "translation_bh": "",
+      "translation_bh": "mnoštvo",
       "translation_en": "a multitude"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nAkuzativ",
       "lemma": "جَبَل",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَٱلْجِبَالَ",
-      "translation_bh": "",
+      "translation_bh": "i planine",
       "translation_en": "And the mountains"
     }
   ]

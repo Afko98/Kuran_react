@@ -1,332 +1,332 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: نَسِيَ („zaboraviti; zanemariti“), أَنسَىٰ („učiniti da neko zaboravi“) i نَسْي („zaboravljena stvar“).",
   "id": 215,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik.",
       "lemma": "نَسِيَ",
-      "translation_bh": ""
+      "translation_bh": "zaboraviti; zanemariti"
     },
     {
-      "description_bh": "",
+      "description_bh": "IV glagolski oblik (أَفْعَلَ).",
       "lemma": "أَنسَى",
-      "translation_bh": ""
+      "translation_bh": "učiniti da se zaboravi"
     },
     {
       "description_bh": "",
       "lemma": "نَسْي",
-      "translation_bh": ""
+      "translation_bh": "zaboravljena stvar"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasivni particip.",
       "lemma": "مَنسِيّ",
-      "translation_bh": ""
+      "translation_bh": "zaboravljen"
     },
     {
       "description_bh": "",
       "lemma": "نَسِيّ",
-      "translation_bh": ""
+      "translation_bh": "zaboravan"
     }
   ],
   "root": "نسي",
-  "translation_bh": "",
+  "translation_bh": "zaborav",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـَوْنَ = nastavak za 2. lice množine muškog roda („vi“) kod glagola sa slabim zadnjim slovom\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "نَسِيَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "وَتَنسَوْنَ",
-      "translation_bh": "",
+      "translation_bh": "a zaboravljate",
       "translation_en": "and you forget"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nJusiv (medžzum)\n2:106: „ili učinimo da se zaboravi“. Krajnje ى otpada u jusivu.",
       "lemma": "أَنسَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نُنسِهَا",
-      "translation_bh": "",
+      "translation_bh": "učinimo da se zaboravi",
       "translation_en": "[We] cause it to be forgotten"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـَوْا = nastavak za 2. lice množine muškog roda („vi“) kod glagola sa slabim zadnjim slovom\nJusiv (medžzum)\nUz لَا: „ne zaboravljajte“.",
       "lemma": "نَسِيَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَنسَوُا۟",
-      "translation_bh": "",
+      "translation_bh": "(ne) zaboravite",
       "translation_en": "forget"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)\n2:286: uz إِنْ: „ako zaboravimo“.",
       "lemma": "نَسِيَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَّسِينَآ",
-      "translation_bh": "",
+      "translation_bh": "zaboravimo",
       "translation_en": "we forget"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "نَسِيَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَنَسُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i zaboraviše",
       "translation_en": "and forgot"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "نَسِيَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَنَسُوا۟",
-      "translation_bh": "",
+      "translation_bh": "pa su zaboravili",
       "translation_en": "but they forgot"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "نَسِيَ",
       "occurrences": 7,
       "part_of_speech": "V",
       "text": "نَسُوا۟",
-      "translation_bh": "",
+      "translation_bh": "zaboravili su",
       "translation_en": "they forgot"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـنَّ = nun potvrde („sigurno“, „nikako“)\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\n6:68: uz إِمَّا: „ako te šejtan navede da zaboraviš“.",
       "lemma": "أَنسَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُنسِيَنَّكَ",
-      "translation_bh": "",
+      "translation_bh": "učini da zaboraviš",
       "translation_en": "causes you to forget"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)\n7:51: tj. ostavit ćemo ih bez milosti.",
       "lemma": "نَسِيَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَنسَىٰهُمْ",
-      "translation_bh": "",
+      "translation_bh": "zaboravit ćemo ih",
       "translation_en": "We forget them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُو = nastavak za 3. lice množine muškog roda („oni“); alif se izostavlja ispred zamjenice\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "نَسِيَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَسُوهُ",
-      "translation_bh": "",
+      "translation_bh": "zaboraviše ga",
       "translation_en": "had forgotten it"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n9:67: tj. ostavio ih je bez Svoje milosti.",
       "lemma": "نَسِيَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَنَسِيَهُمْ ۗ",
-      "translation_bh": "",
+      "translation_bh": "pa je On zaboravio njih",
       "translation_en": "so He has forgotten them"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَنسَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَأَنسَىٰهُ",
-      "translation_bh": "",
+      "translation_bh": "pa ga je naveo da zaboravi",
       "translation_en": "But made him forget"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتَ = nastavak za 2. lice jednine muškog roda („ti“), perfekt\nPerfekt (prošlo vrijeme)\n18:24: uz إِذَا: „kad zaboraviš“.",
       "lemma": "نَسِيَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَسِيتَ",
-      "translation_bh": "",
+      "translation_bh": "zaboraviš",
       "translation_en": "you forget"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "نَسِيَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "وَنَسِىَ",
-      "translation_bh": "",
+      "translation_bh": "i zaboravi",
       "translation_en": "and forgets"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَا = nastavak za 3. lice dvojine muškog roda („njih dvojica“)\nPerfekt (prošlo vrijeme)",
       "lemma": "نَسِيَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَسِيَا",
-      "translation_bh": "",
+      "translation_bh": "zaboraviše (njih dvojica)",
       "translation_en": "they forgot"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُ = nastavak za 1. lice jednine („ja“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "نَسِيَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "نَسِيتُ",
-      "translation_bh": "",
+      "translation_bh": "zaboravio sam",
       "translation_en": "[I] forgot"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنِى = zamjenica 1. lica jednine („mene“, „me“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n18:63: ribu (u arapskom muški rod).",
       "lemma": "أَنسَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَنسَىٰنِيهُ",
-      "translation_bh": "",
+      "translation_bh": "naveo me da je zaboravim",
       "translation_en": "made me forget it"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "نَسْي",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نَسْيًۭا",
-      "translation_bh": "",
+      "translation_bh": "zaboravljena stvar",
       "translation_en": "(in) oblivion"
     },
     {
-      "description_bh": "",
+      "description_bh": "مَـ = prefiks pasivnog participa (مَفْعُول)\nAkuzativ, neodređeno (tanvin)",
       "lemma": "مَنسِيّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَّنسِيًّۭا",
-      "translation_bh": "",
+      "translation_bh": "zaboravljena",
       "translation_en": "forgotten"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "نَسِيّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نَسِيًّۭا",
-      "translation_bh": "",
+      "translation_bh": "zaboravan",
       "translation_en": "forgetful"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "نَسِيَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَنسَى",
-      "translation_bh": "",
+      "translation_bh": "zaboravlja",
       "translation_en": "forgets"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "نَسِيَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "فَنَسِىَ",
-      "translation_bh": "",
+      "translation_bh": "pa je zaboravio",
       "translation_en": "but he forgot"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـتَ = nastavak za 2. lice jednine muškog roda („ti“), perfekt\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)\n20:126: znakove.",
       "lemma": "نَسِيَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَنَسِيتَهَا ۖ",
-      "translation_bh": "",
+      "translation_bh": "pa si ih zaboravio",
       "translation_en": "but you forgot them"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "نَسِيَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُنسَىٰ",
-      "translation_bh": "",
+      "translation_bh": "bit ćeš zaboravljen",
       "translation_en": "you will be forgotten"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَوْا = nastavak za 3. lice množine muškog roda („oni“) kod glagola sa slabim zadnjim slovom\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَنسَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَنسَوْكُمْ",
-      "translation_bh": "",
+      "translation_bh": "navedoše vas da zaboravite",
       "translation_en": "they made you forget"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nJusiv (medžzum)\nUz لَا: „ne zaboravi“. Krajnje ى otpada u jusivu.",
       "lemma": "نَسِيَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَنسَ",
-      "translation_bh": "",
+      "translation_bh": "(ne) zaboravi",
       "translation_en": "forget"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "نَسِيَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "نَسِيتُمْ",
-      "translation_bh": "",
+      "translation_bh": "zaboravili ste",
       "translation_en": "you forgot"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nPerfekt (prošlo vrijeme)\n32:14: tj. ostavili smo vas u patnji.",
       "lemma": "نَسِيَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَسِينَـٰكُمْ ۖ",
-      "translation_bh": "",
+      "translation_bh": "zaboravili smo vas",
       "translation_en": "have forgotten you"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "نَسِيَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَسِىَ",
-      "translation_bh": "",
+      "translation_bh": "zaboravi",
       "translation_en": "he forgets"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "نَسِيَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَنسَىٰكُمْ",
-      "translation_bh": "",
+      "translation_bh": "zaboravit ćemo vas",
       "translation_en": "We forget you"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُو = nastavak za 3. lice množine muškog roda („oni“); alif se izostavlja ispred zamjenice\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "نَسِيَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَنَسُوهُ ۚ",
-      "translation_bh": "",
+      "translation_bh": "a oni su to zaboravili",
       "translation_en": "while they forgot it"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n59:19: „pa je učinio da sami sebe zaborave“.",
       "lemma": "أَنسَى",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "فَأَنسَىٰهُمْ",
-      "translation_bh": "",
+      "translation_bh": "pa je učinio da zaborave",
       "translation_en": "so he made them forget"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)\n87:6: uz لَا: „pa nećeš zaboraviti“.",
       "lemma": "نَسِيَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَنسَىٰٓ",
-      "translation_bh": "",
+      "translation_bh": "(nećeš) zaboraviti",
       "translation_en": "you will forget"
     }
   ]

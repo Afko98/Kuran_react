@@ -1,205 +1,205 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: حَزِنَ („tugovati“), حَزَنَ („rastužiti“), حُزْن i حَزَن („tuga, žalost“).",
   "id": 229,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik (حَزِنَ = „tugovati“, حَزَنَ = „rastužiti“).",
       "lemma": "يَحْزُن",
-      "translation_bh": ""
+      "translation_bh": "tugovati; rastužiti"
     },
     {
       "description_bh": "",
       "lemma": "حَزَن",
-      "translation_bh": ""
+      "translation_bh": "tuga; žalost"
     },
     {
       "description_bh": "",
       "lemma": "حُزْن",
-      "translation_bh": ""
+      "translation_bh": "tuga"
     }
   ],
   "root": "حزن",
-  "translation_bh": "",
+  "translation_bh": "tuga; žalost",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)\nUz لَا: „neće tugovati“.",
       "lemma": "يَحْزُن",
       "occurrences": 13,
       "part_of_speech": "V",
       "text": "يَحْزَنُونَ",
-      "translation_bh": "",
+      "translation_bh": "tugovat će",
       "translation_en": "will grieve"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nJusiv (medžzum)\nUz لَا: „ne tugujte“.",
       "lemma": "يَحْزُن",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "تَحْزَنُوا۟",
-      "translation_bh": "",
+      "translation_bh": "(ne) tugujte",
       "translation_en": "grieve"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nJusiv (medžzum)\nUz لَا.",
       "lemma": "يَحْزُن",
       "occurrences": 5,
       "part_of_speech": "V",
       "text": "يَحْزُنكَ",
-      "translation_bh": "",
+      "translation_bh": "(neka te ne) rastuži",
       "translation_en": "grieve you"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يَحْزُن",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَيَحْزُنُكَ",
-      "translation_bh": "",
+      "translation_bh": "zaista te žalosti",
       "translation_en": "grieves you"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)\nUz لَا: „nećete tugovati“.",
       "lemma": "يَحْزُن",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "تَحْزَنُونَ",
-      "translation_bh": "",
+      "translation_bh": "tugovat ćete",
       "translation_en": "will grieve"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nJusiv (medžzum)\nUz لَا: „ne tuguj“.",
       "lemma": "يَحْزُن",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "تَحْزَنْ",
-      "translation_bh": "",
+      "translation_bh": "(ne) tuguj",
       "translation_en": "grieve"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "حَزَن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "حَزَنًا",
-      "translation_bh": "",
+      "translation_bh": "od tuge",
       "translation_en": "(of) sorrow"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـنِى = zamjenica 1. lica jednine („mene“, „me“)\nImperfekt (sadašnje / buduće vrijeme)\n12:13: Jakub sinovima.",
       "lemma": "يَحْزُن",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَيَحْزُنُنِىٓ",
-      "translation_bh": "",
+      "translation_bh": "zaista me rastužuje",
       "translation_en": "it surely saddens me"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "حُزْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْحُزْنِ",
-      "translation_bh": "",
+      "translation_bh": "tuge",
       "translation_en": "the grief"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـِى = zamjenica 1. lica jednine („moj“)\nAkuzativ",
       "lemma": "حُزْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَحُزْنِىٓ",
-      "translation_bh": "",
+      "translation_bh": "i tugu svoju",
       "translation_en": "and my grief"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine ženskog roda („ti“), imperfekt\nـِى = nastavak za 2. lice jednine ženskog roda („ti“); ن otpada (jusiv)\nJusiv (medžzum)\nUz لَا: obraćanje Merjemi (19:24) i Musaovoj majci (28:7).",
       "lemma": "يَحْزُن",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَحْزَنِى",
-      "translation_bh": "",
+      "translation_bh": "(ne) tuguj (ž.)",
       "translation_en": "grieve"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nKonjunktiv (mensub)\nUz لَا: „da ne tuguje“ (majka).",
       "lemma": "يَحْزُن",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَحْزَنَ ۚ",
-      "translation_bh": "",
+      "translation_bh": "da (ne) tuguje",
       "translation_en": "she grieves"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)\nUz لَا: „neće ih rastužiti“.",
       "lemma": "يَحْزُن",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَحْزُنُهُمُ",
-      "translation_bh": "",
+      "translation_bh": "rastužit će ih",
       "translation_en": "will grieve them"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine ženskog roda („ti“), imperfekt\nـِى = nastavak za 2. lice jednine ženskog roda („ti“); ن otpada (jusiv)\nJusiv (medžzum)\nUz لَا: obraćanje Merjemi (19:24) i Musaovoj majci (28:7).",
       "lemma": "يَحْزُن",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَحْزَنِىٓ ۖ",
-      "translation_bh": "",
+      "translation_bh": "(ne) tuguj (ž.)",
       "translation_en": "grieve"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ, neodređeno (tanvin)\n28:8: da im bude neprijatelj i tuga.",
       "lemma": "حَزَن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَحَزَنًا ۗ",
-      "translation_bh": "",
+      "translation_bh": "i tugu",
       "translation_en": "and a grief"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nKonjunktiv (mensub)\nUz لَا: „da ne tuguje“ (majka).",
       "lemma": "يَحْزُن",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَحْزَنَ",
-      "translation_bh": "",
+      "translation_bh": "da (ne) tuguje",
       "translation_en": "she may grieve"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nJusiv (medžzum)\nUz لَا: „ne tuguj“.",
       "lemma": "يَحْزُن",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَحْزَنْ ۖ",
-      "translation_bh": "",
+      "translation_bh": "(ne) tuguj",
       "translation_en": "grieve"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine ženskog roda („one“), imperfekt\nـنَ = nastavak za 3. lice množine ženskog roda („one“)\nKonjunktiv (mensub)\n33:51: Poslanikove žene.",
       "lemma": "يَحْزُن",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَحْزَنَّ",
-      "translation_bh": "",
+      "translation_bh": "(da ne) tuguju (ž.)",
       "translation_en": "they grieve"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "حَزَن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْحَزَنَ ۖ",
-      "translation_bh": "",
+      "translation_bh": "tugu",
       "translation_en": "the sorrow"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "يَحْزُن",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِيَحْزُنَ",
-      "translation_bh": "",
+      "translation_bh": "da rastuži",
       "translation_en": "that he may grieve"
     }
   ]

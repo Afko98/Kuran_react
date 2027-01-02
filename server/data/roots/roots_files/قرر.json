@@ -1,302 +1,302 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: ٱسْتَقَرَّ („ostati, smiriti se“), قَرَار („postojano mjesto“), أَقَرَّ („potvrditi“), قُرَّة („radost, smiraj oka“) i قَوَارِير („staklo“).",
   "id": 246,
   "lemmas": [
     {
       "description_bh": "",
       "lemma": "مُسْتَقَرّ",
-      "translation_bh": ""
+      "translation_bh": "boravište; mjesto smiraja"
     },
     {
-      "description_bh": "",
+      "description_bh": "IV glagolski oblik (أَفْعَلَ).",
       "lemma": "أَقْرَرْ",
-      "translation_bh": ""
+      "translation_bh": "potvrditi; priznati; smjestiti"
     },
     {
-      "description_bh": "",
+      "description_bh": "X glagolski oblik (ٱسْتَفْعَلَ).",
       "lemma": "اسْتَقَرَّ",
-      "translation_bh": ""
+      "translation_bh": "ostati na mjestu"
     },
     {
       "description_bh": "",
       "lemma": "قَرار",
-      "translation_bh": ""
+      "translation_bh": "postojano boravište; čvrstoća"
     },
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik.",
       "lemma": "تَقَرَّ",
-      "translation_bh": ""
+      "translation_bh": "smiriti se; ostati"
     },
     {
-      "description_bh": "",
+      "description_bh": "قُرَّة عَيْن = „radost oka“.",
       "lemma": "قُرَّة",
-      "translation_bh": ""
+      "translation_bh": "radost (očiju)"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip X oblika.",
       "lemma": "مُسْتَقِرّ",
-      "translation_bh": ""
+      "translation_bh": "smješten; postojan"
     },
     {
       "description_bh": "",
       "lemma": "قَوارِيرا",
-      "translation_bh": ""
+      "translation_bh": "staklo; stakleni sudovi"
     }
   ],
   "root": "قرر",
-  "translation_bh": "",
+  "translation_bh": "boraviti; smiriti se; potvrditi",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\n6:67: „svaka vijest ima svoje vrijeme“.",
       "lemma": "مُسْتَقَرّ",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "مُسْتَقَرٌّۭ",
-      "translation_bh": "",
+      "translation_bh": "boravište",
       "translation_en": "(is) a dwelling place"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "أَقْرَرْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَقْرَرْتُمْ",
-      "translation_bh": "",
+      "translation_bh": "potvrdili ste",
       "translation_en": "you ratified"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "أَقْرَرْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ءَأَقْرَرْتُمْ",
-      "translation_bh": "",
+      "translation_bh": "jeste li potvrdili",
       "translation_en": "Do you affirm"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "أَقْرَرْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَقْرَرْنَا ۚ",
-      "translation_bh": "",
+      "translation_bh": "potvrđujemo (potvrdili smo)",
       "translation_en": "We affirm"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\n6:67: „svaka vijest ima svoje vrijeme“.",
       "lemma": "مُسْتَقَرّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُّسْتَقَرٌّۭ ۚ",
-      "translation_bh": "",
+      "translation_bh": "boravište",
       "translation_en": "(is) a fixed time"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nNominativ, neodređeno (tanvin)",
       "lemma": "مُسْتَقَرّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "فَمُسْتَقَرٌّۭ",
-      "translation_bh": "",
+      "translation_bh": "pa boravište",
       "translation_en": "so (there is) a place of dwelling"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n7:143: uz إِنِ: „ako ostane“.",
       "lemma": "اسْتَقَرَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱسْتَقَرَّ",
-      "translation_bh": "",
+      "translation_bh": "ostane na mjestu",
       "translation_en": "it remains"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nAkuzativ\n11:6: životinje (u arapskom ـهَا).",
       "lemma": "مُسْتَقَرّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُسْتَقَرَّهَا",
-      "translation_bh": "",
+      "translation_bh": "boravište njegovo",
       "translation_en": "its dwelling place"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\n23:13: فِى قَرَارٍ مَّكِينٍ = „na sigurnom mjestu“.",
       "lemma": "قَرار",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "قَرَارٍۢ",
-      "translation_bh": "",
+      "translation_bh": "postojanosti; mjestu",
       "translation_en": "stability"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "قَرار",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْقَرَارُ",
-      "translation_bh": "",
+      "translation_bh": "boravište",
       "translation_en": "place to settle"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـِى = nastavak za 2. lice jednine ženskog roda („ti“)\nImperativ (zapovijed), 2. lice jednine ženskog roda („ti“)\n19:26: obraćanje Merjemi; وَقَرِّى عَيْنًا = „i budi vesela“.",
       "lemma": "تَقَرَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَقَرِّى",
-      "translation_bh": "",
+      "translation_bh": "i smiri (oko)",
       "translation_en": "and cool"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "تَقَرَّ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "تَقَرَّ",
-      "translation_bh": "",
+      "translation_bh": "se smiri (razveseli)",
       "translation_en": "may be cooled"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَقْرَرْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَنُقِرُّ",
-      "translation_bh": "",
+      "translation_bh": "i smještamo (zadržavamo)",
       "translation_en": "And We cause to remain"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "مُسْتَقَرّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُّسْتَقَرًّۭا",
-      "translation_bh": "",
+      "translation_bh": "boravište",
       "translation_en": "abode"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "مُسْتَقَرّ",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "مُسْتَقَرًّۭا",
-      "translation_bh": "",
+      "translation_bh": "boravište",
       "translation_en": "abode"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ",
       "lemma": "قُرَّة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قُرَّةَ",
-      "translation_bh": "",
+      "translation_bh": "radost (očiju)",
       "translation_en": "comfort"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "مُسْتَقِرّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُسْتَقِرًّا",
-      "translation_bh": "",
+      "translation_bh": "smješten (pred njim)",
       "translation_en": "placed"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv\nDiptot: u genitivu ima fethu.",
       "lemma": "قَوارِيرا",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَوَارِيرَ ۗ",
-      "translation_bh": "",
+      "translation_bh": "stakla",
       "translation_en": "glass"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "قَرار",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "قَرَارًۭا",
-      "translation_bh": "",
+      "translation_bh": "boravištem",
       "translation_en": "a firm abode"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ\nU mushafu pisano otvorenim ت.",
       "lemma": "قُرَّة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قُرَّتُ",
-      "translation_bh": "",
+      "translation_bh": "radost",
       "translation_en": "A comfort"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv",
       "lemma": "قُرَّة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قُرَّةِ",
-      "translation_bh": "",
+      "translation_bh": "radosti (očiju)",
       "translation_en": "(the) comfort"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَ = nastavak za 2. lice množine ženskog roda („vi“)\nImperativ (zapovijed)\n33:33: Poslanikove žene.",
       "lemma": "تَقَرَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَقَرْنَ",
-      "translation_bh": "",
+      "translation_bh": "i boravite (ž.)",
       "translation_en": "And stay"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nGenitiv, neodređeno (tanvin)",
       "lemma": "مُسْتَقَرّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لِمُسْتَقَرٍّۢ",
-      "translation_bh": "",
+      "translation_bh": "ka svom boravištu (roku)",
       "translation_en": "to a term appointed"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "قَرار",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْقَرَارِ",
-      "translation_bh": "",
+      "translation_bh": "(trajnog) boravišta",
       "translation_en": "(of) settlement"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "مُسْتَقِرّ",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "مُّسْتَقِرٌّۭ",
-      "translation_bh": "",
+      "translation_bh": "ima svoj kraj (utvrđen)",
       "translation_en": "(will be a) settlement"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "مُسْتَقَرّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْمُسْتَقَرُّ",
-      "translation_bh": "",
+      "translation_bh": "konačno boravište",
       "translation_en": "(is) the place of rest"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ\n76:15-16: kristalne, od srebra.",
       "lemma": "قَوارِيرا",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَوَارِيرَا۠",
-      "translation_bh": "",
+      "translation_bh": "staklene (čaše)",
       "translation_en": "(of) crystal"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ\n76:15-16: kristalne, od srebra.",
       "lemma": "قَوارِيرا",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَوَارِيرَا۟",
-      "translation_bh": "",
+      "translation_bh": "staklene (čaše)",
       "translation_en": "Crystal-clear"
     }
   ]

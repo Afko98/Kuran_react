@@ -92,7 +92,7 @@
       "translation_en": "We have given you"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nJusiv (medžzum)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُو = nastavak za 3. lice množine muškog roda („oni“); alif se izostavlja ispred zamjenice\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nJusiv (medžzum)",
       "lemma": "أَتَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -236,7 +236,7 @@
       "translation_en": "We gave them"
     },
     {
-      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPasiv, perfekt (prošlo vrijeme)",
+      "description_bh": "ـُو = nastavak za 3. lice množine muškog roda („oni“); alif se izostavlja ispred zamjenice\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "آتَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -254,7 +254,7 @@
       "translation_en": "(has) come to you"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nـهُنَّ = zamjenica 3. lica množine ženskog roda („njih“, „njihov“)\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nـهُنَّ = zamjenica 3. lica množine ženskog roda („njih“, „njihov“)\nImperativ (zapovijed)",
       "lemma": "أَتَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -263,7 +263,7 @@
       "translation_en": "then come to them"
     },
     {
-      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nـهُنَّ = zamjenica 3. lica množine ženskog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)\nSlovo و dodaje se između ـتُمْ i zamjenice.",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt; ispred zamjenice glasi ـتُمُو\nـهُنَّ = zamjenica 3. lica množine ženskog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)\nSlovo و dodaje se između ـتُمْ i zamjenice.",
       "lemma": "آتَى",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -362,7 +362,7 @@
       "translation_en": "so it yielded"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)",
+      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)",
       "lemma": "آتَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -371,7 +371,7 @@
       "translation_en": "and give it"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـَوْا = nastavak za 3. lice množine muškog roda („oni“) kod glagola sa slabim zadnjim slovom (u spajanju sa sljedećom riječju čita se ـَوُا)\nPerfekt (prošlo vrijeme)",
       "lemma": "آتَى",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -434,7 +434,7 @@
       "translation_en": "I (have) given you"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nJusiv (medžzum)",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُو = nastavak za 3. lice množine muškog roda („oni“); alif se izostavlja ispred zamjenice\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nJusiv (medžzum)",
       "lemma": "أَتَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -533,7 +533,7 @@
       "translation_en": "and you have given"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nـهُنَّ = zamjenica 3. lica množine ženskog roda („njih“, „njihov“)\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nـهُنَّ = zamjenica 3. lica množine ženskog roda („njih“, „njihov“)\nImperativ (zapovijed)",
       "lemma": "آتَى",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -542,7 +542,7 @@
       "translation_en": "so you give them"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nـهُنَّ = zamjenica 3. lica množine ženskog roda („njih“, „njihov“)\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nـهُنَّ = zamjenica 3. lica množine ženskog roda („njih“, „njihov“)\nImperativ (zapovijed)",
       "lemma": "آتَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -560,7 +560,7 @@
       "translation_en": "they commit"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperativ (zapovijed)",
       "lemma": "آتَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -704,7 +704,7 @@
       "translation_en": "and He gave you"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nJusiv (medžzum)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُو = nastavak za 3. lice množine muškog roda („oni“); alif se izostavlja ispred zamjenice\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nJusiv (medžzum)",
       "lemma": "أَتَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -713,7 +713,7 @@
       "translation_en": "come to you"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPasiv, jusiv (medžzum)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـَوْ = nastavak za 2. lice množine muškog roda („vi“) kod glagola sa slabim zadnjim slovom; alif se izostavlja ispred zamjenice\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPasiv, jusiv (medžzum)",
       "lemma": "آتَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -965,7 +965,7 @@
       "translation_en": "comes to them"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nJusiv (medžzum)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُو = nastavak za 3. lice množine muškog roda („oni“); alif se izostavlja ispred zamjenice\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nJusiv (medžzum)",
       "lemma": "أَتَى",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -992,7 +992,7 @@
       "translation_en": "you bring us"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـَوْا = nastavak za 3. lice množine muškog roda („oni“) kod glagola sa slabim zadnjim slovom\nPerfekt (prošlo vrijeme)",
       "lemma": "أَتَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1145,7 +1145,7 @@
       "translation_en": "He gave them"
     },
     {
-      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـَوْ = nastavak za 3. lice množine muškog roda („oni“) kod glagola sa slabim zadnjim slovom; alif se izostavlja ispred zamjenice\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَتَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1172,7 +1172,7 @@
       "translation_en": "comes (to) it"
     },
     {
-      "description_bh": "ـُوا = nastavak za 2. lice množine muškog roda („vi“)\nـنِى = zamjenica 1. lica jednine („mene“, „me“)\nImperativ (zapovijed)",
+      "description_bh": "ـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nـنِى = zamjenica 1. lica jednine („mene“, „me“)\nImperativ (zapovijed)",
       "lemma": "أَتَى",
       "occurrences": 5,
       "part_of_speech": "V",
@@ -1253,7 +1253,7 @@
       "translation_en": "[it] comes to both of you"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nـنِى = zamjenica 1. lica jednine („mene“, „me“)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nـنِى = zamjenica 1. lica jednine („mene“, „me“)",
       "lemma": "أَتَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1280,7 +1280,7 @@
       "translation_en": "that surely you will bring him to me"
     },
     {
-      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـَوْ = nastavak za 3. lice množine muškog roda („oni“) kod glagola sa slabim zadnjim slovom; alif se izostavlja ispred zamjenice\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "آتَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1298,7 +1298,7 @@
       "translation_en": "will bring them to me"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nـنِى = zamjenica 1. lica jednine („mene“, „me“)\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nـنِى = zamjenica 1. lica jednine („mene“, „me“)\nImperativ (zapovijed)",
       "lemma": "أَتَى",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -1334,7 +1334,7 @@
       "translation_en": "come"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nـنَا = zamjenica 1. lica množine („nas“, „naš“)\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nـنَا = zamjenica 1. lica množine („nas“, „naš“)\nImperativ (zapovijed)",
       "lemma": "أَتَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1568,7 +1568,7 @@
       "translation_en": "they came"
     },
     {
-      "description_bh": "ـُوا = nastavak za 2. lice množine muškog roda („vi“)\nـنِى = zamjenica 1. lica jednine („mene“, „me“)\nImperativ (zapovijed)",
+      "description_bh": "ـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nـنِى = zamjenica 1. lica jednine („mene“, „me“)\nImperativ (zapovijed)",
       "lemma": "آتَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1577,7 +1577,7 @@
       "translation_en": "Bring me"
     },
     {
-      "description_bh": "ـُوا = nastavak za 2. lice množine muškog roda („vi“)\nـنِى = zamjenica 1. lica jednine („mene“, „me“)\nImperativ (zapovijed)",
+      "description_bh": "ـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nـنِى = zamjenica 1. lica jednine („mene“, „me“)\nImperativ (zapovijed)",
       "lemma": "آتَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1856,7 +1856,7 @@
       "translation_en": "they give"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperativ (zapovijed)",
       "lemma": "آتَى",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -1901,7 +1901,7 @@
       "translation_en": "they come to you"
     },
     {
-      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـَوْا = nastavak za 3. lice množine muškog roda („oni“) kod glagola sa slabim zadnjim slovom\nPerfekt (prošlo vrijeme)",
       "lemma": "أَتَى",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -2018,7 +2018,7 @@
       "translation_en": "will bring me"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nـنِى = zamjenica 1. lica jednine („mene“, „me“)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُو = nastavak za 3. lice množine muškog roda („oni“); alif se izostavlja ispred zamjenice\nـنِى = zamjenica 1. lica jednine („mene“, „me“)",
       "lemma": "أَتَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -2036,7 +2036,7 @@
       "translation_en": "will bring it to you"
     },
     {
-      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـَوْ = nastavak za 3. lice množine muškog roda („oni“) kod glagola sa slabim zadnjim slovom; alif se izostavlja ispred zamjenice\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَتَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -2054,7 +2054,7 @@
       "translation_en": "(had) come to them"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nPasiv",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـَوْنَ = nastavak za 3. lice množine muškog roda („oni“) kod glagola sa slabim zadnjim slovom\nPasiv",
       "lemma": "آتَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -2135,7 +2135,7 @@
       "translation_en": "surely We (would) have given"
     },
     {
-      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـَوْ = nastavak za 3. lice množine muškog roda („oni“) kod glagola sa slabim zadnjim slovom; alif se izostavlja ispred zamjenice\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "آتَى",
       "occurrences": 1,
       "part_of_speech": "V",

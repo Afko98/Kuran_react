@@ -1,501 +1,501 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: سَكَنَ („stanovati; smiriti se“), سَكِينَة („smirenost“), مَسْكَن („stan“) i مِسْكِين („siromah“).",
   "id": 158,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik.",
       "lemma": "سَكَنَ",
-      "translation_bh": ""
+      "translation_bh": "stanovati; smiriti se"
     },
     {
       "description_bh": "",
       "lemma": "مَسْكَنَة",
-      "translation_bh": ""
+      "translation_bh": "bijeda; neimaština"
     },
     {
-      "description_bh": "",
+      "description_bh": "Množina: مَسَاكِين.",
       "lemma": "مِسْكِين",
-      "translation_bh": ""
+      "translation_bh": "siromah"
     },
     {
       "description_bh": "",
       "lemma": "سَكِينَة",
-      "translation_bh": ""
+      "translation_bh": "smirenost; spokoj"
     },
     {
       "description_bh": "",
       "lemma": "سَكَن",
-      "translation_bh": ""
+      "translation_bh": "smiraj; počinak"
     },
     {
-      "description_bh": "",
+      "description_bh": "Množina: مَسَاكِن.",
       "lemma": "مَسْكَن",
-      "translation_bh": ""
+      "translation_bh": "stan; prebivalište"
     },
     {
       "description_bh": "",
       "lemma": "سِكِّين",
-      "translation_bh": ""
+      "translation_bh": "nož"
     },
     {
-      "description_bh": "",
+      "description_bh": "IV glagolski oblik (أَفْعَلَ).",
       "lemma": "أَسْكَن",
-      "translation_bh": ""
+      "translation_bh": "nastaniti; zadržati"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasivni particip, ženski rod.",
       "lemma": "مَسْكُونَة",
-      "translation_bh": ""
+      "translation_bh": "nastanjena"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip.",
       "lemma": "ساكِن",
-      "translation_bh": ""
+      "translation_bh": "nepomičan"
     }
   ],
   "root": "سكن",
-  "translation_bh": "",
+  "translation_bh": "stanovati; smiriti se",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "Imperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "سَكَنَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "ٱسْكُنْ",
-      "translation_bh": "",
+      "translation_bh": "stanuj! (nastani se)",
       "translation_en": "Dwell"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nNominativ",
       "lemma": "مَسْكَنَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلْمَسْكَنَةُ",
-      "translation_bh": "",
+      "translation_bh": "i bijeda",
       "translation_en": "and the misery"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nGenitiv",
       "lemma": "مِسْكِين",
       "occurrences": 6,
       "part_of_speech": "N",
       "text": "وَٱلْمَسَـٰكِينِ",
-      "translation_bh": "",
+      "translation_bh": "i siromasima",
       "translation_en": "and the needy"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nAkuzativ\nAkuzativ: objekt glagola „dati“.",
       "lemma": "مِسْكِين",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَٱلْمَسَـٰكِينَ",
-      "translation_bh": "",
+      "translation_bh": "i siromasima",
       "translation_en": "and the needy"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "مِسْكِين",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مِسْكِينٍۢ ۖ",
-      "translation_bh": "",
+      "translation_bh": "siromaha",
       "translation_en": "a poor"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "سَكِينَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "سَكِينَةٌۭ",
-      "translation_bh": "",
+      "translation_bh": "smirenost",
       "translation_en": "(is) tranquility"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "مَسْكَنَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْمَسْكَنَةُ ۚ",
-      "translation_bh": "",
+      "translation_bh": "bijeda",
       "translation_en": "the poverty"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nNominativ",
       "lemma": "مِسْكِين",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلْمَسَـٰكِينُ",
-      "translation_bh": "",
+      "translation_bh": "i siromasi",
       "translation_en": "and the poor"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv\nDiptot: u genitivu ima fethu (5:89: „deset siromaha“).",
       "lemma": "مِسْكِين",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "مَسَـٰكِينَ",
-      "translation_bh": "",
+      "translation_bh": "siromaha",
       "translation_en": "needy people"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n6:13: „sve što boravi u noći i danu“.",
       "lemma": "سَكَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "سَكَنَ",
-      "translation_bh": "",
+      "translation_bh": "miruje (boravi)",
       "translation_en": "dwells"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "سَكَن",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "سَكَنًۭا",
-      "translation_bh": "",
+      "translation_bh": "za počinak (smiraj)",
       "translation_en": "(for) rest"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "سَكَنَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "ٱسْكُنُوا۟",
-      "translation_bh": "",
+      "translation_bh": "nastanite se!",
       "translation_en": "Live"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "سَكَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِيَسْكُنَ",
-      "translation_bh": "",
+      "translation_bh": "da bi se smirio",
       "translation_en": "that he might live"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nNominativ",
       "lemma": "مَسْكَن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَمَسَـٰكِنُ",
-      "translation_bh": "",
+      "translation_bh": "i stanovi",
       "translation_en": "and the dwellings"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nAkuzativ",
       "lemma": "سَكِينَة",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "سَكِينَتَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "smirenost Svoju",
       "translation_en": "His tranquility"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ",
       "lemma": "مَسْكَن",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَمَسَـٰكِنَ",
-      "translation_bh": "",
+      "translation_bh": "i stanove",
       "translation_en": "and dwellings"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "سَكَن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "سَكَنٌۭ",
-      "translation_bh": "",
+      "translation_bh": "smiraj (spokoj)",
       "translation_en": "(are a) reassurance"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nKonjunktiv (mensub)",
       "lemma": "سَكَنَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "لِتَسْكُنُوا۟",
-      "translation_bh": "",
+      "translation_bh": "da biste se smirili (počinuli)",
       "translation_en": "that you may rest"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "سِكِّين",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "سِكِّينًۭا",
-      "translation_bh": "",
+      "translation_bh": "nož",
       "translation_en": "a knife"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nلَ = čestica potvrde („zaista“, „sigurno“)\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـنَّ = nun potvrde („sigurno“, „nikako“)\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)",
       "lemma": "أَسْكَن",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَلَنُسْكِنَنَّكُمُ",
-      "translation_bh": "",
+      "translation_bh": "i sigurno ćemo vas nastaniti",
       "translation_en": "And surely We will make you dwell"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُ = nastavak za 1. lice jednine („ja“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "أَسْكَن",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَسْكَنتُ",
-      "translation_bh": "",
+      "translation_bh": "nastanio sam",
       "translation_en": "[I] have settled"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "سَكَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَسَكَنتُمْ",
-      "translation_bh": "",
+      "translation_bh": "i stanovali ste",
       "translation_en": "And you dwelt"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv",
       "lemma": "مَسْكَن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَسَـٰكِنِ",
-      "translation_bh": "",
+      "translation_bh": "stanovima",
       "translation_en": "the dwellings"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nAkuzativ\nAkuzativ: objekt glagola „dati“.",
       "lemma": "مِسْكِين",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَٱلْمِسْكِينَ",
-      "translation_bh": "",
+      "translation_bh": "i siromaha",
       "translation_en": "and the needy"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nGenitiv\nDiptot: u genitivu ima fethu.",
       "lemma": "مِسْكِين",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لِمَسَـٰكِينَ",
-      "translation_bh": "",
+      "translation_bh": "siromasima",
       "translation_en": "of (the) poor people"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "مَسْكَن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَسَـٰكِنِهِمْ ۗ",
-      "translation_bh": "",
+      "translation_bh": "stanovima njihovim",
       "translation_en": "their dwellings"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nGenitiv",
       "lemma": "مَسْكَن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَمَسَـٰكِنِكُمْ",
-      "translation_bh": "",
+      "translation_bh": "i domovima vašim",
       "translation_en": "and to your homes"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)\n23:18: kišnicu zadržavamo u zemlji.",
       "lemma": "أَسْكَن",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَأَسْكَنَّـٰهُ",
-      "translation_bh": "",
+      "translation_bh": "pa je zadržavamo (u zemlji)",
       "translation_en": "then We cause it to settle"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\n24:29: غَيْرَ مَسْكُونَةٍ = „nenastanjene“.",
       "lemma": "مَسْكُونَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَسْكُونَةٍۢ",
-      "translation_bh": "",
+      "translation_bh": "nastanjene",
       "translation_en": "inhabited"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "ساكِن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "سَاكِنًۭا",
-      "translation_bh": "",
+      "translation_bh": "nepomičnom",
       "translation_en": "stationary"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nAkuzativ",
       "lemma": "مَسْكَن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَسَـٰكِنَكُمْ",
-      "translation_bh": "",
+      "translation_bh": "stanove svoje",
       "translation_en": "your dwellings"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nKonjunktiv (mensub)",
       "lemma": "سَكَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِيَسْكُنُوا۟",
-      "translation_bh": "",
+      "translation_bh": "da bi počivali",
       "translation_en": "that they may rest"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nNominativ",
       "lemma": "مَسْكَن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَسَـٰكِنُهُمْ",
-      "translation_bh": "",
+      "translation_bh": "stanovi njihovi",
       "translation_en": "(are) their dwellings"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nPasiv, jusiv (medžzum)\nUz لَمْ: „nisu bili nastanjeni“.",
       "lemma": "سَكَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُسْكَن",
-      "translation_bh": "",
+      "translation_bh": "bili nastanjeni",
       "translation_en": "have been inhabited"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "سَكَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَسْكُنُونَ",
-      "translation_bh": "",
+      "translation_bh": "počivate",
       "translation_en": "(for) you (to) rest"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "مَسْكَن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَّسَـٰكِنِهِمْ ۖ",
-      "translation_bh": "",
+      "translation_bh": "stanovima njihovim",
       "translation_en": "their dwellings"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nKonjunktiv (mensub)",
       "lemma": "سَكَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِّتَسْكُنُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "da biste se smirili (počinuli)",
       "translation_en": "that you may find tranquility"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "مَسْكَن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَسَـٰكِنِهِمْ ۚ",
-      "translation_bh": "",
+      "translation_bh": "stanovima njihovim",
       "translation_en": "their dwellings"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "مَسْكَن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَسْكَنِهِمْ",
-      "translation_bh": "",
+      "translation_bh": "naselju njihovom",
       "translation_en": "their dwelling place"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nJusiv (medžzum)\n42:33: „ako hoće, umiri vjetar“.",
       "lemma": "أَسْكَن",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُسْكِنِ",
-      "translation_bh": "",
+      "translation_bh": "umiri (zaustavi)",
       "translation_en": "He can cause the wind to become still"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nNominativ",
       "lemma": "مَسْكَن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَسَـٰكِنُهُمْ ۚ",
-      "translation_bh": "",
+      "translation_bh": "stanovi njihovi",
       "translation_en": "their dwellings"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "سَكِينَة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلسَّكِينَةَ",
-      "translation_bh": "",
+      "translation_bh": "smirenost",
       "translation_en": "[the] tranquility"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "مِسْكِين",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مِسْكِينًۭا ۚ",
-      "translation_bh": "",
+      "translation_bh": "siromaha",
       "translation_en": "needy one(s)"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nـهُنَّ = zamjenica 3. lica množine ženskog roda („njih“, „njihov“)\nImperativ (zapovijed)",
       "lemma": "أَسْكَن",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَسْكِنُوهُنَّ",
-      "translation_bh": "",
+      "translation_bh": "nastanite ih",
       "translation_en": "Lodge them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)\n65:6: „gdje i vi stanujete“.",
       "lemma": "سَكَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "سَكَنتُم",
-      "translation_bh": "",
+      "translation_bh": "stanujete",
       "translation_en": "you dwell"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "مِسْكِين",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مِّسْكِينٌۭ",
-      "translation_bh": "",
+      "translation_bh": "siromah",
       "translation_en": "any poor person"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "مِسْكِين",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "ٱلْمِسْكِينِ",
-      "translation_bh": "",
+      "translation_bh": "siromaha",
       "translation_en": "(of) the poor"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "مِسْكِين",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْمِسْكِينَ",
-      "translation_bh": "",
+      "translation_bh": "siromaha",
       "translation_en": "the poor"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "مِسْكِين",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "مِسْكِينًۭا",
-      "translation_bh": "",
+      "translation_bh": "siromaha",
       "translation_en": "(to the) needy"
     }
   ]

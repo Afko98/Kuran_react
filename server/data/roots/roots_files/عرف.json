@@ -1,442 +1,442 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: عَرَفَ („prepoznati, znati“), مَعْرُوف („ono što je poznato kao dobro“), ٱعْتَرَفَ („priznati“) i تَعَارَفَ („upoznati se“).",
   "id": 153,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik.",
       "lemma": "عَرَفَ",
-      "translation_bh": ""
+      "translation_bh": "prepoznati; znati"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasivni particip: ono što je poznato i priznato kao dobro.",
       "lemma": "مَعْرُوف",
-      "translation_bh": ""
+      "translation_bh": "dobro; lijepo; prikladno"
     },
     {
-      "description_bh": "",
+      "description_bh": "Vlastita imenica (brdo kod Meke).",
       "lemma": "عَرَفات",
-      "translation_bh": ""
+      "translation_bh": "Arefat"
     },
     {
       "description_bh": "",
       "lemma": "أَعْراف",
-      "translation_bh": ""
+      "translation_bh": "A'raf (bedemi)"
     },
     {
       "description_bh": "",
       "lemma": "عُرْف",
-      "translation_bh": ""
+      "translation_bh": "dobro (običaj); niz"
     },
     {
-      "description_bh": "",
+      "description_bh": "VIII glagolski oblik (ٱفْتَعَلَ).",
       "lemma": "اعْتَرَفُ",
-      "translation_bh": ""
+      "translation_bh": "priznati"
     },
     {
-      "description_bh": "",
+      "description_bh": "VI glagolski oblik (تَفَاعَلَ).",
       "lemma": "يَتَعارَفُ",
-      "translation_bh": ""
+      "translation_bh": "upoznavati se"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasivni particip, ženski rod.",
       "lemma": "مَعْرُوفَة",
-      "translation_bh": ""
+      "translation_bh": "poznata"
     },
     {
-      "description_bh": "",
+      "description_bh": "II glagolski oblik (فَعَّلَ).",
       "lemma": "عَرَّفَ",
-      "translation_bh": ""
+      "translation_bh": "dati do znanja; upoznati"
     }
   ],
   "root": "عرف",
-  "translation_bh": "",
+  "translation_bh": "prepoznati; dobro",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "عَرَفَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "عَرَفُوا۟",
-      "translation_bh": "",
+      "translation_bh": "prepoznali su",
       "translation_en": "they recognized"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَرَفَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يَعْرِفُونَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "poznaju ga",
       "translation_en": "they recognize it"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَرَفَ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "يَعْرِفُونَ",
-      "translation_bh": "",
+      "translation_bh": "prepoznaju",
       "translation_en": "they recognize"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nGenitiv\nUz أَمَرَ („narediti“): „naređivati dobro“.",
       "lemma": "مَعْرُوف",
       "occurrences": 10,
       "part_of_speech": "N",
       "text": "بِٱلْمَعْرُوفِ",
-      "translation_bh": "",
+      "translation_bh": "na lijep (prikladan) način",
       "translation_en": "with suitable"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nGenitiv\nUz أَمَرَ („narediti“): „naređivati dobro“.",
       "lemma": "مَعْرُوف",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "بِٱلْمَعْرُوفِ ۖ",
-      "translation_bh": "",
+      "translation_bh": "na lijep (prikladan) način",
       "translation_en": "with due fairness"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "عَرَفات",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عَرَفَـٰتٍۢ",
-      "translation_bh": "",
+      "translation_bh": "Arefata",
       "translation_en": "(Mount) Arafat"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nGenitiv\nUz أَمَرَ („narediti“): „naređivati dobro“.",
       "lemma": "مَعْرُوف",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "بِٱلْمَعْرُوفِ ۚ",
-      "translation_bh": "",
+      "translation_bh": "na lijep (prikladan) način",
       "translation_en": "in a reasonable manner"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)",
       "lemma": "مَعْرُوف",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "بِمَعْرُوفٍ",
-      "translation_bh": "",
+      "translation_bh": "na lijep način",
       "translation_en": "in a reasonable manner"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)",
       "lemma": "مَعْرُوف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِمَعْرُوفٍۢ ۚ",
-      "translation_bh": "",
+      "translation_bh": "na lijep način",
       "translation_en": "in a fair manner"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nGenitiv\nUz أَمَرَ („narediti“): „naređivati dobro“.",
       "lemma": "مَعْرُوف",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "بِٱلْمَعْرُوفِ ۗ",
-      "translation_bh": "",
+      "translation_bh": "na lijep (prikladan) način",
       "translation_en": "in a fair manner"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "مَعْرُوف",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "مَّعْرُوفًۭا ۚ",
-      "translation_bh": "",
+      "translation_bh": "lijepu (riječ)",
       "translation_en": "honorable"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "مَعْرُوف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَّعْرُوفٍۢ ۗ",
-      "translation_bh": "",
+      "translation_bh": "dobro; lijep (način)",
       "translation_en": "honorably"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "مَعْرُوف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَّعْرُوفٌۭ",
-      "translation_bh": "",
+      "translation_bh": "lijepa (riječ)",
       "translation_en": "kind"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَرَفَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَعْرِفُهُم",
-      "translation_bh": "",
+      "translation_bh": "prepoznat ćeš ih",
       "translation_en": "you recognize them"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "مَعْرُوف",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "مَّعْرُوفًۭا",
-      "translation_bh": "",
+      "translation_bh": "lijepu (riječ)",
       "translation_en": "(of) kindness"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "مَعْرُوف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَعْرُوفٍ",
-      "translation_bh": "",
+      "translation_bh": "dobro; lijep (način)",
       "translation_en": "kindness"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\n7:46: uzvišenje između Dženneta i Džehennema.",
       "lemma": "أَعْراف",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْأَعْرَافِ",
-      "translation_bh": "",
+      "translation_bh": "A'rafa (bedema)",
       "translation_en": "the heights"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَرَفَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَعْرِفُونَهُم",
-      "translation_bh": "",
+      "translation_bh": "koje prepoznaju",
       "translation_en": "whom they recognize"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nGenitiv\n7:199: وَأْمُرْ بِٱلْعُرْفِ = „naređuj dobro“.",
       "lemma": "عُرْف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِٱلْعُرْفِ",
-      "translation_bh": "",
+      "translation_bh": "dobro",
       "translation_en": "the good"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "مَعْرُوف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْمَعْرُوفِ",
-      "translation_bh": "",
+      "translation_bh": "dobra",
       "translation_en": "(is) the right"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "اعْتَرَفُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱعْتَرَفُوا۟",
-      "translation_bh": "",
+      "translation_bh": "priznali su",
       "translation_en": "(who have) acknowledged"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يَتَعارَفُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَتَعَارَفُونَ",
-      "translation_bh": "",
+      "translation_bh": "prepoznavat će se",
       "translation_en": "they will recognize each other"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "عَرَفَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَعَرَفَهُمْ",
-      "translation_bh": "",
+      "translation_bh": "pa ih je prepoznao",
       "translation_en": "and he recognized them"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَرَفَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَعْرِفُونَهَآ",
-      "translation_bh": "",
+      "translation_bh": "da je prepoznaju",
       "translation_en": "may recognize it"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَرَفَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "تَعْرِفُ",
-      "translation_bh": "",
+      "translation_bh": "prepoznat ćeš",
       "translation_en": "you will recognize"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nJusiv (medžzum)\nUz لَمْ: „nisu prepoznali“.",
       "lemma": "عَرَفَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَعْرِفُوا۟",
-      "translation_bh": "",
+      "translation_bh": "prepoznali",
       "translation_en": "they recognize"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\n24:53: „poznata je vaša poslušnost“.",
       "lemma": "مَعْرُوفَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَّعْرُوفَةٌ ۚ",
-      "translation_bh": "",
+      "translation_bh": "poznata (prikladna)",
       "translation_en": "(is) known"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَرَفَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَتَعْرِفُونَهَا ۚ",
-      "translation_bh": "",
+      "translation_bh": "pa ćete ih prepoznati",
       "translation_en": "and you will recognize them"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "مَعْرُوف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَعْرُوفًۭا ۖ",
-      "translation_bh": "",
+      "translation_bh": "lijepu (riječ)",
       "translation_en": "(with) kindness"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine ženskog roda („one“), imperfekt\nـنَ = nastavak za 3. lice množine ženskog roda („one“)\nPasiv, konjunktiv (mensub)",
       "lemma": "عَرَفَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُعْرَفْنَ",
-      "translation_bh": "",
+      "translation_bh": "da budu prepoznate",
       "translation_en": "they should be known"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "اعْتَرَفُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَٱعْتَرَفْنَا",
-      "translation_bh": "",
+      "translation_bh": "pa priznajemo",
       "translation_en": "and we confess"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n47:6: Džennet koji im je opisao.",
       "lemma": "عَرَّفَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "عَرَّفَهَا",
-      "translation_bh": "",
+      "translation_bh": "upoznao (opisao) im ga je",
       "translation_en": "He has made it known"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "مَعْرُوف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَّعْرُوفٌۭ ۚ",
-      "translation_bh": "",
+      "translation_bh": "lijepa (riječ)",
       "translation_en": "kind"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nلَ = čestica potvrde („zaista“, „sigurno“)\nـتَ = nastavak za 2. lice jednine muškog roda („ti“), perfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "عَرَفَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَلَعَرَفْتَهُم",
-      "translation_bh": "",
+      "translation_bh": "pa bi ih prepoznao",
       "translation_en": "and you would know them"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nلَ = čestica potvrde („zaista“, „sigurno“)\nتَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nـنَّ = nun potvrde („sigurno“, „nikako“)\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)",
       "lemma": "عَرَفَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَلَتَعْرِفَنَّهُمْ",
-      "translation_bh": "",
+      "translation_bh": "a sigurno ćeš ih prepoznati",
       "translation_en": "but surely, you will know them"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nKonjunktiv (mensub)\nSkraćeno od تَتَعَارَفُوا.",
       "lemma": "يَتَعارَفُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِتَعَارَفُوٓا۟ ۚ",
-      "translation_bh": "",
+      "translation_bh": "da biste se upoznali",
       "translation_en": "that you may know one another"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nPasiv, imperfekt (sadašnje / buduće vrijeme)\nGlagol u jednini ispred množinskog subjekta.",
       "lemma": "عَرَفَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُعْرَفُ",
-      "translation_bh": "",
+      "translation_bh": "bit će prepoznati",
       "translation_en": "Will be known"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "مَعْرُوف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَعْرُوفٍۢ ۙ",
-      "translation_bh": "",
+      "translation_bh": "dobro; lijep (način)",
       "translation_en": "(the) right"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)",
       "lemma": "مَعْرُوف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِمَعْرُوفٍۢ",
-      "translation_bh": "",
+      "translation_bh": "na lijep način",
       "translation_en": "with kindness"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)",
       "lemma": "مَعْرُوف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِمَعْرُوفٍۢ ۖ",
-      "translation_bh": "",
+      "translation_bh": "na lijep način",
       "translation_en": "with kindness"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "عَرَّفَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "عَرَّفَ",
-      "translation_bh": "",
+      "translation_bh": "obznanio je",
       "translation_en": "he made known"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)\nPerfekt za siguran budući događaj.",
       "lemma": "اعْتَرَفُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَٱعْتَرَفُوا۟",
-      "translation_bh": "",
+      "translation_bh": "pa će priznati",
       "translation_en": "Then they (will) confess"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n77:1: وَٱلْمُرْسَلَاتِ عُرْفًا.",
       "lemma": "عُرْف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عُرْفًۭا",
-      "translation_bh": "",
+      "translation_bh": "jedno za drugim (uzastopno)",
       "translation_en": "one after another"
     }
   ]

@@ -1,376 +1,376 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: يَمِين („desnica; zakletva“, množina أَيْمَان) i مَيْمَنَة („desna strana“).",
   "id": 154,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "Množina: أَيْمَان.",
       "lemma": "يَمِين",
-      "translation_bh": ""
+      "translation_bh": "desnica; zakletva"
     },
     {
       "description_bh": "",
       "lemma": "أَيْمَن",
-      "translation_bh": ""
+      "translation_bh": "desni"
     },
     {
       "description_bh": "",
       "lemma": "مَيْمَنَة",
-      "translation_bh": ""
+      "translation_bh": "desna strana; sretnici"
     }
   ],
   "root": "يمن",
-  "translation_bh": "",
+  "translation_bh": "desna strana; zakletva",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nGenitiv\n2:224: „ne činite Allaha preprekom svojim zakletvama“.",
       "lemma": "يَمِين",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لِّأَيْمَـٰنِكُمْ",
-      "translation_bh": "",
+      "translation_bh": "zakletve vaše (za)",
       "translation_en": "in your oaths"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nGenitiv",
       "lemma": "يَمِين",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "أَيْمَـٰنِكُمْ",
-      "translation_bh": "",
+      "translation_bh": "zakletvi vaših",
       "translation_en": "your oaths"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "يَمِين",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَأَيْمَـٰنِهِمْ",
-      "translation_bh": "",
+      "translation_bh": "i zakletvi svojih",
       "translation_en": "and their oaths"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nNominativ\nمَا مَلَكَتْ أَيْمَانُكُمْ = „oni koje posjeduju desnice vaše“ (robinje i robovi).",
       "lemma": "يَمِين",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَيْمَـٰنُكُمْ ۚ",
-      "translation_bh": "",
+      "translation_bh": "desnice vaše",
       "translation_en": "your right hand"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nNominativ\nمَا مَلَكَتْ أَيْمَانُكُمْ = „oni koje posjeduju desnice vaše“ (robinje i robovi).",
       "lemma": "يَمِين",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَيْمَـٰنُكُمْ ۖ",
-      "translation_bh": "",
+      "translation_bh": "desnice vaše",
       "translation_en": "rightfully"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nNominativ",
       "lemma": "يَمِين",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "أَيْمَـٰنُكُم",
-      "translation_bh": "",
+      "translation_bh": "desnice vaše",
       "translation_en": "your right hands"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nNominativ\nمَا مَلَكَتْ أَيْمَانُكُمْ = „oni koje posjeduju desnice vaše“ (robinje i robovi).",
       "lemma": "يَمِين",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "أَيْمَـٰنُكُمْ",
-      "translation_bh": "",
+      "translation_bh": "desnice vaše",
       "translation_en": "your right hands "
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nNominativ\nمَا مَلَكَتْ أَيْمَانُكُمْ = „oni koje posjeduju desnice vaše“ (robinje i robovi).",
       "lemma": "يَمِين",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَيْمَـٰنُكُمْ ۗ",
-      "translation_bh": "",
+      "translation_bh": "desnice vaše",
       "translation_en": "your right hands"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "يَمِين",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "أَيْمَـٰنِهِمْ ۙ",
-      "translation_bh": "",
+      "translation_bh": "zakletvi njihovih",
       "translation_en": "(of) their oaths"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "يَمِين",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْأَيْمَـٰنَ ۖ",
-      "translation_bh": "",
+      "translation_bh": "zakletve",
       "translation_en": "(of) the oath"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nAkuzativ",
       "lemma": "يَمِين",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَيْمَـٰنَكُمْ ۚ",
-      "translation_bh": "",
+      "translation_bh": "zakletve vaše",
       "translation_en": "your oaths"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "يَمِين",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَيْمَـٰنٌۢ",
-      "translation_bh": "",
+      "translation_bh": "zakletve",
       "translation_en": "their oaths"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "يَمِين",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَيْمَـٰنِهِمْ ۗ",
-      "translation_bh": "",
+      "translation_bh": "zakletvi njihovih",
       "translation_en": "their (others) oaths"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "يَمِين",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "أَيْمَـٰنِهِمْ",
-      "translation_bh": "",
+      "translation_bh": "zakletvi njihovih",
       "translation_en": "(of) their oaths"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nAkuzativ",
       "lemma": "يَمِين",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَيْمَـٰنَهُم",
-      "translation_bh": "",
+      "translation_bh": "zakletve svoje",
       "translation_en": "their oaths"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ\n9:12: „za njih zakletve ne vrijede“.",
       "lemma": "يَمِين",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَيْمَـٰنَ",
-      "translation_bh": "",
+      "translation_bh": "zakletve",
       "translation_en": "oaths"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nAkuzativ",
       "lemma": "يَمِين",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "أَيْمَـٰنَهُمْ",
-      "translation_bh": "",
+      "translation_bh": "zakletve svoje",
       "translation_en": "their oaths"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\n56:27: أَصْحَابُ ٱلْيَمِينِ = „sretnici“ (oni s desne strane).",
       "lemma": "يَمِين",
       "occurrences": 12,
       "part_of_speech": "N",
       "text": "ٱلْيَمِينِ",
-      "translation_bh": "",
+      "translation_bh": "desne (strane); desnice",
       "translation_en": "the right"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nNominativ",
       "lemma": "يَمِين",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "أَيْمَـٰنُهُمْ",
-      "translation_bh": "",
+      "translation_bh": "desnice njihove",
       "translation_en": "their right hands"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "يَمِين",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْأَيْمَـٰنَ",
-      "translation_bh": "",
+      "translation_bh": "zakletve",
       "translation_en": "oaths"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nAkuzativ",
       "lemma": "يَمِين",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "أَيْمَـٰنَكُمْ",
-      "translation_bh": "",
+      "translation_bh": "zakletve vaše",
       "translation_en": "your oaths"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "يَمِين",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "بِيَمِينِهِۦ",
-      "translation_bh": "",
+      "translation_bh": "u desnicu njegovu",
       "translation_en": "in his right hand"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "أَيْمَن",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْأَيْمَنِ",
-      "translation_bh": "",
+      "translation_bh": "desne (strane)",
       "translation_en": "the right"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nGenitiv",
       "lemma": "يَمِين",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِيَمِينِكَ",
-      "translation_bh": "",
+      "translation_bh": "u desnici tvojoj",
       "translation_en": "in your right hand"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nGenitiv",
       "lemma": "يَمِين",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "يَمِينِكَ",
-      "translation_bh": "",
+      "translation_bh": "desnice tvoje",
       "translation_en": "your right hand"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "أَيْمَن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْأَيْمَنَ",
-      "translation_bh": "",
+      "translation_bh": "desnu (stranu)",
       "translation_en": "the right"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُنَّ = zamjenica 3. lica množine ženskog roda („njih“, „njihov“)\nNominativ",
       "lemma": "يَمِين",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَيْمَـٰنُهُنَّ",
-      "translation_bh": "",
+      "translation_bh": "desnice njihove",
       "translation_en": "their right hands"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nGenitiv",
       "lemma": "يَمِين",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِيَمِينِكَ ۖ",
-      "translation_bh": "",
+      "translation_bh": "u desnici tvojoj",
       "translation_en": "with your right hand"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nNominativ",
       "lemma": "يَمِين",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "يَمِينُكَ",
-      "translation_bh": "",
+      "translation_bh": "desnica tvoja",
       "translation_en": "you rightfully possess"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nNominativ",
       "lemma": "يَمِين",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "يَمِينُكَ ۗ",
-      "translation_bh": "",
+      "translation_bh": "desnica tvoja",
       "translation_en": "you rightfully possess"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُنَّ = zamjenica 3. lica množine ženskog roda („njih“, „njihov“)\nNominativ",
       "lemma": "يَمِين",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَيْمَـٰنُهُنَّ ۗ",
-      "translation_bh": "",
+      "translation_bh": "desnice njihove",
       "translation_en": "they rightfully possess"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "يَمِين",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "يَمِينٍۢ",
-      "translation_bh": "",
+      "translation_bh": "zdesna (desne strane)",
       "translation_en": "(the) right"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nGenitiv",
       "lemma": "يَمِين",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بِٱلْيَمِينِ",
-      "translation_bh": "",
+      "translation_bh": "desnicom",
       "translation_en": "with the right hand"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "يَمِين",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِيَمِينِهِۦ ۚ",
-      "translation_bh": "",
+      "translation_bh": "u desnicu njegovu",
       "translation_en": "in His Right Hand"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\nأَصْحَابُ ٱلْمَيْمَنَةِ = „sretnici“.",
       "lemma": "مَيْمَنَة",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "ٱلْمَيْمَنَةِ",
-      "translation_bh": "",
+      "translation_bh": "desne strane (sretnika)",
       "translation_en": "(of) the right"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nبِ = prijedlog „s“, „u“, „pomoću“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "يَمِين",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَبِأَيْمَـٰنِهِم",
-      "translation_bh": "",
+      "translation_bh": "i s desne strane njihove",
       "translation_en": "and on their right"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nGenitiv",
       "lemma": "يَمِين",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَيْمَـٰنِكُمْ ۚ",
-      "translation_bh": "",
+      "translation_bh": "zakletvi vaših",
       "translation_en": "(of) your oaths"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nبِ = prijedlog „s“, „u“, „pomoću“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "يَمِين",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَبِأَيْمَـٰنِهِمْ",
-      "translation_bh": "",
+      "translation_bh": "i s desne strane njihove",
       "translation_en": "and on their right"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "يَمِين",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَيْمَـٰنٌ",
-      "translation_bh": "",
+      "translation_bh": "zakletve",
       "translation_en": "oaths"
     }
   ]

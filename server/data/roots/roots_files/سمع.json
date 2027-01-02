@@ -445,7 +445,7 @@
       "translation_en": "I hear"
     },
     {
-      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـُو = nastavak za 3. lice množine muškog roda („oni“); alif se izostavlja ispred zamjenice\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "اسْتَمَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -463,7 +463,7 @@
       "translation_en": "(is) All-Hearer"
     },
     {
-      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)\nوْ se dodaje radi spajanja sa zamjenicom.",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt; ispred zamjenice glasi ـتُمُو\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)\nوْ se dodaje radi spajanja sa zamjenicom.",
       "lemma": "سَمِعَ",
       "occurrences": 2,
       "part_of_speech": "V",

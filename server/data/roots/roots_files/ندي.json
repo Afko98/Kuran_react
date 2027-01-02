@@ -1,347 +1,347 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: نَادَى („dozivati“), نِدَاء („poziv“) i نَادٍ („skup, sijelo“).",
   "id": 195,
   "lemmas": [
     {
       "description_bh": "",
       "lemma": "نِداء",
-      "translation_bh": ""
+      "translation_bh": "dozivanje; poziv"
     },
     {
-      "description_bh": "",
+      "description_bh": "III glagolski oblik (فَاعَلَ).",
       "lemma": "نادَى",
-      "translation_bh": ""
+      "translation_bh": "dozivati; pozvati"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip III oblika.",
       "lemma": "مُنادِي",
-      "translation_bh": ""
+      "translation_bh": "koji poziva; glasnik"
     },
     {
       "description_bh": "",
       "lemma": "نَدِيّ",
-      "translation_bh": ""
+      "translation_bh": "skup; društvo"
     },
     {
       "description_bh": "",
       "lemma": "نادِي",
-      "translation_bh": ""
+      "translation_bh": "skup; sijelo"
     },
     {
-      "description_bh": "",
+      "description_bh": "Glagolska imenica VI oblika.",
       "lemma": "تَناد",
-      "translation_bh": ""
+      "translation_bh": "međusobno dozivanje"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip III oblika.",
       "lemma": "مُناد",
-      "translation_bh": ""
+      "translation_bh": "dozivač; glasnik"
     },
     {
-      "description_bh": "",
+      "description_bh": "VI glagolski oblik (تَفَاعَلَ).",
       "lemma": "تَنادَ",
-      "translation_bh": ""
+      "translation_bh": "dozivati jedni druge"
     }
   ],
   "root": "ندي",
-  "translation_bh": "",
+  "translation_bh": "dozivati; skup",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ, neodređeno (tanvin)",
       "lemma": "نِداء",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَنِدَآءًۭ ۚ",
-      "translation_bh": "",
+      "translation_bh": "i dozivanje",
       "translation_en": "and cries "
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)\n3:39: meleci (glagol u ženskom rodu).",
       "lemma": "نادَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَنَادَتْهُ",
-      "translation_bh": "",
+      "translation_bh": "pa ga dozvaše",
       "translation_en": "Then called him"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "مُنادِي",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُنَادِيًۭا",
-      "translation_bh": "",
+      "translation_bh": "glasnika (koji poziva)",
       "translation_en": "a caller"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "نادَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُنَادِى",
-      "translation_bh": "",
+      "translation_bh": "poziva",
       "translation_en": "calling"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)\nUz إِذَا: „kad pozivate“.",
       "lemma": "نادَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَادَيْتُمْ",
-      "translation_bh": "",
+      "translation_bh": "pozivate (na namaz)",
       "translation_en": "you make a call"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُمَا = zamjenica 3. lica dvojine („njih dvoje“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "نادَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَنَادَىٰهُمَا",
-      "translation_bh": "",
+      "translation_bh": "i dozva ih (dvoje)",
       "translation_en": "And called them both"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPasiv, perfekt (prošlo vrijeme)\nPerfekt za siguran budući događaj.",
       "lemma": "نادَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَنُودُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "i bit će dozvani",
       "translation_en": "And they will be addressed"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "نادَى",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "وَنَادَىٰٓ",
-      "translation_bh": "",
+      "translation_bh": "i dozva",
       "translation_en": "And will call out"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـَوْا = nastavak za 3. lice množine muškog roda („oni“) kod glagola sa slabim zadnjim slovom\nPerfekt (prošlo vrijeme)",
       "lemma": "نادَى",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "وَنَادَوْا۟",
-      "translation_bh": "",
+      "translation_bh": "i dozvat će",
       "translation_en": "And they will call out"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "نادَى",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "وَنَادَىٰ",
-      "translation_bh": "",
+      "translation_bh": "i dozva",
       "translation_en": "and Nuh called out"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "نادَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَادُوا۟",
-      "translation_bh": "",
+      "translation_bh": "pozovite!",
       "translation_en": "Call"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "نادَى",
       "occurrences": 7,
       "part_of_speech": "V",
       "text": "نَادَىٰ",
-      "translation_bh": "",
+      "translation_bh": "dozva; zavapi",
       "translation_en": "he called"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n19:3: „tihim dozivanjem“.",
       "lemma": "نِداء",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نِدَآءً",
-      "translation_bh": "",
+      "translation_bh": "dozivanjem",
       "translation_en": "a call "
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "نادَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَنَادَىٰهَا",
-      "translation_bh": "",
+      "translation_bh": "pa je pozva",
       "translation_en": "So cried to her"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "نادَى",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "وَنَـٰدَيْنَـٰهُ",
-      "translation_bh": "",
+      "translation_bh": "i pozvali smo ga",
       "translation_en": "And We called him"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n19:73: „ko ima ljepše društvo“.",
       "lemma": "نَدِيّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نَدِيًّۭا",
-      "translation_bh": "",
+      "translation_bh": "po skupu (društvu)",
       "translation_en": "(in) assembly"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasiv, perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n62:9: „kad se pozove na namaz“.",
       "lemma": "نادَى",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "نُودِىَ",
-      "translation_bh": "",
+      "translation_bh": "bude pozvan",
       "translation_en": "he was called"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "نادَى",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "فَنَادَىٰ",
-      "translation_bh": "",
+      "translation_bh": "pa zazva",
       "translation_en": "Then he called"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "نادَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَادَيْنَا",
-      "translation_bh": "",
+      "translation_bh": "pozvali smo",
       "translation_en": "We called"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "نادَى",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "يُنَادِيهِمْ",
-      "translation_bh": "",
+      "translation_bh": "pozvat će ih",
       "translation_en": "He will call them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nGenitiv",
       "lemma": "نادِي",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نَادِيكُمُ",
-      "translation_bh": "",
+      "translation_bh": "skupovima vašim",
       "translation_en": "your meetings"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = zamjenica 1. lica množine („nas“, „naš“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "نادَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَادَىٰنَا",
-      "translation_bh": "",
+      "translation_bh": "dozvao nas",
       "translation_en": "called Us"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "نادَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَنَادَوا۟",
-      "translation_bh": "",
+      "translation_bh": "pa su zavapili",
       "translation_en": "then they called out"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـَوْنَ = nastavak za 3. lice množine muškog roda („oni“) kod glagola sa slabim zadnjim slovom\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "نادَى",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يُنَادَوْنَ",
-      "translation_bh": "",
+      "translation_bh": "bit će dozivani",
       "translation_en": "will be cried out to them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\n40:32: Sudnji dan. Krajnje ـِى je izostavljeno.",
       "lemma": "تَناد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلتَّنَادِ",
-      "translation_bh": "",
+      "translation_bh": "(Dana) dozivanja",
       "translation_en": "(of) Calling"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "نادَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُنَادُونَكَ",
-      "translation_bh": "",
+      "translation_bh": "dozivaju te",
       "translation_en": "call you"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)\nKrajnje ـِى je izostavljeno u pisanju.",
       "lemma": "نادَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُنَادِ",
-      "translation_bh": "",
+      "translation_bh": "pozove",
       "translation_en": "will call"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ\nKrajnje ـِى je izostavljeno.",
       "lemma": "مُناد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْمُنَادِ",
-      "translation_bh": "",
+      "translation_bh": "glasnik (dozivač)",
       "translation_en": "the caller"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـَوْا = nastavak za 3. lice množine muškog roda („oni“) kod glagola sa slabim zadnjim slovom\nPerfekt (prošlo vrijeme)",
       "lemma": "نادَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَنَادَوْا۟",
-      "translation_bh": "",
+      "translation_bh": "pa su pozvali",
       "translation_en": "But they called"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "نادَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُنَادُونَهُمْ",
-      "translation_bh": "",
+      "translation_bh": "dozivat će ih",
       "translation_en": "They will call them"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـَوْا = nastavak za 3. lice množine muškog roda („oni“) kod glagola sa slabim zadnjim slovom\nPerfekt (prošlo vrijeme)\nVI glagolski oblik.",
       "lemma": "تَنادَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَتَنَادَوْا۟",
-      "translation_bh": "",
+      "translation_bh": "pa su dozivali jedni druge",
       "translation_en": "And they called one another"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "نادَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَادَىٰهُ",
-      "translation_bh": "",
+      "translation_bh": "pozva ga",
       "translation_en": "called him"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nAkuzativ\n96:17: „neka on zove društvo svoje“.",
       "lemma": "نادِي",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نَادِيَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "društvo svoje",
       "translation_en": "his associates"
     }
   ]

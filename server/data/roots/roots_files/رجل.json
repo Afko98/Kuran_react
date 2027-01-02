@@ -1,381 +1,381 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: رَجُل („muškarac, čovjek“), رِجْل („noga“) i رَجِل („pješadija“).",
   "id": 150,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "Množina od رَجُل.",
       "lemma": "رِجال",
-      "translation_bh": ""
+      "translation_bh": "muškarci; ljudi"
     },
     {
       "description_bh": "",
       "lemma": "رَجُل",
-      "translation_bh": ""
+      "translation_bh": "muškarac; čovjek"
     },
     {
-      "description_bh": "",
+      "description_bh": "Množina: أَرْجُل.",
       "lemma": "رِجْل",
-      "translation_bh": ""
+      "translation_bh": "noga; stopalo"
     },
     {
       "description_bh": "",
       "lemma": "رَجِل",
-      "translation_bh": ""
+      "translation_bh": "pješadija"
     }
   ],
   "root": "رجل",
-  "translation_bh": "",
+  "translation_bh": "muškarac; noga",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nلِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nGenitiv\n2:228: „a muškarci imaju prednost za jedan stepen“.",
       "lemma": "رِجال",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَلِلرِّجَالِ",
-      "translation_bh": "",
+      "translation_bh": "a muškarci imaju",
       "translation_en": "and for the men"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nAkuzativ, neodređeno (tanvin)\n2:239: ovdje množina od رَاجِل („pješak“), a ne „muškarci“.",
       "lemma": "رِجال",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "فَرِجَالًا",
-      "translation_bh": "",
+      "translation_bh": "onda pješice",
       "translation_en": "then (pray) on foot"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nGenitiv",
       "lemma": "رِجال",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "رِّجَالِكُمْ ۖ",
-      "translation_bh": "",
+      "translation_bh": "muškaraca vaših",
       "translation_en": "your men"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَيْنِ = nastavak za dvojinu (akuzativ / genitiv)",
       "lemma": "رَجُل",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "رَجُلَيْنِ",
-      "translation_bh": "",
+      "translation_bh": "dvojica muškaraca; dva čovjeka",
       "translation_en": "two men"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nNominativ, neodređeno (tanvin)",
       "lemma": "رَجُل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "فَرَجُلٌۭ",
-      "translation_bh": "",
+      "translation_bh": "onda jedan muškarac",
       "translation_en": "then one man"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n22:27: ovdje „pješice“ (množina od رَاجِل).",
       "lemma": "رِجال",
       "occurrences": 7,
       "part_of_speech": "N",
       "text": "رِجَالًۭا",
-      "translation_bh": "",
+      "translation_bh": "ljude (muškarce)",
       "translation_en": "men"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nGenitiv",
       "lemma": "رِجال",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "لِّلرِّجَالِ",
-      "translation_bh": "",
+      "translation_bh": "muškarcima (pripada)",
       "translation_en": "For the men"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "رَجُل",
       "occurrences": 6,
       "part_of_speech": "N",
       "text": "رَجُلٌۭ",
-      "translation_bh": "",
+      "translation_bh": "čovjek",
       "translation_en": "a man"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "رِجال",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلرِّجَالُ",
-      "translation_bh": "",
+      "translation_bh": "muškarci",
       "translation_en": "[The] men"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "رِجال",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "ٱلرِّجَالِ",
-      "translation_bh": "",
+      "translation_bh": "muškaraca",
       "translation_en": "the men"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n22:27: ovdje „pješice“ (množina od رَاجِل).",
       "lemma": "رِجال",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "رِّجَالًۭا",
-      "translation_bh": "",
+      "translation_bh": "ljude (muškarce)",
       "translation_en": "men"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nAkuzativ\n5:6: u akuzativu (Hafsov kiraet).",
       "lemma": "رِجْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَأَرْجُلَكُمْ",
-      "translation_bh": "",
+      "translation_bh": "i noge svoje",
       "translation_en": "and your feet"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَانِ = nastavak za dvojinu (nominativ)",
       "lemma": "رَجُل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "رَجُلَانِ",
-      "translation_bh": "",
+      "translation_bh": "dva čovjeka",
       "translation_en": "two men"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nNominativ",
       "lemma": "رِجْل",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَأَرْجُلُهُم",
-      "translation_bh": "",
+      "translation_bh": "i noge njihove",
       "translation_en": "and their feet"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "رِجْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَرْجُلِهِم ۚ",
-      "translation_bh": "",
+      "translation_bh": "nogu svojih",
       "translation_en": "their feet"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "رَجُل",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "رَجُلًۭا",
-      "translation_bh": "",
+      "translation_bh": "čovjeka",
       "translation_en": "a man"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nGenitiv",
       "lemma": "رِجْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَرْجُلِكُمْ",
-      "translation_bh": "",
+      "translation_bh": "nogu vaših",
       "translation_en": "your feet"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "رِجال",
       "occurrences": 6,
       "part_of_speech": "N",
       "text": "رِجَالٌۭ",
-      "translation_bh": "",
+      "translation_bh": "ljudi (muškarci)",
       "translation_en": "(will be) men"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "رَجُل",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "رَجُلٍۢ",
-      "translation_bh": "",
+      "translation_bh": "čovjeka",
       "translation_en": "a man"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ\nObjekt glagola („prilaziti muškarcima“).",
       "lemma": "رِجال",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "ٱلرِّجَالَ",
-      "translation_bh": "",
+      "translation_bh": "muškarcima",
       "translation_en": "the men"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nAkuzativ",
       "lemma": "رِجْل",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "وَأَرْجُلَكُم",
-      "translation_bh": "",
+      "translation_bh": "i noge vaše",
       "translation_en": "and your feet"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "رِجْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَرْجُلٌۭ",
-      "translation_bh": "",
+      "translation_bh": "noge",
       "translation_en": "feet"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَيْنِ = nastavak za dvojinu (akuzativ / genitiv)",
       "lemma": "رَجُل",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "رَّجُلَيْنِ",
-      "translation_bh": "",
+      "translation_bh": "dvojica muškaraca; dva čovjeka",
       "translation_en": "(of) two men"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nGenitiv",
       "lemma": "رَجِل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَرَجِلِكَ",
-      "translation_bh": "",
+      "translation_bh": "i pješadijom svojom",
       "translation_en": "and infantry"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "رَجُل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "رَجُلٌۢ",
-      "translation_bh": "",
+      "translation_bh": "čovjek",
       "translation_en": "a man"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "رَجُل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "رَجُلٌ",
-      "translation_bh": "",
+      "translation_bh": "čovjek",
       "translation_en": "a man"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُنَّ = zamjenica 3. lica množine ženskog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "رِجْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِأَرْجُلِهِنَّ",
-      "translation_bh": "",
+      "translation_bh": "nogama svojim",
       "translation_en": "their feet"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَيْنِ = nastavak za dvojinu (akuzativ / genitiv)",
       "lemma": "رِجْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "رِجْلَيْنِ",
-      "translation_bh": "",
+      "translation_bh": "dvije noge",
       "translation_en": "two legs"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "رِجْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَرْجُلِهِمْ",
-      "translation_bh": "",
+      "translation_bh": "nogu njihovih",
       "translation_en": "their feet"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nGenitiv, neodređeno (tanvin)",
       "lemma": "رَجُل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لِرَجُلٍۢ",
-      "translation_bh": "",
+      "translation_bh": "(nijednom) čovjeku",
       "translation_en": "for any man"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nGenitiv",
       "lemma": "رِجال",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "رِّجَالِكُمْ",
-      "translation_bh": "",
+      "translation_bh": "muškaraca vaših",
       "translation_en": "your men"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nNominativ",
       "lemma": "رِجْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَرْجُلُهُم",
-      "translation_bh": "",
+      "translation_bh": "noge njihove",
       "translation_en": "their feet"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nGenitiv",
       "lemma": "رِجْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِرِجْلِكَ ۖ",
-      "translation_bh": "",
+      "translation_bh": "nogom svojom",
       "translation_en": "with your foot"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "رَجُل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "رَّجُلًۭا",
-      "translation_bh": "",
+      "translation_bh": "čovjeka",
       "translation_en": "a man"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ, neodređeno (tanvin)",
       "lemma": "رَجُل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَرَجُلًۭا",
-      "translation_bh": "",
+      "translation_bh": "i čovjeka",
       "translation_en": "and a man"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nGenitiv, neodređeno (tanvin)",
       "lemma": "رَجُل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لِّرَجُلٍ",
-      "translation_bh": "",
+      "translation_bh": "(nijednom) čovjeku",
       "translation_en": "to one man "
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "رَجُل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "رَجُلًا",
-      "translation_bh": "",
+      "translation_bh": "čovjeka",
       "translation_en": "a man"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُنَّ = zamjenica 3. lica množine ženskog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "رِجْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَأَرْجُلِهِنَّ",
-      "translation_bh": "",
+      "translation_bh": "i nogu njihovih",
       "translation_en": "and their feet"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)\n72:6: يَعُوذُونَ بِرِجَالٍ = „tražili su zaštitu kod ljudi“.",
       "lemma": "رِجال",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِرِجَالٍۢ",
-      "translation_bh": "",
+      "translation_bh": "od muškaraca (zaštitu)",
       "translation_en": "in (the) men"
     }
   ]

@@ -1,180 +1,180 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: شَعَرَ („osjetiti, primijetiti“), شَعَائِر („obredi, obilježja“), مَشْعَر („sveto mjesto obreda“), شِعْر („poezija“), شَاعِر („pjesnik“), شَعَر („dlaka“) i ٱلشِّعْرَىٰ (zvijezda Sirijus).",
   "id": 240,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik.",
       "lemma": "يَشْعُرُ",
-      "translation_bh": ""
+      "translation_bh": "osjetiti; primijetiti"
     },
     {
-      "description_bh": "",
+      "description_bh": "Množina od شَعِيرَة.",
       "lemma": "شَعائِر",
-      "translation_bh": ""
+      "translation_bh": "obredi; obilježja"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْمَشْعَر ٱلْحَرَام je na Muzdelifi.",
       "lemma": "مَشْعَر",
-      "translation_bh": ""
+      "translation_bh": "sveto mjesto obreda"
     },
     {
-      "description_bh": "",
+      "description_bh": "IV glagolski oblik (أَفْعَلَ).",
       "lemma": "يُشْعِرُ",
-      "translation_bh": ""
+      "translation_bh": "dati do znanja"
     },
     {
-      "description_bh": "",
+      "description_bh": "شِعْر = „poezija“; أَشْعَار je množina od شَعَر = „dlaka“.",
       "lemma": "شِعْر",
-      "translation_bh": ""
+      "translation_bh": "poezija; dlaka"
     },
     {
-      "description_bh": "",
+      "description_bh": "Množina: شُعَرَآء.",
       "lemma": "شاعِر",
-      "translation_bh": ""
+      "translation_bh": "pjesnik"
     },
     {
       "description_bh": "",
       "lemma": "شِعْرَى",
-      "translation_bh": ""
+      "translation_bh": "Sirijus (zvijezda)"
     }
   ],
   "root": "شعر",
-  "translation_bh": "",
+  "translation_bh": "osjetiti; obred; poezija",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)\nUz مَا / لَا: „a ne osjećaju“.",
       "lemma": "يَشْعُرُ",
       "occurrences": 21,
       "part_of_speech": "V",
       "text": "يَشْعُرُونَ",
-      "translation_bh": "",
+      "translation_bh": "osjećaju; primjećuju",
       "translation_en": "they realize (it)"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يَشْعُرُ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "تَشْعُرُونَ",
-      "translation_bh": "",
+      "translation_bh": "osjećate",
       "translation_en": "perceive"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv",
       "lemma": "شَعائِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "شَعَآئِرِ",
-      "translation_bh": "",
+      "translation_bh": "obilježja; obreda",
       "translation_en": "(the) symbols"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "مَشْعَر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْمَشْعَرِ",
-      "translation_bh": "",
+      "translation_bh": "svetog mjesta (Meš'ar)",
       "translation_en": "the Monument"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ",
       "lemma": "شَعائِر",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "شَعَـٰٓئِرَ",
-      "translation_bh": "",
+      "translation_bh": "obilježja (obrede)",
       "translation_en": "(the) rites"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nImperfekt (sadašnje / buduće vrijeme)\n6:109: وَمَا يُشْعِرُكُمْ = „otkud vi znate“.",
       "lemma": "يُشْعِرُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُشْعِرُكُمْ",
-      "translation_bh": "",
+      "translation_bh": "daje vam do znanja",
       "translation_en": "will make you perceive"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nGenitiv\n16:80: množina od شَعَر („dlaka“, kostrijet); ـهَا se odnosi na stoku.",
       "lemma": "شِعْر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَأَشْعَارِهَآ",
-      "translation_bh": "",
+      "translation_bh": "i dlake njihove",
       "translation_en": "and their hair"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـنَّ = nun potvrde („sigurno“, „nikako“)\n18:19: uz لَا: „i neka nikome ne otkrije“.",
       "lemma": "يُشْعِرُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُشْعِرَنَّ",
-      "translation_bh": "",
+      "translation_bh": "(neka nikako ne) da do znanja",
       "translation_en": "And let not be aware"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "شاعِر",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "شَاعِرٌۭ",
-      "translation_bh": "",
+      "translation_bh": "pjesnik",
       "translation_en": "(is) a poet"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv",
       "lemma": "شَعائِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "شَعَـٰٓئِرِ",
-      "translation_bh": "",
+      "translation_bh": "obilježja",
       "translation_en": "(the) Symbols"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nNominativ\n26:224: „a pjesnike slijede zalutali“.",
       "lemma": "شاعِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلشُّعَرَآءُ",
-      "translation_bh": "",
+      "translation_bh": "a pjesnike (pjesnici)",
       "translation_en": "And the poets "
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "شِعْر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلشِّعْرَ",
-      "translation_bh": "",
+      "translation_bh": "poeziju",
       "translation_en": "[the] poetry"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nGenitiv, neodređeno (tanvin)",
       "lemma": "شاعِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لِشَاعِرٍۢ",
-      "translation_bh": "",
+      "translation_bh": "zbog pjesnika",
       "translation_en": "for a poet"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "شِعْرَى",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلشِّعْرَىٰ",
-      "translation_bh": "",
+      "translation_bh": "Sirijusa",
       "translation_en": "(of) Sirius"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "شاعِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "شَاعِرٍۢ ۚ",
-      "translation_bh": "",
+      "translation_bh": "pjesnika",
       "translation_en": "(of) a poet"
     }
   ]

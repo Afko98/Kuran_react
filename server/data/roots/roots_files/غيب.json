@@ -1,220 +1,220 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: غَيْب („nevidljivo, tajna“), غَائِب („odsutan“) i ٱغْتَابَ („ogovarati“, tj. govoriti o odsutnom).",
   "id": 179,
   "lemmas": [
     {
       "description_bh": "",
       "lemma": "غَيْب",
-      "translation_bh": ""
+      "translation_bh": "nevidljivo; skriveno; tajna"
     },
     {
-      "description_bh": "",
+      "description_bh": "Množina od غَيْب.",
       "lemma": "غُيُوب",
-      "translation_bh": ""
+      "translation_bh": "tajne; skrivene stvari"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip.",
       "lemma": "غائِب",
-      "translation_bh": ""
+      "translation_bh": "odsutan"
     },
     {
       "description_bh": "",
       "lemma": "غَيابَت",
-      "translation_bh": ""
+      "translation_bh": "dno; dubina"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip, ženski rod.",
       "lemma": "غائِبَة",
-      "translation_bh": ""
+      "translation_bh": "skrivena stvar"
     },
     {
-      "description_bh": "",
+      "description_bh": "VIII glagolski oblik (ٱفْتَعَلَ).",
       "lemma": "يَغْتَب",
-      "translation_bh": ""
+      "translation_bh": "ogovarati"
     }
   ],
   "root": "غيب",
-  "translation_bh": "",
+  "translation_bh": "skriveno; nevidljivo",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nGenitiv\nيُؤْمِنُونَ بِٱلْغَيْبِ = „vjeruju u nevidljivo“; يَخْشَوْنَ رَبَّهُمْ بِٱلْغَيْبِ = „boje se Gospodara i kad Ga ne vide“.",
       "lemma": "غَيْب",
       "occurrences": 7,
       "part_of_speech": "N",
       "text": "بِٱلْغَيْبِ",
-      "translation_bh": "",
+      "translation_bh": "u nevidljivo; u tajnosti",
       "translation_en": "in the unseen"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ",
       "lemma": "غَيْب",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "غَيْبَ",
-      "translation_bh": "",
+      "translation_bh": "tajnu; nevidljivo",
       "translation_en": "(the) unseen"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "غَيْب",
       "occurrences": 18,
       "part_of_speech": "N",
       "text": "ٱلْغَيْبِ",
-      "translation_bh": "",
+      "translation_bh": "nevidljivog",
       "translation_en": "(of) the unseen "
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nGenitiv\n4:34: čuvaju (čast i imetak) kad muževi nisu prisutni.",
       "lemma": "غَيْب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لِّلْغَيْبِ",
-      "translation_bh": "",
+      "translation_bh": "u odsustvu (skriveno)",
       "translation_en": "in the unseen"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nGenitiv\nيُؤْمِنُونَ بِٱلْغَيْبِ = „vjeruju u nevidljivo“; يَخْشَوْنَ رَبَّهُمْ بِٱلْغَيْبِ = „boje se Gospodara i kad Ga ne vide“.",
       "lemma": "غَيْب",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "بِٱلْغَيْبِ ۚ",
-      "translation_bh": "",
+      "translation_bh": "u nevidljivo; u tajnosti",
       "translation_en": "in the unseen"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\nعَلَّامُ ٱلْغُيُوبِ = „Onaj koji zna sve tajne“.",
       "lemma": "غُيُوب",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "ٱلْغُيُوبِ",
-      "translation_bh": "",
+      "translation_bh": "tajni",
       "translation_en": "(of) the unseen"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "غَيْب",
       "occurrences": 6,
       "part_of_speech": "N",
       "text": "ٱلْغَيْبَ",
-      "translation_bh": "",
+      "translation_bh": "nevidljivo",
       "translation_en": "the unseen"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "غائِب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "غَآئِبِينَ",
-      "translation_bh": "",
+      "translation_bh": "odsutni",
       "translation_en": "absent"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "غَيْب",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "ٱلْغَيْبُ",
-      "translation_bh": "",
+      "translation_bh": "nevidljivo",
       "translation_en": "the unseen"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ",
       "lemma": "غَيْب",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "غَيْبُ",
-      "translation_bh": "",
+      "translation_bh": "tajna; nevidljivo",
       "translation_en": "(is the) unseen"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv\nU mushafu pisano sa otvorenim ت.",
       "lemma": "غَيابَت",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "غَيَـٰبَتِ",
-      "translation_bh": "",
+      "translation_bh": "dno (bunara)",
       "translation_en": "the bottom"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nGenitiv\n4:34: čuvaju (čast i imetak) kad muževi nisu prisutni.",
       "lemma": "غَيْب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لِلْغَيْبِ",
-      "translation_bh": "",
+      "translation_bh": "u odsustvu (skriveno)",
       "translation_en": "of the unseen"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nGenitiv\nيُؤْمِنُونَ بِٱلْغَيْبِ = „vjeruju u nevidljivo“; يَخْشَوْنَ رَبَّهُمْ بِٱلْغَيْبِ = „boje se Gospodara i kad Ga ne vide“.",
       "lemma": "غَيْب",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بِٱلْغَيْبِ ۖ",
-      "translation_bh": "",
+      "translation_bh": "u nevidljivo; u tajnosti",
       "translation_en": "about the unseen"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "غائِب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْغَآئِبِينَ",
-      "translation_bh": "",
+      "translation_bh": "odsutnih",
       "translation_en": "the absent"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "غائِبَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "غَآئِبَةٍۢ",
-      "translation_bh": "",
+      "translation_bh": "tajne",
       "translation_en": "hidden"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "غَيْب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْغَيْبِ ۖ",
-      "translation_bh": "",
+      "translation_bh": "nevidljivog",
       "translation_en": "(of) the unseen"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv",
       "lemma": "غَيْب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "غَيْبِ",
-      "translation_bh": "",
+      "translation_bh": "tajne",
       "translation_en": "(of the) unseen"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nJusiv (medžzum)\nUz لَا: zabrana.",
       "lemma": "يَغْتَب",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَغْتَب",
-      "translation_bh": "",
+      "translation_bh": "neka (ne) ogovara",
       "translation_en": "backbite"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "غَيْب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "غَيْبِهِۦٓ",
-      "translation_bh": "",
+      "translation_bh": "tajnu Svoju",
       "translation_en": "His unseen"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nبِ pojačava negaciju: „neće iz nje izbivati“.",
       "lemma": "غائِب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِغَآئِبِينَ",
-      "translation_bh": "",
+      "translation_bh": "odsutni",
       "translation_en": "(will be) absent"
     }
   ]

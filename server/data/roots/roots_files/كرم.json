@@ -1,248 +1,248 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: كَرِيم („plemenit, častan“), أَكْرَمَ i كَرَّمَ („ukazati počast“) i إِكْرَام („počast“).",
   "id": 210,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "ٱلْكَرِيم je i jedno od Allahovih imena („Plemeniti“).",
       "lemma": "كَرِيم",
-      "translation_bh": ""
+      "translation_bh": "plemenit; častan"
     },
     {
-      "description_bh": "",
+      "description_bh": "IV glagolski oblik (أَفْعَلَ).",
       "lemma": "أَكْرَمَ",
-      "translation_bh": ""
+      "translation_bh": "ukazati počast; lijepo primiti"
     },
     {
-      "description_bh": "",
+      "description_bh": "II glagolski oblik (فَعَّلَ).",
       "lemma": "كَرَّمْ",
-      "translation_bh": ""
+      "translation_bh": "počastiti; odlikovati"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasivni particip IV oblika.",
       "lemma": "مُكْرَم",
-      "translation_bh": ""
+      "translation_bh": "počašćen"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip IV oblika.",
       "lemma": "مُكْرِم",
-      "translation_bh": ""
+      "translation_bh": "koji ukazuje počast"
     },
     {
-      "description_bh": "",
+      "description_bh": "Oblik za poređenje.",
       "lemma": "أَكْرَم",
-      "translation_bh": ""
+      "translation_bh": "najplemenitiji; najčasniji"
     },
     {
-      "description_bh": "",
+      "description_bh": "Glagolska imenica IV oblika.",
       "lemma": "إِكْرام",
-      "translation_bh": ""
+      "translation_bh": "počast; dostojanstvo"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasivni particip II oblika.",
       "lemma": "مُكَرَّمَة",
-      "translation_bh": ""
+      "translation_bh": "cijenjena; časna"
     }
   ],
   "root": "كرم",
-  "translation_bh": "",
+  "translation_bh": "plemenitost; počast",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "كَرِيم",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "كَرِيمًۭا",
-      "translation_bh": "",
+      "translation_bh": "plemenite; lijepe (riječi)",
       "translation_en": "noble"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "كَرِيم",
       "occurrences": 10,
       "part_of_speech": "N",
       "text": "كَرِيمٌۭ",
-      "translation_bh": "",
+      "translation_bh": "plemenit; lijep",
       "translation_en": "noble"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِى = nastavak za 2. lice jednine ženskog roda („ti“)\nImperativ (zapovijed), 2. lice jednine ženskog roda („ti“)\n12:21: Aziz svojoj ženi.",
       "lemma": "أَكْرَمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَكْرِمِى",
-      "translation_bh": "",
+      "translation_bh": "lijepo ugosti (ž.)",
       "translation_en": "Make comfortable"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتَ = nastavak za 2. lice jednine muškog roda („ti“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "كَرَّمْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "كَرَّمْتَ",
-      "translation_bh": "",
+      "translation_bh": "počastio si",
       "translation_en": "You have honored"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "كَرَّمْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "كَرَّمْنَا",
-      "translation_bh": "",
+      "translation_bh": "počastili smo",
       "translation_en": "We have honored"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "مُكْرَم",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "مُّكْرَمُونَ",
-      "translation_bh": "",
+      "translation_bh": "počašćeni",
       "translation_en": "honored"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nGenitiv, neodređeno (tanvin)\n22:18: koga Allah ponizi, nema ko da ga počasti.",
       "lemma": "مُكْرِم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُّكْرِمٍ ۚ",
-      "translation_bh": "",
+      "translation_bh": "(nikoga ko bi) počast ukazao",
       "translation_en": "bestower of honor"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "كَرِيم",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْكَرِيمِ",
-      "translation_bh": "",
+      "translation_bh": "Plemenitoga; veličanstvenog",
       "translation_en": "Honorable"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n25:72: „prođu dostojanstveno“. 82:11: „časni pisari“.",
       "lemma": "كَرِيم",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "كِرَامًۭا",
-      "translation_bh": "",
+      "translation_bh": "dostojanstveno; časni",
       "translation_en": "(as) dignified ones"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "كَرِيم",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "كَرِيمٍ",
-      "translation_bh": "",
+      "translation_bh": "plemenitog; lijepog",
       "translation_en": "noble"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "كَرِيم",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "كَرِيمٍۢ",
-      "translation_bh": "",
+      "translation_bh": "plemenitog; lijepog",
       "translation_en": "honorable"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "كَرِيم",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "كَرِيمٌ",
-      "translation_bh": "",
+      "translation_bh": "plemenit; lijep",
       "translation_en": "noble"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "مُكْرَم",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْمُكْرَمِينَ",
-      "translation_bh": "",
+      "translation_bh": "počašćene",
       "translation_en": "the honored ones"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ\n44:49: grešniku se to kaže s porugom.",
       "lemma": "كَرِيم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْكَرِيمُ",
-      "translation_bh": "",
+      "translation_bh": "plemeniti",
       "translation_en": "the noble"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nAkuzativ (iza إِنَّ)",
       "lemma": "أَكْرَم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَكْرَمَكُمْ",
-      "translation_bh": "",
+      "translation_bh": "najčasniji među vama",
       "translation_en": "(the) most noble of you"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nGenitiv",
       "lemma": "إِكْرام",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَٱلْإِكْرَامِ",
-      "translation_bh": "",
+      "translation_bh": "i počasti",
       "translation_en": "and Honor"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\n80:13: na listovima cijenjenim.",
       "lemma": "مُكَرَّمَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُّكَرَّمَةٍۢ",
-      "translation_bh": "",
+      "translation_bh": "cijenjenim",
       "translation_en": "honored"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\n80:16: meleci pisari.",
       "lemma": "كَرِيم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كِرَامٍۭ",
-      "translation_bh": "",
+      "translation_bh": "časnih",
       "translation_en": "Noble"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَكْرَمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَأَكْرَمَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "pa mu ukaže počast",
       "translation_en": "and is generous to him"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنِى = zamjenica 1. lica jednine („mene“, „me“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nKrajnje ـِى je izostavljeno, ostaje ـنِ.",
       "lemma": "أَكْرَمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَكْرَمَنِ",
-      "translation_bh": "",
+      "translation_bh": "počastio me je",
       "translation_en": "has honored me"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)\n89:17: uz لَا: „ne pazite siroče“.",
       "lemma": "أَكْرَمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُكْرِمُونَ",
-      "translation_bh": "",
+      "translation_bh": "ukazujete počast; pazite",
       "translation_en": "you honor"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "أَكْرَم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْأَكْرَمُ",
-      "translation_bh": "",
+      "translation_bh": "Najplemenitiji",
       "translation_en": "(is) the Most Generous"
     }
   ]

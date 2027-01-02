@@ -1,418 +1,418 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: عَادَ („vratiti se“), أَعَادَ („vratiti, ponoviti“), مَعَاد („povratište“) i عِيد („praznik“). Ime naroda عَاد navodi se pod istim slovima.",
   "id": 175,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik.",
       "lemma": "عادَ",
-      "translation_bh": ""
+      "translation_bh": "vratiti se; ponoviti"
     },
     {
       "description_bh": "",
       "lemma": "عِيد",
-      "translation_bh": ""
+      "translation_bh": "praznik (blagdan)"
     },
     {
-      "description_bh": "",
+      "description_bh": "Vlastito ime: narod Huda, a.s.",
       "lemma": "عاد",
-      "translation_bh": ""
+      "translation_bh": "Ad (narod)"
     },
     {
-      "description_bh": "",
+      "description_bh": "IV glagolski oblik (أَفْعَلَ).",
       "lemma": "أُعِيدُ",
-      "translation_bh": ""
+      "translation_bh": "vratiti; ponoviti"
     },
     {
       "description_bh": "",
       "lemma": "مَعاد",
-      "translation_bh": ""
+      "translation_bh": "povratište"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip.",
       "lemma": "عائِد",
-      "translation_bh": ""
+      "translation_bh": "koji se vraća"
     }
   ],
   "root": "عود",
-  "translation_bh": "",
+  "translation_bh": "vratiti se; ponoviti",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nIza مَنْ: „ko ponovi“.",
       "lemma": "عادَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "عَادَ",
-      "translation_bh": "",
+      "translation_bh": "vrati se (ponovi)",
       "translation_en": "repeated"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "عِيد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عِيدًۭا",
-      "translation_bh": "",
+      "translation_bh": "praznik",
       "translation_en": "a festival"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)\nUz لَوْ: „bi“.",
       "lemma": "عادَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَعَادُوا۟",
-      "translation_bh": "",
+      "translation_bh": "opet bi se vratili",
       "translation_en": "certainly they (would) return"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عادَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَعُودُونَ",
-      "translation_bh": "",
+      "translation_bh": "vratit ćete se",
       "translation_en": "(so) will you return"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv",
       "lemma": "عاد",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "عَادٍ",
-      "translation_bh": "",
+      "translation_bh": "Ada",
       "translation_en": "Aad"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv",
       "lemma": "عاد",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "عَادٍۢ",
-      "translation_bh": "",
+      "translation_bh": "Ada",
       "translation_en": "Aad"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُنَّ = nun potvrde („sigurno“, „nikako“); ispred njega otpada množinsko و",
       "lemma": "عادَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "لَتَعُودُنَّ",
-      "translation_bh": "",
+      "translation_bh": "sigurno ćete se vratiti",
       "translation_en": "you must return"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)\nUz إِنْ: „ako se vratimo“. 17:8: „i Mi ćemo se vratiti“.",
       "lemma": "عادَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "عُدْنَا",
-      "translation_bh": "",
+      "translation_bh": "vratimo se",
       "translation_en": "we returned"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nKonjunktiv (mensub)",
       "lemma": "عادَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَّعُودَ",
-      "translation_bh": "",
+      "translation_bh": "da se vratimo",
       "translation_en": "we return"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nJusiv (medžzum)\nUz إِنْ: „ako se vratite“.",
       "lemma": "عادَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "تَعُودُوا۟",
-      "translation_bh": "",
+      "translation_bh": "vratite se",
       "translation_en": "you return"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nJusiv (medžzum)",
       "lemma": "عادَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَعُدْ",
-      "translation_bh": "",
+      "translation_bh": "i Mi ćemo se vratiti",
       "translation_en": "We will return (too)"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nJusiv (medžzum)",
       "lemma": "عادَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَعُودُوا۟",
-      "translation_bh": "",
+      "translation_bh": "vrate se",
       "translation_en": "they return"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nGenitiv",
       "lemma": "عاد",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "وَعَادٍۢ",
-      "translation_bh": "",
+      "translation_bh": "i Ada",
       "translation_en": "and Aad"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أُعِيدُ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "يُعِيدُهُۥ",
-      "translation_bh": "",
+      "translation_bh": "ponavlja ga",
       "translation_en": "He repeats it"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أُعِيدُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُعِيدُهُۥ ۚ",
-      "translation_bh": "",
+      "translation_bh": "ponavlja ga",
       "translation_en": "repeats it"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أُعِيدُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُعِيدُهُۥ ۖ",
-      "translation_bh": "",
+      "translation_bh": "ponavlja ga",
       "translation_en": "repeats it"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ",
       "lemma": "عاد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عَادٌۭ ۖ",
-      "translation_bh": "",
+      "translation_bh": "Ad",
       "translation_en": "(was) Aad"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ",
       "lemma": "عاد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عَادًۭا",
-      "translation_bh": "",
+      "translation_bh": "Ada",
       "translation_en": "Aad"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nGenitiv",
       "lemma": "عاد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لِّعَادٍۢ",
-      "translation_bh": "",
+      "translation_bh": "Adu (za Ad)",
       "translation_en": "with Aad"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)\nد se stopilo sa ت (udvojeno تّ).",
       "lemma": "عادَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "عُدتُّمْ",
-      "translation_bh": "",
+      "translation_bh": "vratite se",
       "translation_en": "you return"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)\nUz إِنْ: „ako se vratimo“. 17:8: „i Mi ćemo se vratiti“.",
       "lemma": "عادَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "عُدْنَا ۘ",
-      "translation_bh": "",
+      "translation_bh": "vratimo se",
       "translation_en": "We will return"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـنَا = zamjenica 1. lica množine („nas“, „naš“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أُعِيدُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُعِيدُنَا ۖ",
-      "translation_bh": "",
+      "translation_bh": "vratit će nas",
       "translation_en": "will restore us"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nKonjunktiv (mensub)",
       "lemma": "أُعِيدُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُعِيدَكُمْ",
-      "translation_bh": "",
+      "translation_bh": "da vas vrati",
       "translation_en": "He will send you back"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُو = nastavak za 3. lice množine muškog roda („oni“); alif se izostavlja ispred zamjenice\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nKonjunktiv (mensub)\n18:20: „ili da vas vrate u vjeru svoju“.",
       "lemma": "أُعِيدُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُعِيدُوكُمْ",
-      "translation_bh": "",
+      "translation_bh": "vratit će vas",
       "translation_en": "return you"
     },
     {
-      "description_bh": "",
+      "description_bh": "سَ = čestica budućeg vremena („će“)\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)\n20:21: štap će vratiti u prvobitni oblik.",
       "lemma": "أُعِيدُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "سَنُعِيدُهَا",
-      "translation_bh": "",
+      "translation_bh": "vratit ćemo ga",
       "translation_en": "We will return it"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أُعِيدُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نُعِيدُكُمْ",
-      "translation_bh": "",
+      "translation_bh": "vratit ćemo vas",
       "translation_en": "We will return you"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أُعِيدُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نُّعِيدُهُۥ ۚ",
-      "translation_bh": "",
+      "translation_bh": "ponovit ćemo ga",
       "translation_en": "We will repeat it"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "أُعِيدُ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "أُعِيدُوا۟",
-      "translation_bh": "",
+      "translation_bh": "bit će vraćeni",
       "translation_en": "they will be returned"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nNominativ",
       "lemma": "عاد",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "وَعَادٌۭ",
-      "translation_bh": "",
+      "translation_bh": "i Ad",
       "translation_en": "and Aad"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ",
       "lemma": "عاد",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَعَادًۭا",
-      "translation_bh": "",
+      "translation_bh": "i Ad(a)",
       "translation_en": "And Ad"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ",
       "lemma": "عاد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عَادٌ",
-      "translation_bh": "",
+      "translation_bh": "Ad",
       "translation_en": "(the people) of Aad"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "مَعاد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَعَادٍۢ ۚ",
-      "translation_bh": "",
+      "translation_bh": "povratište",
       "translation_en": "a place of return"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أُعِيدُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُعِيدُهُۥٓ ۚ",
-      "translation_bh": "",
+      "translation_bh": "ponavlja ga",
       "translation_en": "repeats it"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أُعِيدُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُعِيدُ",
-      "translation_bh": "",
+      "translation_bh": "ponavlja (obnavlja)",
       "translation_en": "repeat"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ",
       "lemma": "عاد",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "عَادٌۭ",
-      "translation_bh": "",
+      "translation_bh": "Ad",
       "translation_en": "Aad"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ\nDoslovno: „vi ste povratnici“.",
       "lemma": "عائِد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عَآئِدُونَ",
-      "translation_bh": "",
+      "translation_bh": "vratit ćete se",
       "translation_en": "(will) return"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ",
       "lemma": "عاد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عَادًا",
-      "translation_bh": "",
+      "translation_bh": "Ada",
       "translation_en": "Aad"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عادَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يَعُودُونَ",
-      "translation_bh": "",
+      "translation_bh": "vraćaju se",
       "translation_en": "go back"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nNominativ",
       "lemma": "عاد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَعَادٌۢ",
-      "translation_bh": "",
+      "translation_bh": "i Ad",
       "translation_en": "and Aad"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أُعِيدُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُعِيدُكُمْ",
-      "translation_bh": "",
+      "translation_bh": "vratit će vas",
       "translation_en": "He will return you"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أُعِيدُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيُعِيدُ",
-      "translation_bh": "",
+      "translation_bh": "i ponavlja",
       "translation_en": "and repeats"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv",
       "lemma": "عاد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِعَادٍ",
-      "translation_bh": "",
+      "translation_bh": "s Adom",
       "translation_en": "with Aad"
     }
   ]

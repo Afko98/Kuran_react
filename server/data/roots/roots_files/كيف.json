@@ -1,42 +1,42 @@
 {
-  "description_bh": "",
+  "description_bh": "كَيْفَ = „kako“ (upitna riječ).",
   "id": 133,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "Upitna riječ; ne mijenja oblik.",
       "lemma": "كَيْف",
-      "translation_bh": ""
+      "translation_bh": "kako"
     }
   ],
   "root": "كيف",
-  "translation_bh": "",
+  "translation_bh": "kako",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "Upitna riječ.",
       "lemma": "كَيْف",
       "occurrences": 62,
       "part_of_speech": "N",
       "text": "كَيْفَ",
-      "translation_bh": "",
+      "translation_bh": "kako",
       "translation_en": "How"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“",
       "lemma": "كَيْف",
       "occurrences": 16,
       "part_of_speech": "N",
       "text": "فَكَيْفَ",
-      "translation_bh": "",
+      "translation_bh": "pa kako",
       "translation_en": "Then how (will it be)"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“",
       "lemma": "كَيْف",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "وَكَيْفَ",
-      "translation_bh": "",
+      "translation_bh": "a kako",
       "translation_en": "And how (could)"
     }
   ]

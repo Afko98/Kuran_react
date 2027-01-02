@@ -1,279 +1,279 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: أَصْبَحَ („osvanuti; postati“), صُبْح i صَبَاح („jutro, zora“) i مِصْبَاح („svjetiljka“).",
   "id": 217,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "IV glagolski oblik (أَفْعَلَ).",
       "lemma": "أَصْبَحَ",
-      "translation_bh": ""
+      "translation_bh": "osvanuti; postati"
     },
     {
-      "description_bh": "",
+      "description_bh": "Glagolska imenica IV oblika.",
       "lemma": "إِصْباح",
-      "translation_bh": ""
+      "translation_bh": "svitanje; zora"
     },
     {
       "description_bh": "",
       "lemma": "صُبْح",
-      "translation_bh": ""
+      "translation_bh": "jutro; zora"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip IV oblika.",
       "lemma": "مُصْبِح",
-      "translation_bh": ""
+      "translation_bh": "u jutro; koji osvane"
     },
     {
-      "description_bh": "",
+      "description_bh": "Množina: مَصَابِيح.",
       "lemma": "مِصْباح",
-      "translation_bh": ""
+      "translation_bh": "svjetiljka"
     },
     {
       "description_bh": "",
       "lemma": "صَباح",
-      "translation_bh": ""
+      "translation_bh": "jutro"
     },
     {
-      "description_bh": "",
+      "description_bh": "II glagolski oblik (فَعَّلَ).",
       "lemma": "صَبَّحَ",
-      "translation_bh": ""
+      "translation_bh": "zateći ujutro"
     }
   ],
   "root": "صبح",
-  "translation_bh": "",
+  "translation_bh": "jutro; osvanuti",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "أَصْبَحَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "فَأَصْبَحْتُم",
-      "translation_bh": "",
+      "translation_bh": "pa ste postali",
       "translation_en": "then you became"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَصْبَحَ",
       "occurrences": 5,
       "part_of_speech": "V",
       "text": "فَأَصْبَحَ",
-      "translation_bh": "",
+      "translation_bh": "pa je postao",
       "translation_en": "and became"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nKonjunktiv (mensub)\n5:52: „pa će se pokajati“.",
       "lemma": "أَصْبَحَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَيُصْبِحُوا۟",
-      "translation_bh": "",
+      "translation_bh": "pa će osvanuti",
       "translation_en": "Then they will become"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَصْبَحَ",
       "occurrences": 9,
       "part_of_speech": "V",
       "text": "فَأَصْبَحُوا۟",
-      "translation_bh": "",
+      "translation_bh": "pa su osvanuli",
       "translation_en": "and they became"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَصْبَحَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَصْبَحُوا۟",
-      "translation_bh": "",
+      "translation_bh": "osvanuli su; postali su",
       "translation_en": "they became"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\n6:96: فَالِقُ ٱلْإِصْبَاحِ = „On čini da zora sviće“.",
       "lemma": "إِصْباح",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْإِصْبَاحِ",
-      "translation_bh": "",
+      "translation_bh": "zore",
       "translation_en": "(of) the daybreak"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "صُبْح",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلصُّبْحُ ۚ",
-      "translation_bh": "",
+      "translation_bh": "jutro",
       "translation_en": "(is) morning"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "صُبْح",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلصُّبْحُ",
-      "translation_bh": "",
+      "translation_bh": "jutro",
       "translation_en": "the morning"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nAkuzativ stanja.",
       "lemma": "مُصْبِح",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "مُّصْبِحِينَ",
-      "translation_bh": "",
+      "translation_bh": "ujutro",
       "translation_en": "(by) early morning"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nAkuzativ stanja.",
       "lemma": "مُصْبِح",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "مُصْبِحِينَ",
-      "translation_bh": "",
+      "translation_bh": "ujutro",
       "translation_en": "(at) early morning"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nتَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "أَصْبَحَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَتُصْبِحَ",
-      "translation_bh": "",
+      "translation_bh": "pa osvane",
       "translation_en": "then it will become"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "أَصْبَحَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُصْبِحَ",
-      "translation_bh": "",
+      "translation_bh": "osvane",
       "translation_en": "will become"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nتَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَصْبَحَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَتُصْبِحُ",
-      "translation_bh": "",
+      "translation_bh": "pa osvane",
       "translation_en": "then becomes"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُنَّ = nun potvrde („sigurno“, „nikako“); ispred njega otpada množinsko و",
       "lemma": "أَصْبَحَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَّيُصْبِحُنَّ",
-      "translation_bh": "",
+      "translation_bh": "sigurno će osvanuti",
       "translation_en": "surely they will become"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "مِصْباح",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مِصْبَاحٌ ۖ",
-      "translation_bh": "",
+      "translation_bh": "svjetiljka",
       "translation_en": "(is) a lamp"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "مِصْباح",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْمِصْبَاحُ",
-      "translation_bh": "",
+      "translation_bh": "svjetiljka",
       "translation_en": "the lamp"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَصْبَحَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "وَأَصْبَحَ",
-      "translation_bh": "",
+      "translation_bh": "i osvanu; postade",
       "translation_en": "And became"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَصْبَحَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُصْبِحُونَ",
-      "translation_bh": "",
+      "translation_bh": "osvanete",
       "translation_en": "you reach the morning"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ",
       "lemma": "صَباح",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "صَبَاحُ",
-      "translation_bh": "",
+      "translation_bh": "jutro",
       "translation_en": "(the) morning"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv\nDiptot: u genitivu ima fethu.",
       "lemma": "مِصْباح",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بِمَصَـٰبِيحَ",
-      "translation_bh": "",
+      "translation_bh": "svjetiljkama",
       "translation_en": "with lamps"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nKonjunktiv (mensub)\n49:6: „pa da se pokajete“.",
       "lemma": "أَصْبَحَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَتُصْبِحُوا۟",
-      "translation_bh": "",
+      "translation_bh": "pa osvanete",
       "translation_en": "then you become"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n54:38: patnja. Glagol je u muškom rodu jer je subjekt عَذَاب.",
       "lemma": "صَبَّحَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "صَبَّحَهُم",
-      "translation_bh": "",
+      "translation_bh": "zadesila ih je ujutro",
       "translation_en": "seized them in the morning"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n67:30: uz إِنْ: „ako vam voda presahne“.",
       "lemma": "أَصْبَحَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَصْبَحَ",
-      "translation_bh": "",
+      "translation_bh": "osvane; postane",
       "translation_en": "becomes"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nPerfekt (prošlo vrijeme)\n68:20: bašča.",
       "lemma": "أَصْبَحَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَأَصْبَحَتْ",
-      "translation_bh": "",
+      "translation_bh": "pa je osvanula",
       "translation_en": "So it became"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = čestica zakletve („tako mi“)\nٱلْ = određeni član\nGenitiv",
       "lemma": "صُبْح",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَٱلصُّبْحِ",
-      "translation_bh": "",
+      "translation_bh": "i tako mi zore",
       "translation_en": "And the morning"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "صُبْح",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "صُبْحًۭا",
-      "translation_bh": "",
+      "translation_bh": "zorom",
       "translation_en": "(at) dawn"
     }
   ]

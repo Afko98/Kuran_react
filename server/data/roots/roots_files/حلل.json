@@ -1,365 +1,365 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: حَلَّ („biti dozvoljen; zadesiti; odriješiti“), أَحَلَّ („dozvoliti; smjestiti“), حَلَال („dozvoljeno“) i مَحِلّ („mjesto klanja kurbana“).",
   "id": 199,
   "lemmas": [
     {
       "description_bh": "",
       "lemma": "حَلال",
-      "translation_bh": ""
+      "translation_bh": "dozvoljeno; halal"
     },
     {
-      "description_bh": "",
+      "description_bh": "IV glagolski oblik (أَفْعَلَ).",
       "lemma": "أَحَلَّ",
-      "translation_bh": ""
+      "translation_bh": "dozvoliti; smjestiti"
     },
     {
       "description_bh": "",
       "lemma": "مَحِلّ",
-      "translation_bh": ""
+      "translation_bh": "mjesto klanja (kurbana); odredište"
     },
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik.",
       "lemma": "حَلَلْ",
-      "translation_bh": ""
+      "translation_bh": "biti dozvoljen; zadesiti; odriješiti"
     },
     {
       "description_bh": "",
       "lemma": "حِلّ",
-      "translation_bh": ""
+      "translation_bh": "dozvoljen; slobodan"
     },
     {
-      "description_bh": "",
+      "description_bh": "Množina od حَلِيلَة.",
       "lemma": "حَلائِل",
-      "translation_bh": ""
+      "translation_bh": "supruge (sinova)"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip IV oblika.",
       "lemma": "مُحِلِّي",
-      "translation_bh": ""
+      "translation_bh": "koji dozvoljava (sebi)"
     },
     {
       "description_bh": "",
       "lemma": "تَحِلَّة",
-      "translation_bh": ""
+      "translation_bh": "razrješenje (zakletve)"
     }
   ],
   "root": "حلل",
-  "translation_bh": "",
+  "translation_bh": "dozvoljeno; odriješiti; spustiti se",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "حَلال",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "حَلَـٰلًۭا",
-      "translation_bh": "",
+      "translation_bh": "dozvoljeno; halal",
       "translation_en": "lawful"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasiv, perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَحَلَّ",
       "occurrences": 5,
       "part_of_speech": "V",
       "text": "أُحِلَّ",
-      "translation_bh": "",
+      "translation_bh": "dozvoljeno je",
       "translation_en": "Permitted"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nAkuzativ\n2:196: „dok kurbani ne stignu na mjesto svoje“.",
       "lemma": "مَحِلّ",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "مَحِلَّهُۥ ۚ",
-      "translation_bh": "",
+      "translation_bh": "mjesto svoje (klanja)",
       "translation_en": "(to) its destination"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)\nUz لَا: „nije dozvoljeno“.",
       "lemma": "حَلَلْ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "يَحِلُّ",
-      "translation_bh": "",
+      "translation_bh": "dozvoljeno je",
       "translation_en": "lawful"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)\n2:230: uz لَا: „nije mu više dozvoljena“.",
       "lemma": "حَلَلْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَحِلُّ",
-      "translation_bh": "",
+      "translation_bh": "dozvoljena (ona)",
       "translation_en": "lawful"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَحَلَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَأَحَلَّ",
-      "translation_bh": "",
+      "translation_bh": "a dozvolio je",
       "translation_en": "While has permitted"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nلِ = čestica „da bi“\nأَ / أُ = prefiks 1. lica jednine („ja“)\nKonjunktiv (mensub)",
       "lemma": "أَحَلَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَلِأُحِلَّ",
-      "translation_bh": "",
+      "translation_bh": "i da dozvolim",
       "translation_en": "and so that I make lawful"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "حِلّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "حِلًّۭا",
-      "translation_bh": "",
+      "translation_bh": "dozvoljeno",
       "translation_en": "lawful"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nNominativ\nوَحَلَـٰٓئِلُ أَبْنَآئِكُمُ = „i žene sinova vaših“.",
       "lemma": "حَلائِل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَحَلَـٰٓئِلُ",
-      "translation_bh": "",
+      "translation_bh": "i supruge",
       "translation_en": "And wives"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nPasiv, perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَحَلَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَأُحِلَّ",
-      "translation_bh": "",
+      "translation_bh": "a dozvoljeno je",
       "translation_en": "And are lawful"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "أَحَلَّ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "أُحِلَّتْ",
-      "translation_bh": "",
+      "translation_bh": "bilo je dozvoljeno",
       "translation_en": "which had been lawful"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nMnožina (مُحِلِّينَ); نَ otpada u genitivnoj vezi. 5:1: „ne smatrajući dozvoljenim lov“.",
       "lemma": "مُحِلِّي",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُحِلِّى",
-      "translation_bh": "",
+      "translation_bh": "koji dozvoljavaju (sebi)",
       "translation_en": "being permitted"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nJusiv (medžzum)\nDoslovno: „(ne) dozvoljavajte sebi“.",
       "lemma": "أَحَلَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُحِلُّوا۟",
-      "translation_bh": "",
+      "translation_bh": "(ne) skrnavite",
       "translation_en": "violate"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "حَلَلْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "حَلَلْتُمْ",
-      "translation_bh": "",
+      "translation_bh": "izašli ste iz obreda (ihrama)",
       "translation_en": "you come out of Ihram"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\n90:2: „a ti ćeš biti slobodan u gradu ovom“.",
       "lemma": "حِلّ",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "حِلٌّۭ",
-      "translation_bh": "",
+      "translation_bh": "dozvoljen; slobodan",
       "translation_en": "(is) lawful"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَحَلَّ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "أَحَلَّ",
-      "translation_bh": "",
+      "translation_bh": "dozvolio je",
       "translation_en": "has (been) made lawful"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَحَلَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيُحِلُّ",
-      "translation_bh": "",
+      "translation_bh": "i dozvoljava",
       "translation_en": "and he makes lawful"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَحَلَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُحِلُّونَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "dozvoljavaju ga",
       "translation_en": "They make it lawful"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nKonjunktiv (mensub)",
       "lemma": "أَحَلَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَيُحِلُّوا۟",
-      "translation_bh": "",
+      "translation_bh": "pa da dozvole",
       "translation_en": "and making lawful"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ, neodređeno (tanvin)",
       "lemma": "حَلال",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَحَلَـٰلًۭا",
-      "translation_bh": "",
+      "translation_bh": "i dozvoljeno",
       "translation_en": "and lawful"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)\nوَيَحِلُّ عَلَيْهِ = „i koga će stići (kazna)“.",
       "lemma": "حَلَلْ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "وَيَحِلُّ",
-      "translation_bh": "",
+      "translation_bh": "i stići će",
       "translation_en": "and will descend"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)\n13:31: nesreća će se spuštati blizu domova njihovih.",
       "lemma": "حَلَلْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَحُلُّ",
-      "translation_bh": "",
+      "translation_bh": "spušta se; zadesi",
       "translation_en": "it settles"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)\n14:28: „i narod svoj u Kuću propasti doveli“.",
       "lemma": "أَحَلَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَأَحَلُّوا۟",
-      "translation_bh": "",
+      "translation_bh": "i doveli su (smjestili)",
       "translation_en": "and they led"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "حَلال",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "حَلَـٰلٌۭ",
-      "translation_bh": "",
+      "translation_bh": "dozvoljeno",
       "translation_en": "(is) lawful"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)\n20:27: „i odriješi uzao sa jezika moga“.",
       "lemma": "حَلَلْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَٱحْلُلْ",
-      "translation_bh": "",
+      "translation_bh": "i odriješi",
       "translation_en": "And untie"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nKonjunktiv (mensub)\n20:81: „pa da vas stigne srdžba Moja“.",
       "lemma": "حَلَلْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَيَحِلَّ",
-      "translation_bh": "",
+      "translation_bh": "pa da vas stigne",
       "translation_en": "lest should descend"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nJusiv (medžzum)\nUz مَن: „a koga stigne“. U jusivu se dva ل pišu odvojeno.",
       "lemma": "حَلَلْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَحْلِلْ",
-      "translation_bh": "",
+      "translation_bh": "stigne",
       "translation_en": "on whom descends"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "حَلَلْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَحِلَّ",
-      "translation_bh": "",
+      "translation_bh": "da stigne",
       "translation_en": "descend"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "أَحَلَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَأُحِلَّتْ",
-      "translation_bh": "",
+      "translation_bh": "a dozvoljena je",
       "translation_en": "And are made lawful"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nNominativ\n22:33: kod drevnog Hrama.",
       "lemma": "مَحِلّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَحِلُّهَآ",
-      "translation_bh": "",
+      "translation_bh": "mjesto njihovog klanja",
       "translation_en": "their place of sacrifice"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "أَحَلَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَحْلَلْنَا",
-      "translation_bh": "",
+      "translation_bh": "dozvolili smo",
       "translation_en": "[We] have made lawful"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = zamjenica 1. lica množine („nas“, „naš“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n35:35: „smjestio nas u boravište vječno“.",
       "lemma": "أَحَلَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَحَلَّنَا",
-      "translation_bh": "",
+      "translation_bh": "smjestio nas je",
       "translation_en": "has settled us"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)\n60:10: „niti su oni njima dozvoljeni“.",
       "lemma": "حَلَلْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَحِلُّونَ",
-      "translation_bh": "",
+      "translation_bh": "dozvoljeni su",
       "translation_en": "are lawful"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ\n66:2: način razrješenja zakletvi.",
       "lemma": "تَحِلَّة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "تَحِلَّةَ",
-      "translation_bh": "",
+      "translation_bh": "razrješenje",
       "translation_en": "(the) dissolution"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\n90:2: „a ti ćeš biti slobodan u gradu ovom“.",
       "lemma": "حِلّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "حِلٌّۢ",
-      "translation_bh": "",
+      "translation_bh": "dozvoljen; slobodan",
       "translation_en": "(are) free (to dwell)"
     }
   ]

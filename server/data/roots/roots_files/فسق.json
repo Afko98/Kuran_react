@@ -1,219 +1,219 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: فَسَقَ („izaći iz pokornosti, griješiti“) i فَاسِق („nepokornik, grešnik“).",
   "id": 194,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip.",
       "lemma": "فاسِق",
-      "translation_bh": ""
+      "translation_bh": "grešnik; nepokornik"
     },
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik.",
       "lemma": "فَسَقَ",
-      "translation_bh": ""
+      "translation_bh": "griješiti; biti nepokoran"
     },
     {
       "description_bh": "",
       "lemma": "فُسُوق",
-      "translation_bh": ""
+      "translation_bh": "grijeh; nepokornost"
     },
     {
       "description_bh": "",
       "lemma": "فِسْق",
-      "translation_bh": ""
+      "translation_bh": "grijeh"
     }
   ],
   "root": "فسق",
-  "translation_bh": "",
+  "translation_bh": "nepokornost; grijeh",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "فاسِق",
       "occurrences": 11,
       "part_of_speech": "N",
       "text": "ٱلْفَـٰسِقِينَ",
-      "translation_bh": "",
+      "translation_bh": "grešnike; nepokorne",
       "translation_en": "the defiantly disobedient"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "فَسَقَ",
       "occurrences": 5,
       "part_of_speech": "V",
       "text": "يَفْسُقُونَ",
-      "translation_bh": "",
+      "translation_bh": "griješe",
       "translation_en": "defiantly disobeying"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "فاسِق",
       "occurrences": 9,
       "part_of_speech": "N",
       "text": "ٱلْفَـٰسِقُونَ",
-      "translation_bh": "",
+      "translation_bh": "grešnici",
       "translation_en": "the defiantly disobedient"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ\n2:197: لَا فُسُوقَ = „nema grijeha“ (u hadžu).",
       "lemma": "فُسُوق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "فُسُوقَ",
-      "translation_bh": "",
+      "translation_bh": "(nema) ružnih riječi i grijeha",
       "translation_en": "wickedness"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "فُسُوق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "فُسُوقٌۢ",
-      "translation_bh": "",
+      "translation_bh": "grijeh",
       "translation_en": "(is) sinful conduct"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "فِسْق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "فِسْقٌ ۗ",
-      "translation_bh": "",
+      "translation_bh": "grijeh",
       "translation_en": "(is) grave disobedience"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "فاسِق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لَفَـٰسِقُونَ",
-      "translation_bh": "",
+      "translation_bh": "doista su grešnici",
       "translation_en": "(are) defiantly disobedient"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "فاسِق",
       "occurrences": 7,
       "part_of_speech": "N",
       "text": "فَـٰسِقُونَ",
-      "translation_bh": "",
+      "translation_bh": "grešnici",
       "translation_en": "(are) defiantly disobedient"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nNominativ, neodređeno (tanvin)",
       "lemma": "فِسْق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لَفِسْقٌۭ ۗ",
-      "translation_bh": "",
+      "translation_bh": "doista grijeh",
       "translation_en": "grave disobedience"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "فِسْق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "فِسْقًا",
-      "translation_bh": "",
+      "translation_bh": "grijeh",
       "translation_en": "(it be) disobedience"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "فاسِق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لَفَـٰسِقِينَ",
-      "translation_bh": "",
+      "translation_bh": "doista grešnicima",
       "translation_en": "certainly, defiantly disobedient"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "فاسِق",
       "occurrences": 6,
       "part_of_speech": "N",
       "text": "فَـٰسِقِينَ",
-      "translation_bh": "",
+      "translation_bh": "grešni; grešnici",
       "translation_en": "defiantly disobedient"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "فَسَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَسَقُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "griješili su",
       "translation_en": "defiantly disobeyed"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)\n17:16: perfekt se ovdje prevodi prezentom.",
       "lemma": "فَسَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَفَسَقُوا۟",
-      "translation_bh": "",
+      "translation_bh": "pa griješe",
       "translation_en": "but they defiantly disobey"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n18:50: Iblis se ogriješio o naredbu Gospodara.",
       "lemma": "فَسَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَفَسَقَ",
-      "translation_bh": "",
+      "translation_bh": "pa se ogriješi",
       "translation_en": "and he rebelled"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "فاسِق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "فَاسِقًۭا ۚ",
-      "translation_bh": "",
+      "translation_bh": "grešnik",
       "translation_en": "defiantly disobedient"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "فَسَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَسَقُوا۟",
-      "translation_bh": "",
+      "translation_bh": "griješili su",
       "translation_en": "are defiantly disobedient"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)\nUz كُنْتُمْ: trajna prošla radnja.",
       "lemma": "فَسَقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَفْسُقُونَ",
-      "translation_bh": "",
+      "translation_bh": "griješili ste",
       "translation_en": "defiantly disobedient"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\n49:6: vijest koju donosi treba provjeriti.",
       "lemma": "فاسِق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "فَاسِقٌۢ",
-      "translation_bh": "",
+      "translation_bh": "grešnik (nepouzdan)",
       "translation_en": "a wicked person"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nAkuzativ",
       "lemma": "فُسُوق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلْفُسُوقَ",
-      "translation_bh": "",
+      "translation_bh": "i grijeh",
       "translation_en": "and defiance"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ\n49:11: „ružno li je grešnim imenom nazivati“.",
       "lemma": "فُسُوق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْفُسُوقُ",
-      "translation_bh": "",
+      "translation_bh": "grijeh",
       "translation_en": "(of) disobedience"
     }
   ]

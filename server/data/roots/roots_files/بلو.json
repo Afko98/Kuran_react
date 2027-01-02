@@ -1,332 +1,332 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: بَلَا („iskušati“), ٱبْتَلَىٰ („staviti na kušnju“), بَلَاء („iskušenje“) i بَلِيَ („istrošiti se, propasti“).",
   "id": 247,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "Može biti i dobrom i zlom.",
       "lemma": "بَلاء",
-      "translation_bh": ""
+      "translation_bh": "iskušenje"
     },
     {
-      "description_bh": "",
+      "description_bh": "VIII glagolski oblik (ٱفْتَعَلَ).",
       "lemma": "ابْتَلَى",
-      "translation_bh": ""
+      "translation_bh": "staviti na kušnju"
     },
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik.",
       "lemma": "بَلَوْ",
-      "translation_bh": ""
+      "translation_bh": "iskušati; istrošiti se"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip VIII oblika.",
       "lemma": "مُبْتَلِي",
-      "translation_bh": ""
+      "translation_bh": "onaj koji iskušava"
     },
     {
-      "description_bh": "",
+      "description_bh": "IV glagolski oblik (أَفْعَلَ).",
       "lemma": "يُبْلِيَ",
-      "translation_bh": ""
+      "translation_bh": "iskušati (darom)"
     }
   ],
   "root": "بلو",
-  "translation_bh": "",
+  "translation_bh": "iskušati; iskušenje",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "بَلاء",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "بَلَآءٌۭ",
-      "translation_bh": "",
+      "translation_bh": "iskušenje",
       "translation_en": "(was) a trial"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "ابْتَلَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱبْتَلَىٰٓ",
-      "translation_bh": "",
+      "translation_bh": "iskušao je",
       "translation_en": "tried"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nلَ = čestica potvrde („zaista“, „sigurno“)\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـنَّ = nun potvrde („sigurno“, „nikako“)\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)",
       "lemma": "بَلَوْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَلَنَبْلُوَنَّكُم",
-      "translation_bh": "",
+      "translation_bh": "i sigurno ćemo vas iskušavati",
       "translation_en": "And surely We will test you"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nNominativ\n2:249: particip („On će vas iskušati“).",
       "lemma": "مُبْتَلِي",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُبْتَلِيكُم",
-      "translation_bh": "",
+      "translation_bh": "iskušat će vas",
       "translation_en": "will test you"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nKonjunktiv (mensub)",
       "lemma": "ابْتَلَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِيَبْتَلِيَكُمْ ۖ",
-      "translation_bh": "",
+      "translation_bh": "da bi vas iskušao",
       "translation_en": "so that He may test you"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nلِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "ابْتَلَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَلِيَبْتَلِىَ",
-      "translation_bh": "",
+      "translation_bh": "i da bi iskušao",
       "translation_en": "And that might test"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُنَّ = nun potvrde („sigurno“, „nikako“); ispred njega otpada množinsko و\nPasiv",
       "lemma": "يُبْلِيَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "۞ لَتُبْلَوُنَّ",
-      "translation_bh": "",
+      "translation_bh": "sigurno ćete biti iskušani",
       "translation_en": "You will certainly be tested"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)\n4:6: siročad, dok ne stasaju.",
       "lemma": "ابْتَلَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَٱبْتَلُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i provjeravajte",
       "translation_en": "And test"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nKonjunktiv (mensub)",
       "lemma": "بَلَوْ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "لِّيَبْلُوَكُمْ",
-      "translation_bh": "",
+      "translation_bh": "da bi vas iskušao",
       "translation_en": "to test you"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـنَّ = nun potvrde („sigurno“, „nikako“)\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)",
       "lemma": "بَلَوْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَيَبْلُوَنَّكُمُ",
-      "translation_bh": "",
+      "translation_bh": "sigurno će vas iskušati",
       "translation_en": "Surely will test you"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "بَلَوْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَبْلُوهُم",
-      "translation_bh": "",
+      "translation_bh": "iskušavamo ih",
       "translation_en": "We test them"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "بَلَوْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَبَلَوْنَـٰهُم",
-      "translation_bh": "",
+      "translation_bh": "i iskušali smo ih",
       "translation_en": "And We tested them"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nلِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nKonjunktiv (mensub)\n8:17: „i da bi vjernike darom lijepim nagradio“.",
       "lemma": "يُبْلِيَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَلِيُبْلِىَ",
-      "translation_bh": "",
+      "translation_bh": "i da bi darovao",
       "translation_en": "and that He may test"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n8:17: بَلَآءً حَسَنًا = „lijepim darom“.",
       "lemma": "بَلاء",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَلَآءً",
-      "translation_bh": "",
+      "translation_bh": "(darom) iskušenjem",
       "translation_en": "(with) a trial"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)\n10:30: „svaka duša će vidjeti šta je prije uradila“. Alif na kraju je mushafsko pisanje.",
       "lemma": "بَلَوْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَبْلُوا۟",
-      "translation_bh": "",
+      "translation_bh": "iskusit će",
       "translation_en": "will be put to trial"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nKonjunktiv (mensub)",
       "lemma": "بَلَوْ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "لِيَبْلُوَكُمْ",
-      "translation_bh": "",
+      "translation_bh": "da bi vas iskušao",
       "translation_en": "that He might test [you]"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "بَلَوْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَبْلُوكُمُ",
-      "translation_bh": "",
+      "translation_bh": "iskušava vas",
       "translation_en": "Allah tests you"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nKonjunktiv (mensub)",
       "lemma": "بَلَوْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِنَبْلُوَهُمْ",
-      "translation_bh": "",
+      "translation_bh": "da bismo ih iskušali",
       "translation_en": "that We may test [them]"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)\n20:120: uz لَا: „vlast koja neće nestati“.",
       "lemma": "بَلَوْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَبْلَىٰ",
-      "translation_bh": "",
+      "translation_bh": "(neće) propasti",
       "translation_en": "(that will) deteriorate"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "بَلَوْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَنَبْلُوكُم",
-      "translation_bh": "",
+      "translation_bh": "i iskušavamo vas",
       "translation_en": "And We test you"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nمُـ = prefiks participa\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "مُبْتَلِي",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لَمُبْتَلِينَ",
-      "translation_bh": "",
+      "translation_bh": "zaista oni koji iskušavaju",
       "translation_en": "surely testing"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـنِى = zamjenica 1. lica jednine („mene“, „me“)\nKonjunktiv (mensub)",
       "lemma": "بَلَوْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِيَبْلُوَنِىٓ",
-      "translation_bh": "",
+      "translation_bh": "da me iskuša",
       "translation_en": "to test me"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasiv, perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n33:11: glagol je u jednini jer stoji ispred subjekta.",
       "lemma": "ابْتَلَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱبْتُلِىَ",
-      "translation_bh": "",
+      "translation_bh": "bili su iskušani",
       "translation_en": "were tried"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "بَلاء",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْبَلَـٰٓؤُا۟",
-      "translation_bh": "",
+      "translation_bh": "iskušenje",
       "translation_en": "the trial"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "بَلاء",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَلَـٰٓؤٌۭا۟",
-      "translation_bh": "",
+      "translation_bh": "iskušenje",
       "translation_en": "(was) a trial"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "بَلَوْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِّيَبْلُوَا۟",
-      "translation_bh": "",
+      "translation_bh": "da iskuša",
       "translation_en": "to test"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nلَ = čestica potvrde („zaista“, „sigurno“)\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـنَّ = nun potvrde („sigurno“, „nikako“)\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)",
       "lemma": "بَلَوْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَلَنَبْلُوَنَّكُمْ",
-      "translation_bh": "",
+      "translation_bh": "i sigurno ćemo vas iskušati",
       "translation_en": "And surely We will test you"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nKonjunktiv (mensub)",
       "lemma": "بَلَوْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَنَبْلُوَا۟",
-      "translation_bh": "",
+      "translation_bh": "i ispitat ćemo",
       "translation_en": "and We will test"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "بَلَوْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "بَلَوْنَـٰهُمْ",
-      "translation_bh": "",
+      "translation_bh": "iskušali smo ih",
       "translation_en": "have tried them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "بَلَوْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "بَلَوْنَآ",
-      "translation_bh": "",
+      "translation_bh": "iskušali smo",
       "translation_en": "We tried"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "ابْتَلَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَّبْتَلِيهِ",
-      "translation_bh": "",
+      "translation_bh": "da ga iskušamo",
       "translation_en": "(that) We test him"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "بَلَوْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُبْلَى",
-      "translation_bh": "",
+      "translation_bh": "bude ispitano",
       "translation_en": "will be tested"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "ابْتَلَى",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "ٱبْتَلَىٰهُ",
-      "translation_bh": "",
+      "translation_bh": "iskuša ga",
       "translation_en": "try him"
     }
   ]

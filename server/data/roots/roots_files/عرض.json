@@ -1,420 +1,420 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: عَرَضَ („izložiti, pokazati“), أَعْرَضَ („okrenuti se od“), عَرْض („širina“) i عَرَض („prolazno dobro“).",
   "id": 137,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik.",
       "lemma": "عَرَضَ",
-      "translation_bh": ""
+      "translation_bh": "izložiti; pokazati; ponuditi"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip IV oblika.",
       "lemma": "مُعْرِض",
-      "translation_bh": ""
+      "translation_bh": "koji se okreće (odbija)"
     },
     {
       "description_bh": "",
       "lemma": "عُرْضَة",
-      "translation_bh": ""
+      "translation_bh": "izgovor; zapreka"
     },
     {
-      "description_bh": "",
+      "description_bh": "II glagolski oblik (فَعَّلَ).",
       "lemma": "عَرَّضْ",
-      "translation_bh": ""
+      "translation_bh": "nagovijestiti"
     },
     {
       "description_bh": "",
       "lemma": "عَرْض",
-      "translation_bh": ""
+      "translation_bh": "širina; izlaganje"
     },
     {
-      "description_bh": "",
+      "description_bh": "IV glagolski oblik (أَفْعَلَ). Uz عَنْ: „okrenuti se od“.",
       "lemma": "أَعْرَضَ",
-      "translation_bh": ""
+      "translation_bh": "okrenuti se (od); odbiti"
     },
     {
       "description_bh": "",
       "lemma": "عَرَض",
-      "translation_bh": ""
+      "translation_bh": "prolazno (ovosvjetsko) dobro"
     },
     {
-      "description_bh": "",
+      "description_bh": "Glagolska imenica IV oblika.",
       "lemma": "إِعْراض",
-      "translation_bh": ""
+      "translation_bh": "okretanje od; zanemarivanje"
     },
     {
       "description_bh": "",
       "lemma": "عَرِيض",
-      "translation_bh": ""
+      "translation_bh": "dug; opširan"
     },
     {
       "description_bh": "",
       "lemma": "عارِض",
-      "translation_bh": ""
+      "translation_bh": "oblak koji se pojavi"
     }
   ],
   "root": "عرض",
-  "translation_bh": "",
+  "translation_bh": "okrenuti se; izložiti; širina",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "عَرَضَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "عَرَضَهُمْ",
-      "translation_bh": "",
+      "translation_bh": "pokazao ih",
       "translation_en": "He displayed them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "مُعْرِض",
       "occurrences": 9,
       "part_of_speech": "N",
       "text": "مُّعْرِضُونَ",
-      "translation_bh": "",
+      "translation_bh": "koji se okreću (odbijaju)",
       "translation_en": "refusing"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "عُرْضَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عُرْضَةًۭ",
-      "translation_bh": "",
+      "translation_bh": "izgovorom (zaprekom)",
       "translation_en": "an excuse"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "عَرَّضْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "عَرَّضْتُم",
-      "translation_bh": "",
+      "translation_bh": "nagovijestite",
       "translation_en": "you hint"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nNominativ",
       "lemma": "عَرْض",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "عَرْضُهَا",
-      "translation_bh": "",
+      "translation_bh": "širina njegova (Dženneta)",
       "translation_en": "its width"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "أَعْرَضَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "فَأَعْرِضُوا۟",
-      "translation_bh": "",
+      "translation_bh": "onda se okrenite (ostavite ih)!",
       "translation_en": "then turn away"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "أَعْرَضَ",
       "occurrences": 5,
       "part_of_speech": "V",
       "text": "فَأَعْرِضْ",
-      "translation_bh": "",
+      "translation_bh": "pa se okreni!",
       "translation_en": "so turn away"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ",
       "lemma": "عَرَض",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "عَرَضَ",
-      "translation_bh": "",
+      "translation_bh": "prolazno dobro",
       "translation_en": "transitory gains"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "إِعْراض",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "إِعْرَاضًۭا",
-      "translation_bh": "",
+      "translation_bh": "okretanje (zanemarivanje)",
       "translation_en": "desertion"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nJusiv (medžzum)",
       "lemma": "أَعْرَضَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُعْرِضُوا۟",
-      "translation_bh": "",
+      "translation_bh": "izbjegnete (okrenete se)",
       "translation_en": "refrain"
     },
     {
-      "description_bh": "",
+      "description_bh": "Imperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "أَعْرَضَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "أَعْرِضْ",
-      "translation_bh": "",
+      "translation_bh": "okreni se!",
       "translation_en": "turn away"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nJusiv (medžzum)\nIza إِنْ: „ako se okreneš“.",
       "lemma": "أَعْرَضَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُعْرِضْ",
-      "translation_bh": "",
+      "translation_bh": "okreneš se",
       "translation_en": "you turn away"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "مُعْرِض",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "مُعْرِضِينَ",
-      "translation_bh": "",
+      "translation_bh": "okrećući se (odbijajući)",
       "translation_en": "turning away"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nNominativ",
       "lemma": "إِعْراض",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "إِعْرَاضُهُمْ",
-      "translation_bh": "",
+      "translation_bh": "okretanje njihovo",
       "translation_en": "their aversion"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "أَعْرَضَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "وَأَعْرِضْ",
-      "translation_bh": "",
+      "translation_bh": "i okreni se!",
       "translation_en": "and turn away"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "عَرَض",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عَرَضٌۭ",
-      "translation_bh": "",
+      "translation_bh": "dobro (prolazno)",
       "translation_en": "goods"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "عَرَض",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عَرَضًۭا",
-      "translation_bh": "",
+      "translation_bh": "dobitak (plijen)",
       "translation_en": "a gain"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nKonjunktiv (mensub)",
       "lemma": "أَعْرَضَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِتُعْرِضُوا۟",
-      "translation_bh": "",
+      "translation_bh": "da biste se okrenuli (ostavili ih)",
       "translation_en": "that you may turn away"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَرَضَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "يُعْرَضُونَ",
-      "translation_bh": "",
+      "translation_bh": "bit će izloženi",
       "translation_en": "will be presented"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "مُعْرِض",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "مُعْرِضُونَ",
-      "translation_bh": "",
+      "translation_bh": "koji se okreću (odbijaju)",
       "translation_en": "the ones who turn away"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nـنَّ = nun potvrde („sigurno“, „nikako“)",
       "lemma": "أَعْرَضَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُعْرِضَنَّ",
-      "translation_bh": "",
+      "translation_bh": "okreneš se",
       "translation_en": "you turn away"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "أَعْرَضَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَعْرَضْتُمْ ۚ",
-      "translation_bh": "",
+      "translation_bh": "okrenete se",
       "translation_en": "you turn away"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَعْرَضَ",
       "occurrences": 5,
       "part_of_speech": "V",
       "text": "أَعْرَضَ",
-      "translation_bh": "",
+      "translation_bh": "okrene se",
       "translation_en": "he turns away"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "عَرَضَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَعُرِضُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i bit će izloženi",
       "translation_en": "And they will be presented"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَعْرَضَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "فَأَعْرَضَ",
-      "translation_bh": "",
+      "translation_bh": "pa se okrene",
       "translation_en": "but turns away"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)\nPerfekt za siguran budući događaj.",
       "lemma": "عَرَضَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَعَرَضْنَا",
-      "translation_bh": "",
+      "translation_bh": "i pokazat ćemo",
       "translation_en": "And We (will) present"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nMasdar koji pojačava glagol.",
       "lemma": "عَرْض",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عَرْضًا",
-      "translation_bh": "",
+      "translation_bh": "izlaganjem (potpunim)",
       "translation_en": "(on) display"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَعْرَضَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "أَعْرَضُوا۟",
-      "translation_bh": "",
+      "translation_bh": "okrenu se",
       "translation_en": "they turn away"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "عَرَضَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "عَرَضْنَا",
-      "translation_bh": "",
+      "translation_bh": "ponudili smo",
       "translation_en": "[We] offered"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَعْرَضَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَأَعْرَضُوا۟",
-      "translation_bh": "",
+      "translation_bh": "ali su se okrenuli",
       "translation_en": "But they turned away"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasiv, perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "عَرَضَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "عُرِضَ",
-      "translation_bh": "",
+      "translation_bh": "bijahu pokazani",
       "translation_en": "were displayed"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "عَرِيض",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عَرِيضٍۢ",
-      "translation_bh": "",
+      "translation_bh": "dugu (opširnu)",
       "translation_en": "lengthy"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَرَضَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يُعْرَضُ",
-      "translation_bh": "",
+      "translation_bh": "bude izložen",
       "translation_en": "will be exposed"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "عارِض",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عَارِضًۭا",
-      "translation_bh": "",
+      "translation_bh": "kao oblak",
       "translation_en": "(as) a cloud"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "عارِض",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عَارِضٌۭ",
-      "translation_bh": "",
+      "translation_bh": "oblak",
       "translation_en": "(is) a cloud"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nJusiv (medžzum)",
       "lemma": "أَعْرَضَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُعْرِضُوا۟",
-      "translation_bh": "",
+      "translation_bh": "okrenu se",
       "translation_en": "they turn away"
     },
     {
-      "description_bh": "",
+      "description_bh": "كَ = prijedlog „kao“, „poput“\nGenitiv",
       "lemma": "عَرْض",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كَعَرْضِ",
-      "translation_bh": "",
+      "translation_bh": "kao širina",
       "translation_en": "(is) like (the) width"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَعْرَضَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَأَعْرَضَ",
-      "translation_bh": "",
+      "translation_bh": "a prešao je preko",
       "translation_en": "and avoided"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَرَضَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُعْرَضُونَ",
-      "translation_bh": "",
+      "translation_bh": "bit ćete izloženi",
       "translation_en": "you will be exhibited"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nJusiv (medžzum)",
       "lemma": "أَعْرَضَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُعْرِضْ",
-      "translation_bh": "",
+      "translation_bh": "(ko) se okrene",
       "translation_en": "turns away"
     }
   ]

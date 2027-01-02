@@ -1,432 +1,432 @@
 {
-  "description_bh": "",
+  "description_bh": "Osnovno značenje: biti ravan, jednak i skladan.",
   "id": 132,
   "lemmas": [
     {
       "description_bh": "",
       "lemma": "سَواء",
-      "translation_bh": ""
+      "translation_bh": "jednak; isto; sredina"
     },
     {
-      "description_bh": "",
+      "description_bh": "VIII glagolski oblik (ٱفْتَعَلَ). ٱسْتَوَى عَلَى ٱلْعَرْشِ = „uzdigao se nad Arš“; ٱسْتَوَى إِلَى = „usmjerio se prema“.",
       "lemma": "اسْتَوَى",
-      "translation_bh": ""
+      "translation_bh": "biti jednak; uzdići se; uspraviti se"
     },
     {
-      "description_bh": "",
+      "description_bh": "II glagolski oblik (فَعَّلَ).",
       "lemma": "سَوَّى",
-      "translation_bh": ""
+      "translation_bh": "urediti; skladno oblikovati"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasiv II oblika.",
       "lemma": "تُسَوَّى",
-      "translation_bh": ""
+      "translation_bh": "biti poravnan (sa zemljom)"
     },
     {
-      "description_bh": "",
+      "description_bh": "III glagolski oblik (فَاعَلَ).",
       "lemma": "ساوَى",
-      "translation_bh": ""
+      "translation_bh": "poravnati"
     },
     {
       "description_bh": "",
       "lemma": "سَوِيّ",
-      "translation_bh": ""
+      "translation_bh": "potpun; skladan; ispravan"
     },
     {
       "description_bh": "",
       "lemma": "سُوًى",
-      "translation_bh": ""
+      "translation_bh": "srednje (pogodno) mjesto"
     }
   ],
   "root": "سوي",
-  "translation_bh": "",
+  "translation_bh": "jednak; izravnati; uzdići se",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "سَواء",
       "occurrences": 6,
       "part_of_speech": "N",
       "text": "سَوَآءٌ",
-      "translation_bh": "",
+      "translation_bh": "svejedno je; jednako je",
       "translation_en": "(it) is same"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "اسْتَوَى",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "ٱسْتَوَىٰٓ",
-      "translation_bh": "",
+      "translation_bh": "usmjerio se; uzdigao se",
       "translation_en": "He turned"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُنَّ = zamjenica 3. lica množine ženskog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "سَوَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَسَوَّىٰهُنَّ",
-      "translation_bh": "",
+      "translation_bh": "pa ih uredio",
       "translation_en": "and fashioned them"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ\nسَوَآءَ ٱلسَّبِيلِ = „pravi put“.",
       "lemma": "سَواء",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "سَوَآءَ",
-      "translation_bh": "",
+      "translation_bh": "sredinu (pravog puta)",
       "translation_en": "(the) evenness"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "سَواء",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "سَوَآءٍۭ",
-      "translation_bh": "",
+      "translation_bh": "zajedničkoj (jednakoj)",
       "translation_en": "equitable"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "سَواء",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "سَوَآءًۭ ۗ",
-      "translation_bh": "",
+      "translation_bh": "jednaki",
       "translation_en": "(the) same"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "تُسَوَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُسَوَّىٰ",
-      "translation_bh": "",
+      "translation_bh": "(da) se sravni (sa zemljom)",
       "translation_en": "was leveled"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "سَواء",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "سَوَآءًۭ ۖ",
-      "translation_bh": "",
+      "translation_bh": "jednaki",
       "translation_en": "alike"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)\nUz لَا: „nije jednak; nisu jednaki“.",
       "lemma": "اسْتَوَى",
       "occurrences": 11,
       "part_of_speech": "V",
       "text": "يَسْتَوِى",
-      "translation_bh": "",
+      "translation_bh": "jednak je",
       "translation_en": "(are) equal"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv",
       "lemma": "سَواء",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "سَوَآءِ",
-      "translation_bh": "",
+      "translation_bh": "sredini; pravom (putu)",
       "translation_en": "(the) even"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "اسْتَوَى",
       "occurrences": 7,
       "part_of_speech": "V",
       "text": "ٱسْتَوَىٰ",
-      "translation_bh": "",
+      "translation_bh": "usmjerio se; uzdigao se",
       "translation_en": "He ascended"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "سَواء",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "سَوَآءٍ ۚ",
-      "translation_bh": "",
+      "translation_bh": "zajedničkoj (jednakoj)",
       "translation_en": "equal (terms)"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)\nUz لَا: „nisu jednaki“.",
       "lemma": "اسْتَوَى",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يَسْتَوُۥنَ",
-      "translation_bh": "",
+      "translation_bh": "jednaki su",
       "translation_en": "They are not equal"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica dvojine muškog roda („njih dvojica“), imperfekt\nـَانِ = nastavak za 3. lice dvojine muškog roda („njih dvojica“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "اسْتَوَى",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يَسْتَوِيَانِ",
-      "translation_bh": "",
+      "translation_bh": "jednaki su (njih dvoje)",
       "translation_en": "they equal"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "اسْتَوَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَٱسْتَوَتْ",
-      "translation_bh": "",
+      "translation_bh": "i zaustavila se (lađa)",
       "translation_en": "And it rested"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "سَواء",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "سَوَآءٌۭ",
-      "translation_bh": "",
+      "translation_bh": "svejedno je; jednako je",
       "translation_en": "(It is) same (to Him)"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "اسْتَوَى",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "تَسْتَوِى",
-      "translation_bh": "",
+      "translation_bh": "jednaka je (jednaki su)",
       "translation_en": "equal"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُ = nastavak za 1. lice jednine („ja“), perfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)\nIza إِذَا: „kad ga oblikujem“.",
       "lemma": "سَوَّى",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "سَوَّيْتُهُۥ",
-      "translation_bh": "",
+      "translation_bh": "oblikujem ga (uredim ga)",
       "translation_en": "I have fashioned him"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "سَواء",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "سَوَآءٌ ۚ",
-      "translation_bh": "",
+      "translation_bh": "svejedno je; jednako je",
       "translation_en": "equal"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)\nUz لَا: „nisu jednaki“.",
       "lemma": "اسْتَوَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَسْتَوُۥنَ ۚ",
-      "translation_bh": "",
+      "translation_bh": "jednaki su",
       "translation_en": "they be equal"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "سَوَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "سَوَّىٰكَ",
-      "translation_bh": "",
+      "translation_bh": "uredio te",
       "translation_en": "fashioned you"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "ساوَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "سَاوَىٰ",
-      "translation_bh": "",
+      "translation_bh": "poravnao je",
       "translation_en": "he (had) leveled"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n19:10: „a zdrav si“; 19:17: „savršeno stasit čovjek“.",
       "lemma": "سَوِيّ",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "سَوِيًّۭا",
-      "translation_bh": "",
+      "translation_bh": "potpun; skladan; zdrav",
       "translation_en": "sound"
     },
     {
-      "description_bh": "",
+      "description_bh": "Ne mijenja se po padežima.",
       "lemma": "سُوًى",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "سُوًۭى",
-      "translation_bh": "",
+      "translation_bh": "na pogodnom (srednjem) mjestu",
       "translation_en": "even"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "سَوِيّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلسَّوِىِّ",
-      "translation_bh": "",
+      "translation_bh": "pravoga (puta)",
       "translation_en": "[the] even"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "سَواء",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "سَوَآءٍۢ ۖ",
-      "translation_bh": "",
+      "translation_bh": "zajedničkoj (jednakoj)",
       "translation_en": "equally"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "سَواء",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "سَوَآءً",
-      "translation_bh": "",
+      "translation_bh": "jednaki",
       "translation_en": "equal"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتَ = nastavak za 2. lice jednine muškog roda („ti“), perfekt\nPerfekt (prošlo vrijeme)\nIza إِذَا: „kad se smjestiš“.",
       "lemma": "اسْتَوَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱسْتَوَيْتَ",
-      "translation_bh": "",
+      "translation_bh": "smjestiš se (ukrcaš se)",
       "translation_en": "you (have) boarded"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nImperfekt (sadašnje / buduće vrijeme)\nUz كُنَّا u prethodnom ajetu: prošlo trajno vrijeme.",
       "lemma": "سَوَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نُسَوِّيكُم",
-      "translation_bh": "",
+      "translation_bh": "izjednačavali smo vas",
       "translation_en": "we equated you"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "اسْتَوَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَٱسْتَوَىٰٓ",
-      "translation_bh": "",
+      "translation_bh": "i sazrio je",
       "translation_en": "and became mature"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "سَوَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "سَوَّىٰهُ",
-      "translation_bh": "",
+      "translation_bh": "uredio ga je (oblikovao)",
       "translation_en": "He fashioned him"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nNominativ, neodređeno (tanvin)",
       "lemma": "سَواء",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَسَوَآءٌ",
-      "translation_bh": "",
+      "translation_bh": "i svejedno je",
       "translation_en": "And it (is) same"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "سَواء",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "سَوَآءًۭ",
-      "translation_bh": "",
+      "translation_bh": "jednaki",
       "translation_en": "equal"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nKonjunktiv (mensub)",
       "lemma": "اسْتَوَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِتَسْتَوُۥا۟",
-      "translation_bh": "",
+      "translation_bh": "da biste se smjestili",
       "translation_en": "That you may sit firmly"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)\nIza إِذَا: „kad se smjestite“.",
       "lemma": "اسْتَوَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱسْتَوَيْتُمْ",
-      "translation_bh": "",
+      "translation_bh": "smjestite se",
       "translation_en": "you sit firmly"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "اسْتَوَى",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "فَٱسْتَوَىٰ",
-      "translation_bh": "",
+      "translation_bh": "pa se uspravio",
       "translation_en": "and it stands"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)\nUz لَا: „nije jednak; nisu jednaki“.",
       "lemma": "اسْتَوَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَسْتَوِىٓ",
-      "translation_bh": "",
+      "translation_bh": "jednak je",
       "translation_en": "equal"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n19:10: „a zdrav si“; 19:17: „savršeno stasit čovjek“.",
       "lemma": "سَوِيّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "سَوِيًّا",
-      "translation_bh": "",
+      "translation_bh": "potpun; skladan; zdrav",
       "translation_en": "upright"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nKonjunktiv (mensub)",
       "lemma": "سَوَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نُّسَوِّىَ",
-      "translation_bh": "",
+      "translation_bh": "da sastavimo (poravnamo)",
       "translation_en": "We can restore"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "سَوَّى",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "فَسَوَّىٰ",
-      "translation_bh": "",
+      "translation_bh": "pa uredio (skladnim učinio)",
       "translation_en": "and proportioned"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n91:14: „pa je sravnio“.",
       "lemma": "سَوَّى",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "فَسَوَّىٰهَا",
-      "translation_bh": "",
+      "translation_bh": "pa ga (nju) uredio",
       "translation_en": "and proportioned it"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "سَوَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَسَوَّىٰكَ",
-      "translation_bh": "",
+      "translation_bh": "pa te skladno uredio",
       "translation_en": "then fashioned you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "سَوَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "سَوَّىٰهَا",
-      "translation_bh": "",
+      "translation_bh": "uredio ju je",
       "translation_en": "proportioned it"
     }
   ]

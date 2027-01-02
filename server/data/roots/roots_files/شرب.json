@@ -1,279 +1,279 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: شَرِبَ („piti“), شَرَاب („piće“), مَشْرَب („pojilište“) i شِرْب („red za vodu“).",
   "id": 243,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "Množina: مَشَارِب (i „pića“).",
       "lemma": "مَشْرَب",
-      "translation_bh": ""
+      "translation_bh": "pojilište; mjesto za piće"
     },
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik.",
       "lemma": "شَرِبَ",
-      "translation_bh": ""
+      "translation_bh": "piti"
     },
     {
-      "description_bh": "",
+      "description_bh": "IV glagolski oblik, pasiv.",
       "lemma": "أُشْرِبُ",
-      "translation_bh": ""
+      "translation_bh": "biti napojen (prožet)"
     },
     {
       "description_bh": "",
       "lemma": "شَراب",
-      "translation_bh": ""
+      "translation_bh": "piće"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip.",
       "lemma": "شارِب",
-      "translation_bh": ""
+      "translation_bh": "onaj koji pije"
     },
     {
       "description_bh": "",
       "lemma": "شِرْب",
-      "translation_bh": ""
+      "translation_bh": "udio u vodi; red za vodu"
     },
     {
-      "description_bh": "",
+      "description_bh": "Glagolska imenica.",
       "lemma": "شُرْب",
-      "translation_bh": ""
+      "translation_bh": "pijenje"
     }
   ],
   "root": "شرب",
-  "translation_bh": "",
+  "translation_bh": "piti",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nAkuzativ",
       "lemma": "مَشْرَب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَّشْرَبَهُمْ ۖ",
-      "translation_bh": "",
+      "translation_bh": "pojilište svoje",
       "translation_en": "their drinking place"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "شَرِبَ",
       "occurrences": 6,
       "part_of_speech": "V",
       "text": "وَٱشْرَبُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i pijte",
       "translation_en": "and drink"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPasiv, perfekt (prošlo vrijeme)\n2:93: srca su im bila prožeta ljubavlju prema teletu.",
       "lemma": "أُشْرِبُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَأُشْرِبُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i napojeni su (prožeti)",
       "translation_en": "And they were made to drink"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n2:249: uz مَن: „ko se napije“.",
       "lemma": "شَرِبَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "شَرِبَ",
-      "translation_bh": "",
+      "translation_bh": "napije se",
       "translation_en": "drinks"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "شَرِبَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَشَرِبُوا۟",
-      "translation_bh": "",
+      "translation_bh": "pa su pili",
       "translation_en": "Then they drank"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nGenitiv",
       "lemma": "شَراب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَشَرَابِكَ",
-      "translation_bh": "",
+      "translation_bh": "i piće tvoje",
       "translation_en": "and your drink"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "شَراب",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "شَرَابٌۭ",
-      "translation_bh": "",
+      "translation_bh": "piće",
       "translation_en": "(will be) a drink"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nAkuzativ",
       "lemma": "مَشْرَب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَّشْرَبَهُمْ ۚ",
-      "translation_bh": "",
+      "translation_bh": "pojilište svoje",
       "translation_en": "their drinking place"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "شارِب",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "لِّلشَّـٰرِبِينَ",
-      "translation_bh": "",
+      "translation_bh": "onima koji piju",
       "translation_en": "to the drinkers"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "شَراب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلشَّرَابُ",
-      "translation_bh": "",
+      "translation_bh": "piće",
       "translation_en": "(is) the drink"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـِى = nastavak za 2. lice jednine ženskog roda („ti“)\nImperativ (zapovijed), 2. lice jednine ženskog roda („ti“)\n19:26: obraćanje Merjemi.",
       "lemma": "شَرِبَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَٱشْرَبِى",
-      "translation_bh": "",
+      "translation_bh": "i pij",
       "translation_en": "and drink"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "شَرِبَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيَشْرَبُ",
-      "translation_bh": "",
+      "translation_bh": "i pije",
       "translation_en": "and he drinks"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "شَرِبَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "تَشْرَبُونَ",
-      "translation_bh": "",
+      "translation_bh": "pijete",
       "translation_en": "you drink"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\n26:155: deva ima svoj dan.",
       "lemma": "شِرْب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "شِرْبٌۭ",
-      "translation_bh": "",
+      "translation_bh": "red za vodu",
       "translation_en": "(is a share of) drink"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ",
       "lemma": "شِرْب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "شِرْبُ",
-      "translation_bh": "",
+      "translation_bh": "red za vodu",
       "translation_en": "(is a share of) drink"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nNominativ",
       "lemma": "شَراب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "شَرَابُهُۥ",
-      "translation_bh": "",
+      "translation_bh": "piće njegovo",
       "translation_en": "its drink"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nNominativ",
       "lemma": "مَشْرَب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَمَشَارِبُ ۖ",
-      "translation_bh": "",
+      "translation_bh": "i pića",
       "translation_en": "and drinks"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nNominativ, neodređeno (tanvin)",
       "lemma": "شَراب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَشَرَابٌۭ",
-      "translation_bh": "",
+      "translation_bh": "i piće",
       "translation_en": "and a drink"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nGenitiv, neodređeno (tanvin)",
       "lemma": "شَراب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَشَرَابٍۢ",
-      "translation_bh": "",
+      "translation_bh": "i pića",
       "translation_en": "and drink"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "شِرْب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "شِرْبٍۢ",
-      "translation_bh": "",
+      "translation_bh": "udio u vodi",
       "translation_en": "drink"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "شارِب",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "فَشَـٰرِبُونَ",
-      "translation_bh": "",
+      "translation_bh": "pa ćete piti",
       "translation_en": "And drink"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ\n56:55: „kao što piju žedne deve“.",
       "lemma": "شُرْب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "شُرْبَ",
-      "translation_bh": "",
+      "translation_bh": "(kao) pijenje",
       "translation_en": "(as) drinking"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "شَرِبَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَشْرَبُونَ",
-      "translation_bh": "",
+      "translation_bh": "pit će",
       "translation_en": "will drink"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)\nGlagol je u jednini jer stoji ispred subjekta.",
       "lemma": "شَرِبَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يَشْرَبُ",
-      "translation_bh": "",
+      "translation_bh": "pit će",
       "translation_en": "will drink"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "شَراب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "شَرَابًۭا",
-      "translation_bh": "",
+      "translation_bh": "piće",
       "translation_en": "a drink"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "شَراب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "شَرَابًا",
-      "translation_bh": "",
+      "translation_bh": "piće",
       "translation_en": "any drink"
     }
   ]

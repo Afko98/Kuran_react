@@ -1,284 +1,284 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: كَرِهَ („mrziti, ne voljeti“), أَكْرَهَ („prisiliti“), كُرْه („ono što je mrsko; muka“) i كَرْه („prisila“).",
   "id": 236,
   "lemmas": [
     {
       "description_bh": "",
       "lemma": "كُرْه",
-      "translation_bh": ""
+      "translation_bh": "mrsko; muka"
     },
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik.",
       "lemma": "كَرِهَ",
-      "translation_bh": ""
+      "translation_bh": "mrziti; ne voljeti"
     },
     {
-      "description_bh": "",
+      "description_bh": "Glagolska imenica IV oblika.",
       "lemma": "إِكْراه",
-      "translation_bh": ""
+      "translation_bh": "prisiljavanje; prisila"
     },
     {
       "description_bh": "",
       "lemma": "كَرْه",
-      "translation_bh": ""
+      "translation_bh": "prisila; nevoljkost"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip.",
       "lemma": "كارِه",
-      "translation_bh": ""
+      "translation_bh": "kome je mrsko; protivan"
     },
     {
-      "description_bh": "",
+      "description_bh": "IV glagolski oblik (أَفْعَلَ).",
       "lemma": "أُكْرِهَ",
-      "translation_bh": ""
+      "translation_bh": "prisiliti"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasivni particip.",
       "lemma": "مَكْرُوه",
-      "translation_bh": ""
+      "translation_bh": "pokuđen; mrzak"
     },
     {
-      "description_bh": "",
+      "description_bh": "II glagolski oblik (فَعَّلَ).",
       "lemma": "كَرَّهَ",
-      "translation_bh": ""
+      "translation_bh": "omraziti"
     }
   ],
   "root": "كره",
-  "translation_bh": "",
+  "translation_bh": "mrziti; nerado",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "كُرْه",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كُرْهٌۭ",
-      "translation_bh": "",
+      "translation_bh": "mrsko",
       "translation_en": "(is) hateful"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nKonjunktiv (mensub)\nUz أَنْ: „da vam bude mrsko“.",
       "lemma": "كَرِهَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "تَكْرَهُوا۟",
-      "translation_bh": "",
+      "translation_bh": "mrzite",
       "translation_en": "you dislike"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ\n2:256: لَآ إِكْرَاهَ = „nema prisile“.",
       "lemma": "إِكْراه",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "إِكْرَاهَ",
-      "translation_bh": "",
+      "translation_bh": "prisile",
       "translation_en": "compulsion"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ, neodređeno (tanvin)",
       "lemma": "كَرْه",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَكَرْهًۭا",
-      "translation_bh": "",
+      "translation_bh": "ili silom (nerado)",
       "translation_en": "or unwillingly"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "كَرْه",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كَرْهًۭا ۖ",
-      "translation_bh": "",
+      "translation_bh": "na silu",
       "translation_en": "(by) force"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt; ispred zamjenice glasi ـتُمُو\nـهُنَّ = zamjenica 3. lica množine ženskog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)\n4:19: uz إِنْ: „ako ih mrzite“.",
       "lemma": "كَرِهَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "كَرِهْتُمُوهُنَّ",
-      "translation_bh": "",
+      "translation_bh": "mrzite ih (ž.)",
       "translation_en": "you dislike them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nAkuzativ",
       "lemma": "كارِه",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كَـٰرِهِينَ",
-      "translation_bh": "",
+      "translation_bh": "protivni; nevoljni",
       "translation_en": "(the) ones who hate (it)"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "كارِه",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لَكَـٰرِهُونَ",
-      "translation_bh": "",
+      "translation_bh": "zaista protivni",
       "translation_en": "certainly disliked"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nUz وَلَوْ: „makar bilo mrsko“.",
       "lemma": "كَرِهَ",
       "occurrences": 8,
       "part_of_speech": "V",
       "text": "كَرِهَ",
-      "translation_bh": "",
+      "translation_bh": "bude mrsko",
       "translation_en": "disliked (it)"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "كارِه",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "كَـٰرِهُونَ",
-      "translation_bh": "",
+      "translation_bh": "protivni; kojima je mrsko",
       "translation_en": "disliked (it)"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "كَرْه",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "كَرْهًۭا",
-      "translation_bh": "",
+      "translation_bh": "na silu",
       "translation_en": "unwillingly"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "كَرِهَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَكَرِهُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "i mrzili su",
       "translation_en": "and they disliked"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)\n10:99: „zar ćeš ti prisiljavati ljude?“",
       "lemma": "أُكْرِهَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُكْرِهُ",
-      "translation_bh": "",
+      "translation_bh": "prisiljavati",
       "translation_en": "compel"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "كَرِهَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَكْرَهُونَ",
-      "translation_bh": "",
+      "translation_bh": "mrze",
       "translation_en": "they dislike"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasiv, perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n16:106: osim onoga ko bude primoran.",
       "lemma": "أُكْرِهَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أُكْرِهَ",
-      "translation_bh": "",
+      "translation_bh": "bude prisiljen",
       "translation_en": "is forced"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "مَكْرُوه",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَكْرُوهًۭا",
-      "translation_bh": "",
+      "translation_bh": "pokuđeno; mrsko",
       "translation_en": "hateful"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتَ = nastavak za 2. lice jednine muškog roda („ti“), perfekt\nـنَا = zamjenica 1. lica množine („nas“, „naš“)\nPerfekt (prošlo vrijeme)\n20:73: čarobnjaci faraonu.",
       "lemma": "أُكْرِهَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَكْرَهْتَنَا",
-      "translation_bh": "",
+      "translation_bh": "prisilio si nas",
       "translation_en": "you compelled us"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nJusiv (medžzum)\nUz لَا: „ne prisiljavajte“.",
       "lemma": "أُكْرِهَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُكْرِهُوا۟",
-      "translation_bh": "",
+      "translation_bh": "(ne) prisiljavajte",
       "translation_en": "compel"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُنَّ = zamjenica 3. lica množine ženskog roda („njih“, „njihov“)\nJusiv (medžzum)\n24:33: uz مَن: „a ko ih prisili“.",
       "lemma": "أُكْرِهَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُكْرِههُّنَّ",
-      "translation_bh": "",
+      "translation_bh": "prisili ih (ž.)",
       "translation_en": "compels them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُنَّ = zamjenica 3. lica množine ženskog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "إِكْراه",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "إِكْرَٰهِهِنَّ",
-      "translation_bh": "",
+      "translation_bh": "prisiljavanja njihovog (ž.)",
       "translation_en": "their compulsion"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n46:15: majka dijete nosi i rađa.",
       "lemma": "كُرْه",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كُرْهًۭا",
-      "translation_bh": "",
+      "translation_bh": "s mukom",
       "translation_en": "(with) hardship"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n46:15: majka dijete nosi i rađa.",
       "lemma": "كُرْه",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كُرْهًۭا ۖ",
-      "translation_bh": "",
+      "translation_bh": "s mukom",
       "translation_en": "(with) hardship"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "كَرِهَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "كَرِهُوا۟",
-      "translation_bh": "",
+      "translation_bh": "mrzili su",
       "translation_en": "hate"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "كَرِهَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَكَرِهُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i mrzili su",
       "translation_en": "and hated"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "كَرَّهَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَكَرَّهَ",
-      "translation_bh": "",
+      "translation_bh": "i omrazio je",
       "translation_en": "and has made hateful"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt; ispred zamjenice glasi ـتُمُو\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)\n49:12: jesti meso mrtvog brata.",
       "lemma": "كَرِهَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَكَرِهْتُمُوهُ ۚ",
-      "translation_bh": "",
+      "translation_bh": "pa vama je to mrsko",
       "translation_en": "Nay, you would hate it"
     }
   ]

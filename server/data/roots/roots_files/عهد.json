@@ -1,286 +1,286 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: عَهْد („zavjet, obećanje, ugovor“), عَهِدَ („narediti, obavezati“) i عَاهَدَ („sklopiti ugovor, zavjetovati se“).",
   "id": 211,
   "lemmas": [
     {
       "description_bh": "",
       "lemma": "عَهْد",
-      "translation_bh": ""
+      "translation_bh": "zavjet; obećanje; ugovor"
     },
     {
-      "description_bh": "",
+      "description_bh": "III glagolski oblik (فَاعَلَ).",
       "lemma": "عاهَدَ",
-      "translation_bh": ""
+      "translation_bh": "sklopiti ugovor; zavjetovati se"
     },
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik; uz إِلَىٰ.",
       "lemma": "عَهِدَ",
-      "translation_bh": ""
+      "translation_bh": "narediti; obavezati"
     }
   ],
   "root": "عهد",
-  "translation_bh": "",
+  "translation_bh": "zavjet; ugovor; obaveza",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ",
       "lemma": "عَهْد",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "عَهْدَ",
-      "translation_bh": "",
+      "translation_bh": "zavjet",
       "translation_en": "(the) Covenant"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـِى = zamjenica 1. lica jednine („moj“)\nGenitiv",
       "lemma": "عَهْد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِعَهْدِىٓ",
-      "translation_bh": "",
+      "translation_bh": "zavjet Moj",
       "translation_en": "My Covenant"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nGenitiv",
       "lemma": "عَهْد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِعَهْدِكُمْ",
-      "translation_bh": "",
+      "translation_bh": "zavjet vaš",
       "translation_en": "your covenant"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "عَهْد",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "عَهْدًۭا",
-      "translation_bh": "",
+      "translation_bh": "zavjet; ugovor",
       "translation_en": "a covenant"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nAkuzativ",
       "lemma": "عَهْد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عَهْدَهُۥٓ ۖ",
-      "translation_bh": "",
+      "translation_bh": "obećanje Svoje",
       "translation_en": "His Covenant"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "عاهَدَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "عَـٰهَدُوا۟",
-      "translation_bh": "",
+      "translation_bh": "sklope ugovor (zavjetuju se)",
       "translation_en": "they took"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِى = zamjenica 1. lica jednine („moj“)\nNominativ",
       "lemma": "عَهْد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عَهْدِى",
-      "translation_bh": "",
+      "translation_bh": "zavjet Moj",
       "translation_en": "My Covenant"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "عَهِدَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَعَهِدْنَآ",
-      "translation_bh": "",
+      "translation_bh": "i naredili smo",
       "translation_en": "And We made a covenant"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "عَهْد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِعَهْدِهِمْ",
-      "translation_bh": "",
+      "translation_bh": "zavjet svoj",
       "translation_en": "their covenant"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "عاهَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "عَـٰهَدُوا۟ ۖ",
-      "translation_bh": "",
+      "translation_bh": "sklope ugovor (zavjetuju se)",
       "translation_en": "they make it"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "عَهْد",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بِعَهْدِهِۦ",
-      "translation_bh": "",
+      "translation_bh": "zavjet svoj",
       "translation_en": "his covenant"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv",
       "lemma": "عَهْد",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "بِعَهْدِ",
-      "translation_bh": "",
+      "translation_bh": "zavjet",
       "translation_en": "(the) Covenant"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "عَهِدَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "عَهِدَ",
-      "translation_bh": "",
+      "translation_bh": "naredio je; obavezao",
       "translation_en": "(has) taken promise"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nبِ = prijedlog „s“, „u“, „pomoću“\nGenitiv",
       "lemma": "عَهْد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَبِعَهْدِ",
-      "translation_bh": "",
+      "translation_bh": "i zavjet",
       "translation_en": "And (the) Covenant"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\n7:102: „vjernosti zavjetu“.",
       "lemma": "عَهْد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عَهْدٍۢ ۖ",
-      "translation_bh": "",
+      "translation_bh": "zavjeta",
       "translation_en": "covenant"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتَ = nastavak za 2. lice jednine muškog roda („ti“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "عاهَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "عَـٰهَدتَّ",
-      "translation_bh": "",
+      "translation_bh": "sklopio si ugovor",
       "translation_en": "you made a covenant"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nAkuzativ",
       "lemma": "عَهْد",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "عَهْدَهُمْ",
-      "translation_bh": "",
+      "translation_bh": "zavjet svoj",
       "translation_en": "their covenant"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "عاهَدَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "عَـٰهَدتُّم",
-      "translation_bh": "",
+      "translation_bh": "sklopili ste ugovor",
       "translation_en": "you made a covenant"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "عَهْد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عَهْدٌ",
-      "translation_bh": "",
+      "translation_bh": "ugovor",
       "translation_en": "a covenant"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "عاهَدَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "عَـٰهَدتُّمْ",
-      "translation_bh": "",
+      "translation_bh": "sklopili ste ugovor",
       "translation_en": "you made a covenant"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "عَهْد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عَهْدِهِمْ",
-      "translation_bh": "",
+      "translation_bh": "zavjeta (ugovora) svoga",
       "translation_en": "their treaty"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "عاهَدَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "عَـٰهَدَ",
-      "translation_bh": "",
+      "translation_bh": "zavjetovao se",
       "translation_en": "made a covenant"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nGenitiv",
       "lemma": "عَهْد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِٱلْعَهْدِ ۖ",
-      "translation_bh": "",
+      "translation_bh": "obavezu; ugovor",
       "translation_en": "the covenant"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "عَهْد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْعَهْدَ",
-      "translation_bh": "",
+      "translation_bh": "obaveza; ugovor",
       "translation_en": "the covenant"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ\n20:86: „zar vam se vrijeme obećanja odužilo?“",
       "lemma": "عَهْد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْعَهْدُ",
-      "translation_bh": "",
+      "translation_bh": "obećanje (rok)",
       "translation_en": "the promise"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "عَهِدَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "عَهِدْنَآ",
-      "translation_bh": "",
+      "translation_bh": "naredili smo",
       "translation_en": "We made a covenant"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "عَهْد",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَعَهْدِهِمْ",
-      "translation_bh": "",
+      "translation_bh": "i obaveze svoje",
       "translation_en": "and their promise(s)"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ",
       "lemma": "عَهْد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عَهْدُ",
-      "translation_bh": "",
+      "translation_bh": "obećanje; zavjet",
       "translation_en": "(the) promise"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nJusiv (medžzum)\n36:60: uz أَلَمْ: „zar vam nisam naredio“.",
       "lemma": "عَهِدَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَعْهَدْ",
-      "translation_bh": "",
+      "translation_bh": "(zar nisam) naredio",
       "translation_en": "I enjoin"
     }
   ]

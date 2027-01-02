@@ -1,358 +1,358 @@
 {
-  "description_bh": "",
+  "description_bh": "ظَنَّ može značiti „pretpostaviti, nagađati“, ali i „biti uvjeren“, zavisno od konteksta (2:46, 2:249, 69:20).",
   "id": 159,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik.",
       "lemma": "ظَنَّ",
-      "translation_bh": ""
+      "translation_bh": "misliti; smatrati; biti uvjeren"
     },
     {
-      "description_bh": "",
+      "description_bh": "Množina: ظُنُون.",
       "lemma": "ظَنّ",
-      "translation_bh": ""
+      "translation_bh": "pretpostavka; mišljenje"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip.",
       "lemma": "ظانّ",
-      "translation_bh": ""
+      "translation_bh": "koji misli"
     }
   ],
   "root": "ظنن",
-  "translation_bh": "",
+  "translation_bh": "misliti; pretpostavljati",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)\n2:46: „uvjereni su“; 2:78: „samo nagađaju“.",
       "lemma": "ظَنَّ",
       "occurrences": 5,
       "part_of_speech": "V",
       "text": "يَظُنُّونَ",
-      "translation_bh": "",
+      "translation_bh": "misle; uvjereni su",
       "translation_en": "believe"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَا = nastavak za 3. lice dvojine muškog roda („njih dvojica“)\nPerfekt (prošlo vrijeme)\n2:230: „ako smatraju da će se držati Allahovih granica“.",
       "lemma": "ظَنَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ظَنَّآ",
-      "translation_bh": "",
+      "translation_bh": "smatraju (njih dvoje)",
       "translation_en": "they believe"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ\n3:154: ظَنَّ ٱلْجَاهِلِيَّةِ = „neznabožačko mišljenje“.",
       "lemma": "ظَنّ",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "ظَنَّ",
-      "translation_bh": "",
+      "translation_bh": "mišljenje",
       "translation_en": "(the) thought"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "ظَنّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلظَّنِّ ۚ",
-      "translation_bh": "",
+      "translation_bh": "pretpostavke (nagađanja)",
       "translation_en": "(of) assumption"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "ظَنّ",
       "occurrences": 6,
       "part_of_speech": "N",
       "text": "ٱلظَّنَّ",
-      "translation_bh": "",
+      "translation_bh": "pretpostavku (nagađanje)",
       "translation_en": "[the] assumption"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "ظَنَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَنَظُنُّكَ",
-      "translation_bh": "",
+      "translation_bh": "doista mislimo da si",
       "translation_en": "[we] think you"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)\nU nekim ajetima: „i uvjerili su se“.",
       "lemma": "ظَنَّ",
       "occurrences": 6,
       "part_of_speech": "V",
       "text": "وَظَنُّوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "i pomislili su",
       "translation_en": "and they thought"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n38:24: i Davud shvati da je bio na kušnji.",
       "lemma": "ظَنَّ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "وَظَنَّ",
-      "translation_bh": "",
+      "translation_bh": "i pomisli",
       "translation_en": "and think"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "ظَنّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ظَنًّا ۚ",
-      "translation_bh": "",
+      "translation_bh": "nagađanje",
       "translation_en": "assumption"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ\n10:60: „šta misle oni“.",
       "lemma": "ظَنّ",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ظَنُّ",
-      "translation_bh": "",
+      "translation_bh": "mišljenje",
       "translation_en": "(will be the) assumption"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "ظَنَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَظُنُّكُمْ",
-      "translation_bh": "",
+      "translation_bh": "mislimo da ste",
       "translation_en": "we think you"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n12:42: za koga je mislio (znao) da će se spasiti.",
       "lemma": "ظَنَّ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "ظَنَّ",
-      "translation_bh": "",
+      "translation_bh": "pomislio je; smatrao",
       "translation_en": "he thought"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "ظَنَّ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "وَتَظُنُّونَ",
-      "translation_bh": "",
+      "translation_bh": "i mislit ćete",
       "translation_en": "and you will think"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nأَ / أُ = prefiks 1. lica jednine („ja“)\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "ظَنَّ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "لَأَظُنُّكَ",
-      "translation_bh": "",
+      "translation_bh": "doista mislim da si",
       "translation_en": "[I] think you "
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "ظَنَّ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "أَظُنُّ",
-      "translation_bh": "",
+      "translation_bh": "mislim",
       "translation_en": "I think"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)\n18:53: „bit će uvjereni da će u nju pasti“.",
       "lemma": "ظَنَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَظَنُّوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "pa će se uvjeriti",
       "translation_en": "and they (will be) certain"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "ظَنَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَظَنَّ",
-      "translation_bh": "",
+      "translation_bh": "pa je pomislio",
       "translation_en": "and thought"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "ظَنَّ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يَظُنُّ",
-      "translation_bh": "",
+      "translation_bh": "misli",
       "translation_en": "thinks"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "ظَنَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَّظُنُّكَ",
-      "translation_bh": "",
+      "translation_bh": "mislimo da si",
       "translation_en": "we think you"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nأَ / أُ = prefiks 1. lica jednine („ja“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "ظَنَّ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "لَأَظُنُّهُۥ",
-      "translation_bh": "",
+      "translation_bh": "doista mislim da je on",
       "translation_en": "[I] think that he"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ\n33:10: alif na kraju je radi rime.",
       "lemma": "ظَنّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلظُّنُونَا۠",
-      "translation_bh": "",
+      "translation_bh": "svakakve pretpostavke",
       "translation_en": "the assumptions"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nAkuzativ",
       "lemma": "ظَنّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ظَنَّهُۥ",
-      "translation_bh": "",
+      "translation_bh": "mišljenje svoje",
       "translation_en": "his assumption"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nNominativ",
       "lemma": "ظَنّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ظَنُّكُم",
-      "translation_bh": "",
+      "translation_bh": "mišljenje vaše",
       "translation_en": "(do) you think"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "ظَنَّ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "ظَنَنتُمْ",
-      "translation_bh": "",
+      "translation_bh": "mislili ste",
       "translation_en": "you assumed"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nNominativ",
       "lemma": "ظَنّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ظَنُّكُمُ",
-      "translation_bh": "",
+      "translation_bh": "mišljenje vaše",
       "translation_en": "(was) your assumption"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "ظَنَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ظَنَنتُم",
-      "translation_bh": "",
+      "translation_bh": "mislili ste",
       "translation_en": "you assumed"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)\nU nekim ajetima: „i uvjerili su se“.",
       "lemma": "ظَنَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَظَنُّوا۟",
-      "translation_bh": "",
+      "translation_bh": "i pomislili su",
       "translation_en": "and they (will) be certain"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "ظَنَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَّظُنُّ",
-      "translation_bh": "",
+      "translation_bh": "mislimo",
       "translation_en": "we think"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "ظَنّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ظَنًّۭا",
-      "translation_bh": "",
+      "translation_bh": "nagađanje",
       "translation_en": "an assumption"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "ظانّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلظَّآنِّينَ",
-      "translation_bh": "",
+      "translation_bh": "koji (loše) misle",
       "translation_en": "who assume"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "ظَنَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَظَنَنتُمْ",
-      "translation_bh": "",
+      "translation_bh": "i mislili ste",
       "translation_en": "And you assumed"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "ظَنّ",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلظَّنِّ",
-      "translation_bh": "",
+      "translation_bh": "pretpostavke (nagađanja)",
       "translation_en": "the assumption"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "ظَنّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلظَّنَّ ۖ",
-      "translation_bh": "",
+      "translation_bh": "pretpostavku (nagađanje)",
       "translation_en": "assumption"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُ = nastavak za 1. lice jednine („ja“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "ظَنَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ظَنَنتُ",
-      "translation_bh": "",
+      "translation_bh": "bio sam uvjeren",
       "translation_en": "was certain"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)\n72:12: „uvjerili smo se“.",
       "lemma": "ظَنَّ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "ظَنَنَّآ",
-      "translation_bh": "",
+      "translation_bh": "mislili smo",
       "translation_en": "thought"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "ظَنَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ظَنُّوا۟",
-      "translation_bh": "",
+      "translation_bh": "mislili su",
       "translation_en": "thought"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)\n75:25: subjekat su lica (ljudi).",
       "lemma": "ظَنَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَظُنُّ",
-      "translation_bh": "",
+      "translation_bh": "očekivat će (misliti)",
       "translation_en": "Thinking"
     }
   ]

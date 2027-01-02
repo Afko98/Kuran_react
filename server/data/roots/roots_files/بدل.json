@@ -1,365 +1,365 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: بَدَّلَ i أَبْدَلَ („zamijeniti, promijeniti“), تَبَدَّلَ i ٱسْتَبْدَلَ („uzeti jedno umjesto drugog“) i بَدَل („zamjena“).",
   "id": 218,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "II glagolski oblik (فَعَّلَ).",
       "lemma": "بَدَّلَ",
-      "translation_bh": ""
+      "translation_bh": "zamijeniti; promijeniti"
     },
     {
-      "description_bh": "",
+      "description_bh": "X glagolski oblik (ٱسْتَفْعَلَ).",
       "lemma": "يَسْتَبْدِلْ",
-      "translation_bh": ""
+      "translation_bh": "zamijeniti (drugim)"
     },
     {
-      "description_bh": "",
+      "description_bh": "V glagolski oblik (تَفَعَّلَ).",
       "lemma": "يَتَبَدَّلِ",
-      "translation_bh": ""
+      "translation_bh": "uzeti umjesto"
     },
     {
-      "description_bh": "",
+      "description_bh": "Glagolska imenica X oblika.",
       "lemma": "اسْتِبْدال",
-      "translation_bh": ""
+      "translation_bh": "zamjenjivanje"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip II oblika.",
       "lemma": "مُبَدِّل",
-      "translation_bh": ""
+      "translation_bh": "koji mijenja"
     },
     {
-      "description_bh": "",
+      "description_bh": "Glagolska imenica II oblika.",
       "lemma": "تَبْدِيل",
-      "translation_bh": ""
+      "translation_bh": "promjena"
     },
     {
       "description_bh": "",
       "lemma": "بَدَل",
-      "translation_bh": ""
+      "translation_bh": "zamjena"
     },
     {
-      "description_bh": "",
+      "description_bh": "IV glagolski oblik (أَفْعَلَ).",
       "lemma": "يُبْدِلَ",
-      "translation_bh": ""
+      "translation_bh": "dati u zamjenu"
     }
   ],
   "root": "بدل",
-  "translation_bh": "",
+  "translation_bh": "zamijeniti",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nGlagol je u jednini jer stoji ispred subjekta.",
       "lemma": "بَدَّلَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "فَبَدَّلَ",
-      "translation_bh": "",
+      "translation_bh": "pa su zamijenili",
       "translation_en": "But changed"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يَسْتَبْدِلْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَتَسْتَبْدِلُونَ",
-      "translation_bh": "",
+      "translation_bh": "zar želite zamijeniti",
       "translation_en": "Would you exchange"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nJusiv (medžzum)\n2:108: uz مَن: „ko uzme nevjerovanje umjesto vjerovanja“.",
       "lemma": "يَتَبَدَّلِ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَتَبَدَّلِ",
-      "translation_bh": "",
+      "translation_bh": "uzme umjesto",
       "translation_en": "exchanges"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n2:181: uz مَن: „ko ga izmijeni“.",
       "lemma": "بَدَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "بَدَّلَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "izmijeni ga",
       "translation_en": "changes it"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "بَدَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُبَدِّلُونَهُۥٓ ۚ",
-      "translation_bh": "",
+      "translation_bh": "mijenjaju ga",
       "translation_en": "alter it"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nJusiv (medžzum)\n2:211: uz مَن.",
       "lemma": "بَدَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُبَدِّلْ",
-      "translation_bh": "",
+      "translation_bh": "promijeni",
       "translation_en": "changes"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nJusiv (medžzum)\nUz لَا: „ne zamjenjujte“.",
       "lemma": "يَتَبَدَّلِ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَتَبَدَّلُوا۟",
-      "translation_bh": "",
+      "translation_bh": "(ne) zamjenjujte",
       "translation_en": "exchange"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ",
       "lemma": "اسْتِبْدال",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱسْتِبْدَالَ",
-      "translation_bh": "",
+      "translation_bh": "zamijeniti (zamjenu)",
       "translation_en": "replacing"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)\n4:56: uz كُلَّمَا: „kad god im se kože ispeku, zamijenit ćemo ih drugim“.",
       "lemma": "بَدَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "بَدَّلْنَـٰهُمْ",
-      "translation_bh": "",
+      "translation_bh": "zamijenit ćemo im",
       "translation_en": "We will change their"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nAkuzativ\nUz لَا: „niko ne može promijeniti“.",
       "lemma": "مُبَدِّل",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "مُبَدِّلَ",
-      "translation_bh": "",
+      "translation_bh": "onoga ko bi promijenio",
       "translation_en": "one (can) alter"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "بَدَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "بَدَّلْنَا",
-      "translation_bh": "",
+      "translation_bh": "zamijenili smo",
       "translation_en": "We changed"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nJusiv (medžzum)\n9:39: „i drugim narodom će vas zamijeniti“.",
       "lemma": "يَسْتَبْدِلْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيَسْتَبْدِلْ",
-      "translation_bh": "",
+      "translation_bh": "i zamijenit će (vas)",
       "translation_en": "and will replace you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "بَدَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "بَدِّلْهُ ۚ",
-      "translation_bh": "",
+      "translation_bh": "promijeni ga",
       "translation_en": "change it"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nKonjunktiv (mensub)",
       "lemma": "بَدَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أُبَدِّلَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "da ga izmijenim",
       "translation_en": "I change it"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ\nلَا تَبْدِيلَ = „nema promjene“.",
       "lemma": "تَبْدِيل",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "تَبْدِيلَ",
-      "translation_bh": "",
+      "translation_bh": "promjene",
       "translation_en": "change"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "بَدَّلَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "بَدَّلُوا۟",
-      "translation_bh": "",
+      "translation_bh": "promijeniše",
       "translation_en": "(have) changed"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nPasiv, imperfekt (sadašnje / buduće vrijeme)\n14:48: Zemlja drugom Zemljom.",
       "lemma": "بَدَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُبَدَّلُ",
-      "translation_bh": "",
+      "translation_bh": "bit će zamijenjena",
       "translation_en": "will be changed"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "بَدَّلَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "بَدَّلْنَآ",
-      "translation_bh": "",
+      "translation_bh": "zamijenili smo",
       "translation_en": "We substitute"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "بَدَل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَدَلًۭا",
-      "translation_bh": "",
+      "translation_bh": "zamjena",
       "translation_en": "(is) the exchange"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُمَا = zamjenica 3. lica dvojine („njih dvoje“, „njihov“)\nKonjunktiv (mensub)\n18:81: roditeljima dječaka.",
       "lemma": "يُبْدِلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُبْدِلَهُمَا",
-      "translation_bh": "",
+      "translation_bh": "da im da u zamjenu (dvoma)",
       "translation_en": "would change for them"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nلَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـنَّ = nun potvrde („sigurno“, „nikako“)\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)",
       "lemma": "بَدَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَلَيُبَدِّلَنَّهُم",
-      "translation_bh": "",
+      "translation_bh": "i sigurno će im zamijeniti",
       "translation_en": "and surely He will change for them"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "بَدَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُبَدِّلُ",
-      "translation_bh": "",
+      "translation_bh": "zamjenjuje",
       "translation_en": "Allah will replace"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "بَدَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "بَدَّلَ",
-      "translation_bh": "",
+      "translation_bh": "zamijeni",
       "translation_en": "substitutes"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nMasdar za pojačanje.",
       "lemma": "تَبْدِيل",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "تَبْدِيلًۭا",
-      "translation_bh": "",
+      "translation_bh": "promjenom (nikakvom)",
       "translation_en": "(by) any alteration "
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nKonjunktiv (mensub)\n33:52: od تَتَبَدَّلَ (jedno ت je izostavljeno).",
       "lemma": "يَتَبَدَّلِ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَبَدَّلَ",
-      "translation_bh": "",
+      "translation_bh": "da (ih) zamijeniš",
       "translation_en": "exchange"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "بَدَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَبَدَّلْنَـٰهُم",
-      "translation_bh": "",
+      "translation_bh": "i zamijenili smo im",
       "translation_en": "and We changed for them"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nMasdar za pojačanje.",
       "lemma": "تَبْدِيل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "تَبْدِيلًۭا ۖ",
-      "translation_bh": "",
+      "translation_bh": "promjenom (nikakvom)",
       "translation_en": "any change"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "بَدَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُبَدِّلَ",
-      "translation_bh": "",
+      "translation_bh": "da promijeni",
       "translation_en": "he will change"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nJusiv (medžzum)\n47:38: uz إِن.",
       "lemma": "يَسْتَبْدِلْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَسْتَبْدِلْ",
-      "translation_bh": "",
+      "translation_bh": "zamijenit će (vas)",
       "translation_en": "He will replace you"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nKonjunktiv (mensub)",
       "lemma": "بَدَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُبَدِّلُوا۟",
-      "translation_bh": "",
+      "translation_bh": "da promijene",
       "translation_en": "change"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nPasiv, imperfekt (sadašnje / buduće vrijeme)\n50:29: uz مَا: „Moja riječ se ne mijenja“.",
       "lemma": "بَدَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُبَدَّلُ",
-      "translation_bh": "",
+      "translation_bh": "mijenja se",
       "translation_en": "will be changed"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nKonjunktiv (mensub)",
       "lemma": "بَدَّلَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "نُّبَدِّلَ",
-      "translation_bh": "",
+      "translation_bh": "da zamijenimo",
       "translation_en": "We (will) change"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nKonjunktiv (mensub)\n66:5: Poslaniku.",
       "lemma": "يُبْدِلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُبْدِلَهُۥٓ",
-      "translation_bh": "",
+      "translation_bh": "da mu da u zamjenu",
       "translation_en": "He will substitute for him"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـنَا = zamjenica 1. lica množine („nas“, „naš“)\nKonjunktiv (mensub)",
       "lemma": "يُبْدِلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُبْدِلَنَا",
-      "translation_bh": "",
+      "translation_bh": "da nam da u zamjenu",
       "translation_en": "will substitute for us"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nMasdar za pojačanje.",
       "lemma": "تَبْدِيل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "تَبْدِيلًا",
-      "translation_bh": "",
+      "translation_bh": "promjenom (nikakvom)",
       "translation_en": "(with) a change"
     }
   ]

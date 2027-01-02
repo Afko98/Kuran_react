@@ -1,321 +1,321 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: عَجِلَ („požuriti“), ٱسْتَعْجَلَ („tražiti da se požuri“), عَاجِلَة („ovaj, prolazni svijet“) i عِجْل („tele“).",
   "id": 209,
   "lemmas": [
     {
       "description_bh": "",
       "lemma": "عِجْل",
-      "translation_bh": ""
+      "translation_bh": "tele"
     },
     {
-      "description_bh": "",
+      "description_bh": "V glagolski oblik (تَفَعَّلَ).",
       "lemma": "تَعَجَّلَ",
-      "translation_bh": ""
+      "translation_bh": "požuriti"
     },
     {
-      "description_bh": "",
+      "description_bh": "X glagolski oblik (ٱسْتَفْعَلَ).",
       "lemma": "اسْتَعْجَلَ",
-      "translation_bh": ""
+      "translation_bh": "požurivati; tražiti da se požuri"
     },
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik.",
       "lemma": "عَجِلَ",
-      "translation_bh": ""
+      "translation_bh": "požuriti; biti nestrpljiv"
     },
     {
-      "description_bh": "",
+      "description_bh": "II glagolski oblik (فَعَّلَ).",
       "lemma": "عَجَّلَ",
-      "translation_bh": ""
+      "translation_bh": "ubrzati (nešto)"
     },
     {
-      "description_bh": "",
+      "description_bh": "Glagolska imenica X oblika.",
       "lemma": "اسْتِعْجال",
-      "translation_bh": ""
+      "translation_bh": "požurivanje"
     },
     {
       "description_bh": "",
       "lemma": "عَجُول",
-      "translation_bh": ""
+      "translation_bh": "nagao; brzoplet"
     },
     {
       "description_bh": "",
       "lemma": "عاجِلَة",
-      "translation_bh": ""
+      "translation_bh": "prolazni (ovaj) svijet"
     },
     {
-      "description_bh": "",
+      "description_bh": "IV glagolski oblik (أَفْعَلَ).",
       "lemma": "أَعْجَلَ",
-      "translation_bh": ""
+      "translation_bh": "natjerati da požuri"
     },
     {
       "description_bh": "",
       "lemma": "عَجَل",
-      "translation_bh": ""
+      "translation_bh": "žurba; brzopletost"
     }
   ],
   "root": "عجل",
-  "translation_bh": "",
+  "translation_bh": "žurba; tele",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "عِجْل",
       "occurrences": 6,
       "part_of_speech": "N",
       "text": "ٱلْعِجْلَ",
-      "translation_bh": "",
+      "translation_bh": "tele",
       "translation_en": "the calf"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n2:203: uz مَن: „a ko požuri za dva dana“.",
       "lemma": "تَعَجَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَعَجَّلَ",
-      "translation_bh": "",
+      "translation_bh": "požuri",
       "translation_en": "hurries"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "اسْتَعْجَلَ",
       "occurrences": 6,
       "part_of_speech": "V",
       "text": "تَسْتَعْجِلُونَ",
-      "translation_bh": "",
+      "translation_bh": "tražite da se požuri",
       "translation_en": "you seek to hasten"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "عِجْل",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "عِجْلًۭا",
-      "translation_bh": "",
+      "translation_bh": "tele",
       "translation_en": "a calf "
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "عَجِلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَعَجِلْتُمْ",
-      "translation_bh": "",
+      "translation_bh": "zar ste požurili",
       "translation_en": "Were you impatient"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)\n10:11: uz لَوْ: „da Allah požuruje ljudima zlo“.",
       "lemma": "عَجَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُعَجِّلُ",
-      "translation_bh": "",
+      "translation_bh": "požuruje",
       "translation_en": "hastens"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nAkuzativ\n10:11: „kao što oni požuruju dobro“.",
       "lemma": "اسْتِعْجال",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱسْتِعْجَالَهُم",
-      "translation_bh": "",
+      "translation_bh": "njihovo požurivanje",
       "translation_en": "(as) He hastens for them"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nImperfekt (sadašnje / buduće vrijeme)\n10:50: „šta to od nje grešnici požuruju?“",
       "lemma": "اسْتَعْجَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يَسْتَعْجِلُ",
-      "translation_bh": "",
+      "translation_bh": "požuruje",
       "translation_en": "of it would (wish to) hasten"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)\n11:69: donio je pečeno tele.",
       "lemma": "عِجْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِعِجْلٍ",
-      "translation_bh": "",
+      "translation_bh": "(s) teletom",
       "translation_en": "a calf"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "اسْتَعْجَلَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "وَيَسْتَعْجِلُونَكَ",
-      "translation_bh": "",
+      "translation_bh": "i traže od tebe da požuriš",
       "translation_en": "And they ask you to hasten"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nJusiv (medžzum)\nUz لَا: „ne požurujte ga“.",
       "lemma": "اسْتَعْجَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَسْتَعْجِلُوهُ ۚ",
-      "translation_bh": "",
+      "translation_bh": "(ne) požurujte ga",
       "translation_en": "(be) impatient for it"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "عَجُول",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عَجُولًۭا",
-      "translation_bh": "",
+      "translation_bh": "nagao; brzoplet",
       "translation_en": "ever hasty"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "عاجِلَة",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "ٱلْعَاجِلَةَ",
-      "translation_bh": "",
+      "translation_bh": "prolazni svijet",
       "translation_en": "the immediate"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)\n17:18: „tome na njemu odmah damo“.",
       "lemma": "عَجَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "عَجَّلْنَا",
-      "translation_bh": "",
+      "translation_bh": "požurili bismo (damo odmah)",
       "translation_en": "We hasten"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nUz لَوْ: „bi“.",
       "lemma": "عَجَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَعَجَّلَ",
-      "translation_bh": "",
+      "translation_bh": "sigurno bi požurio",
       "translation_en": "surely, He (would) have hastened"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nJusiv (medžzum)\nUz لَا: „ne žuri“.",
       "lemma": "عَجِلَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "تَعْجَلْ",
-      "translation_bh": "",
+      "translation_bh": "(ne) žuri",
       "translation_en": "make haste"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n20:83: „šta te natjeralo da požuriš prije naroda svoga?“",
       "lemma": "أَعْجَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَعْجَلَكَ",
-      "translation_bh": "",
+      "translation_bh": "te natjeralo da požuriš",
       "translation_en": "made you hasten"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـتُ = nastavak za 1. lice jednine („ja“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "عَجِلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَعَجِلْتُ",
-      "translation_bh": "",
+      "translation_bh": "i požurio sam",
       "translation_en": "and I hastened"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\n21:37: „čovjek je stvoren od žurbe“ (naglosti).",
       "lemma": "عَجَل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عَجَلٍۢ ۚ",
-      "translation_bh": "",
+      "translation_bh": "žurbe",
       "translation_en": "haste"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nـنِى = zamjenica 1. lica jednine („mene“, „me“)\nJusiv (medžzum)\nUz لَا. Krajnje ـِى je izostavljeno, ostaje ـنِ.",
       "lemma": "اسْتَعْجَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَسْتَعْجِلُونِ",
-      "translation_bh": "",
+      "translation_bh": "(ne) požurujte Me",
       "translation_en": "ask Me to hasten"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "اسْتَعْجَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يَسْتَعْجِلُونَ",
-      "translation_bh": "",
+      "translation_bh": "požuruju",
       "translation_en": "they wish to hasten"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "اسْتَعْجَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَسْتَعْجِلُونَكَ",
-      "translation_bh": "",
+      "translation_bh": "traže od tebe da požuriš",
       "translation_en": "They ask you to hasten"
     },
     {
-      "description_bh": "",
+      "description_bh": "Imperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "عَجَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "عَجِّل",
-      "translation_bh": "",
+      "translation_bh": "požuri (daj što prije)",
       "translation_en": "Hasten"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "اسْتَعْجَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱسْتَعْجَلْتُم",
-      "translation_bh": "",
+      "translation_bh": "tražili ste da požuri",
       "translation_en": "you were asking it to be hastened"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nJusiv (medžzum)\n46:35: uz لَا: „i ne traži da im se požuri“.",
       "lemma": "اسْتَعْجَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَسْتَعْجِل",
-      "translation_bh": "",
+      "translation_bh": "(ne) požuruj",
       "translation_en": "seek to hasten"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n48:20: „pa vam je ovo brzo dao“.",
       "lemma": "عَجَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَعَجَّلَ",
-      "translation_bh": "",
+      "translation_bh": "pa je požurio (brzo dao)",
       "translation_en": "and He has hastened"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)\n11:69: donio je pečeno tele.",
       "lemma": "عِجْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِعِجْلٍۢ",
-      "translation_bh": "",
+      "translation_bh": "(s) teletom",
       "translation_en": "with a calf"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُو = nastavak za 3. lice množine muškog roda („oni“); alif se izostavlja ispred zamjenice\nـنِى = zamjenica 1. lica jednine („mene“, „me“)\nJusiv (medžzum)\nUz لَا. Krajnje ـِى je izostavljeno, ostaje ـنِ.",
       "lemma": "اسْتَعْجَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَسْتَعْجِلُونِ",
-      "translation_bh": "",
+      "translation_bh": "(neka ne) požuruju Me",
       "translation_en": "so let them not ask Me to hasten"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nKonjunktiv (mensub)\n75:16: pri učenju Kur'ana.",
       "lemma": "عَجِلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِتَعْجَلَ",
-      "translation_bh": "",
+      "translation_bh": "da požuriš",
       "translation_en": "to hasten"
     }
   ]

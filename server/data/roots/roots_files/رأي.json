@@ -93,7 +93,7 @@
       "translation_en": "would see"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـَوْنَ = nastavak za 3. lice množine muškog roda („oni“) kod glagola sa slabim zadnjim slovom\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "رَأَى",
       "occurrences": 8,
       "part_of_speech": "V",
@@ -147,7 +147,7 @@
       "translation_en": "(to) be seen"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـَوْنَ = nastavak za 3. lice množine muškog roda („oni“) kod glagola sa slabim zadnjim slovom\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)",
       "lemma": "رَأَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -165,7 +165,7 @@
       "translation_en": "with the sight"
     },
     {
-      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt; ispred zamjenice glasi ـتُمُو\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "رَأَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -264,7 +264,7 @@
       "translation_en": "you see"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nJusiv (medžzum)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـَوْا = nastavak za 3. lice množine muškog roda („oni“) kod glagola sa slabim zadnjim slovom\nJusiv (medžzum)",
       "lemma": "رَأَى",
       "occurrences": 24,
       "part_of_speech": "V",
@@ -327,7 +327,7 @@
       "translation_en": "sees you "
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـَوْنَ = nastavak za 2. lice množine muškog roda („vi“) kod glagola sa slabim zadnjim slovom\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)",
       "lemma": "رَأَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -381,7 +381,7 @@
       "translation_en": "I will show you"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـَوْا = nastavak za 3. lice množine muškog roda („oni“) kod glagola sa slabim zadnjim slovom\nPerfekt (prošlo vrijeme)",
       "lemma": "رَأَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -453,7 +453,7 @@
       "translation_en": "see"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـَوْنَ = nastavak za 2. lice množine muškog roda („vi“) kod glagola sa slabim zadnjim slovom\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "رَأَى",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -462,7 +462,7 @@
       "translation_en": "you see"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nJusiv (medžzum)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـَوْ = nastavak za 2. lice množine muškog roda („vi“) kod glagola sa slabim zadnjim slovom; alif se izostavlja ispred zamjenice\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nJusiv (medžzum)",
       "lemma": "رَأَى",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -525,7 +525,7 @@
       "translation_en": "Have you seen"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nJusiv (medžzum)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـَوْا = nastavak za 3. lice množine muškog roda („oni“) kod glagola sa slabim zadnjim slovom (u spajanju sa sljedećom riječju čita se ـَوُا)\nJusiv (medžzum)",
       "lemma": "رَأَى",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -651,7 +651,7 @@
       "translation_en": "of visions"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـَوْنَ = nastavak za 2. lice množine muškog roda („vi“) kod glagola sa slabim zadnjim slovom\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)",
       "lemma": "رَأَى",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -768,7 +768,7 @@
       "translation_en": "and appearance"
     },
     {
-      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـَوْا = nastavak za 3. lice množine muškog roda („oni“) kod glagola sa slabim zadnjim slovom\nPerfekt (prošlo vrijeme)",
       "lemma": "رَأَى",
       "occurrences": 6,
       "part_of_speech": "V",
@@ -840,7 +840,7 @@
       "translation_en": "they see you"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـَوْنَ = nastavak za 2. lice množine muškog roda („vi“) kod glagola sa slabim zadnjim slovom\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)",
       "lemma": "رَأَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -885,7 +885,7 @@
       "translation_en": "it sees them"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـَوْنَ = nastavak za 3. lice množine muškog roda („oni“) kod glagola sa slabim zadnjim slovom\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)",
       "lemma": "رَأَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -894,7 +894,7 @@
       "translation_en": "see it"
     },
     {
-      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـُو = nastavak za 3. lice množine muškog roda („oni“); alif se izostavlja ispred zamjenice\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nPerfekt (prošlo vrijeme)",
       "lemma": "رَأَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -984,7 +984,7 @@
       "translation_en": "and show"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُو = nastavak za 3. lice množine muškog roda („oni“); alif se izostavlja ispred zamjenice\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)",
       "lemma": "رَأَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -993,7 +993,7 @@
       "translation_en": "and they see it"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nـنِى = zamjenica 1. lica jednine („mene“, „me“)\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nـنِى = zamjenica 1. lica jednine („mene“, „me“)\nImperativ (zapovijed)",
       "lemma": "أَرَيْ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1002,7 +1002,7 @@
       "translation_en": "So show Me"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nJusiv (medžzum)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـَوْا = nastavak za 2. lice množine muškog roda („vi“) kod glagola sa slabim zadnjim slovom\nJusiv (medžzum)",
       "lemma": "رَأَى",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -1020,7 +1020,7 @@
       "translation_en": "that He may show you"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nJusiv (medžzum)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـَوْ = nastavak za 2. lice množine muškog roda („vi“) kod glagola sa slabim zadnjim slovom; alif se izostavlja ispred zamjenice\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nJusiv (medžzum)",
       "lemma": "رَأَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1038,7 +1038,7 @@
       "translation_en": "And see"
     },
     {
-      "description_bh": "ـُوا = nastavak za 2. lice množine muškog roda („vi“)\nـنِى = zamjenica 1. lica jednine („mene“, „me“)\nImperativ (zapovijed)",
+      "description_bh": "ـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nـنِى = zamjenica 1. lica jednine („mene“, „me“)\nImperativ (zapovijed)",
       "lemma": "أَرَيْ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1056,7 +1056,7 @@
       "translation_en": "so that he sees it"
     },
     {
-      "description_bh": "ـُوا = nastavak za 2. lice množine muškog roda („vi“)\nـنِى = zamjenica 1. lica jednine („mene“, „me“)\nImperativ (zapovijed)",
+      "description_bh": "ـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nـنِى = zamjenica 1. lica jednine („mene“, „me“)\nImperativ (zapovijed)",
       "lemma": "أَرَيْ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -1137,7 +1137,7 @@
       "translation_en": "We showed them"
     },
     {
-      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـُو = nastavak za 3. lice množine muškog roda („oni“); alif se izostavlja ispred zamjenice\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "رَأَى",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -1245,7 +1245,7 @@
       "translation_en": "and you see them"
     },
     {
-      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـُو = nastavak za 3. lice množine muškog roda („oni“); alif se izostavlja ispred zamjenice\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "رَأَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1254,7 +1254,7 @@
       "translation_en": "they saw it"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـَوْنَ = nastavak za 3. lice množine muškog roda („oni“) kod glagola sa slabim zadnjim slovom\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)",
       "lemma": "رَأَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1281,7 +1281,7 @@
       "translation_en": "Then he showed him"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـَوْنَ = nastavak za 3. lice množine muškog roda („oni“) kod glagola sa slabim zadnjim slovom\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)",
       "lemma": "رَأَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1290,7 +1290,7 @@
       "translation_en": "they see it"
     },
     {
-      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـُو = nastavak za 3. lice množine muškog roda („oni“); alif se izostavlja ispred zamjenice\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "رَأَى",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -1317,7 +1317,7 @@
       "translation_en": "he sees himself"
     },
     {
-      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPasiv, konjunktiv (mensub)",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـَوْا = nastavak za 3. lice množine muškog roda („oni“) kod glagola sa slabim zadnjim slovom\nPasiv, konjunktiv (mensub)",
       "lemma": "أَرَيْ",
       "occurrences": 1,
       "part_of_speech": "V",

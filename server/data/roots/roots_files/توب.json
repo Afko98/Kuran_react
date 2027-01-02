@@ -1,378 +1,378 @@
 {
-  "description_bh": "",
+  "description_bh": "Osnovno značenje: vratiti se. تَابَ إِلَى = „pokajati se Allahu“; تَابَ عَلَى = „primiti (nečije) pokajanje, oprostiti“.",
   "id": 128,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik. Uz إِلَى: čovjek se kaje; uz عَلَى: Allah prima pokajanje.",
       "lemma": "تابَ",
-      "translation_bh": ""
+      "translation_bh": "pokajati se; primiti pokajanje"
     },
     {
-      "description_bh": "",
+      "description_bh": "Intenzivni oblik. ٱلتَّوَّابُ je i jedno od Allahovih imena.",
       "lemma": "تَوّاب",
-      "translation_bh": ""
+      "translation_bh": "koji prima pokajanje; koji se mnogo kaje"
     },
     {
       "description_bh": "",
       "lemma": "تَوْبَة",
-      "translation_bh": ""
+      "translation_bh": "pokajanje (tevba)"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip.",
       "lemma": "تائِب",
-      "translation_bh": ""
+      "translation_bh": "koji se kaje"
     },
     {
       "description_bh": "",
       "lemma": "مَتاب",
-      "translation_bh": ""
+      "translation_bh": "(iskreno) pokajanje; povratak"
     },
     {
       "description_bh": "",
       "lemma": "تَوْب",
-      "translation_bh": ""
+      "translation_bh": "pokajanje"
     },
     {
       "description_bh": "",
       "lemma": "تائِبَة",
-      "translation_bh": ""
+      "translation_bh": "ona koja se kaje"
     }
   ],
   "root": "توب",
-  "translation_bh": "",
+  "translation_bh": "kajati se; primiti pokajanje",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "تابَ",
       "occurrences": 5,
       "part_of_speech": "V",
       "text": "فَتَابَ",
-      "translation_bh": "",
+      "translation_bh": "pa je primio pokajanje",
       "translation_en": "So (his Lord) turned"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "تَوّاب",
       "occurrences": 6,
       "part_of_speech": "N",
       "text": "ٱلتَّوَّابُ",
-      "translation_bh": "",
+      "translation_bh": "Onaj koji prima pokajanje",
       "translation_en": "(is) the Oft-returning (to mercy)"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "تابَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَتُوبُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "pa se pokajte!",
       "translation_en": "So turn in repentance"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)\nKorijensko و ispada u imperativu.",
       "lemma": "تابَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَتُبْ",
-      "translation_bh": "",
+      "translation_bh": "i primi pokajanje (naše)!",
       "translation_en": "and turn"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "تابَ",
       "occurrences": 10,
       "part_of_speech": "V",
       "text": "تَابُوا۟",
-      "translation_bh": "",
+      "translation_bh": "pokajali su se",
       "translation_en": "who repent[ed]"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "تابَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَتُوبُ",
-      "translation_bh": "",
+      "translation_bh": "primam pokajanje",
       "translation_en": "I will accept repentance"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "تَوّاب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلتَّوَّٰبِينَ",
-      "translation_bh": "",
+      "translation_bh": "one koji se mnogo kaju",
       "translation_en": "those who turn in repentance"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)\nIza إِنْ: „ako se pokajete“. Korijensko و ispada.",
       "lemma": "تابَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "تُبْتُمْ",
-      "translation_bh": "",
+      "translation_bh": "pokajete se",
       "translation_en": "you repent"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nNominativ",
       "lemma": "تَوْبَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "تَوْبَتُهُمْ",
-      "translation_bh": "",
+      "translation_bh": "pokajanje njihovo",
       "translation_en": "their repentance"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "تابَ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "يَتُوبَ",
-      "translation_bh": "",
+      "translation_bh": "primi pokajanje (oprosti)",
       "translation_en": "He turns"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَا = nastavak za 3. lice dvojine muškog roda („njih dvojica“)\nPerfekt (prošlo vrijeme)\nIza إِنْ perfekt ima uvjetno značenje.",
       "lemma": "تابَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَابَا",
-      "translation_bh": "",
+      "translation_bh": "pokaju se (njih dvoje)",
       "translation_en": "they repent"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nAkuzativ uz كَانَ / إِنَّ.",
       "lemma": "تَوّاب",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "تَوَّابًۭا",
-      "translation_bh": "",
+      "translation_bh": "Onaj koji prima pokajanje",
       "translation_en": "Oft-Forgiving"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "تَوْبَة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلتَّوْبَةُ",
-      "translation_bh": "",
+      "translation_bh": "pokajanje",
       "translation_en": "the acceptance of repentance"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "تابَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "يَتُوبُونَ",
-      "translation_bh": "",
+      "translation_bh": "kaju se",
       "translation_en": "they repent"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "تابَ",
       "occurrences": 5,
       "part_of_speech": "V",
       "text": "يَتُوبُ",
-      "translation_bh": "",
+      "translation_bh": "primit će pokajanje",
       "translation_en": "will have forgiveness"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُ = nastavak za 1. lice jednine („ja“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "تابَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "تُبْتُ",
-      "translation_bh": "",
+      "translation_bh": "pokajao sam se",
       "translation_en": "repent"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "تابَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "وَيَتُوبَ",
-      "translation_bh": "",
+      "translation_bh": "i da primi pokajanje",
       "translation_en": "and (to) accept repentance"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "تَوْبَة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "تَوْبَةًۭ",
-      "translation_bh": "",
+      "translation_bh": "pokajanje",
       "translation_en": "(seeking) repentance"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "تابَ",
       "occurrences": 11,
       "part_of_speech": "V",
       "text": "تَابَ",
-      "translation_bh": "",
+      "translation_bh": "pokajao se; (Allah) je oprostio",
       "translation_en": "repented"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "تابَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيَتُوبُ",
-      "translation_bh": "",
+      "translation_bh": "a (Allah) prima pokajanje",
       "translation_en": "And Allah accepts repentance"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nJusiv (medžzum)\nIza إِنْ: „ako se pokaju“.",
       "lemma": "تابَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يَتُوبُوا۟",
-      "translation_bh": "",
+      "translation_bh": "pokaju se",
       "translation_en": "they repent"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "تَوْبَة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلتَّوْبَةَ",
-      "translation_bh": "",
+      "translation_bh": "pokajanje",
       "translation_en": "the repentance"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "تائِب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلتَّـٰٓئِبُونَ",
-      "translation_bh": "",
+      "translation_bh": "koji se kaju",
       "translation_en": "Those who turn in repentance"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "تابَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَّابَ",
-      "translation_bh": "",
+      "translation_bh": "pokajao se; (Allah) je oprostio",
       "translation_en": "Allah turned (in mercy)"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nKonjunktiv (mensub)",
       "lemma": "تابَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِيَتُوبُوٓا۟ ۚ",
-      "translation_bh": "",
+      "translation_bh": "da bi se pokajali",
       "translation_en": "that they may repent"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "تابَ",
       "occurrences": 5,
       "part_of_speech": "V",
       "text": "تُوبُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "pokajte se!",
       "translation_en": "turn in repentance"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِ na kraju je skraćena zamjenica ـِى („moj“).",
       "lemma": "مَتاب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَتَابِ",
-      "translation_bh": "",
+      "translation_bh": "povratak moj",
       "translation_en": "(is) my return"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "تَوّاب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "تَوَّابٌ",
-      "translation_bh": "",
+      "translation_bh": "prima pokajanje",
       "translation_en": "(is) Oft-Returning (to Mercy)"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "تابَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَتُوبُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "i pokajte se!",
       "translation_en": "And turn"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nMasdar koji pojačava glagol: „iskreno se kaje“.",
       "lemma": "مَتاب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَتَابًۭا",
-      "translation_bh": "",
+      "translation_bh": "iskrenim pokajanjem",
       "translation_en": "(with) repentance"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "تَوْب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلتَّوْبِ",
-      "translation_bh": "",
+      "translation_bh": "pokajanja",
       "translation_en": "(of) [the] repentance"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nJusiv (medžzum)",
       "lemma": "تابَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَتُبْ",
-      "translation_bh": "",
+      "translation_bh": "(ko se ne) pokaje",
       "translation_en": "repent"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "تَوّاب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "تَوَّابٌۭ",
-      "translation_bh": "",
+      "translation_bh": "prima pokajanje",
       "translation_en": "(is) Oft-Returning"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "تابَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَتَابَ",
-      "translation_bh": "",
+      "translation_bh": "i (Allah) vam je oprostio",
       "translation_en": "and Allah has forgiven"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica dvojine („vas dvoje“), imperfekt\nـَا = nastavak za 2. lice dvojine („vas dvoje“)\nJusiv (medžzum)\n66:4: obraćanje dvjema ženama.",
       "lemma": "تابَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَتُوبَآ",
-      "translation_bh": "",
+      "translation_bh": "(ako) se vas dvije pokajete",
       "translation_en": "you both turn"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَات = nastavak za množinu ženskog roda\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru), neodređeno (tanvin)",
       "lemma": "تائِبَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "تَـٰٓئِبَـٰتٍ",
-      "translation_bh": "",
+      "translation_bh": "koje se kaju",
       "translation_en": "repentant"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nAkuzativ uz كَانَ / إِنَّ.",
       "lemma": "تَوّاب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "تَوَّابًۢا",
-      "translation_bh": "",
+      "translation_bh": "Onaj koji prima pokajanje",
       "translation_en": "Oft-Returning"
     }
   ]

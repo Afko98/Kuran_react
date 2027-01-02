@@ -1,582 +1,582 @@
 {
-  "description_bh": "",
+  "description_bh": "Osnovno značenje: odvojiti se, izbaviti. Odatle: نَجَا („spasiti se“) i نَجْوَى („tajni razgovor“, kad se ljudi izdvoje od drugih).",
   "id": 131,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "II glagolski oblik (فَعَّلَ).",
       "lemma": "نَجَّى",
-      "translation_bh": ""
+      "translation_bh": "spasiti; izbaviti"
     },
     {
-      "description_bh": "",
+      "description_bh": "IV glagolski oblik (أَفْعَلَ).",
       "lemma": "أَنجَى",
-      "translation_bh": ""
+      "translation_bh": "spasiti; izbaviti"
     },
     {
       "description_bh": "",
       "lemma": "نَجْوَى",
-      "translation_bh": ""
+      "translation_bh": "tajni razgovor; došaptavanje"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip.",
       "lemma": "ناج",
-      "translation_bh": ""
+      "translation_bh": "koji će se spasiti"
     },
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik.",
       "lemma": "نَجا",
-      "translation_bh": ""
+      "translation_bh": "spasiti se"
     },
     {
       "description_bh": "",
       "lemma": "نَجِيّ",
-      "translation_bh": ""
+      "translation_bh": "povjerljiv razgovor; nasamo"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip II oblika.",
       "lemma": "مُنَجُّو",
-      "translation_bh": ""
+      "translation_bh": "koji spašava"
     },
     {
       "description_bh": "",
       "lemma": "نَجاة",
-      "translation_bh": ""
+      "translation_bh": "spas"
     },
     {
-      "description_bh": "",
+      "description_bh": "VI glagolski oblik (تَفَاعَلَ).",
       "lemma": "تَناجَيْ",
-      "translation_bh": ""
+      "translation_bh": "tajno razgovarati (međusobno)"
     },
     {
-      "description_bh": "",
+      "description_bh": "III glagolski oblik (فَاعَلَ).",
       "lemma": "ناجَيْ",
-      "translation_bh": ""
+      "translation_bh": "nasamo razgovarati (s kim)"
     }
   ],
   "root": "نجو",
-  "translation_bh": "",
+  "translation_bh": "spasiti (se); tajno razgovarati",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nPerfekt (prošlo vrijeme)",
       "lemma": "نَجَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَجَّيْنَـٰكُم",
-      "translation_bh": "",
+      "translation_bh": "spasili smo vas",
       "translation_en": "We saved you"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَنجَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَأَنجَيْنَـٰكُمْ",
-      "translation_bh": "",
+      "translation_bh": "pa smo vas izbavili",
       "translation_en": "then We saved you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "نَجْوَى",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نَّجْوَىٰهُمْ",
-      "translation_bh": "",
+      "translation_bh": "tajnih razgovora njihovih",
       "translation_en": "their secret talk"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "نَجَّى",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يُنَجِّيكُم",
-      "translation_bh": "",
+      "translation_bh": "spašava vas",
       "translation_en": "saves you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = zamjenica 1. lica množine („nas“, „naš“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nIza لَئِنْ: „ako nas izbavi“.",
       "lemma": "أَنجَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَنجَىٰنَا",
-      "translation_bh": "",
+      "translation_bh": "izbavi nas",
       "translation_en": "He saves us"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَنجَى",
       "occurrences": 6,
       "part_of_speech": "V",
       "text": "فَأَنجَيْنَـٰهُ",
-      "translation_bh": "",
+      "translation_bh": "pa smo ga spasili",
       "translation_en": "so We saved him"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = zamjenica 1. lica množine („nas“, „naš“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "نَجَّى",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "نَجَّىٰنَا",
-      "translation_bh": "",
+      "translation_bh": "spasio nas je",
       "translation_en": "saved us"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَنجَى",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "أَنجَيْنَـٰكُم",
-      "translation_bh": "",
+      "translation_bh": "izbavili smo vas",
       "translation_en": "We saved you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "أَنجَى",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "أَنجَيْنَا",
-      "translation_bh": "",
+      "translation_bh": "spasili smo",
       "translation_en": "We saved"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nAkuzativ",
       "lemma": "نَجْوَى",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَنَجْوَىٰهُمْ",
-      "translation_bh": "",
+      "translation_bh": "i tajne razgovore njihove",
       "translation_en": "and their secret conversation"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتَ = nastavak za 2. lice jednine muškog roda („ti“), perfekt\nـنَا = zamjenica 1. lica množine („nas“, „naš“)\nPerfekt (prošlo vrijeme)\nIza لَئِنْ: „ako nas spasiš“.",
       "lemma": "أَنجَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَنجَيْتَنَا",
-      "translation_bh": "",
+      "translation_bh": "spasiš nas",
       "translation_en": "You save us"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَنجَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَنجَىٰهُمْ",
-      "translation_bh": "",
+      "translation_bh": "izbavio ih je",
       "translation_en": "He saved them"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "نَجَّى",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "فَنَجَّيْنَـٰهُ",
-      "translation_bh": "",
+      "translation_bh": "pa smo ga spasili",
       "translation_en": "so We saved him"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = zamjenica 1. lica množine („nas“, „naš“)\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)\nKrajnje slabo slovo ispada u imperativu.",
       "lemma": "نَجَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَنَجِّنَا",
-      "translation_bh": "",
+      "translation_bh": "i spasi nas!",
       "translation_en": "And save us"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "نَجَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نُنَجِّيكَ",
-      "translation_bh": "",
+      "translation_bh": "spasit ćemo te",
       "translation_en": "We will save you"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "نَجَّى",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "نُنَجِّى",
-      "translation_bh": "",
+      "translation_bh": "spašavamo",
       "translation_en": "We will save"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)\nZavršno ـِى je izostavljeno u pisanju.",
       "lemma": "أَنجَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نُنجِ",
-      "translation_bh": "",
+      "translation_bh": "da spasimo",
       "translation_en": "(that) We save"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "نَجَّى",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "نَجَّيْنَا",
-      "translation_bh": "",
+      "translation_bh": "spasili smo",
       "translation_en": "We saved"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "نَجَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَنَجَّيْنَـٰهُم",
-      "translation_bh": "",
+      "translation_bh": "i spasili smo ih",
       "translation_en": "and We saved them"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\nNepotpuna imenica: krajnje ـِى ispada.",
       "lemma": "ناج",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نَاجٍۢ",
-      "translation_bh": "",
+      "translation_bh": "koji će se spasiti",
       "translation_en": "(would be) saved"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "نَجا",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَجَا",
-      "translation_bh": "",
+      "translation_bh": "spasio se",
       "translation_en": "was saved"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n12:80: „povukli su se da se došaptavaju“.\n19:52: „kao sagovornika“.",
       "lemma": "نَجِيّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نَجِيًّۭا ۖ",
-      "translation_bh": "",
+      "translation_bh": "nasamo (u povjerljivom razgovoru)",
       "translation_en": "(in) private consultation"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPasiv, perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "نَجَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَنُجِّىَ",
-      "translation_bh": "",
+      "translation_bh": "pa bude spašen",
       "translation_en": "and was saved"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَنجَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَنجَىٰكُم",
-      "translation_bh": "",
+      "translation_bh": "izbavio vas je",
       "translation_en": "He saved you"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nمُـ = prefiks participa\nـُو = nastavak za množinu muškog roda u nominativu (نَ otpada u genitivnoj vezi)\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nNominativ",
       "lemma": "مُنَجُّو",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لَمُنَجُّوهُمْ",
-      "translation_bh": "",
+      "translation_bh": "doista ćemo ih spasiti",
       "translation_en": "surely will save them"
     },
     {
-      "description_bh": "",
+      "description_bh": "17:47: „dok su u tajnom razgovoru“.",
       "lemma": "نَجْوَى",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نَجْوَىٰٓ",
-      "translation_bh": "",
+      "translation_bh": "(oni) se došaptavaju",
       "translation_en": "(are) in private conversation"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "نَجَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَجَّىٰكُمْ",
-      "translation_bh": "",
+      "translation_bh": "izbavio vas je",
       "translation_en": "He delivers you"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n12:80: „povukli su se da se došaptavaju“.\n19:52: „kao sagovornika“.",
       "lemma": "نَجِيّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نَجِيًّۭا",
-      "translation_bh": "",
+      "translation_bh": "nasamo (u povjerljivom razgovoru)",
       "translation_en": "(for) conversation"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nPerfekt (prošlo vrijeme)",
       "lemma": "نَجَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَنَجَّيْنَـٰكَ",
-      "translation_bh": "",
+      "translation_bh": "pa smo te izbavili",
       "translation_en": "but We saved you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član",
       "lemma": "نَجْوَى",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "ٱلنَّجْوَىٰ",
-      "translation_bh": "",
+      "translation_bh": "tajni razgovor",
       "translation_en": "the private conversation"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član",
       "lemma": "نَجْوَى",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلنَّجْوَى",
-      "translation_bh": "",
+      "translation_bh": "tajni razgovor; došaptavanje",
       "translation_en": "the private conversation"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَنجَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَأَنجَيْنَـٰهُمْ",
-      "translation_bh": "",
+      "translation_bh": "pa smo ih spasili",
       "translation_en": "and We saved them"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "نَجَّى",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "وَنَجَّيْنَـٰهُ",
-      "translation_bh": "",
+      "translation_bh": "i spasili smo ga",
       "translation_en": "And We delivered him"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)\nDrugo ن je u mushafu napisano malim slovom.",
       "lemma": "أَنجَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نُـۨجِى",
-      "translation_bh": "",
+      "translation_bh": "spašavamo",
       "translation_en": "We save"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "أَنجَى",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "وَأَنجَيْنَا",
-      "translation_bh": "",
+      "translation_bh": "i spasili smo",
       "translation_en": "And We saved"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنِى = zamjenica 1. lica jednine („mene“, „me“)\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)\nKrajnje slabo slovo ispada u imperativu.",
       "lemma": "نَجَّى",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "وَنَجِّنِى",
-      "translation_bh": "",
+      "translation_bh": "i spasi me!",
       "translation_en": "and save me"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنِى = zamjenica 1. lica jednine („mene“, „me“)\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)\nKrajnje slabo slovo ispada u imperativu.",
       "lemma": "نَجَّى",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "نَجِّنِى",
-      "translation_bh": "",
+      "translation_bh": "spasi me!",
       "translation_en": "Save me"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتَ = nastavak za 2. lice jednine muškog roda („ti“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "نَجا",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَجَوْتَ",
-      "translation_bh": "",
+      "translation_bh": "spasio si se",
       "translation_en": "You have escaped"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَنجَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَأَنجَىٰهُ",
-      "translation_bh": "",
+      "translation_bh": "pa ga je spasio",
       "translation_en": "But Allah saved him"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـنَّ = nun potvrde („sigurno“, „nikako“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)",
       "lemma": "نَجَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَنُنَجِّيَنَّهُۥ",
-      "translation_bh": "",
+      "translation_bh": "sigurno ćemo ga spasiti",
       "translation_en": "We will surely save him"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nـُو = nastavak za množinu muškog roda u nominativu (نَ otpada u genitivnoj vezi)\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nNominativ",
       "lemma": "مُنَجُّو",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُنَجُّوكَ",
-      "translation_bh": "",
+      "translation_bh": "spasit ćemo te (Mi smo tvoji spasioci)",
       "translation_en": "(will) save you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "نَجَّى",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "نَجَّىٰهُمْ",
-      "translation_bh": "",
+      "translation_bh": "izbavi ih",
       "translation_en": "He delivers them"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُمَا = zamjenica 3. lica dvojine („njih dvoje“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "نَجَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَنَجَّيْنَـٰهُمَا",
-      "translation_bh": "",
+      "translation_bh": "i spasili smo njih dvojicu",
       "translation_en": "And We saved both of them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "نَجَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَجَّيْنَـٰهُ",
-      "translation_bh": "",
+      "translation_bh": "spasili smo ga",
       "translation_en": "We saved him"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "نَجَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيُنَجِّى",
-      "translation_bh": "",
+      "translation_bh": "i spasit će",
       "translation_en": "And Allah will deliver"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "نَجاة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلنَّجَوٰةِ",
-      "translation_bh": "",
+      "translation_bh": "spasu",
       "translation_en": "the salvation"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "نَجَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَنَجَّيْنَا",
-      "translation_bh": "",
+      "translation_bh": "i spasili smo",
       "translation_en": "And We saved"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nAkuzativ",
       "lemma": "نَجْوَى",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَنَجْوَىٰهُم ۚ",
-      "translation_bh": "",
+      "translation_bh": "i tajne razgovore njihove",
       "translation_en": "and their private counsel(s)"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "نَجَّى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَّجَّيْنَـٰهُم",
-      "translation_bh": "",
+      "translation_bh": "spasili smo ih",
       "translation_en": "We saved them"
     },
     {
-      "description_bh": "",
+      "description_bh": "17:47: „dok su u tajnom razgovoru“.",
       "lemma": "نَجْوَى",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "نَّجْوَىٰ",
-      "translation_bh": "",
+      "translation_bh": "(oni) se došaptavaju",
       "translation_en": "secret counsel"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـَوْنَ = nastavak za 3. lice množine muškog roda („oni“) kod glagola sa slabim zadnjim slovom\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "تَناجَيْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيَتَنَـٰجَوْنَ",
-      "translation_bh": "",
+      "translation_bh": "i došaptavaju se",
       "translation_en": "and they hold secret counsels"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)\nIza إِذَا: „kada se došaptavate“.",
       "lemma": "تَناجَيْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَنَـٰجَيْتُمْ",
-      "translation_bh": "",
+      "translation_bh": "tajno razgovarate (među sobom)",
       "translation_en": "you hold secret counsel"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـَوْا = nastavak za 2. lice množine muškog roda („vi“) kod glagola sa slabim zadnjim slovom\nJusiv (medžzum)",
       "lemma": "تَناجَيْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَتَنَـٰجَوْا۟",
-      "translation_bh": "",
+      "translation_bh": "(ne) došaptavajte se",
       "translation_en": "hold secret counsel"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـَوْا = nastavak za 2. lice množine muškog roda („vi“) kod glagola sa slabim zadnjim slovom\nImperativ (zapovijed)",
       "lemma": "تَناجَيْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَتَنَـٰجَوْا۟",
-      "translation_bh": "",
+      "translation_bh": "i (tajno) razgovarajte!",
       "translation_en": "but hold secret counsel"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)\nIza إِذَا: „kada hoćete nasamo razgovarati“.",
       "lemma": "ناجَيْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَـٰجَيْتُمُ",
-      "translation_bh": "",
+      "translation_bh": "nasamo razgovarate",
       "translation_en": "you privately consult"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nGenitiv",
       "lemma": "نَجْوَى",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "نَجْوَىٰكُمْ",
-      "translation_bh": "",
+      "translation_bh": "vašeg tajnog razgovora",
       "translation_en": "your private consultation"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَنجَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُنجِيكُم",
-      "translation_bh": "",
+      "translation_bh": "(koja) će vas spasiti",
       "translation_en": "(that) will save you"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperfekt (sadašnje / buduće vrijeme)\n70:14: „pa da ga to spasi“.",
       "lemma": "أَنجَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُنجِيهِ",
-      "translation_bh": "",
+      "translation_bh": "spasit će ga",
       "translation_en": "it (could) save him"
     }
   ]

@@ -1,284 +1,284 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: قَدَم („stopalo“), قَدَّمَ („unaprijed poslati, pripremiti“), تَقَدَّمَ („ići naprijed, prethoditi“), قَدِمَ („doći, pristupiti“) i قَدِيم („star, davni“).",
   "id": 208,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "II glagolski oblik (فَعَّلَ).",
       "lemma": "قَدَّمَ",
-      "translation_bh": ""
+      "translation_bh": "unaprijed poslati; pripremiti"
     },
     {
-      "description_bh": "",
+      "description_bh": "Množina: أَقْدَام.",
       "lemma": "قَدَم",
-      "translation_bh": ""
+      "translation_bh": "noga; stopalo"
     },
     {
-      "description_bh": "",
+      "description_bh": "X glagolski oblik (ٱسْتَفْعَلَ).",
       "lemma": "يَسْتَقْدِمُ",
-      "translation_bh": ""
+      "translation_bh": "dolaziti ranije; ubrzati"
     },
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik.",
       "lemma": "قَدِمْ",
-      "translation_bh": ""
+      "translation_bh": "predvoditi; pristupiti"
     },
     {
       "description_bh": "",
       "lemma": "قَدِيم",
-      "translation_bh": ""
+      "translation_bh": "star; davni"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip X oblika.",
       "lemma": "مُسْتَقْدِم",
-      "translation_bh": ""
+      "translation_bh": "onaj koji je prije; prijašnji"
     },
     {
-      "description_bh": "",
+      "description_bh": "Oblik za poređenje.",
       "lemma": "أَقْدَم",
-      "translation_bh": ""
+      "translation_bh": "davni; stariji"
     },
     {
-      "description_bh": "",
+      "description_bh": "V glagolski oblik (تَفَعَّلَ).",
       "lemma": "تَقَدَّمَ",
-      "translation_bh": ""
+      "translation_bh": "ići naprijed; prethoditi"
     }
   ],
   "root": "قدم",
-  "translation_bh": "",
+  "translation_bh": "stopalo; unaprijed poslati; prethoditi",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "ـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nPerfekt (prošlo vrijeme)\nبِمَا قَدَّمَتْ أَيْدِيهِمْ = „zbog onoga što su ruke njihove pripremile“.",
       "lemma": "قَدَّمَ",
       "occurrences": 14,
       "part_of_speech": "V",
       "text": "قَدَّمَتْ",
-      "translation_bh": "",
+      "translation_bh": "unaprijed poslala",
       "translation_en": "(of what) sent ahead"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nJusiv (medžzum)\n49:1: لَا تُقَدِّمُوا۟ = „ne istupajte (ne odlučujte) ispred Allaha i Poslanika“.",
       "lemma": "قَدَّمَ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "تُقَدِّمُوا۟",
-      "translation_bh": "",
+      "translation_bh": "unaprijed pošaljete",
       "translation_en": "you send forth"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "قَدَّمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَقَدِّمُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i pripremite unaprijed",
       "translation_en": "and send forth (good deeds)"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = zamjenica 1. lica množine („nas“, „naš“)\nAkuzativ",
       "lemma": "قَدَم",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "أَقْدَامَنَا",
-      "translation_bh": "",
+      "translation_bh": "stopala naša",
       "translation_en": "our feet"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)\nUz لَا: „niti ga mogu ubrzati“.",
       "lemma": "يَسْتَقْدِمُ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "يَسْتَقْدِمُونَ",
-      "translation_bh": "",
+      "translation_bh": "(mogu) ubrzati",
       "translation_en": "seek to advance (it)"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "قَدَم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْأَقْدَامَ",
-      "translation_bh": "",
+      "translation_bh": "stopala (noge)",
       "translation_en": "your feet"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ\n10:2: قَدَمَ صِدْقٍ = „istinsko (časno) mjesto kod Gospodara“.",
       "lemma": "قَدَم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَدَمَ",
-      "translation_bh": "",
+      "translation_bh": "(časno) mjesto",
       "translation_en": "(will be) a respectable position"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)\n11:98: faraon će pred narodom svojim ići.",
       "lemma": "قَدِمْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَقْدُمُ",
-      "translation_bh": "",
+      "translation_bh": "predvodit će",
       "translation_en": "He will precede"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)\n12:48: „što ste za njih pripremili“.",
       "lemma": "قَدَّمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "قَدَّمْتُمْ",
-      "translation_bh": "",
+      "translation_bh": "pripremili ste (za njih)",
       "translation_en": "you advanced"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "قَدِيم",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْقَدِيمِ",
-      "translation_bh": "",
+      "translation_bh": "davnoj; staroj",
       "translation_en": "old"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "مُسْتَقْدِم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْمُسْتَقْدِمِينَ",
-      "translation_bh": "",
+      "translation_bh": "one koji su prije (bili)",
       "translation_en": "the preceding ones"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\n16:94: „da se noga ne posklizne“.",
       "lemma": "قَدَم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَدَمٌۢ",
-      "translation_bh": "",
+      "translation_bh": "noga",
       "translation_en": "a foot"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)\nPerfekt za siguran budući događaj.",
       "lemma": "قَدِمْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَقَدِمْنَآ",
-      "translation_bh": "",
+      "translation_bh": "a pristupit ćemo",
       "translation_en": "And We will proceed"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "أَقْدَم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْأَقْدَمُونَ",
-      "translation_bh": "",
+      "translation_bh": "davni (preci)",
       "translation_en": "and your forefathers"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)\nUz لَا: „niti ga možete ubrzati“.",
       "lemma": "يَسْتَقْدِمُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَسْتَقْدِمُونَ",
-      "translation_bh": "",
+      "translation_bh": "(možete) ubrzati",
       "translation_en": "(can) you precede (it)"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "قَدَّمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "قَدَّمُوا۟",
-      "translation_bh": "",
+      "translation_bh": "unaprijed su poslali",
       "translation_en": "they have sent before"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt; ispred zamjenice glasi ـتُمُو\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "قَدَّمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "قَدَّمْتُمُوهُ",
-      "translation_bh": "",
+      "translation_bh": "priredili ste nam ga",
       "translation_en": "brought this"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "قَدَّمَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "قَدَّمَ",
-      "translation_bh": "",
+      "translation_bh": "unaprijed priredio",
       "translation_en": "brought"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = zamjenica 1. lica množine („nas“, „naš“)\nGenitiv",
       "lemma": "قَدَم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَقْدَامِنَا",
-      "translation_bh": "",
+      "translation_bh": "stopalima našim",
       "translation_en": "our feet"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\n46:11: „davna laž“.",
       "lemma": "قَدِيم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَدِيمٌۭ",
-      "translation_bh": "",
+      "translation_bh": "davna (stara)",
       "translation_en": "ancient"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nAkuzativ",
       "lemma": "قَدَم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَقْدَامَكُمْ",
-      "translation_bh": "",
+      "translation_bh": "stopala vaša",
       "translation_en": "your feet"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n48:2: „prijašnje grijehe tvoje“.",
       "lemma": "تَقَدَّمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَقَدَّمَ",
-      "translation_bh": "",
+      "translation_bh": "prethodilo je",
       "translation_en": "preceded"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُ = nastavak za 1. lice jednine („ja“), perfekt\nPerfekt (prošlo vrijeme)\n50:28: prijetnju.",
       "lemma": "قَدَّمَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "قَدَّمْتُ",
-      "translation_bh": "",
+      "translation_bh": "unaprijed sam poslao",
       "translation_en": "I sent forth"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nGenitiv",
       "lemma": "قَدَم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلْأَقْدَامِ",
-      "translation_bh": "",
+      "translation_bh": "i noge",
       "translation_en": "and the feet"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)\n58:12: milostinju prije povjerljivog razgovora.",
       "lemma": "قَدَّمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَقَدِّمُوا۟",
-      "translation_bh": "",
+      "translation_bh": "pa dajte prije",
       "translation_en": "then offer"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "تَقَدَّمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَتَقَدَّمَ",
-      "translation_bh": "",
+      "translation_bh": "da ide naprijed",
       "translation_en": "proceed"
     }
   ]

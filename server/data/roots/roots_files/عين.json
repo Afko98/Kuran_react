@@ -1,385 +1,385 @@
 {
-  "description_bh": "",
+  "description_bh": "عَيْن znači „oko“ (množina أَعْيُن) i „izvor“ (množina عُيُون). عِين su „krupnooke“ (hurije).",
   "id": 168,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "Množina: أَعْيُن („oči“), عُيُون („izvori“).",
       "lemma": "عَيْن",
-      "translation_bh": ""
+      "translation_bh": "oko; izvor"
     },
     {
       "description_bh": "",
       "lemma": "مَعِين",
-      "translation_bh": ""
+      "translation_bh": "izvorska (tekuća) voda"
     },
     {
-      "description_bh": "",
+      "description_bh": "Množina od عَيْنَاء.",
       "lemma": "عِين",
-      "translation_bh": ""
+      "translation_bh": "krupnooke"
     }
   ],
   "root": "عين",
-  "translation_bh": "",
+  "translation_bh": "oko; izvor",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "عَيْن",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "عَيْنًۭا ۖ",
-      "translation_bh": "",
+      "translation_bh": "izvor",
       "translation_en": "springs"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\n3:13: رَأْيَ ٱلْعَيْنِ = „očigledno, na svoje oči“.",
       "lemma": "عَيْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْعَيْنِ ۚ",
-      "translation_bh": "",
+      "translation_bh": "oka (očima)",
       "translation_en": "(of) their eyes"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nAkuzativ",
       "lemma": "عَيْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلْعَيْنَ",
-      "translation_bh": "",
+      "translation_bh": "a oko",
       "translation_en": "and the eye"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nGenitiv\n5:45: „oko za oko“.",
       "lemma": "عَيْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِٱلْعَيْنِ",
-      "translation_bh": "",
+      "translation_bh": "za oko",
       "translation_en": "for the eye"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nAkuzativ",
       "lemma": "عَيْن",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "أَعْيُنَهُمْ",
-      "translation_bh": "",
+      "translation_bh": "oči njihove",
       "translation_en": "their eyes"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ",
       "lemma": "عَيْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَعْيُنَ",
-      "translation_bh": "",
+      "translation_bh": "oči",
       "translation_en": "(the) eyes"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "عَيْن",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "أَعْيُنٌۭ",
-      "translation_bh": "",
+      "translation_bh": "oči",
       "translation_en": "(are) eyes"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nGenitiv",
       "lemma": "عَيْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَعْيُنِكُمْ",
-      "translation_bh": "",
+      "translation_bh": "očima vašim",
       "translation_en": "your eyes"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "عَيْن",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "أَعْيُنِهِمْ",
-      "translation_bh": "",
+      "translation_bh": "očima njihovim",
       "translation_en": "their eyes"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nNominativ",
       "lemma": "عَيْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَّأَعْيُنُهُمْ",
-      "translation_bh": "",
+      "translation_bh": "a oči njihove",
       "translation_en": "with their eyes"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nNominativ",
       "lemma": "عَيْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَعْيُنُكُمْ",
-      "translation_bh": "",
+      "translation_bh": "oči vaše",
       "translation_en": "your eyes"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـنَا = zamjenica 1. lica množine („nas“, „naš“)\nGenitiv\nZnačenje: „pod Našim nadzorom i zaštitom“.",
       "lemma": "عَيْن",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "بِأَعْيُنِنَا",
-      "translation_bh": "",
+      "translation_bh": "pred očima Našim",
       "translation_en": "under Our Eyes"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَا = dvojina (nominativ); نِ otpada u genitivnoj vezi.\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\n12:84: „oči su mu pobijelile od tuge“.",
       "lemma": "عَيْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عَيْنَاهُ",
-      "translation_bh": "",
+      "translation_bh": "oči njegove",
       "translation_en": "his eyes"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nGenitiv, neodređeno (tanvin)",
       "lemma": "عَيْن",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "وَعُيُونٍ",
-      "translation_bh": "",
+      "translation_bh": "i izvora",
       "translation_en": "and water springs"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَيْ = dvojina (akuzativ); نِ otpada u genitivnoj vezi.\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)",
       "lemma": "عَيْن",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "عَيْنَيْكَ",
-      "translation_bh": "",
+      "translation_bh": "oči svoje",
       "translation_en": "your eyes"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَا = dvojina (nominativ); نِ otpada u genitivnoj vezi.\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)",
       "lemma": "عَيْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عَيْنَاكَ",
-      "translation_bh": "",
+      "translation_bh": "oči tvoje",
       "translation_en": "your eyes"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\n18:86: „u mutnom izvoru“.",
       "lemma": "عَيْن",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "عَيْنٍ",
-      "translation_bh": "",
+      "translation_bh": "izvora (izvoru)",
       "translation_en": "a spring"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nNominativ",
       "lemma": "عَيْن",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "أَعْيُنُهُمْ",
-      "translation_bh": "",
+      "translation_bh": "oči njihove",
       "translation_en": "their eyes"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِى = zamjenica 1. lica jednine („moj“)\n20:39: „i da odrasteš pod okom Mojim“.",
       "lemma": "عَيْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عَيْنِىٓ",
-      "translation_bh": "",
+      "translation_bh": "nadzorom Mojim (okom Mojim)",
       "translation_en": "My eye"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nNominativ\n20:40: „da se oko njeno raduje“.",
       "lemma": "عَيْن",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "عَيْنُهَا",
-      "translation_bh": "",
+      "translation_bh": "oko njeno",
       "translation_en": "her eyes"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv",
       "lemma": "عَيْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَعْيُنِ",
-      "translation_bh": "",
+      "translation_bh": "očiju",
       "translation_en": "(the) eyes"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nGenitiv, neodređeno (tanvin)",
       "lemma": "مَعِين",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَمَعِينٍۢ",
-      "translation_bh": "",
+      "translation_bh": "i izvorom (tekućom vodom)",
       "translation_en": "and water springs"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\n25:74: قُرَّةَ أَعْيُنٍ = „radost očiju“.",
       "lemma": "عَيْن",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "أَعْيُنٍۢ",
-      "translation_bh": "",
+      "translation_bh": "očiju",
       "translation_en": "(to) our eyes"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nGenitiv, neodređeno (tanvin)",
       "lemma": "عَيْن",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "وَعُيُونٍۢ",
-      "translation_bh": "",
+      "translation_bh": "i izvora",
       "translation_en": "and springs"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\n18:86: „u mutnom izvoru“.",
       "lemma": "عَيْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عَيْنٍۢ",
-      "translation_bh": "",
+      "translation_bh": "izvora (izvoru)",
       "translation_en": "(of the) eye"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُنَّ = zamjenica 3. lica množine ženskog roda („njih“, „njihov“)\nNominativ",
       "lemma": "عَيْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَعْيُنُهُنَّ",
-      "translation_bh": "",
+      "translation_bh": "oči njihove",
       "translation_en": "their eyes"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ\n34:12: „izvor rastopljenog bakra“.",
       "lemma": "عَيْن",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "عَيْنَ",
-      "translation_bh": "",
+      "translation_bh": "izvor",
       "translation_en": "a spring"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "عَيْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْعُيُونِ",
-      "translation_bh": "",
+      "translation_bh": "izvora",
       "translation_en": "the springs"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "مَعِين",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "مَّعِينٍۭ",
-      "translation_bh": "",
+      "translation_bh": "izvorske (tekuće) vode; s izvora",
       "translation_en": "a flowing spring"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "عِين",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "عِينٌۭ",
-      "translation_bh": "",
+      "translation_bh": "krupnooke",
       "translation_en": "(having) beautiful eyes"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\n40:19: „pogledi očiju koji kradom gledaju“.",
       "lemma": "عَيْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْأَعْيُنِ",
-      "translation_bh": "",
+      "translation_bh": "očiju",
       "translation_en": "(the) stealthy glance"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "عَيْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْأَعْيُنُ ۖ",
-      "translation_bh": "",
+      "translation_bh": "oči",
       "translation_en": "the eyes"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\nبِحُورٍ عِينٍ = „hurijama krupnih očiju“.",
       "lemma": "عِين",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "عِينٍۢ",
-      "translation_bh": "",
+      "translation_bh": "krupnookim",
       "translation_en": "(to) companions with beautiful eyes"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـنَا = zamjenica 1. lica množine („nas“, „naš“)\nGenitiv\nZnačenje: „pod Našim nadzorom i zaštitom“.",
       "lemma": "عَيْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِأَعْيُنِنَا ۖ",
-      "translation_bh": "",
+      "translation_bh": "pred očima Našim",
       "translation_en": "(are) in Our Eyes"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n54:12: „učinili smo da iz zemlje šikljaju izvori“.",
       "lemma": "عَيْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عُيُونًۭا",
-      "translation_bh": "",
+      "translation_bh": "izvore",
       "translation_en": "(with) springs"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَانِ = nastavak za dvojinu (nominativ)",
       "lemma": "عَيْن",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "عَيْنَانِ",
-      "translation_bh": "",
+      "translation_bh": "dva izvora",
       "translation_en": "(are) two springs"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "مَعِين",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَّعِينٍۢ",
-      "translation_bh": "",
+      "translation_bh": "izvorske (tekuće) vode; s izvora",
       "translation_en": "a flowing stream"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "عَيْن",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "عَيْنًۭا",
-      "translation_bh": "",
+      "translation_bh": "izvor",
       "translation_en": "A spring "
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "عَيْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عَيْنٌۭ",
-      "translation_bh": "",
+      "translation_bh": "izvor",
       "translation_en": "(will be) a spring"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَيْنِ = nastavak za dvojinu (akuzativ / genitiv)",
       "lemma": "عَيْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عَيْنَيْنِ",
-      "translation_bh": "",
+      "translation_bh": "dva oka",
       "translation_en": "two eyes"
     }
   ]

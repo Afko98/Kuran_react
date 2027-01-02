@@ -1,425 +1,425 @@
 {
-  "description_bh": "",
+  "description_bh": "Dva osnovna značenja: ضَعْف („slabost“) i ضِعْف („dvostruko“), odakle ضَاعَفَ („umnožiti“).",
   "id": 197,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "III glagolski oblik (فَاعَلَ).",
       "lemma": "يُضاعِفُ",
-      "translation_bh": ""
+      "translation_bh": "umnožiti; udvostručiti"
     },
     {
-      "description_bh": "",
+      "description_bh": "Množina: أَضْعَاف.",
       "lemma": "ضِعْف",
-      "translation_bh": ""
+      "translation_bh": "dvostruko"
     },
     {
-      "description_bh": "",
+      "description_bh": "Množina: ضُعَفَاء, ضِعَاف.",
       "lemma": "ضَعِيف",
-      "translation_bh": ""
+      "translation_bh": "slab; nejak"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasivni particip III oblika.",
       "lemma": "مُضاعَفَة",
-      "translation_bh": ""
+      "translation_bh": "umnožena"
     },
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik.",
       "lemma": "ضَعُفَ",
-      "translation_bh": ""
+      "translation_bh": "oslabiti; biti slab"
     },
     {
-      "description_bh": "",
+      "description_bh": "Množina od ضَعِيف.",
       "lemma": "ضِعاف",
-      "translation_bh": ""
+      "translation_bh": "nejaki"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasivni particip X oblika.",
       "lemma": "مُسْتَضْعَف",
-      "translation_bh": ""
+      "translation_bh": "potlačen (smatran slabim)"
     },
     {
-      "description_bh": "",
+      "description_bh": "X glagolski oblik (ٱسْتَفْعَلَ).",
       "lemma": "اسْتَضْعَفُ",
-      "translation_bh": ""
+      "translation_bh": "smatrati slabim; tlačiti"
     },
     {
       "description_bh": "",
       "lemma": "ضَعْف",
-      "translation_bh": ""
+      "translation_bh": "slabost"
     },
     {
-      "description_bh": "",
+      "description_bh": "Oblik za poređenje.",
       "lemma": "أَضْعَف",
-      "translation_bh": ""
+      "translation_bh": "slabiji"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip IV oblika.",
       "lemma": "مُضْعِف",
-      "translation_bh": ""
+      "translation_bh": "koji dobija višestruko"
     }
   ],
   "root": "ضعف",
-  "translation_bh": "",
+  "translation_bh": "slabost; dvostrukost",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nKonjunktiv (mensub)",
       "lemma": "يُضاعِفُ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "فَيُضَـٰعِفَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "pa da mu ga umnoži",
       "translation_en": "so (that) He multiplies it"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "ضِعْف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَضْعَافًۭا",
-      "translation_bh": "",
+      "translation_bh": "višestruko",
       "translation_en": "manifolds"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يُضاعِفُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُضَـٰعِفُ",
-      "translation_bh": "",
+      "translation_bh": "umnožava",
       "translation_en": "gives manifold"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَيْنِ = nastavak za dvojinu (akuzativ / genitiv)",
       "lemma": "ضِعْف",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ضِعْفَيْنِ",
-      "translation_bh": "",
+      "translation_bh": "dvostruko",
       "translation_en": "double"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ",
       "lemma": "ضَعِيف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ضُعَفَآءُ",
-      "translation_bh": "",
+      "translation_bh": "nejaki",
       "translation_en": "(are) weak"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "ضَعِيف",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ضَعِيفًا",
-      "translation_bh": "",
+      "translation_bh": "slab",
       "translation_en": "weak"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n3:130: kamata koja se stalno udvostručava.",
       "lemma": "ضِعْف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَضْعَـٰفًۭا",
-      "translation_bh": "",
+      "translation_bh": "višestruko (udvostručenu)",
       "translation_en": "doubled"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "مُضاعَفَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُّضَـٰعَفَةًۭ ۖ",
-      "translation_bh": "",
+      "translation_bh": "umnoženu",
       "translation_en": "multiplied"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "ضَعُفَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ضَعُفُوا۟",
-      "translation_bh": "",
+      "translation_bh": "klonuli su",
       "translation_en": "they weakened"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "ضِعاف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ضِعَـٰفًا",
-      "translation_bh": "",
+      "translation_bh": "nejake",
       "translation_en": "weak"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "ضَعِيف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ضَعِيفًۭا",
-      "translation_bh": "",
+      "translation_bh": "slab",
       "translation_en": "weak"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nJusiv (medžzum)\n4:40: dobro djelo.",
       "lemma": "يُضاعِفُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُضَـٰعِفْهَا",
-      "translation_bh": "",
+      "translation_bh": "umnožit će ga",
       "translation_en": "He doubles it"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "مُسْتَضْعَف",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَٱلْمُسْتَضْعَفِينَ",
-      "translation_bh": "",
+      "translation_bh": "i za potlačene",
       "translation_en": "and (for) those who are weak"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "مُسْتَضْعَف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُسْتَضْعَفِينَ",
-      "translation_bh": "",
+      "translation_bh": "potlačeni",
       "translation_en": "oppressed"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "مُسْتَضْعَف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْمُسْتَضْعَفِينَ",
-      "translation_bh": "",
+      "translation_bh": "potlačenih",
       "translation_en": "the oppressed"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "ضِعْف",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ضِعْفًۭا",
-      "translation_bh": "",
+      "translation_bh": "dvostruku",
       "translation_en": "double"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "ضِعْف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ضِعْفٌۭ",
-      "translation_bh": "",
+      "translation_bh": "dvostruko",
       "translation_en": "(is) a double"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "اسْتَضْعَفُ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "ٱسْتُضْعِفُوا۟",
-      "translation_bh": "",
+      "translation_bh": "bili potlačeni",
       "translation_en": "were oppressed "
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nPasiv, imperfekt (sadašnje / buduće vrijeme)\nUz كَانُوا۟: trajna prošla radnja.",
       "lemma": "اسْتَضْعَفُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُسْتَضْعَفُونَ",
-      "translation_bh": "",
+      "translation_bh": "bili su tlačeni",
       "translation_en": "considered weak "
     },
     {
-      "description_bh": "",
+      "description_bh": "ـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُو = nastavak za 3. lice množine muškog roda („oni“); alif se izostavlja ispred zamjenice\nـنِى = zamjenica 1. lica jednine („mene“, „me“)\nPerfekt (prošlo vrijeme)",
       "lemma": "اسْتَضْعَفُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱسْتَضْعَفُونِى",
-      "translation_bh": "",
+      "translation_bh": "smatrali su me slabim",
       "translation_en": "considered me weak"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "مُسْتَضْعَف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُّسْتَضْعَفُونَ",
-      "translation_bh": "",
+      "translation_bh": "potlačeni (slabi)",
       "translation_en": "(and) deemed weak"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "ضَعْف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ضَعْفًۭا ۚ",
-      "translation_bh": "",
+      "translation_bh": "slabost",
       "translation_en": "(there) is weakness"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "ضَعِيف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلضُّعَفَآءِ",
-      "translation_bh": "",
+      "translation_bh": "slabima (nejakima)",
       "translation_en": "the weak"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يُضاعِفُ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يُضَـٰعَفُ",
-      "translation_bh": "",
+      "translation_bh": "umnožit će se",
       "translation_en": "And will be doubled"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "ضَعِيف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ضَعِيفًۭا ۖ",
-      "translation_bh": "",
+      "translation_bh": "slab",
       "translation_en": "weak"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ\nU mushafu pisano s و i alifom na kraju.",
       "lemma": "ضَعِيف",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلضُّعَفَـٰٓؤُا۟",
-      "translation_bh": "",
+      "translation_bh": "slabi (potlačeni)",
       "translation_en": "the weak"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ\n17:75: dvostruku kaznu u životu.",
       "lemma": "ضِعْف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ضِعْفَ",
-      "translation_bh": "",
+      "translation_bh": "dvostruku",
       "translation_en": "double"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ",
       "lemma": "ضِعْف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَضِعْفَ",
-      "translation_bh": "",
+      "translation_bh": "i dvostruku",
       "translation_en": "and double"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nNominativ",
       "lemma": "أَضْعَف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَأَضْعَفُ",
-      "translation_bh": "",
+      "translation_bh": "i slabiji",
       "translation_en": "and weaker"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "ضَعُفَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ضَعُفَ",
-      "translation_bh": "",
+      "translation_bh": "slab je",
       "translation_en": "So weak"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nPasiv, jusiv (medžzum)",
       "lemma": "يُضاعِفُ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يُضَـٰعَفْ",
-      "translation_bh": "",
+      "translation_bh": "udvostručit će se",
       "translation_en": "Will be doubled"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nImperfekt (sadašnje / buduće vrijeme)\n28:4: faraon je tlačio jedan dio naroda.",
       "lemma": "اسْتَضْعَفُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَسْتَضْعِفُ",
-      "translation_bh": "",
+      "translation_bh": "tlači",
       "translation_en": "oppressing"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "مُضْعِف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْمُضْعِفُونَ",
-      "translation_bh": "",
+      "translation_bh": "oni koji dobijaju višestruko",
       "translation_en": "(will) get manifold"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "ضَعْف",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ضَعْفٍۢ",
-      "translation_bh": "",
+      "translation_bh": "slabosti",
       "translation_en": "weakness"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "ضَعْف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ضَعْفًۭا",
-      "translation_bh": "",
+      "translation_bh": "slabost",
       "translation_en": "weakness"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَيْنِ = nastavak za dvojinu (akuzativ / genitiv)",
       "lemma": "ضِعْف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ضِعْفَيْنِ ۚ",
-      "translation_bh": "",
+      "translation_bh": "dvostruko",
       "translation_en": "two fold"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "اسْتَضْعَفُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱسْتُضْعِفُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "bili potlačeni",
       "translation_en": "who were oppressed"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\n34:37: „dvostruku nagradu“.",
       "lemma": "ضِعْف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلضِّعْفِ",
-      "translation_bh": "",
+      "translation_bh": "dvostruke",
       "translation_en": "two-fold"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nJusiv (medžzum)\nJusiv u odgovoru na uvjet.",
       "lemma": "يُضاعِفُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُضَـٰعِفْهُ",
-      "translation_bh": "",
+      "translation_bh": "umnožit će vam ga",
       "translation_en": "He will multiply it"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ",
       "lemma": "أَضْعَف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَضْعَفُ",
-      "translation_bh": "",
+      "translation_bh": "slabiji",
       "translation_en": "(is) weaker"
     }
   ]

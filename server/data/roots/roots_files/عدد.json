@@ -1,362 +1,362 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: عَدَّ („brojati“), عَدَد („broj“), عِدَّة („broj; iddet“) i أَعَدَّ („pripremiti“).",
   "id": 187,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "IV glagolski oblik (أَفْعَلَ).",
       "lemma": "أَعَدَّ",
-      "translation_bh": ""
+      "translation_bh": "pripremiti"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasivni particip, ženski rod.",
       "lemma": "مَعْدُودَة",
-      "translation_bh": ""
+      "translation_bh": "izbrojan; malobrojan"
     },
     {
       "description_bh": "",
       "lemma": "عِدَّة",
-      "translation_bh": ""
+      "translation_bh": "broj; iddet (period čekanja)"
     },
     {
       "description_bh": "",
       "lemma": "عُدَّة",
-      "translation_bh": ""
+      "translation_bh": "oprema; priprema"
     },
     {
       "description_bh": "",
       "lemma": "عَدَد",
-      "translation_bh": ""
+      "translation_bh": "broj"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasivni particip.",
       "lemma": "مَعْدُود",
-      "translation_bh": ""
+      "translation_bh": "određen; izbrojan"
     },
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik.",
       "lemma": "عَدَّ",
-      "translation_bh": ""
+      "translation_bh": "brojati"
     },
     {
       "description_bh": "",
       "lemma": "عَدّ",
-      "translation_bh": ""
+      "translation_bh": "brojanje"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip.",
       "lemma": "عادّ",
-      "translation_bh": ""
+      "translation_bh": "koji broji"
     },
     {
-      "description_bh": "",
+      "description_bh": "VIII glagolski oblik (ٱفْتَعَلَ).",
       "lemma": "تَعْتَدُّ",
-      "translation_bh": ""
+      "translation_bh": "računati (iddet)"
     },
     {
-      "description_bh": "",
+      "description_bh": "II glagolski oblik (فَعَّلَ).",
       "lemma": "عَدَّدَ",
-      "translation_bh": ""
+      "translation_bh": "prebrojavati"
     }
   ],
   "root": "عدد",
-  "translation_bh": "",
+  "translation_bh": "brojati; broj; pripremiti",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "ـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "أَعَدَّ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "أُعِدَّتْ",
-      "translation_bh": "",
+      "translation_bh": "pripremljen je",
       "translation_en": "prepared"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "مَعْدُودَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَّعْدُودَةًۭ ۚ",
-      "translation_bh": "",
+      "translation_bh": "izbrojane (malo)",
       "translation_en": "numbered"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَات = nastavak za množinu ženskog roda\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru), neodređeno (tanvin)",
       "lemma": "مَعْدُودَة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "مَّعْدُودَٰتٍۢ ۚ",
-      "translation_bh": "",
+      "translation_bh": "izbrojane (određene)",
       "translation_en": "numbered"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nNominativ, neodređeno (tanvin)\n2:184: isti broj drugih dana.",
       "lemma": "عِدَّة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "فَعِدَّةٌۭ",
-      "translation_bh": "",
+      "translation_bh": "onda toliki broj",
       "translation_en": "then a prescribed number"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "عِدَّة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْعِدَّةَ",
-      "translation_bh": "",
+      "translation_bh": "broj (dana); iddet",
       "translation_en": "the prescribed period"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَات = nastavak za množinu ženskog roda\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru), neodređeno (tanvin)",
       "lemma": "مَعْدُودَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَّعْدُودَٰتٍۢ ۖ",
-      "translation_bh": "",
+      "translation_bh": "izbrojane (određene)",
       "translation_en": "numbered"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَعَدَّ",
       "occurrences": 7,
       "part_of_speech": "V",
       "text": "وَأَعَدَّ",
-      "translation_bh": "",
+      "translation_bh": "i pripremio je",
       "translation_en": "and He has prepared"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَعَدَّ",
       "occurrences": 7,
       "part_of_speech": "V",
       "text": "أَعَدَّ",
-      "translation_bh": "",
+      "translation_bh": "pripremio je",
       "translation_en": "has prepared"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "أَعَدَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَأَعِدُّوا۟",
-      "translation_bh": "",
+      "translation_bh": "i pripremite!",
       "translation_en": "And prepare"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ",
       "lemma": "عِدَّة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "عِدَّةَ",
-      "translation_bh": "",
+      "translation_bh": "broj",
       "translation_en": "(the) number"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)\nUz لَوْ: „bi“.",
       "lemma": "أَعَدَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَأَعَدُّوا۟",
-      "translation_bh": "",
+      "translation_bh": "sigurno bi pripremili",
       "translation_en": "surely they (would) have prepared"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "عُدَّة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عُدَّةًۭ",
-      "translation_bh": "",
+      "translation_bh": "opremu",
       "translation_en": "(some) preparation"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ",
       "lemma": "عَدَد",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "عَدَدَ",
-      "translation_bh": "",
+      "translation_bh": "broj",
       "translation_en": "(the) number"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\n12:20: „za nekoliko dirhema“.",
       "lemma": "مَعْدُودَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَّعْدُودَةٍۢ",
-      "translation_bh": "",
+      "translation_bh": "određenog; izbrojanih",
       "translation_en": "determined"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "مَعْدُود",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَّعْدُودٍۢ",
-      "translation_bh": "",
+      "translation_bh": "određenog",
       "translation_en": "limited"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\n12:20: „za nekoliko dirhema“.",
       "lemma": "مَعْدُودَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَعْدُودَةٍۢ",
-      "translation_bh": "",
+      "translation_bh": "određenog; izbrojanih",
       "translation_en": "few"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nJusiv (medžzum)\nUz إِنْ: „ako biste brojali“.",
       "lemma": "عَدَّ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "تَعُدُّوا۟",
-      "translation_bh": "",
+      "translation_bh": "biste brojali",
       "translation_en": "you count"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "عَدَد",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "عَدَدًۭا",
-      "translation_bh": "",
+      "translation_bh": "brojem",
       "translation_en": "a number"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv\n18:22: أَعْلَمُ بِعِدَّتِهِمْ = „najbolje zna broj njihov“.",
       "lemma": "عِدَّة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِعِدَّتِهِم",
-      "translation_bh": "",
+      "translation_bh": "broj njihov",
       "translation_en": "their number"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَدَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَعُدُّ",
-      "translation_bh": "",
+      "translation_bh": "brojimo",
       "translation_en": "We count"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nMasdar koji pojačava glagol.",
       "lemma": "عَدّ",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "عَدًّۭا",
-      "translation_bh": "",
+      "translation_bh": "(tačnim) brojanjem",
       "translation_en": "a number"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "عَدَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَعَدَّهُمْ",
-      "translation_bh": "",
+      "translation_bh": "i prebrojao ih",
       "translation_en": "and counted them"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَدَّ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "تَعُدُّونَ",
-      "translation_bh": "",
+      "translation_bh": "vi brojite",
       "translation_en": "you count"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "عادّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْعَآدِّينَ",
-      "translation_bh": "",
+      "translation_bh": "one koji broje",
       "translation_en": "those who keep count"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "عِدَّة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عِدَّةٍۢ",
-      "translation_bh": "",
+      "translation_bh": "iddeta",
       "translation_en": "waiting period"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "تَعْتَدُّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَعْتَدُّونَهَا ۖ",
-      "translation_bh": "",
+      "translation_bh": "koji biste računali",
       "translation_en": "(to) count concerning them"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)\n38:62: „koje smo ubrajali među zle“.",
       "lemma": "عَدَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَعُدُّهُم",
-      "translation_bh": "",
+      "translation_bh": "ubrajamo ih",
       "translation_en": "count them"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـهُنَّ = zamjenica 3. lica množine ženskog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "عِدَّة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لِعِدَّتِهِنَّ",
-      "translation_bh": "",
+      "translation_bh": "u vrijeme iddeta njihova",
       "translation_en": "for their waiting period"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "عِدَّة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْعِدَّةَ ۖ",
-      "translation_bh": "",
+      "translation_bh": "broj (dana); iddet",
       "translation_en": "(of) the waiting period"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُنَّ = zamjenica 3. lica množine ženskog roda („njih“, „njihov“)\nNominativ",
       "lemma": "عِدَّة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "فَعِدَّتُهُنَّ",
-      "translation_bh": "",
+      "translation_bh": "onda iddet njihov",
       "translation_en": "then their waiting period"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "عَدَد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عَدَدًۢا",
-      "translation_bh": "",
+      "translation_bh": "brojem",
       "translation_en": "(in) number"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nAkuzativ",
       "lemma": "عِدَّة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عِدَّتَهُمْ",
-      "translation_bh": "",
+      "translation_bh": "broj njihov",
       "translation_en": "their number"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "عَدَّدَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَعَدَّدَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "i prebrojava ga",
       "translation_en": "and counts it"
     }
   ]

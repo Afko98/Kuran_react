@@ -1,155 +1,155 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: بَحْر („more, velika voda“) i بَحِيرَة (deva posvećena kipovima).",
   "id": 230,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "Množina: بِحَار i أَبْحُر. Može značiti i veliku rijeku.",
       "lemma": "بَحْر",
-      "translation_bh": ""
+      "translation_bh": "more"
     },
     {
-      "description_bh": "",
+      "description_bh": "Predislamski običaj (5:103).",
       "lemma": "بَحِيرَة",
-      "translation_bh": ""
+      "translation_bh": "behira (deva posvećena kipovima)"
     }
   ],
   "root": "بحر",
-  "translation_bh": "",
+  "translation_bh": "more",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "بَحْر",
       "occurrences": 6,
       "part_of_speech": "N",
       "text": "ٱلْبَحْرَ",
-      "translation_bh": "",
+      "translation_bh": "more",
       "translation_en": "the sea"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "بَحْر",
       "occurrences": 14,
       "part_of_speech": "N",
       "text": "ٱلْبَحْرِ",
-      "translation_bh": "",
+      "translation_bh": "mora; moru",
       "translation_en": "the sea"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\n5:103: uz مَا جَعَلَ: „Allah nije propisao behiru“.",
       "lemma": "بَحِيرَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَحِيرَةٍۢ",
-      "translation_bh": "",
+      "translation_bh": "behire",
       "translation_en": "a Bahirah"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nGenitiv",
       "lemma": "بَحْر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلْبَحْرِ ۚ",
-      "translation_bh": "",
+      "translation_bh": "i mora (moru)",
       "translation_en": "and in the sea"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nGenitiv",
       "lemma": "بَحْر",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "وَٱلْبَحْرِ",
-      "translation_bh": "",
+      "translation_bh": "i mora (moru)",
       "translation_en": "and the sea"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nGenitiv",
       "lemma": "بَحْر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلْبَحْرِ ۗ",
-      "translation_bh": "",
+      "translation_bh": "i mora (moru)",
       "translation_en": "and the sea"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nGenitiv",
       "lemma": "بَحْر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلْبَحْرِ ۖ",
-      "translation_bh": "",
+      "translation_bh": "i mora (moru)",
       "translation_en": "and the sea"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـَيْنِ = nastavak za dvojinu (akuzativ / genitiv)",
       "lemma": "بَحْر",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "ٱلْبَحْرَيْنِ",
-      "translation_bh": "",
+      "translation_bh": "dva mora",
       "translation_en": "(of) the two seas"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "بَحْر",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْبَحْرُ",
-      "translation_bh": "",
+      "translation_bh": "more",
       "translation_en": "the sea"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "بَحْر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَحْرٍۢ",
-      "translation_bh": "",
+      "translation_bh": "moru",
       "translation_en": "a sea"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "بَحْر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْبَحْرَ ۖ",
-      "translation_bh": "",
+      "translation_bh": "more",
       "translation_en": "the sea"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nNominativ",
       "lemma": "بَحْر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلْبَحْرُ",
-      "translation_bh": "",
+      "translation_bh": "i more",
       "translation_en": "and the sea"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\nMnožina od بَحْر. 31:27: „sedam mora“.",
       "lemma": "بَحْر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَبْحُرٍۢ",
-      "translation_bh": "",
+      "translation_bh": "mora",
       "translation_en": "seas"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـَانِ = nastavak za dvojinu (nominativ)",
       "lemma": "بَحْر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْبَحْرَانِ",
-      "translation_bh": "",
+      "translation_bh": "dva mora",
       "translation_en": "the two seas"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "بَحْر",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْبِحَارُ",
-      "translation_bh": "",
+      "translation_bh": "mora",
       "translation_en": "the seas"
     }
   ]

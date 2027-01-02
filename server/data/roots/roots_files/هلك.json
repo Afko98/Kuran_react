@@ -1,428 +1,428 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: هَلَكَ („propasti, umrijeti“) i أَهْلَكَ („uništiti“).",
   "id": 162,
   "lemmas": [
     {
       "description_bh": "",
       "lemma": "تَهْلُكَة",
-      "translation_bh": ""
+      "translation_bh": "propast"
     },
     {
-      "description_bh": "",
+      "description_bh": "IV glagolski oblik (أَفْعَلَ).",
       "lemma": "أَهْلَكَ",
-      "translation_bh": ""
+      "translation_bh": "uništiti; upropastiti"
     },
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik.",
       "lemma": "هَلَكَ",
-      "translation_bh": ""
+      "translation_bh": "propasti; umrijeti"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip IV oblika.",
       "lemma": "مُهْلِك",
-      "translation_bh": ""
+      "translation_bh": "koji uništava"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip.",
       "lemma": "هالِك",
-      "translation_bh": ""
+      "translation_bh": "koji propada"
     },
     {
       "description_bh": "",
       "lemma": "مَهْلِك",
-      "translation_bh": ""
+      "translation_bh": "propast; vrijeme propasti"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasivni particip IV oblika.",
       "lemma": "مُهْلَك",
-      "translation_bh": ""
+      "translation_bh": "uništen"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip u množini.",
       "lemma": "مُهْلِكِي",
-      "translation_bh": ""
+      "translation_bh": "koji uništavaju"
     }
   ],
   "root": "هلك",
-  "translation_bh": "",
+  "translation_bh": "propasti; uništiti",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "تَهْلُكَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلتَّهْلُكَةِ ۛ",
-      "translation_bh": "",
+      "translation_bh": "propast",
       "translation_en": "[the] destruction"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "أَهْلَكَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيُهْلِكَ",
-      "translation_bh": "",
+      "translation_bh": "i da uništava",
       "translation_en": "and destroys"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)\n3:117: vjetar uništi usjev.",
       "lemma": "أَهْلَكَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَأَهْلَكَتْهُ ۚ",
-      "translation_bh": "",
+      "translation_bh": "pa ga uništi",
       "translation_en": "then destroyed it"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n4:176: „ako neko umre“. 69:29: „propala je moć moja“.",
       "lemma": "هَلَكَ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "هَلَكَ",
-      "translation_bh": "",
+      "translation_bh": "umre; nestane",
       "translation_en": "died"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "أَهْلَكَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يُهْلِكَ",
-      "translation_bh": "",
+      "translation_bh": "uništi",
       "translation_en": "destroy"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "أَهْلَكَ",
       "occurrences": 15,
       "part_of_speech": "V",
       "text": "أَهْلَكْنَا",
-      "translation_bh": "",
+      "translation_bh": "uništili smo",
       "translation_en": "We destroyed"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَهْلَكَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "فَأَهْلَكْنَـٰهُم",
-      "translation_bh": "",
+      "translation_bh": "pa smo ih uništili",
       "translation_en": "Then We destroyed them"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)\n6:26: upropaštavaju samo sebe.",
       "lemma": "أَهْلَكَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يُهْلِكُونَ",
-      "translation_bh": "",
+      "translation_bh": "upropaštavaju",
       "translation_en": "they destroy"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَهْلَكَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يُهْلَكُ",
-      "translation_bh": "",
+      "translation_bh": "bit će uništen",
       "translation_en": "(any) be destroyed"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ",
       "lemma": "مُهْلِك",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "مُهْلِكَ",
-      "translation_bh": "",
+      "translation_bh": "onaj koji uništava",
       "translation_en": "one who destroys"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَهْلَكَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "أَهْلَكْنَـٰهَا",
-      "translation_bh": "",
+      "translation_bh": "uništili smo ga (grad)",
       "translation_en": "We destroyed it"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتَ = nastavak za 2. lice jednine muškog roda („ti“), perfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)\nUz لَوْ: „da si htio, uništio bi ih“.",
       "lemma": "أَهْلَكَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَهْلَكْتَهُم",
-      "translation_bh": "",
+      "translation_bh": "uništio bi ih",
       "translation_en": "You (could) have destroyed them"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nتَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nـنَا = zamjenica 1. lica množine („nas“, „naš“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَهْلَكَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَتُهْلِكُنَا",
-      "translation_bh": "",
+      "translation_bh": "zar ćeš nas uništiti",
       "translation_en": "Would You destroy us"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nNominativ",
       "lemma": "مُهْلِك",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُهْلِكُهُمْ",
-      "translation_bh": "",
+      "translation_bh": "koji će ih uništiti",
       "translation_en": "(is going to) destroy them"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nفَ = veznik „pa“ / „zato“\nتَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nـنَا = zamjenica 1. lica množine („nas“, „naš“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَهْلَكَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَفَتُهْلِكُنَا",
-      "translation_bh": "",
+      "translation_bh": "pa zar ćeš nas uništiti",
       "translation_en": "So will You destroy us"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "هَلَكَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِّيَهْلِكَ",
-      "translation_bh": "",
+      "translation_bh": "da propadne",
       "translation_en": "that (might be) destroyed"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "أَهْلَكَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِيُهْلِكَ",
-      "translation_bh": "",
+      "translation_bh": "da uništi",
       "translation_en": "destroy"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "هالِك",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْهَـٰلِكِينَ",
-      "translation_bh": "",
+      "translation_bh": "onih koji propadnu",
       "translation_en": "those who perish"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـنَّ = nun potvrde („sigurno“, „nikako“)",
       "lemma": "أَهْلَكَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَنُهْلِكَنَّ",
-      "translation_bh": "",
+      "translation_bh": "sigurno ćemo uništiti",
       "translation_en": "We will surely destroy"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nKonjunktiv (mensub)",
       "lemma": "أَهْلَكَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نُّهْلِكَ",
-      "translation_bh": "",
+      "translation_bh": "da uništimo",
       "translation_en": "We destroy"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُو = nastavak za množinu muškog roda u nominativu (نَ otpada u genitivnoj vezi)\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nNominativ\n17:58: „Mi ćemo ga uništiti“ (grad).",
       "lemma": "مُهْلِك",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُهْلِكُوهَا",
-      "translation_bh": "",
+      "translation_bh": "oni koji će ga uništiti",
       "translation_en": "(will) destroy it"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَهْلَكَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "أَهْلَكْنَـٰهُمْ",
-      "translation_bh": "",
+      "translation_bh": "uništili smo ih",
       "translation_en": "We destroyed them"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "مَهْلِك",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لِمَهْلِكِهِم",
-      "translation_bh": "",
+      "translation_bh": "za propast njihovu",
       "translation_en": "for their destruction"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَهْلَكَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَهْلَكْنَـٰهُم",
-      "translation_bh": "",
+      "translation_bh": "uništili smo ih",
       "translation_en": "(had) destroyed them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَهْلَكَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَهْلَكْنَـٰهَآ ۖ",
-      "translation_bh": "",
+      "translation_bh": "uništili smo ga (grad)",
       "translation_en": "which We destroyed"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "أَهْلَكَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَأَهْلَكْنَا",
-      "translation_bh": "",
+      "translation_bh": "i uništili smo",
       "translation_en": "and We destroyed"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَهْلَكَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَهْلَكْنَـٰهَآ",
-      "translation_bh": "",
+      "translation_bh": "uništili smo ga (grad)",
       "translation_en": "which We have destroyed"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "مُهْلَك",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْمُهْلَكِينَ",
-      "translation_bh": "",
+      "translation_bh": "uništenih",
       "translation_en": "those who were destroyed"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَهْلَكَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَأَهْلَكْنَـٰهُمْ ۗ",
-      "translation_bh": "",
+      "translation_bh": "pa smo ih uništili",
       "translation_en": "then We destroyed them"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ\n27:49: „nismo prisustvovali pogibiji porodice njegove“.",
       "lemma": "مَهْلِك",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَهْلِكَ",
-      "translation_bh": "",
+      "translation_bh": "pogibiji (propasti)",
       "translation_en": "(the) destruction"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِى = množina ـِينَ kojoj je ن otpao u genitivnoj vezi.\n28:59: „Mi nismo uništavali gradove, osim...“",
       "lemma": "مُهْلِكِي",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُهْلِكِى",
-      "translation_bh": "",
+      "translation_bh": "uništitelji (koji uništavaju)",
       "translation_en": "(the) one to destroy"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَهْلَكَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "أَهْلَكَ",
-      "translation_bh": "",
+      "translation_bh": "uništio je",
       "translation_en": "destroyed"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\n28:88: „sve će propasti osim Lica Njegova“.",
       "lemma": "هالِك",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "هَالِكٌ",
-      "translation_bh": "",
+      "translation_bh": "propast će; propadljivo",
       "translation_en": "(will be) destroyed"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُو = nastavak za množinu muškog roda u nominativu (نَ otpada u genitivnoj vezi)\nNominativ\n29:31: meleci: „Mi ćemo uništiti stanovnike ovoga grada“.",
       "lemma": "مُهْلِك",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُهْلِكُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "(mi) ćemo uništiti",
       "translation_en": "(are) going to destroy"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "أَهْلَكَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَأَهْلَكْنَآ",
-      "translation_bh": "",
+      "translation_bh": "pa smo uništili",
       "translation_en": "Then We destroyed"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَهْلَكَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَهْلَكْنَـٰهُمْ ۖ",
-      "translation_bh": "",
+      "translation_bh": "uništili smo ih",
       "translation_en": "We destroyed them"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـنَا = zamjenica 1. lica množine („nas“, „naš“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَهْلَكَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُهْلِكُنَآ",
-      "translation_bh": "",
+      "translation_bh": "uništava nas",
       "translation_en": "destroys us"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "أَهْلَكَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَهْلَكْنَآ",
-      "translation_bh": "",
+      "translation_bh": "uništili smo",
       "translation_en": "We destroyed"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنِى = zamjenica 1. lica jednine („mene“, „me“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nUz إِنْ: „ako me Allah usmrti“.",
       "lemma": "أَهْلَكَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَهْلَكَنِىَ",
-      "translation_bh": "",
+      "translation_bh": "uništi me",
       "translation_en": "destroys me"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "أَهْلَكَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "فَأُهْلِكُوا۟",
-      "translation_bh": "",
+      "translation_bh": "pa su uništeni",
       "translation_en": "they were destroyed"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nJusiv (medžzum)\n77:16: أَلَمْ نُهْلِكِ = „zar nismo uništili“.",
       "lemma": "أَهْلَكَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نُهْلِكِ",
-      "translation_bh": "",
+      "translation_bh": "uništili",
       "translation_en": "We destroy"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُ = nastavak za 1. lice jednine („ja“), perfekt\nPerfekt (prošlo vrijeme)\n90:6: „potrošio sam blago golemo“.",
       "lemma": "أَهْلَكَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَهْلَكْتُ",
-      "translation_bh": "",
+      "translation_bh": "utrošio sam",
       "translation_en": "I have squandered"
     }
   ]

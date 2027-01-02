@@ -1,146 +1,146 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: أَلِيم („bolan“) i يَأْلَمُ („trpjeti bol“).",
   "id": 143,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "Najčešće uz عَذَاب („patnja“).",
       "lemma": "أَلِيم",
-      "translation_bh": ""
+      "translation_bh": "bolan"
     },
     {
       "description_bh": "",
       "lemma": "يَأْلَمُ",
-      "translation_bh": ""
+      "translation_bh": "trpjeti bol"
     }
   ],
   "root": "ألم",
-  "translation_bh": "",
+  "translation_bh": "bol; patnja",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "أَلِيم",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "أَلِيمٌۢ",
-      "translation_bh": "",
+      "translation_bh": "bolna",
       "translation_en": "painful"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "أَلِيم",
       "occurrences": 28,
       "part_of_speech": "N",
       "text": "أَلِيمٌۭ",
-      "translation_bh": "",
+      "translation_bh": "bolna",
       "translation_en": "painful"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "أَلِيم",
       "occurrences": 7,
       "part_of_speech": "N",
       "text": "أَلِيمٌ",
-      "translation_bh": "",
+      "translation_bh": "bolna",
       "translation_en": "painful"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "أَلِيم",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "أَلِيمٍ",
-      "translation_bh": "",
+      "translation_bh": "bolne",
       "translation_en": "painful"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "أَلِيم",
       "occurrences": 11,
       "part_of_speech": "N",
       "text": "أَلِيمًۭا",
-      "translation_bh": "",
+      "translation_bh": "bolnu",
       "translation_en": "painful"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يَأْلَمُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَأْلَمُونَ",
-      "translation_bh": "",
+      "translation_bh": "trpite bol",
       "translation_en": "suffering"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يَأْلَمُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَأْلَمُونَ",
-      "translation_bh": "",
+      "translation_bh": "trpe bol",
       "translation_en": "are (also) suffering"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يَأْلَمُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَأْلَمُونَ ۖ",
-      "translation_bh": "",
+      "translation_bh": "trpite bol",
       "translation_en": "you are suffering"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "أَلِيم",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "أَلِيمًا",
-      "translation_bh": "",
+      "translation_bh": "bolnu",
       "translation_en": "painful "
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "أَلِيم",
       "occurrences": 9,
       "part_of_speech": "N",
       "text": "أَلِيمٍۢ",
-      "translation_bh": "",
+      "translation_bh": "bolne",
       "translation_en": "painful"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "أَلِيم",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "ٱلْأَلِيمَ",
-      "translation_bh": "",
+      "translation_bh": "bolnu",
       "translation_en": "the painful"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "أَلِيم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْأَلِيمُ",
-      "translation_bh": "",
+      "translation_bh": "bolna",
       "translation_en": "the most painful"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "أَلِيم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْأَلِيمِ",
-      "translation_bh": "",
+      "translation_bh": "bolne",
       "translation_en": "painful"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "أَلِيم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَلِيمًۢا",
-      "translation_bh": "",
+      "translation_bh": "bolnu",
       "translation_en": "painful"
     }
   ]

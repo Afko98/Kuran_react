@@ -1,530 +1,530 @@
 {
-  "description_bh": "",
+  "description_bh": "Osnovno značenje: pogoditi cilj, spustiti se. Odatle: أَصَابَ („zadesiti“), مُصِيبَة („nevolja“), صَيِّب („pljusak“) i صَوَاب („ispravno“).",
   "id": 140,
   "lemmas": [
     {
       "description_bh": "",
       "lemma": "صَيِّب",
-      "translation_bh": ""
+      "translation_bh": "pljusak"
     },
     {
-      "description_bh": "",
+      "description_bh": "IV glagolski oblik (أَفْعَلَ).",
       "lemma": "أَصابَ",
-      "translation_bh": ""
+      "translation_bh": "pogoditi; zadesiti"
     },
     {
       "description_bh": "",
       "lemma": "مُصِيبَة",
-      "translation_bh": ""
+      "translation_bh": "nesreća; nevolja"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip IV oblika.",
       "lemma": "مُصِيب",
-      "translation_bh": ""
+      "translation_bh": "koji će pogoditi"
     },
     {
       "description_bh": "",
       "lemma": "صَواب",
-      "translation_bh": ""
+      "translation_bh": "ispravno"
     }
   ],
   "root": "صوب",
-  "translation_bh": "",
+  "translation_bh": "pogoditi; zadesiti; ispravno",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "كَ = prijedlog „kao“, „poput“\nGenitiv, neodređeno (tanvin)",
       "lemma": "صَيِّب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كَصَيِّبٍۢ",
-      "translation_bh": "",
+      "translation_bh": "kao pljusak",
       "translation_en": "like a rainstorm"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَصابَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "أَصَـٰبَتْهُم",
-      "translation_bh": "",
+      "translation_bh": "zadesi ih",
       "translation_en": "strikes them"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "مُصِيبَة",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "مُّصِيبَةٌۭ",
-      "translation_bh": "",
+      "translation_bh": "nevolja",
       "translation_en": "a misfortune"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَصابَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَأَصَابَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "pa ga pogodi",
       "translation_en": "then fell on it"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَصابَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَصَابَهَا",
-      "translation_bh": "",
+      "translation_bh": "pogodi je",
       "translation_en": "fell on it"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nJusiv (medžzum)",
       "lemma": "أَصابَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُصِبْهَا",
-      "translation_bh": "",
+      "translation_bh": "(ne) pogodi je",
       "translation_en": "fall (on) it"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَصابَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَأَصَابَهُ",
-      "translation_bh": "",
+      "translation_bh": "i zadesi ga",
       "translation_en": "and strikes him"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَصابَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَأَصَابَهَآ",
-      "translation_bh": "",
+      "translation_bh": "pa je pogodi",
       "translation_en": "then falls on it"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "أَصابَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَصَابَتْ",
-      "translation_bh": "",
+      "translation_bh": "pogodi",
       "translation_en": "it struck"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nJusiv (medžzum)",
       "lemma": "أَصابَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُصِبْكُمْ",
-      "translation_bh": "",
+      "translation_bh": "zadesi vas",
       "translation_en": "strikes you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَصابَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "أَصَابَهُمْ",
-      "translation_bh": "",
+      "translation_bh": "zadesilo ih",
       "translation_en": "befell them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَصابَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَصَـٰبَكُمْ ۗ",
-      "translation_bh": "",
+      "translation_bh": "zadesilo vas",
       "translation_en": "(had) befallen you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَصابَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "أَصَـٰبَتْكُم",
-      "translation_bh": "",
+      "translation_bh": "zadesila vas je",
       "translation_en": "struck you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "أَصابَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَصَبْتُم",
-      "translation_bh": "",
+      "translation_bh": "nanijeli ste",
       "translation_en": "you (had) struck (them)"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَصابَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "أَصَـٰبَكُمْ",
-      "translation_bh": "",
+      "translation_bh": "zadesilo vas",
       "translation_en": "struck you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَصابَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "أَصَابَهُمُ",
-      "translation_bh": "",
+      "translation_bh": "zadesilo ih",
       "translation_en": "befell them "
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "مُصِيبَة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "مُّصِيبَةٌۢ",
-      "translation_bh": "",
+      "translation_bh": "nevolja",
       "translation_en": "disaster"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nJusiv (medžzum)",
       "lemma": "أَصابَ",
       "occurrences": 5,
       "part_of_speech": "V",
       "text": "تُصِبْهُمْ",
-      "translation_bh": "",
+      "translation_bh": "zadesi ih",
       "translation_en": "befalls them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَصابَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "أَصَابَكَ",
-      "translation_bh": "",
+      "translation_bh": "zadesi te",
       "translation_en": "befalls you"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nKonjunktiv (mensub)",
       "lemma": "أَصابَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُصِيبَهُم",
-      "translation_bh": "",
+      "translation_bh": "da ih pogodi",
       "translation_en": "afflict them"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nـنَا = zamjenica 1. lica množine („nas“, „naš“)\nKonjunktiv (mensub)",
       "lemma": "أَصابَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُصِيبَنَا",
-      "translation_bh": "",
+      "translation_bh": "da nas zadesi",
       "translation_en": "(may) strike us"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَصابَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَأَصَـٰبَتْكُم",
-      "translation_bh": "",
+      "translation_bh": "pa vas zadesi",
       "translation_en": "then befalls you"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ",
       "lemma": "مُصِيبَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُّصِيبَةُ",
-      "translation_bh": "",
+      "translation_bh": "nesreća",
       "translation_en": "calamity"
     },
     {
-      "description_bh": "",
+      "description_bh": "سَ = čestica budućeg vremena („će“)\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَصابَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "سَيُصِيبُ",
-      "translation_bh": "",
+      "translation_bh": "zadesit će",
       "translation_en": "Will afflict"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)\nUz لَوْ: „bismo“.",
       "lemma": "أَصابَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَصَبْنَـٰهُم",
-      "translation_bh": "",
+      "translation_bh": "pogodili bismo ih (kaznili)",
       "translation_en": "We (could) afflict them"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَصابَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أُصِيبُ",
-      "translation_bh": "",
+      "translation_bh": "pogađam (kažnjavam)",
       "translation_en": "I afflict"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nـنَّ = nun potvrde („sigurno“, „nikako“)",
       "lemma": "أَصابَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُصِيبَنَّ",
-      "translation_bh": "",
+      "translation_bh": "(koja neće) pogoditi",
       "translation_en": "which will afflict"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nJusiv (medžzum)",
       "lemma": "أَصابَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "تُصِبْكَ",
-      "translation_bh": "",
+      "translation_bh": "zadesi te",
       "translation_en": "befalls you"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "مُصِيبَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُصِيبَةٌۭ",
-      "translation_bh": "",
+      "translation_bh": "nevolja",
       "translation_en": "a calamity"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـنَا = zamjenica 1. lica množine („nas“, „naš“)\nKonjunktiv (mensub)",
       "lemma": "أَصابَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُصِيبَنَآ",
-      "translation_bh": "",
+      "translation_bh": "zadesit će nas",
       "translation_en": "will befall us"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nKonjunktiv (mensub)",
       "lemma": "أَصابَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُصِيبَكُمُ",
-      "translation_bh": "",
+      "translation_bh": "da vas zadesi",
       "translation_en": "Allah will afflict you"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَصابَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُصِيبُهُمْ",
-      "translation_bh": "",
+      "translation_bh": "zadesi ih",
       "translation_en": "afflict them"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَصابَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُصِيبُ",
-      "translation_bh": "",
+      "translation_bh": "daje (da stigne)",
       "translation_en": "He causes it to reach"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nNominativ",
       "lemma": "مُصِيب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُصِيبُهَا",
-      "translation_bh": "",
+      "translation_bh": "pogodit će nju",
       "translation_en": "will strike her"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَصابَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَصَابَهُمْ ۚ",
-      "translation_bh": "",
+      "translation_bh": "zadesilo ih",
       "translation_en": "will strike them"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nKonjunktiv (mensub)",
       "lemma": "أَصابَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُصِيبَكُم",
-      "translation_bh": "",
+      "translation_bh": "da vas zadesi",
       "translation_en": "befalls you"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n38:36: حَيْثُ أَصَابَ = „kuda god je htio“.",
       "lemma": "أَصابَ",
       "occurrences": 5,
       "part_of_speech": "V",
       "text": "أَصَابَ",
-      "translation_bh": "",
+      "translation_bh": "zadesi; pogodi",
       "translation_en": "befell"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَصابَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نُصِيبُ",
-      "translation_bh": "",
+      "translation_bh": "dajemo (dijelimo)",
       "translation_en": "We bestow"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَصابَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "فَيُصِيبُ",
-      "translation_bh": "",
+      "translation_bh": "pa pogađa",
       "translation_en": "and strikes"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَصابَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُصِيبُهُم",
-      "translation_bh": "",
+      "translation_bh": "pogađa ih",
       "translation_en": "to strike them"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَصابَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "فَأَصَابَهُمْ",
-      "translation_bh": "",
+      "translation_bh": "pa ih zadesilo",
       "translation_en": "Then struck them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَصابَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَصَابَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "zadesi ga",
       "translation_en": "befalls him"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَصابَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَصَابَتْهُ",
-      "translation_bh": "",
+      "translation_bh": "zadesi ga",
       "translation_en": "befalls him"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nKonjunktiv (mensub)",
       "lemma": "أَصابَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُصِيبَهُمْ",
-      "translation_bh": "",
+      "translation_bh": "da ih zadesi",
       "translation_en": "befalls them"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nKonjunktiv (mensub)",
       "lemma": "أَصابَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُصِيبَهُمْ",
-      "translation_bh": "",
+      "translation_bh": "da ih zadesi",
       "translation_en": "befalls them"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nKonjunktiv (mensub)",
       "lemma": "أَصابَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُصِيبَهُم",
-      "translation_bh": "",
+      "translation_bh": "da ih zadesi",
       "translation_en": "struck them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَصابَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَصَابَكَ ۖ",
-      "translation_bh": "",
+      "translation_bh": "zadesi te",
       "translation_en": "befalls you"
     },
     {
-      "description_bh": "",
+      "description_bh": "سَ = čestica budućeg vremena („će“)\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَصابَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "سَيُصِيبُهُمْ",
-      "translation_bh": "",
+      "translation_bh": "zadesit će ih",
       "translation_en": "will strike them"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nJusiv (medžzum)",
       "lemma": "أَصابَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُصِبْكُم",
-      "translation_bh": "",
+      "translation_bh": "zadesit će vas",
       "translation_en": "(there) will strike you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَصابَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَصَـٰبَكُم",
-      "translation_bh": "",
+      "translation_bh": "zadesi vas",
       "translation_en": "befalls you"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "مُصِيبَة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "مُّصِيبَةٍۢ",
-      "translation_bh": "",
+      "translation_bh": "nesreće",
       "translation_en": "(the) misfortune"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nتَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nKonjunktiv (mensub)",
       "lemma": "أَصابَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَتُصِيبَكُم",
-      "translation_bh": "",
+      "translation_bh": "pa da vas zadesi",
       "translation_en": "and would befall you"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nKonjunktiv (mensub)",
       "lemma": "أَصابَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُصِيبُوا۟",
-      "translation_bh": "",
+      "translation_bh": "da (ne) povrijedite",
       "translation_en": "you harm"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "مُصِيبَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُّصِيبَةٍ",
-      "translation_bh": "",
+      "translation_bh": "nesreće",
       "translation_en": "disaster"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "صَواب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "صَوَابًۭا",
-      "translation_bh": "",
+      "translation_bh": "ispravno",
       "translation_en": "(what is) correct"
     }
   ]

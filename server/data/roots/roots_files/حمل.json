@@ -1,528 +1,528 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: حَمَلَ („nositi; zanijeti“), حَمَّلَ („natovariti; zadužiti“), حَمْل („teret; plod“) i حِمْل („tovar“).",
   "id": 170,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik.",
       "lemma": "حَمَلَ",
-      "translation_bh": ""
+      "translation_bh": "nositi; ponijeti; zanijeti"
     },
     {
-      "description_bh": "",
+      "description_bh": "II glagolski oblik (فَعَّلَ).",
       "lemma": "حُمِّلَ",
-      "translation_bh": ""
+      "translation_bh": "natovariti; zadužiti"
     },
     {
-      "description_bh": "",
+      "description_bh": "VIII glagolski oblik (ٱفْتَعَلَ).",
       "lemma": "احْتَمَلَ",
-      "translation_bh": ""
+      "translation_bh": "ponijeti; natovariti na sebe"
     },
     {
       "description_bh": "",
       "lemma": "حَمُولَة",
-      "translation_bh": ""
+      "translation_bh": "tovarna stoka"
     },
     {
       "description_bh": "",
       "lemma": "حَمْل",
-      "translation_bh": ""
+      "translation_bh": "teret; trudnoća; plod"
     },
     {
       "description_bh": "",
       "lemma": "حِمْل",
-      "translation_bh": ""
+      "translation_bh": "tovar; teret"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip.",
       "lemma": "حامِل",
-      "translation_bh": ""
+      "translation_bh": "nosilac; koji nosi"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip, ženski rod.",
       "lemma": "حامِلَة",
-      "translation_bh": ""
+      "translation_bh": "ona koja nosi"
     },
     {
-      "description_bh": "",
+      "description_bh": "Množina od حَمْل.",
       "lemma": "أَحْمال",
-      "translation_bh": ""
+      "translation_bh": "trudnoće"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pojačani oblik (فَعَّالَة).",
       "lemma": "حَمّالَة",
-      "translation_bh": ""
+      "translation_bh": "nosačica"
     }
   ],
   "root": "حمل",
-  "translation_bh": "",
+  "translation_bh": "nositi",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperfekt (sadašnje / buduće vrijeme)\n2:248: nose ga meleci. 19:27: Merjem nosi dijete.",
       "lemma": "حَمَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَحْمِلُهُ",
-      "translation_bh": "",
+      "translation_bh": "nosit će ga; nosi ga",
       "translation_en": "will carry it"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nJusiv (medžzum)\n2:286: uz لَا molba: „i ne natovari na nas“.",
       "lemma": "حَمَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "تَحْمِلْ",
-      "translation_bh": "",
+      "translation_bh": "natovari",
       "translation_en": "lay"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتَ = nastavak za 2. lice jednine muškog roda („ti“), perfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "حَمَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "حَمَلْتَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "Ti si ga natovario",
       "translation_en": "(which) You laid [it]"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nـنَا = zamjenica 1. lica množine („nas“, „naš“)\nJusiv (medžzum)\nUz لَا: „ne opterećuj nas“.",
       "lemma": "حُمِّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُحَمِّلْنَا",
-      "translation_bh": "",
+      "translation_bh": "opterećuj nas",
       "translation_en": "lay on us"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "احْتَمَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱحْتَمَلَ",
-      "translation_bh": "",
+      "translation_bh": "natovario je na sebe",
       "translation_en": "he (has) burdened (himself)"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "حَمَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يَحْمِلُونَ",
-      "translation_bh": "",
+      "translation_bh": "nose; nosit će",
       "translation_en": "will bear"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n6:142: stoka koja nosi terete.",
       "lemma": "حَمُولَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "حَمُولَةًۭ",
-      "translation_bh": "",
+      "translation_bh": "za tovar",
       "translation_en": "(are some for) burden"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "حَمَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "حَمَلَتْ",
-      "translation_bh": "",
+      "translation_bh": "nosila je; zanijela je",
       "translation_en": "carried"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "حَمْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "حَمْلًا",
-      "translation_bh": "",
+      "translation_bh": "teret (plod)",
       "translation_en": "a burden"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nKonjunktiv (mensub)\n9:92: „da im daš na čemu će jahati“.",
       "lemma": "حَمَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِتَحْمِلَهُمْ",
-      "translation_bh": "",
+      "translation_bh": "da im daš jahalice",
       "translation_en": "that you provide them with mounts"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nImperfekt (sadašnje / buduće vrijeme)\n9:92: „nemam na čemu da vas povezem“.",
       "lemma": "حَمَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَحْمِلُكُمْ",
-      "translation_bh": "",
+      "translation_bh": "da vas povezem",
       "translation_en": "to mount you"
     },
     {
-      "description_bh": "",
+      "description_bh": "Imperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "حَمَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱحْمِلْ",
-      "translation_bh": "",
+      "translation_bh": "ukrcaj!",
       "translation_en": "Load"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "حَمَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَحْمِلُ",
-      "translation_bh": "",
+      "translation_bh": "nosim",
       "translation_en": "[I am] carrying"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ",
       "lemma": "حِمْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "حِمْلُ",
-      "translation_bh": "",
+      "translation_bh": "tovar",
       "translation_en": "(is) a load"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "حَمَلَ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "تَحْمِلُ",
-      "translation_bh": "",
+      "translation_bh": "nosi",
       "translation_en": "carries"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "احْتَمَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَٱحْتَمَلَ",
-      "translation_bh": "",
+      "translation_bh": "pa ponese",
       "translation_en": "and carries"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)\n16:7: stoka nosi terete.",
       "lemma": "حَمَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَتَحْمِلُ",
-      "translation_bh": "",
+      "translation_bh": "i nose",
       "translation_en": "And they carry"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nKonjunktiv (mensub)",
       "lemma": "حَمَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِيَحْمِلُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "da ponesu",
       "translation_en": "That they may bear"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "حَمَلَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "حَمَلْنَا",
-      "translation_bh": "",
+      "translation_bh": "nosili smo",
       "translation_en": "We carried"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "حَمَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَحَمَلْنَـٰهُمْ",
-      "translation_bh": "",
+      "translation_bh": "i nosili ih",
       "translation_en": "and We carried them"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "حَمَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "۞ فَحَمَلَتْهُ",
-      "translation_bh": "",
+      "translation_bh": "pa ga zanese",
       "translation_en": "So she conceived him"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperfekt (sadašnje / buduće vrijeme)\n2:248: nose ga meleci. 19:27: Merjem nosi dijete.",
       "lemma": "حَمَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَحْمِلُهُۥ ۖ",
-      "translation_bh": "",
+      "translation_bh": "nosit će ga; nosi ga",
       "translation_en": "carrying him"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "حُمِّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "حُمِّلْنَآ",
-      "translation_bh": "",
+      "translation_bh": "natovareno nam je",
       "translation_en": "[we] were made to carry"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "حَمَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يَحْمِلُ",
-      "translation_bh": "",
+      "translation_bh": "nosit će",
       "translation_en": "will bear"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "حِمْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "حِمْلًۭا",
-      "translation_bh": "",
+      "translation_bh": "teret",
       "translation_en": "(as) a load"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nIza مَنْ: „ko natovari na sebe nepravdu“.",
       "lemma": "حَمَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "حَمَلَ",
-      "translation_bh": "",
+      "translation_bh": "natovari na sebe (počini)",
       "translation_en": "carried"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\n22:2: ذَاتِ حَمْلٍ = „trudnica“.",
       "lemma": "حَمْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "حَمْلٍ",
-      "translation_bh": "",
+      "translation_bh": "(ona) s plodom (trudnica)",
       "translation_en": "pregnant woman"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nAkuzativ",
       "lemma": "حَمْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "حَمْلَهَا",
-      "translation_bh": "",
+      "translation_bh": "plod svoj",
       "translation_en": "her load"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "حَمَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "تُحْمَلُونَ",
-      "translation_bh": "",
+      "translation_bh": "bivate nošeni",
       "translation_en": "you are carried"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasiv, perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "حُمِّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "حُمِّلَ",
-      "translation_bh": "",
+      "translation_bh": "mu je stavljeno u dužnost",
       "translation_en": "(is) placed on him"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "حُمِّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "حُمِّلْتُمْ ۖ",
-      "translation_bh": "",
+      "translation_bh": "vama je stavljeno u dužnost",
       "translation_en": "(is) placed on you"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nلْ / لِ = lam zapovijedi („neka“)\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nJusiv (medžzum)\n29:12: nevjernici obećavaju da će nositi tuđe grijehe.",
       "lemma": "حَمَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَلْنَحْمِلْ",
-      "translation_bh": "",
+      "translation_bh": "i mi ćemo ponijeti",
       "translation_en": "and we will carry"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nبِ pojačava negaciju: „oni neće ponijeti“.",
       "lemma": "حامِل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِحَـٰمِلِينَ",
-      "translation_bh": "",
+      "translation_bh": "koji će ponijeti",
       "translation_en": "(are) going to carry"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nلَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُنَّ = nun potvrde („sigurno“, „nikako“); ispred njega otpada množinsko و",
       "lemma": "حَمَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَلَيَحْمِلُنَّ",
-      "translation_bh": "",
+      "translation_bh": "a sigurno će nositi",
       "translation_en": "But surely they will carry"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "حَمَلَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "حَمَلَتْهُ",
-      "translation_bh": "",
+      "translation_bh": "nosila ga je",
       "translation_en": "carried him"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "احْتَمَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱحْتَمَلُوا۟",
-      "translation_bh": "",
+      "translation_bh": "natovarili su na sebe",
       "translation_en": "they bear"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine ženskog roda („one“), imperfekt\nـنَ = nastavak za 3. lice množine ženskog roda („one“)\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nKonjunktiv (mensub)\n33:72: nebesa, Zemlja i planine.",
       "lemma": "حَمَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَحْمِلْنَهَا",
-      "translation_bh": "",
+      "translation_bh": "da ga ponesu",
       "translation_en": "bear it"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n33:72: čovjek je preuzeo emanet.",
       "lemma": "حَمَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَحَمَلَهَا",
-      "translation_bh": "",
+      "translation_bh": "a preuzeo ga je",
       "translation_en": "but bore it"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nGenitiv",
       "lemma": "حِمْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "حِمْلِهَا",
-      "translation_bh": "",
+      "translation_bh": "teret svoj",
       "translation_en": "(carry) its load"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nPasiv, jusiv (medžzum)\n35:18: uz لَا: „ništa se neće ponijeti“.",
       "lemma": "حَمَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُحْمَلْ",
-      "translation_bh": "",
+      "translation_bh": "bit će ponesen",
       "translation_en": "will be carried"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nNominativ\n46:15: trudnoća i dojenje.",
       "lemma": "حَمْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَحَمْلُهُۥ",
-      "translation_bh": "",
+      "translation_bh": "i nošenje njegovo",
       "translation_en": "And (the) bearing of him"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nٱلْ = određeni član\nـَات = nastavak za množinu ženskog roda\nGenitiv\n51:2: oblaci koji nose teret (kišu).",
       "lemma": "حامِلَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "فَٱلْحَـٰمِلَـٰتِ",
-      "translation_bh": "",
+      "translation_bh": "pa onih koji nose",
       "translation_en": "And those carrying"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "حَمَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَحَمَلْنَـٰهُ",
-      "translation_bh": "",
+      "translation_bh": "a njega smo ponijeli",
       "translation_en": "And We carried him"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPasiv, perfekt (prošlo vrijeme)\n62:5: kojima je Tevrat povjeren.",
       "lemma": "حُمِّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "حُمِّلُوا۟",
-      "translation_bh": "",
+      "translation_bh": "kojima je naloženo (da nose)",
       "translation_en": "were entrusted"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُو = nastavak za 3. lice množine muškog roda („oni“); alif se izostavlja ispred zamjenice\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nJusiv (medžzum)\nUz لَمْ: „nisu ga nosili“.",
       "lemma": "حَمَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَحْمِلُوهَا",
-      "translation_bh": "",
+      "translation_bh": "nosili ga (po njemu postupali)",
       "translation_en": "they bore it"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\n65:4: أُو۟لَاتُ ٱلْأَحْمَالِ = „trudnice“.",
       "lemma": "أَحْمال",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْأَحْمَالِ",
-      "translation_bh": "",
+      "translation_bh": "trudnica",
       "translation_en": "pregnant"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُنَّ = zamjenica 3. lica množine ženskog roda („njih“, „njihov“)\nAkuzativ",
       "lemma": "حَمْل",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "حَمْلَهُنَّ ۚ",
-      "translation_bh": "",
+      "translation_bh": "plod svoj",
       "translation_en": "their burdens"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\n22:2: ذَاتِ حَمْلٍ = „trudnica“.",
       "lemma": "حَمْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "حَمْلٍۢ",
-      "translation_bh": "",
+      "translation_bh": "(ona) s plodom (trudnica)",
       "translation_en": "pregnant"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nPerfekt (prošlo vrijeme)",
       "lemma": "حَمَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "حَمَلْنَـٰكُمْ",
-      "translation_bh": "",
+      "translation_bh": "nosili smo vas",
       "translation_en": "We carried you"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "حَمَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَحُمِلَتِ",
-      "translation_bh": "",
+      "translation_bh": "i budu podignuti",
       "translation_en": "And are lifted"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "حَمَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيَحْمِلُ",
-      "translation_bh": "",
+      "translation_bh": "i nosit će",
       "translation_en": "and will bear"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ\n111:4: akuzativ pokude: „ona koja nosi drva“.",
       "lemma": "حَمّالَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "حَمَّالَةَ",
-      "translation_bh": "",
+      "translation_bh": "koja nosi",
       "translation_en": "(the) carrier"
     }
   ]

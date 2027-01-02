@@ -1,396 +1,396 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: طَعَام („hrana“), طَعِمَ („jesti, okusiti“), أَطْعَمَ („nahraniti“) i طَعْم („okus“).",
   "id": 205,
   "lemmas": [
     {
       "description_bh": "",
       "lemma": "طَعام",
-      "translation_bh": ""
+      "translation_bh": "hrana; jelo"
     },
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik.",
       "lemma": "طَعِمُ",
-      "translation_bh": ""
+      "translation_bh": "jesti; okusiti"
     },
     {
-      "description_bh": "",
+      "description_bh": "Glagolska imenica IV oblika.",
       "lemma": "إِطْعام",
-      "translation_bh": ""
+      "translation_bh": "hranjenje"
     },
     {
-      "description_bh": "",
+      "description_bh": "IV glagolski oblik (أَفْعَلَ).",
       "lemma": "أَطْعَمَ",
-      "translation_bh": ""
+      "translation_bh": "nahraniti"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip.",
       "lemma": "طاعِم",
-      "translation_bh": ""
+      "translation_bh": "onaj koji jede"
     },
     {
-      "description_bh": "",
+      "description_bh": "X glagolski oblik (ٱسْتَفْعَلَ).",
       "lemma": "اسْتَطْعَمَ",
-      "translation_bh": ""
+      "translation_bh": "zatražiti hranu"
     },
     {
       "description_bh": "",
       "lemma": "طَعْم",
-      "translation_bh": ""
+      "translation_bh": "okus"
     }
   ],
   "root": "طعم",
-  "translation_bh": "",
+  "translation_bh": "hrana; jesti; nahraniti",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "طَعام",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "طَعَامٍۢ",
-      "translation_bh": "",
+      "translation_bh": "hrane (jela)",
       "translation_en": "food"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ\n2:184: طَعَامُ مِسْكِينٍ = „da se nahrani siromah“.",
       "lemma": "طَعام",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "طَعَامُ",
-      "translation_bh": "",
+      "translation_bh": "hranjenje",
       "translation_en": "(of) feeding"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nJusiv (medžzum)\n2:249: uz لَمْ: „ko je ne okusi“ (vodu).",
       "lemma": "طَعِمُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَطْعَمْهُ",
-      "translation_bh": "",
+      "translation_bh": "okusi je",
       "translation_en": "taste it"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nGenitiv",
       "lemma": "طَعام",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "طَعَامِكَ",
-      "translation_bh": "",
+      "translation_bh": "hrane tvoje",
       "translation_en": "your food"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "طَعام",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلطَّعَامِ",
-      "translation_bh": "",
+      "translation_bh": "hrane",
       "translation_en": "[the] food"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nNominativ",
       "lemma": "طَعام",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَطَعَامُ",
-      "translation_bh": "",
+      "translation_bh": "i hrana",
       "translation_en": "and (the) food"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nNominativ",
       "lemma": "طَعام",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَطَعَامُكُمْ",
-      "translation_bh": "",
+      "translation_bh": "i hrana vaša",
       "translation_en": "and your food"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "طَعام",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلطَّعَامَ ۗ",
-      "translation_bh": "",
+      "translation_bh": "hranu",
       "translation_en": "[the] food"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ",
       "lemma": "إِطْعام",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "إِطْعَامُ",
-      "translation_bh": "",
+      "translation_bh": "hranjenje",
       "translation_en": "(is) feeding"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَطْعَمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُطْعِمُونَ",
-      "translation_bh": "",
+      "translation_bh": "hranite",
       "translation_en": "you feed"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "طَعِمُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "طَعِمُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "jeli su",
       "translation_en": "they ate"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nNominativ\n5:96: i hrana iz mora.",
       "lemma": "طَعام",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَطَعَامُهُۥ",
-      "translation_bh": "",
+      "translation_bh": "i hrana njegova",
       "translation_en": "and its food"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَطْعَمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُطْعِمُ",
-      "translation_bh": "",
+      "translation_bh": "hrani",
       "translation_en": "Who feeds"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nPasiv, imperfekt (sadašnje / buduće vrijeme)\n6:14: uz لَا: „a Njega niko ne hrani“.",
       "lemma": "أَطْعَمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُطْعَمُ ۗ",
-      "translation_bh": "",
+      "translation_bh": "biva hranjen",
       "translation_en": "He is fed"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)\n6:138: „jesti je smije samo onaj kome mi dozvolimo“.",
       "lemma": "طَعِمُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَطْعَمُهَآ",
-      "translation_bh": "",
+      "translation_bh": "jede je",
       "translation_en": "can eat them"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "طاعِم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "طَاعِمٍۢ",
-      "translation_bh": "",
+      "translation_bh": "onome koji jede",
       "translation_en": "an eater"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "طَعِمُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَطْعَمُهُۥٓ",
-      "translation_bh": "",
+      "translation_bh": "jede ga",
       "translation_en": "who eats it"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "طَعام",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "طَعَامٌۭ",
-      "translation_bh": "",
+      "translation_bh": "hrana; jelo",
       "translation_en": "food"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "طَعام",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "طَعَامًۭا",
-      "translation_bh": "",
+      "translation_bh": "hranu (jelo)",
       "translation_en": "food"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـَا = nastavak za 3. lice dvojine muškog roda („njih dvojica“)\nPerfekt (prošlo vrijeme)\n18:77: Musa i Hidr.",
       "lemma": "اسْتَطْعَمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱسْتَطْعَمَآ",
-      "translation_bh": "",
+      "translation_bh": "zatražiše hranu (njih dvojica)",
       "translation_en": "they asked for food"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "طَعام",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "ٱلطَّعَامَ",
-      "translation_bh": "",
+      "translation_bh": "hranu",
       "translation_en": "the food"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "أَطْعَمَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "وَأَطْعِمُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i nahranite",
       "translation_en": "and feed"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـنِى = zamjenica 1. lica jednine („mene“, „me“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَطْعَمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُطْعِمُنِى",
-      "translation_bh": "",
+      "translation_bh": "hrani me",
       "translation_en": "gives me food"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "طَعام",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "طَعَامٍ",
-      "translation_bh": "",
+      "translation_bh": "hrane (jela)",
       "translation_en": "a meal"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)\n33:53: uz إِذَا: „a kad pojedete“.",
       "lemma": "طَعِمُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "طَعِمْتُمْ",
-      "translation_bh": "",
+      "translation_bh": "jeli ste (objedovali)",
       "translation_en": "you have eaten"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَطْعَمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَنُطْعِمُ",
-      "translation_bh": "",
+      "translation_bh": "zar da hranimo",
       "translation_en": "Should we feed"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nUz لَوْ: „bi“.",
       "lemma": "أَطْعَمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَطْعَمَهُۥٓ",
-      "translation_bh": "",
+      "translation_bh": "nahranio bi ga",
       "translation_en": "He would have fed him"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nNominativ",
       "lemma": "طَعْم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "طَعْمُهُۥ",
-      "translation_bh": "",
+      "translation_bh": "okus njegov",
       "translation_en": "its taste"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُو = nastavak za 3. lice množine muškog roda („oni“); alif se izostavlja ispred zamjenice\nـنِى = zamjenica 1. lica jednine („mene“, „me“)\nKonjunktiv (mensub)\nKrajnje ـِى je izostavljeno, ostaje ـنِ. Nun množine otpada u konjunktivu.",
       "lemma": "أَطْعَمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُطْعِمُونِ",
-      "translation_bh": "",
+      "translation_bh": "da Me hrane",
       "translation_en": "they (should) feed Me"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nNominativ\n58:4: „nahraniti šezdeset siromaha“.",
       "lemma": "إِطْعام",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "فَإِطْعَامُ",
-      "translation_bh": "",
+      "translation_bh": "pa hranjenje",
       "translation_en": "then (the) feeding"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv\nUz عَلَىٰ: „(ne podstiče) da se nahrani“.",
       "lemma": "طَعام",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "طَعَامِ",
-      "translation_bh": "",
+      "translation_bh": "hranjenje",
       "translation_en": "(the) feeding"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "طَعام",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "طَعَامٌ",
-      "translation_bh": "",
+      "translation_bh": "hrana; jelo",
       "translation_en": "any food"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ, neodređeno (tanvin)\n73:13: hranu koja u grlu zastaje.",
       "lemma": "طَعام",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَطَعَامًۭا",
-      "translation_bh": "",
+      "translation_bh": "i hranu",
       "translation_en": "And food"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)\n74:44: uz لَمْ نَكُ: „nismo hranili“.",
       "lemma": "أَطْعَمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نُطْعِمُ",
-      "translation_bh": "",
+      "translation_bh": "hranili (hranimo)",
       "translation_en": "feed"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَطْعَمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيُطْعِمُونَ",
-      "translation_bh": "",
+      "translation_bh": "i hrane",
       "translation_en": "And they feed"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَطْعَمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نُطْعِمُكُمْ",
-      "translation_bh": "",
+      "translation_bh": "hranimo vas",
       "translation_en": "we feed you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "طَعام",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "طَعَامِهِۦٓ",
-      "translation_bh": "",
+      "translation_bh": "hranu svoju",
       "translation_en": "his food"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "إِطْعام",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "إِطْعَـٰمٌۭ",
-      "translation_bh": "",
+      "translation_bh": "hranjenje",
       "translation_en": "feeding"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَطْعَمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَطْعَمَهُم",
-      "translation_bh": "",
+      "translation_bh": "nahranio ih je",
       "translation_en": "feeds them"
     }
   ]

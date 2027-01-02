@@ -1,499 +1,499 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: كَلِمَة („riječ“), كَلَام („govor“), كَلَّمَ („govoriti nekome“) i تَكَلَّمَ („progovoriti“).",
   "id": 144,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "Množina: كَلِمَات.",
       "lemma": "كَلِمَة",
-      "translation_bh": ""
+      "translation_bh": "riječ"
     },
     {
       "description_bh": "",
       "lemma": "كَلام",
-      "translation_bh": ""
+      "translation_bh": "govor"
     },
     {
-      "description_bh": "",
+      "description_bh": "II glagolski oblik (فَعَّلَ).",
       "lemma": "كَلَّمَ",
-      "translation_bh": ""
+      "translation_bh": "govoriti (nekome)"
     },
     {
-      "description_bh": "",
+      "description_bh": "Zbirna imenica.",
       "lemma": "كَلِم",
-      "translation_bh": ""
+      "translation_bh": "riječi"
     },
     {
-      "description_bh": "",
+      "description_bh": "Glagolska imenica II oblika.",
       "lemma": "تَكْلِيم",
-      "translation_bh": ""
+      "translation_bh": "razgovor; obraćanje"
     },
     {
-      "description_bh": "",
+      "description_bh": "V glagolski oblik (تَفَعَّلَ).",
       "lemma": "يَتَكَلَّمُ",
-      "translation_bh": ""
+      "translation_bh": "govoriti; progovoriti"
     }
   ],
   "root": "كلم",
-  "translation_bh": "",
+  "translation_bh": "govoriti; riječ",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "ـَات = nastavak za množinu ženskog roda\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru), neodređeno (tanvin)",
       "lemma": "كَلِمَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كَلِمَـٰتٍۢ",
-      "translation_bh": "",
+      "translation_bh": "riječi",
       "translation_en": "words"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ",
       "lemma": "كَلام",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "كَلَـٰمَ",
-      "translation_bh": "",
+      "translation_bh": "govor",
       "translation_en": "(the) words"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـنَا = zamjenica 1. lica množine („nas“, „naš“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "كَلَّمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُكَلِّمُنَا",
-      "translation_bh": "",
+      "translation_bh": "govori nam",
       "translation_en": "speaks to us"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـَات = nastavak za množinu ženskog roda\nGenitiv, neodređeno (tanvin)",
       "lemma": "كَلِمَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِكَلِمَـٰتٍۢ",
-      "translation_bh": "",
+      "translation_bh": "riječima (zapovijedima)",
       "translation_en": "with words"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "كَلَّمَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يُكَلِّمُهُمُ",
-      "translation_bh": "",
+      "translation_bh": "govorit će s njima",
       "translation_en": "will speak to them"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "كَلَّمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "كَلَّمَ",
-      "translation_bh": "",
+      "translation_bh": "govorio je",
       "translation_en": "spoke"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)\n3:39 i 3:45: „Riječ od Allaha“ (Isa, a.s.).",
       "lemma": "كَلِمَة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بِكَلِمَةٍۢ",
-      "translation_bh": "",
+      "translation_bh": "Riječ",
       "translation_en": "[of] a Word"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "كَلَّمَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "تُكَلِّمَ",
-      "translation_bh": "",
+      "translation_bh": "govoriš",
       "translation_en": "you will speak"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "كَلَّمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيُكَلِّمُ",
-      "translation_bh": "",
+      "translation_bh": "i govorit će",
       "translation_en": "And he will speak"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "كَلِمَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كَلِمَةٍۢ",
-      "translation_bh": "",
+      "translation_bh": "riječi",
       "translation_en": "a word"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "كَلِم",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "ٱلْكَلِمَ",
-      "translation_bh": "",
+      "translation_bh": "riječi",
       "translation_en": "the words"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "كَلَّمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَكَلَّمَ",
-      "translation_bh": "",
+      "translation_bh": "a govorio je",
       "translation_en": "And spoke"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nMasdar koji pojačava glagol: Allah je s Musaom zaista govorio.",
       "lemma": "تَكْلِيم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "تَكْلِيمًۭا",
-      "translation_bh": "",
+      "translation_bh": "(stvarnim) razgovorom",
       "translation_en": "(in a) conversation"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nNominativ\n4:171: za Isaa, a.s.",
       "lemma": "كَلِمَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَكَلِمَتُهُۥٓ",
-      "translation_bh": "",
+      "translation_bh": "i riječ Njegova",
       "translation_en": "and His word"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)\n5:110: „govorio si ljudima u bešici“.",
       "lemma": "كَلَّمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُكَلِّمُ",
-      "translation_bh": "",
+      "translation_bh": "govorio si",
       "translation_en": "you spoke"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـَات = nastavak za množinu ženskog roda\nGenitiv\n6:34: لَا مُبَدِّلَ لِكَلِمَاتِ ٱللَّهِ = „niko ne može izmijeniti Allahove riječi“.",
       "lemma": "كَلِمَة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "لِكَلِمَـٰتِ",
-      "translation_bh": "",
+      "translation_bh": "riječi",
       "translation_en": "(the) words"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n6:111: „i kad bi im mrtvi progovorili“.",
       "lemma": "كَلَّمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَكَلَّمَهُمُ",
-      "translation_bh": "",
+      "translation_bh": "i govore im",
       "translation_en": "and spoken to them"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ\nU mushafu pisano sa otvorenim ت.",
       "lemma": "كَلِمَة",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "كَلِمَتُ",
-      "translation_bh": "",
+      "translation_bh": "riječ",
       "translation_en": "(the) word"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـَات = nastavak za množinu ženskog roda\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "كَلِمَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لِكَلِمَـٰتِهِۦ ۚ",
-      "translation_bh": "",
+      "translation_bh": "riječi Njegove",
       "translation_en": "His words"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "كَلَّمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَكَلَّمَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "i govorio mu je",
       "translation_en": "and spoke to him"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nبِ = prijedlog „s“, „u“, „pomoću“\nـِى = zamjenica 1. lica jednine („moj“)\nGenitiv",
       "lemma": "كَلام",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَبِكَلَـٰمِى",
-      "translation_bh": "",
+      "translation_bh": "i govorom Mojim",
       "translation_en": "and with My words"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "كَلَّمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُكَلِّمُهُمْ",
-      "translation_bh": "",
+      "translation_bh": "govori im",
       "translation_en": "speak to them"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـَات = nastavak za množinu ženskog roda\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "كَلِمَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَكَلِمَـٰتِهِۦ",
-      "translation_bh": "",
+      "translation_bh": "i riječi Njegove",
       "translation_en": "and His Words"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـَات = nastavak za množinu ženskog roda\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "كَلِمَة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بِكَلِمَـٰتِهِۦ",
-      "translation_bh": "",
+      "translation_bh": "riječima Svojim",
       "translation_en": "by His words"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ",
       "lemma": "كَلِمَة",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "كَلِمَةَ",
-      "translation_bh": "",
+      "translation_bh": "riječ",
       "translation_en": "(the) word"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nNominativ",
       "lemma": "كَلِمَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَكَلِمَةُ",
-      "translation_bh": "",
+      "translation_bh": "a riječ",
       "translation_en": "while (the) Word"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "كَلِمَة",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "كَلِمَةٌۭ",
-      "translation_bh": "",
+      "translation_bh": "riječ",
       "translation_en": "a word"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)\nSkraćeno od تَتَكَلَّمُ (jedno ت je izostavljeno).",
       "lemma": "يَتَكَلَّمُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَكَلَّمُ",
-      "translation_bh": "",
+      "translation_bh": "govorit će",
       "translation_en": "will speak"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ",
       "lemma": "كَلِمَة",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "كَلِمَةُ",
-      "translation_bh": "",
+      "translation_bh": "riječ",
       "translation_en": "(the) Word of your Lord"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "كَلَّمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "كَلَّمَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "porazgovarao s njim",
       "translation_en": "he spoke to him"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasiv, perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n13:31: „ili mrtvi progovorili“.",
       "lemma": "كَلَّمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "كُلِّمَ",
-      "translation_bh": "",
+      "translation_bh": "bili oslovljeni (progovorili)",
       "translation_en": "could be made to speak"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "كَلِمَة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "كَلِمَةًۭ",
-      "translation_bh": "",
+      "translation_bh": "riječ",
       "translation_en": "a word"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "كَلِمَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كَلِمَةٍ",
-      "translation_bh": "",
+      "translation_bh": "riječi",
       "translation_en": "(of) a word"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـَات = nastavak za množinu ženskog roda\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "كَلِمَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لِكَلِمَـٰتِهِۦ",
-      "translation_bh": "",
+      "translation_bh": "riječi Njegove",
       "translation_en": "His Words"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـَات = nastavak za množinu ženskog roda\nGenitiv\n6:34: لَا مُبَدِّلَ لِكَلِمَاتِ ٱللَّهِ = „niko ne može izmijeniti Allahove riječi“.",
       "lemma": "كَلِمَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لِّكَلِمَـٰتِ",
-      "translation_bh": "",
+      "translation_bh": "riječi",
       "translation_en": "for (the) Words"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَات = nastavak za množinu ženskog roda\nNominativ",
       "lemma": "كَلِمَة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "كَلِمَـٰتُ",
-      "translation_bh": "",
+      "translation_bh": "riječi",
       "translation_en": "(the) Words"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nKonjunktiv (mensub)\n19:26: „neću ni s kim govoriti“.",
       "lemma": "كَلَّمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أُكَلِّمَ",
-      "translation_bh": "",
+      "translation_bh": "govorit ću",
       "translation_en": "I will speak"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "كَلَّمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نُكَلِّمُ",
-      "translation_bh": "",
+      "translation_bh": "da govorimo",
       "translation_en": "(can) we speak"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "كَلِمَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كَلِمَةٌ",
-      "translation_bh": "",
+      "translation_bh": "riječ",
       "translation_en": "(is) a word"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nJusiv (medžzum)\n23:108: „i ne govorite Mi!“\nـنِ = نِى („Meni“), krajnje ى je izostavljeno.",
       "lemma": "كَلَّمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُكَلِّمُونِ",
-      "translation_bh": "",
+      "translation_bh": "govorite Mi",
       "translation_en": "speak to Me"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nKonjunktiv (mensub)",
       "lemma": "يَتَكَلَّمُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَّتَكَلَّمَ",
-      "translation_bh": "",
+      "translation_bh": "govorimo",
       "translation_en": "we speak"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)\n27:82: životinja koja će govoriti ljudima.",
       "lemma": "كَلَّمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُكَلِّمُهُمْ",
-      "translation_bh": "",
+      "translation_bh": "govorit će im",
       "translation_en": "speaking to them"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يَتَكَلَّمُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَتَكَلَّمُ",
-      "translation_bh": "",
+      "translation_bh": "govori",
       "translation_en": "speaks"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "كَلِم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْكَلِمُ",
-      "translation_bh": "",
+      "translation_bh": "riječi",
       "translation_en": "the words"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nـنَا = zamjenica 1. lica množine („nas“, „naš“)\nImperfekt (sadašnje / buduće vrijeme)\n36:65: glagol je u ženskom rodu jer su subjekat „ruke“ (أَيْدِى).",
       "lemma": "كَلَّمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَتُكَلِّمُنَآ",
-      "translation_bh": "",
+      "translation_bh": "i govorit će Nam",
       "translation_en": "and will speak to Us"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = zamjenica 1. lica množine („nas“, „naš“)\nNominativ",
       "lemma": "كَلِمَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كَلِمَتُنَا",
-      "translation_bh": "",
+      "translation_bh": "riječ Naša",
       "translation_en": "Our Word"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـَات = nastavak za množinu ženskog roda\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "كَلِمَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِكَلِمَـٰتِهِۦٓ ۚ",
-      "translation_bh": "",
+      "translation_bh": "riječima Svojim",
       "translation_en": "by His Words"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nKonjunktiv (mensub)",
       "lemma": "كَلَّمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُكَلِّمَهُ",
-      "translation_bh": "",
+      "translation_bh": "da mu govori",
       "translation_en": "Allah should speak to him"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "كَلِمَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "كَلِمَةًۢ",
-      "translation_bh": "",
+      "translation_bh": "riječ",
       "translation_en": "a word"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـَات = nastavak za množinu ženskog roda\nGenitiv\n66:12: „povjerovala je u riječi Gospodara svoga“.",
       "lemma": "كَلِمَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِكَلِمَـٰتِ",
-      "translation_bh": "",
+      "translation_bh": "u riječi",
       "translation_en": "(in the) Words"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يَتَكَلَّمُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَتَكَلَّمُونَ",
-      "translation_bh": "",
+      "translation_bh": "govorit će",
       "translation_en": "they will speak"
     }
   ]

@@ -1,244 +1,244 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: يُسْر („lahkoća“), يَسَّرَ („olakšati“), يَسِير („lahak“) i مَيْسِر („igra na sreću“).",
   "id": 220,
   "lemmas": [
     {
       "description_bh": "",
       "lemma": "يُسْر",
-      "translation_bh": ""
+      "translation_bh": "lahkoća"
     },
     {
-      "description_bh": "",
+      "description_bh": "X glagolski oblik (ٱسْتَفْعَلَ).",
       "lemma": "اسْتَيْسَرَ",
-      "translation_bh": ""
+      "translation_bh": "biti lahko dostupan"
     },
     {
       "description_bh": "",
       "lemma": "مَيْسِر",
-      "translation_bh": ""
+      "translation_bh": "igra na sreću; kocka"
     },
     {
       "description_bh": "",
       "lemma": "مَيْسَرَة",
-      "translation_bh": ""
+      "translation_bh": "imućnost; bolje stanje"
     },
     {
       "description_bh": "",
       "lemma": "يَسِير",
-      "translation_bh": ""
+      "translation_bh": "lahak; neznatan"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasivni particip.",
       "lemma": "مَيْسُور",
-      "translation_bh": ""
+      "translation_bh": "blag; lijep (govor)"
     },
     {
-      "description_bh": "",
+      "description_bh": "II glagolski oblik (فَعَّلَ).",
       "lemma": "يَسَّرَ",
-      "translation_bh": ""
+      "translation_bh": "olakšati"
     },
     {
-      "description_bh": "",
+      "description_bh": "V glagolski oblik (تَفَعَّلَ).",
       "lemma": "تَيَسَّرَ",
-      "translation_bh": ""
+      "translation_bh": "biti lahko"
     },
     {
       "description_bh": "",
       "lemma": "يُسْرَى",
-      "translation_bh": ""
+      "translation_bh": "lahak put; lahkoća"
     }
   ],
   "root": "يسر",
-  "translation_bh": "",
+  "translation_bh": "lahkoća; olakšati",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "يُسْر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْيُسْرَ",
-      "translation_bh": "",
+      "translation_bh": "lahkoću",
       "translation_en": "[the] ease"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n2:196: „kurban koji vam je dostupan“.",
       "lemma": "اسْتَيْسَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "ٱسْتَيْسَرَ",
-      "translation_bh": "",
+      "translation_bh": "bude lahko dostupno",
       "translation_en": "(can be) obtained with ease"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nGenitiv",
       "lemma": "مَيْسِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلْمَيْسِرِ ۖ",
-      "translation_bh": "",
+      "translation_bh": "i kocki (igri na sreću)",
       "translation_en": "and [the] games of chance"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\n2:280: „pričekajte dok ne bude imao“.",
       "lemma": "مَيْسَرَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَيْسَرَةٍۢ ۚ",
-      "translation_bh": "",
+      "translation_bh": "imućnosti; boljeg stanja",
       "translation_en": "ease"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "يَسِير",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "يَسِيرًا",
-      "translation_bh": "",
+      "translation_bh": "lahko",
       "translation_en": "easy"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "يَسِير",
       "occurrences": 6,
       "part_of_speech": "N",
       "text": "يَسِيرًۭا",
-      "translation_bh": "",
+      "translation_bh": "lahko",
       "translation_en": "easy"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nNominativ",
       "lemma": "مَيْسِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلْمَيْسِرُ",
-      "translation_bh": "",
+      "translation_bh": "i kocka",
       "translation_en": "and [the] games of chance"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nGenitiv",
       "lemma": "مَيْسِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلْمَيْسِرِ",
-      "translation_bh": "",
+      "translation_bh": "i kocki (igri na sreću)",
       "translation_en": "and gambling"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "يَسِير",
       "occurrences": 7,
       "part_of_speech": "N",
       "text": "يَسِيرٌۭ",
-      "translation_bh": "",
+      "translation_bh": "lahko; neznatno",
       "translation_en": "easy"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "مَيْسُور",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَّيْسُورًۭا",
-      "translation_bh": "",
+      "translation_bh": "blage; lijepe (riječi)",
       "translation_en": "gentle"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n94:5-6: „s mukom je i lahkoća“.",
       "lemma": "يُسْر",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "يُسْرًۭا",
-      "translation_bh": "",
+      "translation_bh": "lahkoću; lahkoća",
       "translation_en": "(with) ease"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)\nKur'an je olakšan na jeziku Poslanika.",
       "lemma": "يَسَّرَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يَسَّرْنَـٰهُ",
-      "translation_bh": "",
+      "translation_bh": "olakšali smo ga",
       "translation_en": "We (have) made it easy"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "يَسَّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيَسِّرْ",
-      "translation_bh": "",
+      "translation_bh": "i olakšaj",
       "translation_en": "And ease"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "يَسَّرَ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "يَسَّرْنَا",
-      "translation_bh": "",
+      "translation_bh": "olakšali smo",
       "translation_en": "We have made easy"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n73:20: „učite iz Kur'ana ono što vam je lahko“.",
       "lemma": "تَيَسَّرَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "تَيَسَّرَ",
-      "translation_bh": "",
+      "translation_bh": "je lahko",
       "translation_en": "is easy"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "يَسِير",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "يَسِيرٍۢ",
-      "translation_bh": "",
+      "translation_bh": "lahak",
       "translation_en": "easy"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "يَسَّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَسَّرَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "olakšao mu je",
       "translation_en": "He made easy for him"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يَسَّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَنُيَسِّرُكَ",
-      "translation_bh": "",
+      "translation_bh": "i olakšat ćemo ti",
       "translation_en": "And We will ease you"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član",
       "lemma": "يُسْرَى",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "لِلْيُسْرَىٰ",
-      "translation_bh": "",
+      "translation_bh": "ka lahkom (putu)",
       "translation_en": "to the ease"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nسَ = čestica budućeg vremena („će“)\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يَسَّرَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "فَسَنُيَسِّرُهُۥ",
-      "translation_bh": "",
+      "translation_bh": "pa ćemo mu olakšati",
       "translation_en": "Then We will ease him"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n94:5-6: „s mukom je i lahkoća“.",
       "lemma": "يُسْر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "يُسْرًا",
-      "translation_bh": "",
+      "translation_bh": "lahkoću; lahkoća",
       "translation_en": "(is) ease"
     }
   ]

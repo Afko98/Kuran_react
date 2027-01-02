@@ -1,336 +1,336 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: ذَاقَ („okusiti, osjetiti“) i أَذَاقَ („dati da okusi“). U Kur'anu se često koristi za kaznu, smrt i milost.",
   "id": 176,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik.",
       "lemma": "ذاقُ",
-      "translation_bh": ""
+      "translation_bh": "okusiti; osjetiti"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip, ženski rod.",
       "lemma": "ذائِقَة",
-      "translation_bh": ""
+      "translation_bh": "koja će okusiti"
     },
     {
-      "description_bh": "",
+      "description_bh": "IV glagolski oblik (أَفْعَلَ).",
       "lemma": "أَذاقَ",
-      "translation_bh": ""
+      "translation_bh": "dati da okusi"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip u množini.",
       "lemma": "ذائِقُوا",
-      "translation_bh": ""
+      "translation_bh": "koji će okusiti"
     }
   ],
   "root": "ذوق",
-  "translation_bh": "",
+  "translation_bh": "okusiti",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "ذاقُ",
       "occurrences": 11,
       "part_of_speech": "V",
       "text": "فَذُوقُوا۟",
-      "translation_bh": "",
+      "translation_bh": "pa okusite!",
       "translation_en": "Then taste"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "ذاقُ",
       "occurrences": 8,
       "part_of_speech": "V",
       "text": "ذُوقُوا۟",
-      "translation_bh": "",
+      "translation_bh": "okusite!",
       "translation_en": "Taste"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ\n3:185: „svaka duša će smrt okusiti“.",
       "lemma": "ذائِقَة",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "ذَآئِقَةُ",
-      "translation_bh": "",
+      "translation_bh": "okusit će",
       "translation_en": "(will) taste"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nKonjunktiv (mensub)",
       "lemma": "ذاقُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِيَذُوقُوا۟",
-      "translation_bh": "",
+      "translation_bh": "da bi okusili",
       "translation_en": "so that they may taste"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "ذاقُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِّيَذُوقَ",
-      "translation_bh": "",
+      "translation_bh": "da bi okusio",
       "translation_en": "that he may taste"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "أَذاقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيُذِيقَ",
-      "translation_bh": "",
+      "translation_bh": "i da dadne da okusite",
       "translation_en": "and make (you) taste "
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "ذاقُ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "ذَاقُوا۟",
-      "translation_bh": "",
+      "translation_bh": "okusili su",
       "translation_en": "they tasted"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَا = nastavak za 3. lice dvojine muškog roda („njih dvojica“)\nPerfekt (prošlo vrijeme)",
       "lemma": "ذاقُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ذَاقَا",
-      "translation_bh": "",
+      "translation_bh": "njih dvoje okusiše",
       "translation_en": "they both tasted"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperativ (zapovijed)",
       "lemma": "ذاقُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَذُوقُوهُ",
-      "translation_bh": "",
+      "translation_bh": "pa okusite ga!",
       "translation_en": "So taste it"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "ذاقُ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "وَذُوقُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i okusite!",
       "translation_en": "Taste"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)\nUz إِذَا: „kad damo da okuse“.",
       "lemma": "أَذاقَ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "أَذَقْنَا",
-      "translation_bh": "",
+      "translation_bh": "damo da okuse",
       "translation_en": "We let [the] mankind taste"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَذاقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نُذِيقُهُمُ",
-      "translation_bh": "",
+      "translation_bh": "dat ćemo im da okuse",
       "translation_en": "We will make them taste"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَذاقَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "أَذَقْنَـٰهُ",
-      "translation_bh": "",
+      "translation_bh": "damo mu da okusi",
       "translation_en": "We give him a taste"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nKonjunktiv (mensub)",
       "lemma": "ذاقُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَتَذُوقُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i da okusite",
       "translation_en": "and you would taste"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَذاقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَأَذَٰقَهَا",
-      "translation_bh": "",
+      "translation_bh": "pa mu (gradu) dade da okusi",
       "translation_en": "so Allah made it taste"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَذاقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَّأَذَقْنَـٰكَ",
-      "translation_bh": "",
+      "translation_bh": "dali bismo ti da okusiš",
       "translation_en": "We (would) have made you taste"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَذاقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَنُذِيقُهُۥ",
-      "translation_bh": "",
+      "translation_bh": "i dat ćemo mu da okusi",
       "translation_en": "and We will make him taste"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nJusiv (medžzum)",
       "lemma": "أَذاقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نُّذِقْهُ",
-      "translation_bh": "",
+      "translation_bh": "dat ćemo mu da okusi",
       "translation_en": "We will make him taste"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nJusiv (medžzum)",
       "lemma": "أَذاقَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "نُذِقْهُ",
-      "translation_bh": "",
+      "translation_bh": "dat ćemo mu da okusi",
       "translation_en": "We will make him taste"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَذاقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَذَاقَهُم",
-      "translation_bh": "",
+      "translation_bh": "dadne im da okuse",
       "translation_en": "He causes them to taste"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nKonjunktiv (mensub)",
       "lemma": "أَذاقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِيُذِيقَهُم",
-      "translation_bh": "",
+      "translation_bh": "da bi im dao da okuse",
       "translation_en": "so that He may let them taste"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nلِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nKonjunktiv (mensub)",
       "lemma": "أَذاقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَلِيُذِيقَكُم",
-      "translation_bh": "",
+      "translation_bh": "i da bi vam dao da okusite",
       "translation_en": "and to let you taste"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nلَ = čestica potvrde („zaista“, „sigurno“)\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـنَّ = nun potvrde („sigurno“, „nikako“)\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)",
       "lemma": "أَذاقَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "وَلَنُذِيقَنَّهُم",
-      "translation_bh": "",
+      "translation_bh": "i sigurno ćemo im dati da okuse",
       "translation_en": "And surely, We will let them taste"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "ذائِقُوا",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لَذَآئِقُونَ",
-      "translation_bh": "",
+      "translation_bh": "doista ćemo okusiti",
       "translation_en": "(will) certainly taste"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـُو = nastavak za množinu muškog roda u nominativu (نَ otpada u genitivnoj vezi)\nNominativ\n37:38: نَ otpada u genitivnoj vezi.",
       "lemma": "ذائِقُوا",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لَذَآئِقُوا۟",
-      "translation_bh": "",
+      "translation_bh": "doista ćete okusiti",
       "translation_en": "(will) surely taste"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nJusiv (medžzum)\n38:8: uz لَمَّا: „još nisu okusili“.",
       "lemma": "ذاقُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَذُوقُوا۟",
-      "translation_bh": "",
+      "translation_bh": "okusili",
       "translation_en": "they have tasted"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُو = nastavak za 3. lice množine muškog roda („oni“); alif se izostavlja ispred zamjenice\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nJusiv (medžzum)",
       "lemma": "ذاقُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَلْيَذُوقُوهُ",
-      "translation_bh": "",
+      "translation_bh": "pa neka ga okuse",
       "translation_en": "Then let them taste it"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَذاقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَأَذَاقَهُمُ",
-      "translation_bh": "",
+      "translation_bh": "pa im dade da okuse",
       "translation_en": "So Allah made them"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nKonjunktiv (mensub)",
       "lemma": "أَذاقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِّنُذِيقَهُمْ",
-      "translation_bh": "",
+      "translation_bh": "da bismo im dali da okuse",
       "translation_en": "that We may make them taste"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nلَ = čestica potvrde („zaista“, „sigurno“)\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـنَّ = nun potvrde („sigurno“, „nikako“)",
       "lemma": "أَذاقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَلَنُذِيقَنَّ",
-      "translation_bh": "",
+      "translation_bh": "pa sigurno ćemo dati da okuse",
       "translation_en": "But surely We will cause to taste"
     },
     {
-      "description_bh": "",
+      "description_bh": "Imperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "ذاقُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ذُقْ",
-      "translation_bh": "",
+      "translation_bh": "okusi!",
       "translation_en": "Taste"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "ذاقُ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يَذُوقُونَ",
-      "translation_bh": "",
+      "translation_bh": "okusit će",
       "translation_en": "they will taste"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "ذاقُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَذَاقُوا۟",
-      "translation_bh": "",
+      "translation_bh": "pa su okusili",
       "translation_en": "So they tasted"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nPerfekt (prošlo vrijeme)\n65:9: subjekat je grad (ženski rod).",
       "lemma": "ذاقُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَذَاقَتْ",
-      "translation_bh": "",
+      "translation_bh": "pa je okusio",
       "translation_en": "So it tasted"
     }
   ]

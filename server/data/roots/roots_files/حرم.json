@@ -1,373 +1,373 @@
 {
-  "description_bh": "",
+  "description_bh": "Osnovno značenje: zabraniti, učiniti nepovredivim. حَرَام znači „zabranjeno“, ali i „sveto“ (ٱلْمَسْجِدُ ٱلْحَرَامُ = Časni hram).",
   "id": 134,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "Pasivni particip II oblika.",
       "lemma": "مُحَرَّم",
-      "translation_bh": ""
+      "translation_bh": "zabranjen; svet"
     },
     {
-      "description_bh": "",
+      "description_bh": "Množina: حُرُم.",
       "lemma": "حَرام",
-      "translation_bh": ""
+      "translation_bh": "zabranjen (haram); svet"
     },
     {
-      "description_bh": "",
+      "description_bh": "II glagolski oblik (فَعَّلَ).",
       "lemma": "حَرَّمَ",
-      "translation_bh": ""
+      "translation_bh": "zabraniti"
     },
     {
-      "description_bh": "",
+      "description_bh": "Množina: حُرُمَات.",
       "lemma": "حُرُمَة",
-      "translation_bh": ""
+      "translation_bh": "svetinja"
     },
     {
-      "description_bh": "",
+      "description_bh": "Ženski rod od مُحَرَّم.",
       "lemma": "مُحَرَّمَة",
-      "translation_bh": ""
+      "translation_bh": "zabranjena"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasivni particip.",
       "lemma": "مَحْرُوم",
-      "translation_bh": ""
+      "translation_bh": "uskraćen; lišen"
     }
   ],
   "root": "حرم",
-  "translation_bh": "",
+  "translation_bh": "zabraniti; sveto",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "مُحَرَّم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُحَرَّمٌ",
-      "translation_bh": "",
+      "translation_bh": "zabranjeno",
       "translation_en": "(was) forbidden"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "حَرام",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "ٱلْحَرَامِ ۚ",
-      "translation_bh": "",
+      "translation_bh": "svetog (Časnog)",
       "translation_en": "Al-Haraam"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "حَرام",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "ٱلْحَرَامِ ۖ",
-      "translation_bh": "",
+      "translation_bh": "svetog (Časnog)",
       "translation_en": "Al-Haraam"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "حَرَّمَ",
       "occurrences": 17,
       "part_of_speech": "V",
       "text": "حَرَّمَ",
-      "translation_bh": "",
+      "translation_bh": "zabranio je",
       "translation_en": "He has forbidden"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "حَرام",
       "occurrences": 10,
       "part_of_speech": "N",
       "text": "ٱلْحَرَامِ",
-      "translation_bh": "",
+      "translation_bh": "svetog (Časnog)",
       "translation_en": "Al-Haraam"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "حَرام",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْحَرَامُ",
-      "translation_bh": "",
+      "translation_bh": "sveti",
       "translation_en": "[the] sacred"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـَات = nastavak za množinu ženskog roda\nNominativ\n2:194: za povredu svetinja uzvraća se istom mjerom.",
       "lemma": "حُرُمَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلْحُرُمَـٰتُ",
-      "translation_bh": "",
+      "translation_bh": "i svetinje",
       "translation_en": "and for all the violations"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "حَرَّمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَحَرَّمَ",
-      "translation_bh": "",
+      "translation_bh": "a zabranio je",
       "translation_en": "but (has) forbidden"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasiv, perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "حَرَّمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "حُرِّمَ",
-      "translation_bh": "",
+      "translation_bh": "zabranjeno je",
       "translation_en": "was forbidden"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "حَرَّمَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "حُرِّمَتْ",
-      "translation_bh": "",
+      "translation_bh": "zabranjene su (zabranjeno je)",
       "translation_en": "Forbidden"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "حَرَّمَ",
       "occurrences": 6,
       "part_of_speech": "V",
       "text": "حَرَّمْنَا",
-      "translation_bh": "",
+      "translation_bh": "zabranili smo",
       "translation_en": "We made unlawful"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\n5:1: „dok ste u ihramu“; 9:36: „četiri sveta (mjeseca)“.",
       "lemma": "حَرام",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "حُرُمٌ ۗ",
-      "translation_bh": "",
+      "translation_bh": "u ihramu; sveti (mjeseci)",
       "translation_en": "(are in) Ihram"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "حَرام",
       "occurrences": 6,
       "part_of_speech": "N",
       "text": "ٱلْحَرَامَ",
-      "translation_bh": "",
+      "translation_bh": "sveti (Časni)",
       "translation_en": "the sacred"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "مُحَرَّمَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُحَرَّمَةٌ",
-      "translation_bh": "",
+      "translation_bh": "zabranjena",
       "translation_en": "(will be) forbidden"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nJusiv (medžzum)",
       "lemma": "حَرَّمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُحَرِّمُوا۟",
-      "translation_bh": "",
+      "translation_bh": "(ne) zabranjujte",
       "translation_en": "make unlawful"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\n5:1: „dok ste u ihramu“; 9:36: „četiri sveta (mjeseca)“.",
       "lemma": "حَرام",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "حُرُمٌۭ ۚ",
-      "translation_bh": "",
+      "translation_bh": "u ihramu; sveti (mjeseci)",
       "translation_en": "(are in) Ihram"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nPasiv, perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "حَرَّمَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "وَحُرِّمَ",
-      "translation_bh": "",
+      "translation_bh": "a zabranjen je",
       "translation_en": "and is made unlawful"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "حَرام",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "حُرُمًۭا ۗ",
-      "translation_bh": "",
+      "translation_bh": "u ihramu",
       "translation_en": "(are in) Ihram"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nNominativ, neodređeno (tanvin)",
       "lemma": "مُحَرَّم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَمُحَرَّمٌ",
-      "translation_bh": "",
+      "translation_bh": "i zabranjeno",
       "translation_en": "and forbidden"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "حَرَّمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَحَرَّمُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i zabranili su",
       "translation_en": "and forbid"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "مُحَرَّم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُحَرَّمًا",
-      "translation_bh": "",
+      "translation_bh": "(išta) zabranjeno",
       "translation_en": "(anything) forbidden"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمَا = zamjenica 3. lica dvojine („njih dvoje“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "حَرَّمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "حَرَّمَهُمَا",
-      "translation_bh": "",
+      "translation_bh": "zabranio ih je (oboje)",
       "translation_en": "has forbidden both"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "حَرَّمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيُحَرِّمُ",
-      "translation_bh": "",
+      "translation_bh": "i zabranjuje",
       "translation_en": "and makes unlawful"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ\nMnožina od حَرَام.",
       "lemma": "حَرام",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْحُرُمُ",
-      "translation_bh": "",
+      "translation_bh": "sveti (mjeseci)",
       "translation_en": "the sacred months"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "حَرَّمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُحَرِّمُونَ",
-      "translation_bh": "",
+      "translation_bh": "smatraju zabranjenim",
       "translation_en": "they make unlawful"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "حَرَّمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيُحَرِّمُونَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "a zabranjuju ga",
       "translation_en": "and make it unlawful"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "حَرام",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "حَرَامًۭا",
-      "translation_bh": "",
+      "translation_bh": "zabranjeno (haram)",
       "translation_en": "unlawful"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "مُحَرَّم",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْمُحَرَّمِ",
-      "translation_bh": "",
+      "translation_bh": "Časnog (svetog)",
       "translation_en": "Your Sacred House"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "حَرام",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "حَرَامٌۭ",
-      "translation_bh": "",
+      "translation_bh": "zabranjeno",
       "translation_en": "(is) forbidden"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nNominativ, neodređeno (tanvin)",
       "lemma": "حَرام",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَحَرَٰمٌ",
-      "translation_bh": "",
+      "translation_bh": "i zabranjeno je",
       "translation_en": "And (there is) prohibition"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَات = nastavak za množinu ženskog roda\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
       "lemma": "حُرُمَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "حُرُمَـٰتِ",
-      "translation_bh": "",
+      "translation_bh": "svetinje",
       "translation_en": "(the) sacred rites"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "حَرَّمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "حَرَّمَهَا",
-      "translation_bh": "",
+      "translation_bh": "učinio ga svetim (grad)",
       "translation_en": "made it sacred"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "حَرَّمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "۞ وَحَرَّمْنَا",
-      "translation_bh": "",
+      "translation_bh": "a zabranili smo",
       "translation_en": "And We had forbidden"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "حَرام",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "حَرَمًا",
-      "translation_bh": "",
+      "translation_bh": "sveto mjesto (Harem)",
       "translation_en": "a sanctuary"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nGenitiv",
       "lemma": "مَحْرُوم",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَٱلْمَحْرُومِ",
-      "translation_bh": "",
+      "translation_bh": "i uskraćenom (siromahu)",
       "translation_en": "and the deprived"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "مَحْرُوم",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "مَحْرُومُونَ",
-      "translation_bh": "",
+      "translation_bh": "lišeni (uskraćeni)",
       "translation_en": "(are) deprived"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "حَرَّمَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُحَرِّمُ",
-      "translation_bh": "",
+      "translation_bh": "zabranjuješ",
       "translation_en": "you prohibit"
     }
   ]

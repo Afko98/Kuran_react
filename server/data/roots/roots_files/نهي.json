@@ -1,369 +1,369 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: نَهَى („zabraniti, odvraćati“), ٱنْتَهَى („okaniti se, prestati“) i نُهَى („razum“).",
   "id": 191,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "VIII glagolski oblik (ٱفْتَعَلَ).",
       "lemma": "انتَهَى",
-      "translation_bh": ""
+      "translation_bh": "okaniti se; prestati"
     },
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik. Uz عَنْ.",
       "lemma": "نَهَى",
-      "translation_bh": ""
+      "translation_bh": "zabraniti; odvraćati"
     },
     {
-      "description_bh": "",
+      "description_bh": "VI glagolski oblik (تَفَاعَلَ).",
       "lemma": "يَتَناهَ",
-      "translation_bh": ""
+      "translation_bh": "jedni druge odvraćati"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip VIII oblika.",
       "lemma": "مُنتَهي",
-      "translation_bh": ""
+      "translation_bh": "koji se okani"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip.",
       "lemma": "ناهي",
-      "translation_bh": ""
+      "translation_bh": "koji odvraća"
     },
     {
-      "description_bh": "",
+      "description_bh": "Razum koji odvraća od zla.",
       "lemma": "نُهَى",
-      "translation_bh": ""
+      "translation_bh": "razum; pamet"
     },
     {
       "description_bh": "",
       "lemma": "مُنتَهَى",
-      "translation_bh": ""
+      "translation_bh": "krajnja granica; kraj"
     }
   ],
   "root": "نهي",
-  "translation_bh": "",
+  "translation_bh": "zabraniti; odvraćati",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "ـَوْا = nastavak za 3. lice množine muškog roda („oni“) kod glagola sa slabim zadnjim slovom\nPerfekt (prošlo vrijeme)\nUz إِنْ: „ako prestanu“.",
       "lemma": "انتَهَى",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "ٱنتَهَوْا۟",
-      "translation_bh": "",
+      "translation_bh": "prestanu",
       "translation_en": "they cease"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "انتَهَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَٱنتَهَىٰ",
-      "translation_bh": "",
+      "translation_bh": "pa se okani",
       "translation_en": "and he refrained"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـَوْنَ = nastavak za 3. lice množine muškog roda („oni“) kod glagola sa slabim zadnjim slovom\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "نَهَى",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "وَيَنْهَوْنَ",
-      "translation_bh": "",
+      "translation_bh": "i odvraćaju",
       "translation_en": "and forbidding"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـَوْنَ = nastavak za 2. lice množine muškog roda („vi“) kod glagola sa slabim zadnjim slovom\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "نَهَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَتَنْهَوْنَ",
-      "translation_bh": "",
+      "translation_bh": "i odvraćate",
       "translation_en": "and forbidding"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـَوْنَ = nastavak za 2. lice množine muškog roda („vi“) kod glagola sa slabim zadnjim slovom\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "نَهَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُنْهَوْنَ",
-      "translation_bh": "",
+      "translation_bh": "vam se zabranjuje",
       "translation_en": "you are forbidden"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "نَهَى",
       "occurrences": 5,
       "part_of_speech": "V",
       "text": "نُهُوا۟",
-      "translation_bh": "",
+      "translation_bh": "im je zabranjeno",
       "translation_en": "they were forbidden"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "انتَهَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱنتَهُوا۟",
-      "translation_bh": "",
+      "translation_bh": "okanite se!",
       "translation_en": "desist"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)\n5:63: „zašto ih ne odvraćaju“.",
       "lemma": "نَهَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَنْهَىٰهُمُ",
-      "translation_bh": "",
+      "translation_bh": "im zabranjuje",
       "translation_en": "forbid them"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nJusiv (medžzum)",
       "lemma": "انتَهَى",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يَنتَهُوا۟",
-      "translation_bh": "",
+      "translation_bh": "se okane",
       "translation_en": "they desist"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـَوْنَ = nastavak za 3. lice množine muškog roda („oni“) kod glagola sa slabim zadnjim slovom\nImperfekt (sadašnje / buduće vrijeme)\n5:79: uz لَا: „nisu jedni druge odvraćali“.",
       "lemma": "يَتَناهَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَتَنَاهَوْنَ",
-      "translation_bh": "",
+      "translation_bh": "jedni druge odvraćaju",
       "translation_en": "forbidding each other"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ\n5:91: „pa hoćete li se okaniti?“",
       "lemma": "مُنتَهي",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُّنتَهُونَ",
-      "translation_bh": "",
+      "translation_bh": "oni koji će se okaniti",
       "translation_en": "(be) the ones who abstain"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـَوْنَ = nastavak za 3. lice množine muškog roda („oni“) kod glagola sa slabim zadnjim slovom\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "نَهَى",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "يَنْهَوْنَ",
-      "translation_bh": "",
+      "translation_bh": "odvraćaju",
       "translation_en": "forbid (others)"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُ = nastavak za 1. lice jednine („ja“), perfekt\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "نَهَى",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "نُهِيتُ",
-      "translation_bh": "",
+      "translation_bh": "meni je zabranjeno",
       "translation_en": "[I] am forbidden"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمَا = zamjenica 2. lica dvojine („vas dvoje“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "نَهَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَهَىٰكُمَا",
-      "translation_bh": "",
+      "translation_bh": "zabranio vam je (vama dvoma)",
       "translation_en": "forbid you both"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nـكُمَا = zamjenica 2. lica dvojine („vas dvoje“)\nJusiv (medžzum)\n7:22: uz أَلَمْ: „zar vam nisam zabranio“.",
       "lemma": "نَهَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَنْهَكُمَا",
-      "translation_bh": "",
+      "translation_bh": "vam dvoma zabranio",
       "translation_en": "I forbid you both"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "نَهَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيَنْهَىٰهُمْ",
-      "translation_bh": "",
+      "translation_bh": "i zabranjuje im",
       "translation_en": "and forbids them"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nJusiv (medžzum)",
       "lemma": "انتَهَى",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "تَنتَهُوا۟",
-      "translation_bh": "",
+      "translation_bh": "se okanite",
       "translation_en": "you desist"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "انتَهَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَنتَهُونَ",
-      "translation_bh": "",
+      "translation_bh": "prestanu",
       "translation_en": "cease"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "ناهي",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلنَّاهُونَ",
-      "translation_bh": "",
+      "translation_bh": "i oni koji odvraćaju",
       "translation_en": "and those who forbid"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nتَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nـنَا = zamjenica 1. lica množine („nas“, „naš“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "نَهَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَتَنْهَىٰنَآ",
-      "translation_bh": "",
+      "translation_bh": "zar nam zabranjuješ",
       "translation_en": "Do you forbid us"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "نَهَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَنْهَىٰكُمْ",
-      "translation_bh": "",
+      "translation_bh": "vam zabranjujem",
       "translation_en": "I forbid you"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nJusiv (medžzum)\n15:70: uz أَوَلَمْ: „zar ti nismo zabranili“.",
       "lemma": "نَهَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَنْهَكَ",
-      "translation_bh": "",
+      "translation_bh": "ti zabranili",
       "translation_en": "we forbid you"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "نَهَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيَنْهَىٰ",
-      "translation_bh": "",
+      "translation_bh": "i zabranjuje",
       "translation_en": "and forbids"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nJusiv (medžzum)\nUz لَمْ / لَئِنْ. Krajnje ى otpada u jusivu.",
       "lemma": "انتَهَى",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "تَنتَهِ",
-      "translation_bh": "",
+      "translation_bh": "se okaneš",
       "translation_en": "you desist"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\nأُو۟لِي ٱلنُّهَىٰ = „oni koji imaju razum“.",
       "lemma": "نُهَى",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلنُّهَىٰ",
-      "translation_bh": "",
+      "translation_bh": "razuma",
       "translation_en": "(of) intelligence"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـَوْا = nastavak za 3. lice množine muškog roda („oni“) kod glagola sa slabim zadnjim slovom\nPerfekt (prošlo vrijeme)",
       "lemma": "نَهَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَنَهَوْا۟",
-      "translation_bh": "",
+      "translation_bh": "i odvraćali",
       "translation_en": "and forbid"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)\n29:45: „namaz odvraća od razvrata“.",
       "lemma": "نَهَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَنْهَىٰ",
-      "translation_bh": "",
+      "translation_bh": "odvraća",
       "translation_en": "prevents"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)\nKrajnje ى otpada u imperativu.",
       "lemma": "نَهَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَٱنْهَ",
-      "translation_bh": "",
+      "translation_bh": "i odvraćaj!",
       "translation_en": "and forbid"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nJusiv (medžzum)\nKrajnje ى otpada u jusivu.",
       "lemma": "انتَهَى",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يَنتَهِ",
-      "translation_bh": "",
+      "translation_bh": "se okani",
       "translation_en": "cease"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\n53:14: سِدْرَةِ ٱلْمُنْتَهَىٰ (drvo na krajnjoj granici). 53:42: „kod Gospodara je konačni kraj“.",
       "lemma": "مُنتَهَى",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْمُنتَهَىٰ",
-      "translation_bh": "",
+      "translation_bh": "krajnje granice; konačni povratak",
       "translation_en": "(of) the utmost boundary"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "نَهَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَهَىٰكُمْ",
-      "translation_bh": "",
+      "translation_bh": "vam zabrani",
       "translation_en": "he forbids you"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "انتَهَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَٱنتَهُوا۟ ۚ",
-      "translation_bh": "",
+      "translation_bh": "pa se okanite!",
       "translation_en": "refrain"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "نَهَى",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يَنْهَىٰكُمُ",
-      "translation_bh": "",
+      "translation_bh": "vam zabranjuje",
       "translation_en": "(does) forbid you"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n79:40: „i dušu od prohtjeva sustegao“.",
       "lemma": "نَهَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَنَهَى",
-      "translation_bh": "",
+      "translation_bh": "i sustegao",
       "translation_en": "and restrained"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nNominativ\n79:44: znanje o Času pripada samo Gospodaru.",
       "lemma": "مُنتَهَى",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُنتَهَىٰهَآ",
-      "translation_bh": "",
+      "translation_bh": "krajnji rok njegov",
       "translation_en": "(is) its finality"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "نَهَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَنْهَىٰ",
-      "translation_bh": "",
+      "translation_bh": "zabranjuje; odvraća",
       "translation_en": "forbids"
     }
   ]

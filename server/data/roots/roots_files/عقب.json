@@ -1,344 +1,344 @@
 {
-  "description_bh": "",
+  "description_bh": "Osnovno značenje: ono što dolazi iza. Odatle: عَقِب („peta, potomstvo“), عَاقِبَة („kraj, ishod“) i عِقَاب („kazna“ koja slijedi iza djela).",
   "id": 136,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "Množina: أَعْقَاب.",
       "lemma": "عَقِب",
-      "translation_bh": ""
+      "translation_bh": "peta; potomstvo"
     },
     {
       "description_bh": "",
       "lemma": "عِقاب",
-      "translation_bh": ""
+      "translation_bh": "kazna"
     },
     {
       "description_bh": "",
       "lemma": "عاقِبَة",
-      "translation_bh": ""
+      "translation_bh": "konačni ishod; kraj"
     },
     {
-      "description_bh": "",
+      "description_bh": "IV glagolski oblik (أَفْعَلَ).",
       "lemma": "أَعْقَبَ",
-      "translation_bh": ""
+      "translation_bh": "ostaviti za posljedicu"
     },
     {
       "description_bh": "",
       "lemma": "مُعَقِّبَة",
-      "translation_bh": ""
+      "translation_bh": "oni koji se smjenjuju (meleci)"
     },
     {
       "description_bh": "",
       "lemma": "عُقْبَى",
-      "translation_bh": ""
+      "translation_bh": "(dobar) ishod"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip II oblika.",
       "lemma": "مُعَقِّب",
-      "translation_bh": ""
+      "translation_bh": "koji poništava (preinačuje)"
     },
     {
-      "description_bh": "",
+      "description_bh": "III glagolski oblik (فَاعَلَ).",
       "lemma": "عاقَبَ",
-      "translation_bh": ""
+      "translation_bh": "kazniti; uzvratiti"
     },
     {
       "description_bh": "",
       "lemma": "عُقْب",
-      "translation_bh": ""
+      "translation_bh": "ishod"
     },
     {
-      "description_bh": "",
+      "description_bh": "II glagolski oblik (فَعَّلَ).",
       "lemma": "يُعَقِّبْ",
-      "translation_bh": ""
+      "translation_bh": "okrenuti se (nazad)"
     },
     {
       "description_bh": "",
       "lemma": "عَقَبَة",
-      "translation_bh": ""
+      "translation_bh": "strmi put; uspon"
     }
   ],
   "root": "عقب",
-  "translation_bh": "",
+  "translation_bh": "peta; kraj (ishod); kazna",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "ـَيْنِ = nastavak za dvojinu (akuzativ / genitiv)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nنَ dvojine ispada zbog genitivne veze.",
       "lemma": "عَقِب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عَقِبَيْهِ ۚ",
-      "translation_bh": "",
+      "translation_bh": "pete svoje",
       "translation_en": "his heels"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "عِقاب",
       "occurrences": 15,
       "part_of_speech": "N",
       "text": "ٱلْعِقَابِ",
-      "translation_bh": "",
+      "translation_bh": "kazne (u kažnjavanju)",
       "translation_en": "(in) retribution"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ",
       "lemma": "عاقِبَة",
       "occurrences": 26,
       "part_of_speech": "N",
       "text": "عَـٰقِبَةُ",
-      "translation_bh": "",
+      "translation_bh": "kraj (ishod)",
       "translation_en": "(the) end"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nGenitiv",
       "lemma": "عَقِب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَعْقَـٰبِكُمْ ۚ",
-      "translation_bh": "",
+      "translation_bh": "pete svoje",
       "translation_en": "your heels"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَيْنِ = nastavak za dvojinu (akuzativ / genitiv)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nنَ dvojine ispada zbog genitivne veze.",
       "lemma": "عَقِب",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "عَقِبَيْهِ",
-      "translation_bh": "",
+      "translation_bh": "pete svoje",
       "translation_en": "his heels"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nGenitiv",
       "lemma": "عَقِب",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "أَعْقَـٰبِكُمْ",
-      "translation_bh": "",
+      "translation_bh": "pete svoje",
       "translation_en": "your heels"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = zamjenica 1. lica množine („nas“, „naš“)\nGenitiv",
       "lemma": "عَقِب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَعْقَابِنَا",
-      "translation_bh": "",
+      "translation_bh": "pete naše",
       "translation_en": "our heels"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nNominativ",
       "lemma": "عاقِبَة",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "وَٱلْعَـٰقِبَةُ",
-      "translation_bh": "",
+      "translation_bh": "a (lijep) kraj",
       "translation_en": "And the end"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "عِقاب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْعِقَابِ ۖ",
-      "translation_bh": "",
+      "translation_bh": "kazne (u kažnjavanju)",
       "translation_en": "(in) the retribution"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَعْقَبَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَأَعْقَبَهُمْ",
-      "translation_bh": "",
+      "translation_bh": "pa im je za posljedicu ostavio",
       "translation_en": "So He penalized them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "عاقِبَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْعَـٰقِبَةَ",
-      "translation_bh": "",
+      "translation_bh": "(lijep) kraj",
       "translation_en": "the end"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَات = nastavak za množinu ženskog roda\nNominativ, neodređeno (tanvin)",
       "lemma": "مُعَقِّبَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُعَقِّبَـٰتٌۭ",
-      "translation_bh": "",
+      "translation_bh": "meleci koji se smjenjuju",
       "translation_en": "(are) successive (Angels)"
     },
     {
-      "description_bh": "",
+      "description_bh": "Ne mijenja se po padežima.",
       "lemma": "عُقْبَى",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "عُقْبَى",
-      "translation_bh": "",
+      "translation_bh": "(lijep) ishod",
       "translation_en": "(is) the final attainment"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِ na kraju je skraćena zamjenica ـِى („Moja“).",
       "lemma": "عِقاب",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "عِقَابِ",
-      "translation_bh": "",
+      "translation_bh": "kazna Moja",
       "translation_en": "My penalty"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“",
       "lemma": "عُقْبَى",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَّعُقْبَى",
-      "translation_bh": "",
+      "translation_bh": "a ishod (kraj)",
       "translation_en": "and (the) end"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nAkuzativ",
       "lemma": "مُعَقِّب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُعَقِّبَ",
-      "translation_bh": "",
+      "translation_bh": "(nema) ko bi poništio",
       "translation_en": "adjuster"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)\nIza إِنْ: „ako uzvraćate“.",
       "lemma": "عاقَبَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "عَاقَبْتُمْ",
-      "translation_bh": "",
+      "translation_bh": "kažnjavate (uzvraćate)",
       "translation_en": "you retaliate"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "عاقَبَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَعَاقِبُوا۟",
-      "translation_bh": "",
+      "translation_bh": "onda uzvratite (kaznite)!",
       "translation_en": "then retaliate"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "عاقَبَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "عُوقِبْتُم",
-      "translation_bh": "",
+      "translation_bh": "vama nepravda učinjena (kažnjeni ste)",
       "translation_en": "you were afflicted"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "عُقْب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عُقْبًۭا",
-      "translation_bh": "",
+      "translation_bh": "u ishodu",
       "translation_en": "(for) the final end"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nIza مَنْ perfekt ima uvjetno značenje.",
       "lemma": "عاقَبَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "عَاقَبَ",
-      "translation_bh": "",
+      "translation_bh": "uzvrati (kazni)",
       "translation_en": "has retaliated"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasiv, perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "عاقَبَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "عُوقِبَ",
-      "translation_bh": "",
+      "translation_bh": "mu je učinjeno (kažnjen je)",
       "translation_en": "he was made to suffer"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nJusiv (medžzum)\nUz لَمْ: prošlo vrijeme.",
       "lemma": "يُعَقِّبْ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يُعَقِّبْ ۚ",
-      "translation_bh": "",
+      "translation_bh": "(nije) se okrenuo",
       "translation_en": "look back"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ",
       "lemma": "عاقِبَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عَـٰقِبَةَ",
-      "translation_bh": "",
+      "translation_bh": "kraj (ishod)",
       "translation_en": "(the) end"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "عِقاب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عِقَابٍ",
-      "translation_bh": "",
+      "translation_bh": "kazne",
       "translation_en": "(of) penalty"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "عَقِب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عَقِبِهِۦ",
-      "translation_bh": "",
+      "translation_bh": "potomstvu njegovom",
       "translation_en": "his descendents"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمَا = zamjenica 3. lica dvojine („njih dvoje“, „njihov“)\nAkuzativ\nAkuzativ kao predikat uz كَانَ.",
       "lemma": "عاقِبَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عَـٰقِبَتَهُمَآ",
-      "translation_bh": "",
+      "translation_bh": "kraj njih dvojice",
       "translation_en": "(the) end of both of them"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "عاقَبَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَعَاقَبْتُمْ",
-      "translation_bh": "",
+      "translation_bh": "pa na vas dođe red (dobijete plijen)",
       "translation_en": "then your turn comes"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "عَقَبَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْعَقَبَةَ",
-      "translation_bh": "",
+      "translation_bh": "strmi put",
       "translation_en": "the steep path"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "عَقَبَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْعَقَبَةُ",
-      "translation_bh": "",
+      "translation_bh": "strmi put",
       "translation_en": "the steep path (is)"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nAkuzativ",
       "lemma": "عُقْبَى",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "عُقْبَـٰهَا",
-      "translation_bh": "",
+      "translation_bh": "posljedica toga",
       "translation_en": "its consequences"
     }
   ]

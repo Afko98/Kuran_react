@@ -1,69 +1,69 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: عَقَلَ („shvatiti razumom, razumjeti“). U Kur'anu se javlja samo kao glagol.",
   "id": 203,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik.",
       "lemma": "عَقَلُ",
-      "translation_bh": ""
+      "translation_bh": "razumjeti; shvatiti razumom"
     }
   ],
   "root": "عقل",
-  "translation_bh": "",
+  "translation_bh": "razumjeti; razmišljati",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)\nČesto: أَفَلَا تَعْقِلُونَ = „zar ne razumijete?“",
       "lemma": "عَقَلُ",
       "occurrences": 24,
       "part_of_speech": "V",
       "text": "تَعْقِلُونَ",
-      "translation_bh": "",
+      "translation_bh": "razumijete",
       "translation_en": "you use reason"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُو = nastavak za 3. lice množine muškog roda („oni“); alif se izostavlja ispred zamjenice\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "عَقَلُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "عَقَلُوهُ",
-      "translation_bh": "",
+      "translation_bh": "shvatili su ga",
       "translation_en": "they understood it"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَقَلُ",
       "occurrences": 21,
       "part_of_speech": "V",
       "text": "يَعْقِلُونَ",
-      "translation_bh": "",
+      "translation_bh": "razumiju",
       "translation_en": "who use their intellect"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "عَقَلُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَعْقِلُونَ ۚ",
-      "translation_bh": "",
+      "translation_bh": "razumiju",
       "translation_en": "understand"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)\n29:43: samo učeni shvataju te primjere. Glagol je u jednini jer stoji ispred subjekta.",
       "lemma": "عَقَلُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَعْقِلُهَآ",
-      "translation_bh": "",
+      "translation_bh": "shvataju ih",
       "translation_en": "will understand them"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)\n67:10: uz لَوْ كُنَّا: „da smo razmišljali“.",
       "lemma": "عَقَلُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَعْقِلُ",
-      "translation_bh": "",
+      "translation_bh": "razmišljali",
       "translation_en": "reasoned"
     }
   ]

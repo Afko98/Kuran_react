@@ -1,386 +1,386 @@
 {
-  "description_bh": "",
+  "description_bh": "Osnovno značenje: prednja strana, lice. Odatle: وِجْهَة („smjer“) i وَجَّهَ („okrenuti, usmjeriti“).",
   "id": 138,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "Množina: وُجُوه. وَجْهُ ٱللَّهِ = „Allahovo lice (zadovoljstvo)“.",
       "lemma": "وَجْه",
-      "translation_bh": ""
+      "translation_bh": "lice; strana"
     },
     {
       "description_bh": "",
       "lemma": "وِجْهَة",
-      "translation_bh": ""
+      "translation_bh": "smjer (kojem se okreće)"
     },
     {
       "description_bh": "",
       "lemma": "وَجِيه",
-      "translation_bh": ""
+      "translation_bh": "ugledan"
     },
     {
-      "description_bh": "",
+      "description_bh": "II glagolski oblik (فَعَّلَ).",
       "lemma": "وَجَّهْ",
-      "translation_bh": ""
+      "translation_bh": "okrenuti; uputiti"
     },
     {
-      "description_bh": "",
+      "description_bh": "V glagolski oblik (تَفَعَّلَ).",
       "lemma": "تَوَجَّهَ",
-      "translation_bh": ""
+      "translation_bh": "uputiti se (prema)"
     }
   ],
   "root": "وجه",
-  "translation_bh": "",
+  "translation_bh": "lice; smjer",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nAkuzativ",
       "lemma": "وَجْه",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَجْهَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "lice svoje",
       "translation_en": "his face"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ",
       "lemma": "وَجْه",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "وَجْهُ",
-      "translation_bh": "",
+      "translation_bh": "lice",
       "translation_en": "(is the) face"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nGenitiv",
       "lemma": "وَجْه",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَجْهِكَ",
-      "translation_bh": "",
+      "translation_bh": "lica tvoga",
       "translation_en": "(of) your face"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nAkuzativ",
       "lemma": "وَجْه",
       "occurrences": 6,
       "part_of_speech": "N",
       "text": "وَجْهَكَ",
-      "translation_bh": "",
+      "translation_bh": "lice svoje",
       "translation_en": "your face"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nAkuzativ",
       "lemma": "وَجْه",
       "occurrences": 6,
       "part_of_speech": "N",
       "text": "وُجُوهَكُمْ",
-      "translation_bh": "",
+      "translation_bh": "lica svoja",
       "translation_en": "your faces"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "وِجْهَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وِجْهَةٌ",
-      "translation_bh": "",
+      "translation_bh": "smjer",
       "translation_en": "(is) a direction "
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv",
       "lemma": "وَجْه",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "وَجْهِ",
-      "translation_bh": "",
+      "translation_bh": "lice; lica",
       "translation_en": "(the) face"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِى = zamjenica 1. lica jednine („moj“)",
       "lemma": "وَجْه",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَجْهِىَ",
-      "translation_bh": "",
+      "translation_bh": "lice svoje (sebe)",
       "translation_en": "myself"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "وَجِيه",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَجِيهًۭا",
-      "translation_bh": "",
+      "translation_bh": "ugledan",
       "translation_en": "honored"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ\n3:72: وَجْهَ ٱلنَّهَارِ = „na početku dana“.",
       "lemma": "وَجْه",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "وَجْهَ",
-      "translation_bh": "",
+      "translation_bh": "lice; početak",
       "translation_en": "(at the) beginning"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "وَجْه",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "وُجُوهٌۭ",
-      "translation_bh": "",
+      "translation_bh": "(neka) lica",
       "translation_en": "(some) faces"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "وَجْه",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وُجُوهٌۭ ۚ",
-      "translation_bh": "",
+      "translation_bh": "(neka) lica",
       "translation_en": "(some) faces"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nNominativ",
       "lemma": "وَجْه",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "وُجُوهُهُمْ",
-      "translation_bh": "",
+      "translation_bh": "lica njihova",
       "translation_en": "[their] faces "
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nGenitiv\nبِ uz ٱمْسَحُوا („potarite“).",
       "lemma": "وَجْه",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بِوُجُوهِكُمْ",
-      "translation_bh": "",
+      "translation_bh": "lica svoja",
       "translation_en": "your faces"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "وَجْه",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وُجُوهًۭا",
-      "translation_bh": "",
+      "translation_bh": "lica",
       "translation_en": "faces"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nGenitiv\n5:108: „onako kako jeste“.",
       "lemma": "وَجْه",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَجْهِهَآ",
-      "translation_bh": "",
+      "translation_bh": "pravom licu (obliku)",
       "translation_en": "its (true) form"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nAkuzativ",
       "lemma": "وَجْه",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَجْهَهُۥ ۖ",
-      "translation_bh": "",
+      "translation_bh": "lice svoje",
       "translation_en": "His Countenance"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُ = nastavak za 1. lice jednine („ja“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "وَجَّهْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَجَّهْتُ",
-      "translation_bh": "",
+      "translation_bh": "okrenuo sam",
       "translation_en": "[I] have turned"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nAkuzativ",
       "lemma": "وَجْه",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "وُجُوهَهُمْ",
-      "translation_bh": "",
+      "translation_bh": "lica njihova",
       "translation_en": "their faces"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "وَجْه",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَجْهِهِۦ",
-      "translation_bh": "",
+      "translation_bh": "lica njegovog",
       "translation_en": "his face"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nAkuzativ",
       "lemma": "وَجْه",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وُجُوهَهُمُ",
-      "translation_bh": "",
+      "translation_bh": "lica njihova",
       "translation_en": "their faces"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nNominativ",
       "lemma": "وَجْه",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَجْهُهُۥ",
-      "translation_bh": "",
+      "translation_bh": "lice njegovo",
       "translation_en": "his face"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nJusiv (medžzum)",
       "lemma": "وَجَّهْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُوَجِّههُّ",
-      "translation_bh": "",
+      "translation_bh": "pošalje ga (uputi)",
       "translation_en": "he directs him"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "وَجْه",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "وُجُوهِهِمْ",
-      "translation_bh": "",
+      "translation_bh": "lica svojih",
       "translation_en": "their faces "
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "وَجْه",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْوُجُوهَ ۚ",
-      "translation_bh": "",
+      "translation_bh": "lica",
       "translation_en": "the faces"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "وَجْه",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْوُجُوهُ",
-      "translation_bh": "",
+      "translation_bh": "lica",
       "translation_en": "the faces"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "وَجْه",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وُجُوهِهِمُ",
-      "translation_bh": "",
+      "translation_bh": "licima svojim",
       "translation_en": "their faces"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv",
       "lemma": "وَجْه",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وُجُوهِ",
-      "translation_bh": "",
+      "translation_bh": "lica",
       "translation_en": "(the) faces"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "تَوَجَّهَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَوَجَّهَ",
-      "translation_bh": "",
+      "translation_bh": "uputi se (krenu)",
       "translation_en": "he turned his face"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nAkuzativ",
       "lemma": "وَجْه",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَجْهَهُۥ ۚ",
-      "translation_bh": "",
+      "translation_bh": "lice svoje",
       "translation_en": "His Face"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nAkuzativ",
       "lemma": "وَجْه",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَجْهَهُۥٓ",
-      "translation_bh": "",
+      "translation_bh": "lice svoje",
       "translation_en": "his face"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "وَجْه",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِوَجْهِهِۦ",
-      "translation_bh": "",
+      "translation_bh": "licem svojim",
       "translation_en": "with his face"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nNominativ",
       "lemma": "وَجْه",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وُجُوهُهُم",
-      "translation_bh": "",
+      "translation_bh": "lica njihova",
       "translation_en": "their faces"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "وَجْه",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وُجُوهِهِم",
-      "translation_bh": "",
+      "translation_bh": "lica svojih",
       "translation_en": "their faces"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nAkuzativ",
       "lemma": "وَجْه",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَجْهَهَا",
-      "translation_bh": "",
+      "translation_bh": "lice svoje",
       "translation_en": "her face"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "وَجْه",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَجْهِهِۦٓ",
-      "translation_bh": "",
+      "translation_bh": "lica njegovog",
       "translation_en": "his face"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ",
       "lemma": "وَجْه",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وُجُوهُ",
-      "translation_bh": "",
+      "translation_bh": "lica",
       "translation_en": "(the) faces"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nNominativ, neodređeno (tanvin)",
       "lemma": "وَجْه",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَوُجُوهٌۭ",
-      "translation_bh": "",
+      "translation_bh": "a (neka) lica",
       "translation_en": "And faces"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nGenitiv",
       "lemma": "وَجْه",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لِوَجْهِ",
-      "translation_bh": "",
+      "translation_bh": "radi (Allahovog) lica",
       "translation_en": "for (the) Countenance"
     }
   ]

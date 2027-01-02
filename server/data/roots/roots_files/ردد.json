@@ -1,455 +1,455 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: رَدَّ („vratiti, odbiti“), ٱرْتَدَّ („vratiti se; odmetnuti se“) i تَرَدَّدَ („kolebati se“).",
   "id": 185,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik.",
       "lemma": "رَدَّ",
-      "translation_bh": ""
+      "translation_bh": "vratiti; odbiti"
     },
     {
-      "description_bh": "",
+      "description_bh": "VIII glagolski oblik (ٱفْتَعَلَ).",
       "lemma": "ارْتَدَّ",
-      "translation_bh": ""
+      "translation_bh": "vratiti se; odmetnuti se"
     },
     {
       "description_bh": "",
       "lemma": "رَدّ",
-      "translation_bh": ""
+      "translation_bh": "vraćanje; odbijanje"
     },
     {
-      "description_bh": "",
+      "description_bh": "V glagolski oblik (تَفَعَّلَ).",
       "lemma": "يَتَرَدَّدُ",
-      "translation_bh": ""
+      "translation_bh": "kolebati se"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip.",
       "lemma": "رادّ",
-      "translation_bh": ""
+      "translation_bh": "koji vraća; koji odvraća"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasivni particip.",
       "lemma": "مَرْدُود",
-      "translation_bh": ""
+      "translation_bh": "vraćen; odbijen"
     },
     {
       "description_bh": "",
       "lemma": "مَرَدّ",
-      "translation_bh": ""
+      "translation_bh": "povratak; odvraćanje"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip u množini.",
       "lemma": "رادِّي",
-      "translation_bh": ""
+      "translation_bh": "koji vraćaju"
     }
   ],
   "root": "ردد",
-  "translation_bh": "",
+  "translation_bh": "vratiti; odbiti",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "رَدَّ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يُرَدُّونَ",
-      "translation_bh": "",
+      "translation_bh": "bit će vraćeni",
       "translation_en": "they will be sent back"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nImperfekt (sadašnje / buduće vrijeme)\n2:109: uz لَوْ.",
       "lemma": "رَدَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَرُدُّونَكُم",
-      "translation_bh": "",
+      "translation_bh": "vratili bi vas",
       "translation_en": "they could turn you back"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُو = nastavak za 3. lice množine muškog roda („oni“); alif se izostavlja ispred zamjenice\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nKonjunktiv (mensub)",
       "lemma": "رَدَّ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يَرُدُّوكُمْ",
-      "translation_bh": "",
+      "translation_bh": "da vas odvrate",
       "translation_en": "they turn you away"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nJusiv (medžzum)\nU jusivu se udvojeno د razdvaja (يَرْتَدِدْ).",
       "lemma": "ارْتَدَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَرْتَدِدْ",
-      "translation_bh": "",
+      "translation_bh": "se odmetne",
       "translation_en": "turns away"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُنَّ = zamjenica 3. lica množine ženskog roda („njih“, „njihov“)\nGenitiv\n2:228: muževi imaju pravo da ih vrate.",
       "lemma": "رَدّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِرَدِّهِنَّ",
-      "translation_bh": "",
+      "translation_bh": "da ih vrate",
       "translation_en": "to take them back"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُو = nastavak za 3. lice množine muškog roda („oni“); alif se izostavlja ispred zamjenice\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nJusiv (medžzum)",
       "lemma": "رَدَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَرُدُّوكُم",
-      "translation_bh": "",
+      "translation_bh": "vratit će vas",
       "translation_en": "they will turn you back"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nKonjunktiv (mensub)",
       "lemma": "رَدَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَنَرُدَّهَا",
-      "translation_bh": "",
+      "translation_bh": "pa da ih okrenemo",
       "translation_en": "and turn them"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperativ (zapovijed)\n4:59: spor uputite Allahu i Poslaniku.",
       "lemma": "رَدَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَرُدُّوهُ",
-      "translation_bh": "",
+      "translation_bh": "pa ga vratite (uputite)!",
       "translation_en": "refer it"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُو = nastavak za 3. lice množine muškog roda („oni“); alif se izostavlja ispred zamjenice\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)\n4:83: „da su to iznijeli Poslaniku“.",
       "lemma": "رَدَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "رَدُّوهُ",
-      "translation_bh": "",
+      "translation_bh": "ga uputili",
       "translation_en": "they (had) referred it"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nImperativ (zapovijed)\n4:86: pozdrav uzvratite. 38:33: „vratite mi ih“ (konje).",
       "lemma": "رَدَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "رُدُّوهَآ ۗ",
-      "translation_bh": "",
+      "translation_bh": "vratite ih; uzvratite ga",
       "translation_en": "return it"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "رَدَّ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "رُدُّوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "bivaju vraćeni",
       "translation_en": "they are returned"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nJusiv (medžzum)\n5:21: uz لَا: „ne uzmičite“.",
       "lemma": "ارْتَدَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَرْتَدُّوا۟",
-      "translation_bh": "",
+      "translation_bh": "uzmičite (vraćajte se)",
       "translation_en": "turn"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nJusiv (medžzum)",
       "lemma": "ارْتَدَّ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يَرْتَدَّ",
-      "translation_bh": "",
+      "translation_bh": "se odmetne",
       "translation_en": "turns back"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nPasiv, konjunktiv (mensub)",
       "lemma": "رَدَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُرَدَّ",
-      "translation_bh": "",
+      "translation_bh": "da budu odbijene",
       "translation_en": "will be refuted"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "رَدَّ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "نُرَدُّ",
-      "translation_bh": "",
+      "translation_bh": "budemo vraćeni",
       "translation_en": "were sent back"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "رَدَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "رُدُّوا۟",
-      "translation_bh": "",
+      "translation_bh": "bivaju vraćeni",
       "translation_en": "they were sent back"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "رَدَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَنُرَدُّ",
-      "translation_bh": "",
+      "translation_bh": "i da budemo vraćeni",
       "translation_en": "and we turn back"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nPasiv, imperfekt (sadašnje / buduće vrijeme)\nUz لَا: „neće se odvratiti“.",
       "lemma": "رَدَّ",
       "occurrences": 6,
       "part_of_speech": "V",
       "text": "يُرَدُّ",
-      "translation_bh": "",
+      "translation_bh": "bit će odvraćen",
       "translation_en": "will be turned back"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يَتَرَدَّدُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَتَرَدَّدُونَ",
-      "translation_bh": "",
+      "translation_bh": "kolebaju se",
       "translation_en": "they waver"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "رَدَّ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "تُرَدُّونَ",
-      "translation_bh": "",
+      "translation_bh": "bit ćete vraćeni",
       "translation_en": "you will be brought back"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nسَ = čestica budućeg vremena („će“)\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "رَدَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَسَتُرَدُّونَ",
-      "translation_bh": "",
+      "translation_bh": "i bit ćete vraćeni",
       "translation_en": "And you will be brought back"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPasiv, perfekt (prošlo vrijeme)\nPerfekt za siguran budući događaj.",
       "lemma": "رَدَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَرُدُّوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "i bit će vraćeni",
       "translation_en": "and they will be returned"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ\n10:107: „niko ne može odvratiti blagodat Njegovu“.",
       "lemma": "رادّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "رَآدَّ",
-      "translation_bh": "",
+      "translation_bh": "koji bi odvratio",
       "translation_en": "repeller"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\n11:76: غَيْرُ مَرْدُودٍ = „neodvratna“.",
       "lemma": "مَرْدُود",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَرْدُودٍۢ",
-      "translation_bh": "",
+      "translation_bh": "odvraćen (odvratiti)",
       "translation_en": "(be) repelled"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "رَدَّ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "رُدَّتْ",
-      "translation_bh": "",
+      "translation_bh": "vraćeno",
       "translation_en": "returned"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n12:96: „i progledao je“.",
       "lemma": "ارْتَدَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَٱرْتَدَّ",
-      "translation_bh": "",
+      "translation_bh": "pa se vrati (vid)",
       "translation_en": "then returned (his) sight"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ",
       "lemma": "مَرَدّ",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "مَرَدَّ",
-      "translation_bh": "",
+      "translation_bh": "(nema) odvraćanja",
       "translation_en": "turning away"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)\n14:9: ruke na usta svoja.",
       "lemma": "رَدَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَرَدُّوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "pa su stavili (vratili)",
       "translation_en": "but they returned"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)\n14:43: „pogled im se neće vraćati“ (neće treptati).",
       "lemma": "ارْتَدَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَرْتَدُّ",
-      "translation_bh": "",
+      "translation_bh": "vraća se",
       "translation_en": "returning"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـِى = množina ـِينَ kojoj je ن otpao u genitivnoj vezi.\nبِ pojačava negaciju.",
       "lemma": "رادِّي",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِرَآدِّى",
-      "translation_bh": "",
+      "translation_bh": "da prepuste (vrate)",
       "translation_en": "would hand over"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "رَدَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "رَدَدْنَا",
-      "translation_bh": "",
+      "translation_bh": "vratili smo",
       "translation_en": "We gave back"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُ = nastavak za 1. lice jednine („ja“), perfekt\nPasiv, perfekt (prošlo vrijeme)\nUz إِنْ. د je stopljeno sa ت.",
       "lemma": "رَدَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "رُّدِدتُّ",
-      "translation_bh": "",
+      "translation_bh": "budem vraćen",
       "translation_en": "I am brought back"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـَا = nastavak za 3. lice dvojine muškog roda („njih dvojica“)\nPerfekt (prošlo vrijeme)",
       "lemma": "ارْتَدَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَٱرْتَدَّا",
-      "translation_bh": "",
+      "translation_bh": "pa se njih dvojica vratiše",
       "translation_en": "So they returned"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "مَرَدّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَّرَدًّا",
-      "translation_bh": "",
+      "translation_bh": "ishodu (povratku)",
       "translation_en": "(for) return"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nAkuzativ",
       "lemma": "رَدّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "رَدَّهَا",
-      "translation_bh": "",
+      "translation_bh": "je odbiti",
       "translation_en": "to repel it"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُو = nastavak za množinu muškog roda u nominativu (نَ otpada u genitivnoj vezi)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nNominativ\n28:7: نَ otpada u genitivnoj vezi.",
       "lemma": "رادّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "رَآدُّوهُ",
-      "translation_bh": "",
+      "translation_bh": "(mi) ćemo ga vratiti",
       "translation_en": "(will) restore him"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "رَدَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَرَدَدْنَـٰهُ",
-      "translation_bh": "",
+      "translation_bh": "pa smo ga vratili",
       "translation_en": "So We restored him"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nNominativ",
       "lemma": "رادّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لَرَآدُّكَ",
-      "translation_bh": "",
+      "translation_bh": "sigurno će te vratiti",
       "translation_en": "(will) surely take you back"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "رَدَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَرَدَّ",
-      "translation_bh": "",
+      "translation_bh": "i vratio je (odbio)",
       "translation_en": "And Allah turned back"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nImperativ (zapovijed)\n4:86: pozdrav uzvratite. 38:33: „vratite mi ih“ (konje).",
       "lemma": "رَدَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "رُدُّوهَا",
-      "translation_bh": "",
+      "translation_bh": "vratite ih; uzvratite ga",
       "translation_en": "Return them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = zamjenica 1. lica množine („nas“, „naš“)\nAkuzativ",
       "lemma": "مَرَدّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَرَدَّنَآ",
-      "translation_bh": "",
+      "translation_bh": "povratak naš",
       "translation_en": "our return"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "مَرَدّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَرَدٍّۢ",
-      "translation_bh": "",
+      "translation_bh": "povratka",
       "translation_en": "return"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "ارْتَدَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱرْتَدُّوا۟",
-      "translation_bh": "",
+      "translation_bh": "okrenuli se (odmetnuli)",
       "translation_en": "return"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "مَرْدُود",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لَمَرْدُودُونَ",
-      "translation_bh": "",
+      "translation_bh": "doista ćemo biti vraćeni",
       "translation_en": "indeed be returned"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "رَدَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "رَدَدْنَـٰهُ",
-      "translation_bh": "",
+      "translation_bh": "vratili smo ga",
       "translation_en": "We returned him"
     }
   ]

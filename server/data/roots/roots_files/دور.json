@@ -1,292 +1,292 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: دَار („dom, kuća, prebivalište“, množina دِيَار), دَائِرَة („nedaća, preokret“) i دَارَ („kružiti“).",
   "id": 193,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "Množina: دِيَار. ٱلدَّارُ ٱلْآخِرَةُ = „budući svijet“.",
       "lemma": "دار",
-      "translation_bh": ""
+      "translation_bh": "dom; prebivalište"
     },
     {
-      "description_bh": "",
+      "description_bh": "IV glagolski oblik (أَفْعَلَ).",
       "lemma": "تُدِيرُ",
-      "translation_bh": ""
+      "translation_bh": "obavljati (među sobom)"
     },
     {
       "description_bh": "",
       "lemma": "دائِرَة",
-      "translation_bh": ""
+      "translation_bh": "nedaća; preokret"
     },
     {
-      "description_bh": "",
+      "description_bh": "Množina od دَائِرَة.",
       "lemma": "دَوائِر",
-      "translation_bh": ""
+      "translation_bh": "nedaće"
     },
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik.",
       "lemma": "تَدُورُ",
-      "translation_bh": ""
+      "translation_bh": "kružiti; kolutati"
     },
     {
       "description_bh": "",
       "lemma": "دَيّار",
-      "translation_bh": ""
+      "translation_bh": "stanovnik"
     }
   ],
   "root": "دور",
-  "translation_bh": "",
+  "translation_bh": "dom; kružiti",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nGenitiv",
       "lemma": "دار",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "دِيَـٰرِكُمْ",
-      "translation_bh": "",
+      "translation_bh": "domova vaših",
       "translation_en": "your homes"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "دار",
       "occurrences": 7,
       "part_of_speech": "N",
       "text": "دِيَـٰرِهِمْ",
-      "translation_bh": "",
+      "translation_bh": "domova njihovih",
       "translation_en": "their homes"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "دار",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلدَّارُ",
-      "translation_bh": "",
+      "translation_bh": "dom",
       "translation_en": "the home"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = zamjenica 1. lica množine („nas“, „naš“)\nGenitiv",
       "lemma": "دار",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "دِيَـٰرِنَا",
-      "translation_bh": "",
+      "translation_bh": "domova naših",
       "translation_en": "our homes"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)\n2:282: trgovina iz ruke u ruku.",
       "lemma": "تُدِيرُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُدِيرُونَهَا",
-      "translation_bh": "",
+      "translation_bh": "koju obavljate (među sobom)",
       "translation_en": "you carry out"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nGenitiv",
       "lemma": "دار",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "دِيَـٰرِكُم",
-      "translation_bh": "",
+      "translation_bh": "domova vaših",
       "translation_en": "your homes"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\n5:52: „bojimo se da nas nesreća ne zadesi“.",
       "lemma": "دائِرَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "دَآئِرَ ةٌۭ ۚ",
-      "translation_bh": "",
+      "translation_bh": "nedaća (preokret)",
       "translation_en": "a misfortune"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nلَ = čestica potvrde („zaista“, „sigurno“)\nٱلْ = određeni član\nNominativ",
       "lemma": "دار",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَلَلدَّارُ",
-      "translation_bh": "",
+      "translation_bh": "a zaista je dom",
       "translation_en": "but the home"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ\n6:127: دَارُ ٱلسَّلَامِ = „Kuća mira“ (Džennet).",
       "lemma": "دار",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "دَارُ",
-      "translation_bh": "",
+      "translation_bh": "dom",
       "translation_en": "(will be) home"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\nعَاقِبَةُ ٱلدَّارِ = „konačni (lijepi) ishod“.",
       "lemma": "دار",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلدَّارِ ۗ",
-      "translation_bh": "",
+      "translation_bh": "doma (ishoda)",
       "translation_en": "(a good) home"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "دار",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "دَارِهِمْ",
-      "translation_bh": "",
+      "translation_bh": "domu njihovom",
       "translation_en": "their homes"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ",
       "lemma": "دار",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "دَارَ",
-      "translation_bh": "",
+      "translation_bh": "dom (boravište)",
       "translation_en": "(the) home"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nNominativ",
       "lemma": "دار",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلدَّارُ",
-      "translation_bh": "",
+      "translation_bh": "a dom",
       "translation_en": "And the home"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "دار",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "دِيَـٰرِهِم",
-      "translation_bh": "",
+      "translation_bh": "domova njihovih",
       "translation_en": "their homes"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ\n9:98: priželjkuju da vas nesreće snađu.",
       "lemma": "دَوائِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلدَّوَآئِرَ ۚ",
-      "translation_bh": "",
+      "translation_bh": "nedaće",
       "translation_en": "the turns (of misfortune)"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ\nدَائِرَةُ ٱلسَّوْءِ = „zlo kolo“ (nesreća).",
       "lemma": "دائِرَة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "دَآئِرَةُ",
-      "translation_bh": "",
+      "translation_bh": "kolo (zle sreće)",
       "translation_en": "(will be) the turn"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv",
       "lemma": "دار",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "دَارِ",
-      "translation_bh": "",
+      "translation_bh": "doma",
       "translation_en": "(the) Home"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nGenitiv",
       "lemma": "دار",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "دَارِكُمْ",
-      "translation_bh": "",
+      "translation_bh": "domu vašem",
       "translation_en": "your home(s)"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nلَ = čestica potvrde („zaista“, „sigurno“)\nNominativ",
       "lemma": "دار",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَلَدَارُ",
-      "translation_bh": "",
+      "translation_bh": "a doista je dom",
       "translation_en": "And surely the home"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\nعَاقِبَةُ ٱلدَّارِ = „konačni (lijepi) ishod“.",
       "lemma": "دار",
       "occurrences": 6,
       "part_of_speech": "N",
       "text": "ٱلدَّارِ",
-      "translation_bh": "",
+      "translation_bh": "doma (ishoda)",
       "translation_en": "(of) the Home "
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\n17:5: „među kućama“.",
       "lemma": "دار",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلدِّيَارِ ۚ",
-      "translation_bh": "",
+      "translation_bh": "kuća",
       "translation_en": "(of) the homes"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\nعَاقِبَةُ ٱلدَّارِ = „konačni (lijepi) ishod“.",
       "lemma": "دار",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلدَّارِ ۖ",
-      "translation_bh": "",
+      "translation_bh": "doma (ishoda)",
       "translation_en": "the good end in the Hereafter"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "دار",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "ٱلدَّارَ",
-      "translation_bh": "",
+      "translation_bh": "dom",
       "translation_en": "the home"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nبِ = prijedlog „s“, „u“, „pomoću“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv\n28:81: zemlja je progutala Karuna i dvor njegov.",
       "lemma": "دار",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَبِدَارِهِ",
-      "translation_bh": "",
+      "translation_bh": "i s domom njegovim",
       "translation_en": "and his home"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)\n33:19: oči im kolutaju od straha.",
       "lemma": "تَدُورُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَدُورُ",
-      "translation_bh": "",
+      "translation_bh": "kolutaju",
       "translation_en": "revolving"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nAkuzativ",
       "lemma": "دار",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَدِيَـٰرَهُمْ",
-      "translation_bh": "",
+      "translation_bh": "i domove njihove",
       "translation_en": "and their houses"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nAkuzativ",
       "lemma": "دار",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلدَّارَ",
-      "translation_bh": "",
+      "translation_bh": "i dom",
       "translation_en": "and the Home"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n71:26: „ne ostavi nijednog nevjernika na Zemlji“.",
       "lemma": "دَيّار",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "دَيَّارًا",
-      "translation_bh": "",
+      "translation_bh": "(nijednog) stanovnika",
       "translation_en": "(as) an inhabitant"
     }
   ]

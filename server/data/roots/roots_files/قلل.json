@@ -1,229 +1,229 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: قَلَّ („biti malo“), قَلِيل („malo“) i أَقَلُّ („manje“).",
   "id": 142,
   "lemmas": [
     {
       "description_bh": "",
       "lemma": "قَلِيل",
-      "translation_bh": ""
+      "translation_bh": "malo; malobrojan"
     },
     {
-      "description_bh": "",
+      "description_bh": "Ženski rod od قَلِيل.",
       "lemma": "قَلِيلَة",
-      "translation_bh": ""
+      "translation_bh": "malobrojna"
     },
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik.",
       "lemma": "قَلَّ",
-      "translation_bh": ""
+      "translation_bh": "biti malo"
     },
     {
-      "description_bh": "",
+      "description_bh": "IV glagolski oblik (أَفْعَلَ).",
       "lemma": "أَقَلَّتْ",
-      "translation_bh": ""
+      "translation_bh": "ponijeti; podići"
     },
     {
-      "description_bh": "",
+      "description_bh": "II glagolski oblik (فَعَّلَ).",
       "lemma": "يُقَلِّلُ",
-      "translation_bh": ""
+      "translation_bh": "učiniti da izgleda malo"
     },
     {
-      "description_bh": "",
+      "description_bh": "Oblik za poređenje (komparativ).",
       "lemma": "أَقَلّ",
-      "translation_bh": ""
+      "translation_bh": "manje; manji"
     }
   ],
   "root": "قلل",
-  "translation_bh": "",
+  "translation_bh": "malo; malobrojan",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "قَلِيل",
       "occurrences": 38,
       "part_of_speech": "N",
       "text": "قَلِيلًۭا",
-      "translation_bh": "",
+      "translation_bh": "malo",
       "translation_en": "small"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "قَلِيل",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "قَلِيلًۭا ۖ",
-      "translation_bh": "",
+      "translation_bh": "malo",
       "translation_en": "little"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nAkuzativ, neodređeno (tanvin)",
       "lemma": "قَلِيل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "فَقَلِيلًۭا",
-      "translation_bh": "",
+      "translation_bh": "pa malo",
       "translation_en": "so little"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "قَلِيل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَلِيلًا ۙ",
-      "translation_bh": "",
+      "translation_bh": "malo",
       "translation_en": "little"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\n2:249: „male skupine“.",
       "lemma": "قَلِيلَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَلِيلَةٍ",
-      "translation_bh": "",
+      "translation_bh": "malobrojne (male)",
       "translation_en": "small"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "قَلِيل",
       "occurrences": 6,
       "part_of_speech": "N",
       "text": "قَلِيلًا",
-      "translation_bh": "",
+      "translation_bh": "malo",
       "translation_en": "little"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "قَلِيل",
       "occurrences": 6,
       "part_of_speech": "N",
       "text": "قَلِيلٌۭ",
-      "translation_bh": "",
+      "translation_bh": "malo; neznatan",
       "translation_en": "little"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "قَلِيل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَلِيلًا ۗ",
-      "translation_bh": "",
+      "translation_bh": "malo",
       "translation_en": "little"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n4:7: „bilo toga malo ili mnogo“.",
       "lemma": "قَلَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "قَلَّ",
-      "translation_bh": "",
+      "translation_bh": "bude malo",
       "translation_en": "(is) little"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "قَلِيل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَلِيلًۭا ۚ",
-      "translation_bh": "",
+      "translation_bh": "malo",
       "translation_en": "little"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nPerfekt (prošlo vrijeme)\nGlagol u ženskom rodu jer se odnosi na vjetrove.",
       "lemma": "أَقَلَّتْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَقَلَّتْ",
-      "translation_bh": "",
+      "translation_bh": "ponesu (podignu)",
       "translation_en": "they have carried"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يُقَلِّلُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيُقَلِّلُكُمْ",
-      "translation_bh": "",
+      "translation_bh": "i umanjivao vas je (u očima)",
       "translation_en": "and He made you (appear) as few"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "قَلِيل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَلِيلٌ",
-      "translation_bh": "",
+      "translation_bh": "malo; neznatan",
       "translation_en": "a little"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "قَلِيل",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "قَلِيلًا ۚ",
-      "translation_bh": "",
+      "translation_bh": "malo",
       "translation_en": "little"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "قَلِيل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَلِيلٌۭ ۗ",
-      "translation_bh": "",
+      "translation_bh": "malo; neznatan",
       "translation_en": "a few"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ\n18:39: „imam manje blaga i djece od tebe“.",
       "lemma": "أَقَلّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَقَلَّ",
-      "translation_bh": "",
+      "translation_bh": "manji (od)",
       "translation_en": "lesser"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\n23:40: عَمَّا قَلِيلٍ = „uskoro“.",
       "lemma": "قَلِيل",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "قَلِيلٍۢ",
-      "translation_bh": "",
+      "translation_bh": "ubrzo (za malo)",
       "translation_en": "After a little while"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "قَلِيل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَلِيلُونَ",
-      "translation_bh": "",
+      "translation_bh": "malobrojni",
       "translation_en": "small"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nNominativ, neodređeno (tanvin)",
       "lemma": "قَلِيل",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "وَقَلِيلٌۭ",
-      "translation_bh": "",
+      "translation_bh": "a malo ih je",
       "translation_en": "But few"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "قَلِيل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَلِيلًا ۖ",
-      "translation_bh": "",
+      "translation_bh": "malo",
       "translation_en": "(for) a little"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nNominativ",
       "lemma": "أَقَلّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَأَقَلُّ",
-      "translation_bh": "",
+      "translation_bh": "i malobrojniji",
       "translation_en": "and fewer"
     }
   ]

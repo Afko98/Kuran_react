@@ -175,7 +175,7 @@
       "translation_en": "came"
     },
     {
-      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـُو = nastavak za 3. lice množine muškog roda („oni“); alif se izostavlja ispred zamjenice\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nPerfekt (prošlo vrijeme)",
       "lemma": "جاءَ",
       "occurrences": 5,
       "part_of_speech": "V",
@@ -184,7 +184,7 @@
       "translation_en": "they come to you"
     },
     {
-      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـُو = nastavak za 3. lice množine muškog roda („oni“); alif se izostavlja ispred zamjenice\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nPerfekt (prošlo vrijeme)",
       "lemma": "جاءَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -238,7 +238,7 @@
       "translation_en": "it came to them"
     },
     {
-      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nـنَا = zamjenica 1. lica množine („nas“, „naš“)\nPerfekt (prošlo vrijeme)\nوْ se dodaje radi spajanja sa zamjenicom.",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt; ispred zamjenice glasi ـتُمُو\nـنَا = zamjenica 1. lica množine („nas“, „naš“)\nPerfekt (prošlo vrijeme)\nوْ se dodaje radi spajanja sa zamjenicom.",
       "lemma": "جاءَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -346,7 +346,7 @@
       "translation_en": "comes to it"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُو = nastavak za 3. lice množine muškog roda („oni“); alif se izostavlja ispred zamjenice\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "جاءَ",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -553,7 +553,7 @@
       "translation_en": "came to you"
     },
     {
-      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـُو = nastavak za 3. lice množine muškog roda („oni“); alif se izostavlja ispred zamjenice\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nPerfekt (prošlo vrijeme)",
       "lemma": "جاءَ",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -598,7 +598,7 @@
       "translation_en": "and (will) be brought"
     },
     {
-      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)\nZamjenica se odnosi na Džehennem, odnosno Džennet.",
+      "description_bh": "ـُو = nastavak za 3. lice množine muškog roda („oni“); alif se izostavlja ispred zamjenice\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)\nZamjenica se odnosi na Džehennem, odnosno Džennet.",
       "lemma": "جاءَ",
       "occurrences": 3,
       "part_of_speech": "V",

@@ -1,354 +1,354 @@
 {
-  "description_bh": "",
+  "description_bh": "Osnovno značenje: sakupljati, spajati; čitati. قُرْءَان = „ono što se uči (čita)“, Kur'an.",
   "id": 126,
   "lemmas": [
     {
       "description_bh": "",
       "lemma": "قُرْءان",
-      "translation_bh": ""
+      "translation_bh": "Kur'an; učenje (čitanje)"
     },
     {
-      "description_bh": "",
+      "description_bh": "Množina od قُرْء. Učenjaci ga tumače kao mjesečno pranje ili period čistoće.",
       "lemma": "قُرُوء",
-      "translation_bh": ""
+      "translation_bh": "mjesečna pranja"
     },
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik.",
       "lemma": "قَرَأَ",
-      "translation_bh": ""
+      "translation_bh": "čitati; učiti"
     },
     {
-      "description_bh": "",
+      "description_bh": "IV glagolski oblik (أَفْعَلَ).",
       "lemma": "نُقْرِئُ",
-      "translation_bh": ""
+      "translation_bh": "učiti koga da čita"
     }
   ],
   "root": "قرأ",
-  "translation_bh": "",
+  "translation_bh": "čitati; učiti (Kur'an)",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "قُرْءان",
       "occurrences": 8,
       "part_of_speech": "N",
       "text": "ٱلْقُرْءَانُ",
-      "translation_bh": "",
+      "translation_bh": "Kur'an",
       "translation_en": "the Quran"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\n2:228: „tri mjesečna pranja“.",
       "lemma": "قُرُوء",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قُرُوٓءٍۢ ۚ",
-      "translation_bh": "",
+      "translation_bh": "mjesečna pranja",
       "translation_en": "monthly periods"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "قُرْءان",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْقُرْءَانَ ۚ",
-      "translation_bh": "",
+      "translation_bh": "Kur'an",
       "translation_en": "(on) the Quran"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasiv, perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nIza إِذَا: „kad se uči“.",
       "lemma": "قَرَأَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "قُرِئَ",
-      "translation_bh": "",
+      "translation_bh": "uči se (čita se)",
       "translation_en": "is recited"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nGenitiv\n36:2, 38:1, 50:1: zakletva („tako mi“).",
       "lemma": "قُرْءان",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلْقُرْءَانِ ۚ",
-      "translation_bh": "",
+      "translation_bh": "i Kur'anu; tako mi Kur'ana",
       "translation_en": "and the Quran"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)\n10:15: بِ dolazi uz ٱئْتِ („donesi“).",
       "lemma": "قُرْءان",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِقُرْءَانٍ",
-      "translation_bh": "",
+      "translation_bh": "(drugi) Kur'an",
       "translation_en": "a Quran"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "قُرْءان",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قُرْءَانٍۢ",
-      "translation_bh": "",
+      "translation_bh": "Kur'ana",
       "translation_en": "(the) Quran"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "قَرَأَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يَقْرَءُونَ",
-      "translation_bh": "",
+      "translation_bh": "čitaju",
       "translation_en": "(have been) reading"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "قُرْءان",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "قُرْءَٰنًا",
-      "translation_bh": "",
+      "translation_bh": "kao Kur'an",
       "translation_en": "(as) a Quran in Arabic"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "قُرْءان",
       "occurrences": 20,
       "part_of_speech": "N",
       "text": "ٱلْقُرْءَانَ",
-      "translation_bh": "",
+      "translation_bh": "Kur'an",
       "translation_en": "the Quran"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "قُرْءان",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قُرْءَانًۭا",
-      "translation_bh": "",
+      "translation_bh": "Kur'an",
       "translation_en": "any Quran"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nGenitiv, neodređeno (tanvin)",
       "lemma": "قُرْءان",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَقُرْءَانٍۢ",
-      "translation_bh": "",
+      "translation_bh": "i Kur'ana",
       "translation_en": "and Quran"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nAkuzativ",
       "lemma": "قُرْءان",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلْقُرْءَانَ",
-      "translation_bh": "",
+      "translation_bh": "i Kur'an",
       "translation_en": "and the Quran"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتَ = nastavak za 2. lice jednine muškog roda („ti“), perfekt\nPerfekt (prošlo vrijeme)\nIza إِذَا: „kada učiš“.",
       "lemma": "قَرَأَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "قَرَأْتَ",
-      "translation_bh": "",
+      "translation_bh": "učiš (proučiš)",
       "translation_en": "you recite"
     },
     {
-      "description_bh": "",
+      "description_bh": "Imperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "قَرَأَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "ٱقْرَأْ",
-      "translation_bh": "",
+      "translation_bh": "čitaj (uči)!",
       "translation_en": "Read"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "قُرْءان",
       "occurrences": 11,
       "part_of_speech": "N",
       "text": "ٱلْقُرْءَانِ",
-      "translation_bh": "",
+      "translation_bh": "Kur'ana",
       "translation_en": "the Quran"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "قُرْءان",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْقُرْءَانِ ۚ",
-      "translation_bh": "",
+      "translation_bh": "Kur'ana",
       "translation_en": "the Quran"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ\n17:78: قُرْءَانَ ٱلْفَجْرِ = „učenje u zoru“, tj. sabah-namaz.",
       "lemma": "قُرْءان",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَقُرْءَانَ",
-      "translation_bh": "",
+      "translation_bh": "i učenje",
       "translation_en": "and Quran"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ\n17:78: „učenje u zoru“.",
       "lemma": "قُرْءان",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قُرْءَانَ",
-      "translation_bh": "",
+      "translation_bh": "učenje",
       "translation_en": "the Quran"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "قَرَأَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَّقْرَؤُهُۥ ۗ",
-      "translation_bh": "",
+      "translation_bh": "(koju) ćemo čitati",
       "translation_en": "we could read it"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ, neodređeno (tanvin)",
       "lemma": "قُرْءان",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَقُرْءَانًۭا",
-      "translation_bh": "",
+      "translation_bh": "i Kur'an",
       "translation_en": "And the Quran"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nKonjunktiv (mensub)",
       "lemma": "قَرَأَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِتَقْرَأَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "da ga učiš (kazuješ)",
       "translation_en": "that you might recite it"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "قُرْءان",
       "occurrences": 6,
       "part_of_speech": "N",
       "text": "قُرْءَانًا",
-      "translation_bh": "",
+      "translation_bh": "Kur'an",
       "translation_en": "(the) Quran"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nGenitiv",
       "lemma": "قُرْءان",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بِٱلْقُرْءَانِ",
-      "translation_bh": "",
+      "translation_bh": "Kur'anom",
       "translation_en": "with the Quran"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n26:199: „i da im ga on čita“.",
       "lemma": "قَرَأَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَقَرَأَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "pa ga pročitao",
       "translation_en": "And he (had) recited it"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "قُرْءان",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْقُرْءَانَ ۖ",
-      "translation_bh": "",
+      "translation_bh": "Kur'an",
       "translation_en": "the Quran"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nGenitiv\n36:2, 38:1, 50:1: zakletva („tako mi“).",
       "lemma": "قُرْءان",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "وَٱلْقُرْءَانِ",
-      "translation_bh": "",
+      "translation_bh": "i Kur'anu; tako mi Kur'ana",
       "translation_en": "By the Quran"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nNominativ, neodređeno (tanvin)",
       "lemma": "قُرْءان",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَقُرْءَانٌۭ",
-      "translation_bh": "",
+      "translation_bh": "i Kur'an",
       "translation_en": "and a Quran"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nNominativ, neodređeno (tanvin)",
       "lemma": "قُرْءان",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لَقُرْءَانٌۭ",
-      "translation_bh": "",
+      "translation_bh": "doista Kur'an",
       "translation_en": "(is) surely, a Quran"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "قَرَأَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱقْرَءُوا۟",
-      "translation_bh": "",
+      "translation_bh": "čitajte!",
       "translation_en": "read"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "قَرَأَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "فَٱقْرَءُوا۟",
-      "translation_bh": "",
+      "translation_bh": "pa učite!",
       "translation_en": "so recite"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nAkuzativ\n75:17: „da ga ti učiš“.",
       "lemma": "قُرْءان",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَقُرْءَانَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "i njegovo učenje",
       "translation_en": "and its recitation"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)\nIza إِذَا: „kada ga proučimo“.",
       "lemma": "قَرَأَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "قَرَأْنَـٰهُ",
-      "translation_bh": "",
+      "translation_bh": "proučimo ga",
       "translation_en": "We have recited it"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nAkuzativ",
       "lemma": "قُرْءان",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قُرْءَانَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "njegovo učenje",
       "translation_en": "its recitation"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "قُرْءان",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قُرْءَانٌۭ",
-      "translation_bh": "",
+      "translation_bh": "Kur'an",
       "translation_en": "(is) a Quran"
     },
     {
-      "description_bh": "",
+      "description_bh": "سَ = čestica budućeg vremena („će“)\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "نُقْرِئُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "سَنُقْرِئُكَ",
-      "translation_bh": "",
+      "translation_bh": "naučit ćemo te da učiš",
       "translation_en": "We will make you recite"
     }
   ]

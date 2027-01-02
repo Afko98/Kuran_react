@@ -1,381 +1,381 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: بَيْت („kuća“), بَاتَ („provesti noć“) i بَيَّتَ („snovati noću“).",
   "id": 149,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "Množina: بُيُوت. ٱلْبَيْتُ često označava Ka'bu.",
       "lemma": "بَيْت",
-      "translation_bh": ""
+      "translation_bh": "kuća; dom"
     },
     {
-      "description_bh": "",
+      "description_bh": "II glagolski oblik (فَعَّلَ).",
       "lemma": "بَيَّتَ",
-      "translation_bh": ""
+      "translation_bh": "snovati (smišljati) noću"
     },
     {
       "description_bh": "",
       "lemma": "بَيات",
-      "translation_bh": ""
+      "translation_bh": "noću; noćni čas"
     },
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik.",
       "lemma": "يَبِيتُ",
-      "translation_bh": ""
+      "translation_bh": "provoditi noć"
     }
   ],
   "root": "بيت",
-  "translation_bh": "",
+  "translation_bh": "kuća; noćiti",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "بَيْت",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "ٱلْبَيْتَ",
-      "translation_bh": "",
+      "translation_bh": "Kuću (Ka'bu)",
       "translation_en": "the House"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِى = zamjenica 1. lica jednine („moj“)",
       "lemma": "بَيْت",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "بَيْتِىَ",
-      "translation_bh": "",
+      "translation_bh": "Kuću Moju",
       "translation_en": "My House"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\n11:73 i 33:33: أَهْلَ ٱلْبَيْتِ = „ukućani“.",
       "lemma": "بَيْت",
       "occurrences": 7,
       "part_of_speech": "N",
       "text": "ٱلْبَيْتِ",
-      "translation_bh": "",
+      "translation_bh": "Kuće (Ka'be); kuće",
       "translation_en": "the House"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "بَيْت",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْبُيُوتَ",
-      "translation_bh": "",
+      "translation_bh": "kuće",
       "translation_en": "(to) the houses"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nGenitiv",
       "lemma": "بَيْت",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بُيُوتِكُمْ ۚ",
-      "translation_bh": "",
+      "translation_bh": "kuće vaše",
       "translation_en": "your houses"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\n3:96: „prvi hram“.",
       "lemma": "بَيْت",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "بَيْتٍۢ",
-      "translation_bh": "",
+      "translation_bh": "kuće (hrama)",
       "translation_en": "House"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nGenitiv",
       "lemma": "بَيْت",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "بُيُوتِكُمْ",
-      "translation_bh": "",
+      "translation_bh": "kuće vaše",
       "translation_en": "your houses"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "بَيْت",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْبُيُوتِ",
-      "translation_bh": "",
+      "translation_bh": "kućama",
       "translation_en": "their houses"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "بَيَّتَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "بَيَّتَ",
-      "translation_bh": "",
+      "translation_bh": "noću smisli",
       "translation_en": "plan by night"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "بَيَّتَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُبَيِّتُونَ ۖ",
-      "translation_bh": "",
+      "translation_bh": "noću smišljaju",
       "translation_en": "they plan by night"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "بَيْت",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَيْتِهِۦ",
-      "translation_bh": "",
+      "translation_bh": "kuće svoje",
       "translation_en": "his home"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "بَيَّتَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُبَيِّتُونَ",
-      "translation_bh": "",
+      "translation_bh": "noću smišljaju",
       "translation_en": "they plot by night"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "بَيات",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بَيَـٰتًا",
-      "translation_bh": "",
+      "translation_bh": "noću",
       "translation_en": "(at) night"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "بَيْت",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بُيُوتًۭا ۖ",
-      "translation_bh": "",
+      "translation_bh": "kuće",
       "translation_en": "(as) homes"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "بَيات",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَيَـٰتًۭا",
-      "translation_bh": "",
+      "translation_bh": "noću",
       "translation_en": "(at) night"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nGenitiv",
       "lemma": "بَيْت",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بَيْتِكَ",
-      "translation_bh": "",
+      "translation_bh": "doma tvoga",
       "translation_en": "your home"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "بَيْت",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "بُيُوتًۭا",
-      "translation_bh": "",
+      "translation_bh": "kuće",
       "translation_en": "(in) houses"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nAkuzativ",
       "lemma": "بَيْت",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بُيُوتَكُمْ",
-      "translation_bh": "",
+      "translation_bh": "kuće vaše",
       "translation_en": "your houses"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\n11:73 i 33:33: أَهْلَ ٱلْبَيْتِ = „ukućani“.",
       "lemma": "بَيْت",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْبَيْتِ ۚ",
-      "translation_bh": "",
+      "translation_bh": "Kuće (Ka'be); kuće",
       "translation_en": "(of) the house"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nGenitiv",
       "lemma": "بَيْت",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَيْتِهَا",
-      "translation_bh": "",
+      "translation_bh": "kuće njene",
       "translation_en": "her house"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "بَيْت",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "بُيُوتًا",
-      "translation_bh": "",
+      "translation_bh": "kuće",
       "translation_en": "houses"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "بَيْت",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَيْتٌۭ",
-      "translation_bh": "",
+      "translation_bh": "kuća",
       "translation_en": "a house"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nGenitiv\nUz tavaf بِ znači „oko“.",
       "lemma": "بَيْت",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِٱلْبَيْتِ",
-      "translation_bh": "",
+      "translation_bh": "oko Kuće (Ka'be)",
       "translation_en": "the House"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\n24:36: „u kućama“ (džamijama).",
       "lemma": "بَيْت",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بُيُوتٍ",
-      "translation_bh": "",
+      "translation_bh": "kućama",
       "translation_en": "houses"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv",
       "lemma": "بَيْت",
       "occurrences": 8,
       "part_of_speech": "N",
       "text": "بُيُوتِ",
-      "translation_bh": "",
+      "translation_bh": "kuća",
       "translation_en": "houses"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يَبِيتُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَبِيتُونَ",
-      "translation_bh": "",
+      "translation_bh": "provode noć",
       "translation_en": "spend (the) night"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـنَّ = nun potvrde („sigurno“, „nikako“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)",
       "lemma": "بَيَّتَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَنُبَيِّتَنَّهُۥ",
-      "translation_bh": "",
+      "translation_bh": "sigurno ćemo ga noću napasti",
       "translation_en": "surely, we will attack him by night"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nNominativ",
       "lemma": "بَيْت",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بُيُوتُهُمْ",
-      "translation_bh": "",
+      "translation_bh": "kuće njihove",
       "translation_en": "(are) their houses"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "بَيْت",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَيْتًۭا ۖ",
-      "translation_bh": "",
+      "translation_bh": "kuću",
       "translation_en": "a house"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nNominativ",
       "lemma": "بَيْت",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لَبَيْتُ",
-      "translation_bh": "",
+      "translation_bh": "doista je kuća",
       "translation_en": "(is) surely (the) house"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = zamjenica 1. lica množine („nas“, „naš“)\nAkuzativ",
       "lemma": "بَيْت",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بُيُوتَنَا",
-      "translation_bh": "",
+      "translation_bh": "kuće naše",
       "translation_en": "our houses"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُنَّ = zamjenica 2. lica množine ženskog roda („vas“, „vaš“)\nGenitiv",
       "lemma": "بَيْت",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بُيُوتِكُنَّ",
-      "translation_bh": "",
+      "translation_bh": "kućama vašim",
       "translation_en": "your houses"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ",
       "lemma": "بَيْت",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بُيُوتَ",
-      "translation_bh": "",
+      "translation_bh": "kuće",
       "translation_en": "(the) houses"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "بَيْت",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لِبُيُوتِهِمْ",
-      "translation_bh": "",
+      "translation_bh": "na kućama njihovim",
       "translation_en": "for their houses"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nلِ = prijedlog „za“, „radi“, „pripada“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "بَيْت",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَلِبُيُوتِهِمْ",
-      "translation_bh": "",
+      "translation_bh": "i na kućama njihovim",
       "translation_en": "And for their houses"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = čestica zakletve („tako mi“)\nٱلْ = određeni član\nGenitiv",
       "lemma": "بَيْت",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلْبَيْتِ",
-      "translation_bh": "",
+      "translation_bh": "tako mi Kuće",
       "translation_en": "By the House"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nAkuzativ",
       "lemma": "بَيْت",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بُيُوتَهُم",
-      "translation_bh": "",
+      "translation_bh": "kuće svoje",
       "translation_en": "their houses"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُنَّ = zamjenica 3. lica množine ženskog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "بَيْت",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بُيُوتِهِنَّ",
-      "translation_bh": "",
+      "translation_bh": "kuća njihovih",
       "translation_en": "their houses"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "بَيْت",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَيْتًۭا",
-      "translation_bh": "",
+      "translation_bh": "kuću",
       "translation_en": "a house"
     }
   ]

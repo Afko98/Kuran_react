@@ -1,164 +1,164 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: سَاعَة („čas, trenutak“; ٱلسَّاعَة = Sudnji čas) i ime kipa سُوَاع.",
   "id": 204,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "S određenim članom (ٱلسَّاعَة) najčešće znači Čas Sudnjega dana.",
       "lemma": "ساعَة",
-      "translation_bh": ""
+      "translation_bh": "čas; trenutak; Sudnji čas"
     },
     {
       "description_bh": "",
       "lemma": "سُواع",
-      "translation_bh": ""
+      "translation_bh": "Suva (ime kipa)"
     }
   ],
   "root": "سوع",
-  "translation_bh": "",
+  "translation_bh": "čas; trenutak",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "ساعَة",
       "occurrences": 11,
       "part_of_speech": "N",
       "text": "ٱلسَّاعَةُ",
-      "translation_bh": "",
+      "translation_bh": "Čas (Sudnji)",
       "translation_en": "the Hour"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "ساعَة",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "سَاعَةًۭ ۖ",
-      "translation_bh": "",
+      "translation_bh": "(ni) jedan čas",
       "translation_en": "an hour"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "ساعَة",
       "occurrences": 8,
       "part_of_speech": "N",
       "text": "ٱلسَّاعَةِ",
-      "translation_bh": "",
+      "translation_bh": "Časa (Sudnjeg)",
       "translation_en": "the Hour"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv",
       "lemma": "ساعَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "سَاعَةِ",
-      "translation_bh": "",
+      "translation_bh": "časa; trenutka",
       "translation_en": "(the) hour"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "ساعَة",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "سَاعَةًۭ",
-      "translation_bh": "",
+      "translation_bh": "(ni) jedan čas",
       "translation_en": "an hour"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "ساعَة",
       "occurrences": 12,
       "part_of_speech": "N",
       "text": "ٱلسَّاعَةَ",
-      "translation_bh": "",
+      "translation_bh": "Čas (Sudnji)",
       "translation_en": "the Hour"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nGenitiv\nUz كَذَّبُوا۟: „Sudnji čas poriču“.",
       "lemma": "ساعَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِٱلسَّاعَةِ ۖ",
-      "translation_bh": "",
+      "translation_bh": "u Čas (Sudnji)",
       "translation_en": "the Hour"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nGenitiv\nUz كَذَّبُوا۟: „Sudnji čas poriču“.",
       "lemma": "ساعَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِٱلسَّاعَةِ",
-      "translation_bh": "",
+      "translation_bh": "u Čas (Sudnji)",
       "translation_en": "the Hour"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "ساعَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "سَاعَةٍۢ ۚ",
-      "translation_bh": "",
+      "translation_bh": "časa (trenutka)",
       "translation_en": "an hour"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "ساعَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلسَّاعَةِ ۖ",
-      "translation_bh": "",
+      "translation_bh": "Časa (Sudnjeg)",
       "translation_en": "the Hour"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "ساعَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلسَّاعَةُ ۖ",
-      "translation_bh": "",
+      "translation_bh": "Čas (Sudnji)",
       "translation_en": "the Hour"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "ساعَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلسَّاعَةِ ۚ",
-      "translation_bh": "",
+      "translation_bh": "Časa (Sudnjeg)",
       "translation_en": "(of) the Hour"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nGenitiv\n43:61: on je znak za Sudnji čas.",
       "lemma": "ساعَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لِّلسَّاعَةِ",
-      "translation_bh": "",
+      "translation_bh": "za Čas (Sudnji)",
       "translation_en": "of the Hour"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nNominativ",
       "lemma": "ساعَة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَٱلسَّاعَةُ",
-      "translation_bh": "",
+      "translation_bh": "a Čas (Sudnji)",
       "translation_en": "and the Hour "
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "ساعَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلسَّاعَةُ",
-      "translation_bh": "",
+      "translation_bh": "Čas (Sudnji)",
       "translation_en": "the Hour"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ\n71:23: kip iz Nuhovog naroda.",
       "lemma": "سُواع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "سُوَاعًۭا",
-      "translation_bh": "",
+      "translation_bh": "Suvu",
       "translation_en": "Suwa"
     }
   ]

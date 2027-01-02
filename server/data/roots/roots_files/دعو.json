@@ -142,7 +142,7 @@
       "translation_en": "they are called"
     },
     {
-      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme), pasiv",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـَوْنَ = nastavak za 3. lice množine muškog roda („oni“) kod glagola sa slabim zadnjim slovom\nImperfekt (sadašnje / buduće vrijeme), pasiv",
       "lemma": "دَعا",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -232,7 +232,7 @@
       "translation_en": "their plea"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperativ (zapovijed)",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperativ (zapovijed)",
       "lemma": "دَعا",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -250,7 +250,7 @@
       "translation_en": "Call upon"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperativ (zapovijed)",
       "lemma": "دَعا",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -268,7 +268,7 @@
       "translation_en": "they both invoke"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme), jusiv (medžzum)",
       "lemma": "دَعا",
       "occurrences": 4,
       "part_of_speech": "V",
@@ -277,7 +277,7 @@
       "translation_en": "you call them"
     },
     {
-      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)\nوْ se dodaje radi spajanja sa zamjenicom.",
+      "description_bh": "أَ = upitna čestica („zar“, „da li“)\nـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt; ispred zamjenice glasi ـتُمُو\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)\nوْ se dodaje radi spajanja sa zamjenicom.",
       "lemma": "دَعا",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -286,7 +286,7 @@
       "translation_en": "whether you call them"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperativ (zapovijed)",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperativ (zapovijed)",
       "lemma": "دَعا",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -322,7 +322,7 @@
       "translation_en": "called Us"
     },
     {
-      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
+      "description_bh": "ـَوْا = nastavak za 3. lice množine muškog roda („oni“) kod glagola sa slabim zadnjim slovom (u spajanju sa sljedećom riječju čita se ـَوُا)\nPerfekt (prošlo vrijeme)",
       "lemma": "دَعا",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -484,7 +484,7 @@
       "translation_en": "we will invoke"
     },
     {
-      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)\nPerfekt za siguran budući događaj.",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـَوْ = nastavak za 3. lice množine muškog roda („oni“) kod glagola sa slabim zadnjim slovom; alif se izostavlja ispred zamjenice\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)\nPerfekt za siguran budući događaj.",
       "lemma": "دَعا",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -529,7 +529,7 @@
       "translation_en": "in invocation"
     },
     {
-      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)\nU 19:91 (دَعَوْا۟ لِلرَّحْمَـٰنِ وَلَدًا) znači „pripisali su“.",
+      "description_bh": "ـَوْا = nastavak za 3. lice množine muškog roda („oni“) kod glagola sa slabim zadnjim slovom\nPerfekt (prošlo vrijeme)\nU 19:91 (دَعَوْا۟ لِلرَّحْمَـٰنِ وَلَدًا) znači „pripisali su“.",
       "lemma": "دَعا",
       "occurrences": 3,
       "part_of_speech": "V",
@@ -682,7 +682,7 @@
       "translation_en": "your adopted sons"
     },
     {
-      "description_bh": "ـُوا = nastavak za 2. lice množine muškog roda („vi“)\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperativ (zapovijed)",
+      "description_bh": "ـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperativ (zapovijed)",
       "lemma": "دَعا",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -745,7 +745,7 @@
       "translation_en": "Do you call"
     },
     {
-      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme), pasiv",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـَوْنَ = nastavak za 2. lice množine muškog roda („vi“) kod glagola sa slabim zadnjim slovom\nImperfekt (sadašnje / buduće vrijeme), pasiv",
       "lemma": "دَعا",
       "occurrences": 2,
       "part_of_speech": "V",
@@ -844,7 +844,7 @@
       "translation_en": "(is the) call"
     },
     {
-      "description_bh": "ـُوا = nastavak za 2. lice množine muškog roda („vi“)\nـنِى = zamjenica 1. lica jednine („mene“, „me“)\nImperativ (zapovijed)",
+      "description_bh": "ـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nـنِى = zamjenica 1. lica jednine („mene“, „me“)\nImperativ (zapovijed)",
       "lemma": "دَعا",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -943,7 +943,7 @@
       "translation_en": "and call"
     },
     {
-      "description_bh": "سَ = čestica budućeg vremena („će“)\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme), pasiv",
+      "description_bh": "سَ = čestica budućeg vremena („će“)\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـَوْنَ = nastavak za 2. lice množine muškog roda („vi“) kod glagola sa slabim zadnjim slovom\nImperfekt (sadašnje / buduće vrijeme), pasiv",
       "lemma": "دَعا",
       "occurrences": 1,
       "part_of_speech": "V",
@@ -979,7 +979,7 @@
       "translation_en": "is invited"
     },
     {
-      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme), pasiv",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـَوْنَ = nastavak za 3. lice množine muškog roda („oni“) kod glagola sa slabim zadnjim slovom\nImperfekt (sadašnje / buduće vrijeme), pasiv",
       "lemma": "دَعا",
       "occurrences": 1,
       "part_of_speech": "V",

@@ -1,346 +1,346 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: لَعَنَ („prokleti“, tj. udaljiti od milosti), لَعْنَة („prokletstvo“) i مَلْعُون („proklet“).",
   "id": 234,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik.",
       "lemma": "لَعَنَ",
-      "translation_bh": ""
+      "translation_bh": "prokleti"
     },
     {
       "description_bh": "",
       "lemma": "لَعْنَة",
-      "translation_bh": ""
+      "translation_bh": "prokletstvo"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip.",
       "lemma": "لاعِن",
-      "translation_bh": ""
+      "translation_bh": "onaj koji proklinje"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasivni particip, ženski rod.",
       "lemma": "مَلْعُونَة",
-      "translation_bh": ""
+      "translation_bh": "prokleta"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasivni particip.",
       "lemma": "مَلْعُون",
-      "translation_bh": ""
+      "translation_bh": "proklet"
     },
     {
       "description_bh": "",
       "lemma": "لَعْن",
-      "translation_bh": ""
+      "translation_bh": "proklinjanje; prokletstvo"
     }
   ],
   "root": "لعن",
-  "translation_bh": "",
+  "translation_bh": "prokletstvo",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "لَعَنَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "لَّعَنَهُمُ",
-      "translation_bh": "",
+      "translation_bh": "prokleo ih je",
       "translation_en": "has cursed them"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nNominativ",
       "lemma": "لَعْنَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "فَلَعْنَةُ",
-      "translation_bh": "",
+      "translation_bh": "pa prokletstvo",
       "translation_en": "So (the) curse"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "لَعَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَلْعَنُهُمُ",
-      "translation_bh": "",
+      "translation_bh": "proklinje ih",
       "translation_en": "curses them"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)\nGlagol je u jednini jer stoji ispred subjekta.",
       "lemma": "لَعَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيَلْعَنُهُمُ",
-      "translation_bh": "",
+      "translation_bh": "i proklinju ih",
       "translation_en": "and curse them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "لاعِن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱللَّـٰعِنُونَ",
-      "translation_bh": "",
+      "translation_bh": "oni koji proklinju",
       "translation_en": "the ones who curse"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ",
       "lemma": "لَعْنَة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "لَعْنَةُ",
-      "translation_bh": "",
+      "translation_bh": "prokletstvo",
       "translation_en": "(is the) curse"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ\nU mushafu pisano otvorenim ت.",
       "lemma": "لَعْنَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لَّعْنَتَ",
-      "translation_bh": "",
+      "translation_bh": "prokletstvo",
       "translation_en": "the curse"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ\n3:87: iza أَنَّ.",
       "lemma": "لَعْنَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لَعْنَةَ",
-      "translation_bh": "",
+      "translation_bh": "prokletstvo",
       "translation_en": "(is the) curse"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nKonjunktiv (mensub)",
       "lemma": "لَعَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَلْعَنَهُمْ",
-      "translation_bh": "",
+      "translation_bh": "da ih prokunemo",
       "translation_en": "We curse them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "لَعَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَعَنَّآ",
-      "translation_bh": "",
+      "translation_bh": "prokleli smo",
       "translation_en": "We cursed"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "لَعَنَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "لَعَنَهُمُ",
-      "translation_bh": "",
+      "translation_bh": "prokleo ih je",
       "translation_en": "(who have been) cursed"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nJusiv (medžzum)\n4:52: uz مَن: „koga Allah prokune“.",
       "lemma": "لَعَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَلْعَنِ",
-      "translation_bh": "",
+      "translation_bh": "prokune",
       "translation_en": "(is) cursed"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "لَعَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَلَعَنَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "i prokleo ga",
       "translation_en": "and He (will) curse him"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "لَعَنَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "لَّعَنَهُ",
-      "translation_bh": "",
+      "translation_bh": "prokleo ga je",
       "translation_en": "He was cursed"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "لَعَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَعَنَّـٰهُمْ",
-      "translation_bh": "",
+      "translation_bh": "prokleli smo ih",
       "translation_en": "We cursed them"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "لَعَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَلُعِنُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i prokleti su",
       "translation_en": "and they have been cursed"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasiv, perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nGlagol je u jednini jer stoji ispred subjekta.",
       "lemma": "لَعَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لُعِنَ",
-      "translation_bh": "",
+      "translation_bh": "prokleti su",
       "translation_en": "Were cursed"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nPerfekt (prošlo vrijeme)\n7:38: svaka zajednica proklinje sebi sličnu.",
       "lemma": "لَعَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَّعَنَتْ",
-      "translation_bh": "",
+      "translation_bh": "proklinje",
       "translation_en": "it cursed"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ",
       "lemma": "لَعْنَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لَّعْنَةُ",
-      "translation_bh": "",
+      "translation_bh": "prokletstvo",
       "translation_en": "(The) curse"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "لَعَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَلَعَنَهُمُ",
-      "translation_bh": "",
+      "translation_bh": "i prokleo ih je",
       "translation_en": "And Allah has cursed them"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "لَعْنَة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "لَعْنَةًۭ",
-      "translation_bh": "",
+      "translation_bh": "prokletstvom",
       "translation_en": "(with) a curse"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "لَعْنَة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱللَّعْنَةُ",
-      "translation_bh": "",
+      "translation_bh": "prokletstvo",
       "translation_en": "(is) the curse"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "لَعْنَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱللَّعْنَةَ",
-      "translation_bh": "",
+      "translation_bh": "prokletstvo",
       "translation_en": "(will be) the curse"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ\n17:60: drvo Zekkum.",
       "lemma": "مَلْعُونَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْمَلْعُونَةَ",
-      "translation_bh": "",
+      "translation_bh": "prokleto (stablo)",
       "translation_en": "the accursed"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ\nU mushafu pisano otvorenim ت.",
       "lemma": "لَعْنَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لَعْنَتَ",
-      "translation_bh": "",
+      "translation_bh": "prokletstvo",
       "translation_en": "(the) curse of Allah"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "لَعَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لُعِنُوا۟",
-      "translation_bh": "",
+      "translation_bh": "prokleti su",
       "translation_en": "are cursed"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "لَعْنَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لَعْنَةًۭ ۖ",
-      "translation_bh": "",
+      "translation_bh": "prokletstvom",
       "translation_en": "a curse"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "لَعَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيَلْعَنُ",
-      "translation_bh": "",
+      "translation_bh": "i proklinjat će",
       "translation_en": "and curse"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nAkuzativ\nAkuzativ stanja.",
       "lemma": "مَلْعُون",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَّلْعُونِينَ ۖ",
-      "translation_bh": "",
+      "translation_bh": "prokleti",
       "translation_en": "Accursed"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "لَعَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَعَنَ",
-      "translation_bh": "",
+      "translation_bh": "prokleo je",
       "translation_en": "has cursed"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "لَعَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَٱلْعَنْهُمْ",
-      "translation_bh": "",
+      "translation_bh": "i prokuni ih",
       "translation_en": "and curse them"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nMasdar za pojačanje.",
       "lemma": "لَعْن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لَعْنًۭا",
-      "translation_bh": "",
+      "translation_bh": "prokletstvom",
       "translation_en": "(with) a curse"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِى = zamjenica 1. lica jednine („moj“)\n38:78: Allah Iblisu.",
       "lemma": "لَعْنَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لَعْنَتِىٓ",
-      "translation_bh": "",
+      "translation_bh": "prokletstvo Moje",
       "translation_en": "(is) My curse"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "لَعَنَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَلَعَنَهُمْ",
-      "translation_bh": "",
+      "translation_bh": "i prokleo ih je",
       "translation_en": "and He has cursed them"
     }
   ]

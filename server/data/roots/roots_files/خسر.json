@@ -1,249 +1,249 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: خَسِرَ („izgubiti“), خُسْرَان („gubitak“), خَاسِر („gubitnik“) i أَخْسَرَ („zakidati na mjeri“).",
   "id": 167,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip.",
       "lemma": "خاسِر",
-      "translation_bh": ""
+      "translation_bh": "gubitnik"
     },
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik.",
       "lemma": "خَسِرَ",
-      "translation_bh": ""
+      "translation_bh": "izgubiti; biti na gubitku"
     },
     {
       "description_bh": "",
       "lemma": "خُسْران",
-      "translation_bh": ""
+      "translation_bh": "gubitak; propast"
     },
     {
-      "description_bh": "",
+      "description_bh": "Oblik za poređenje.",
       "lemma": "أَخْسَر",
-      "translation_bh": ""
+      "translation_bh": "najveći gubitnik"
     },
     {
-      "description_bh": "",
+      "description_bh": "Glagolska imenica II oblika.",
       "lemma": "تَخْسِير",
-      "translation_bh": ""
+      "translation_bh": "nanošenje gubitka"
     },
     {
       "description_bh": "",
       "lemma": "خَسار",
-      "translation_bh": ""
+      "translation_bh": "gubitak; propast"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip IV oblika.",
       "lemma": "مُخْسِر",
-      "translation_bh": ""
+      "translation_bh": "koji zakida"
     },
     {
-      "description_bh": "",
+      "description_bh": "IV glagolski oblik (أَفْعَلَ).",
       "lemma": "يُخْسِرُ",
-      "translation_bh": ""
+      "translation_bh": "zakidati (na mjeri)"
     },
     {
       "description_bh": "",
       "lemma": "خُسْر",
-      "translation_bh": ""
+      "translation_bh": "gubitak"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip, ženski rod.",
       "lemma": "خاسِرَة",
-      "translation_bh": ""
+      "translation_bh": "gubitnička"
     }
   ],
   "root": "خسر",
-  "translation_bh": "",
+  "translation_bh": "gubiti; biti na gubitku",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "خاسِر",
       "occurrences": 11,
       "part_of_speech": "N",
       "text": "ٱلْخَـٰسِرُونَ",
-      "translation_bh": "",
+      "translation_bh": "gubitnici",
       "translation_en": "(are) the losers"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "خاسِر",
       "occurrences": 13,
       "part_of_speech": "N",
       "text": "ٱلْخَـٰسِرِينَ",
-      "translation_bh": "",
+      "translation_bh": "gubitnika; gubitnike",
       "translation_en": "the losers"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "خاسِر",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "خَـٰسِرِينَ",
-      "translation_bh": "",
+      "translation_bh": "kao gubitnici",
       "translation_en": "(as) losers"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "خَسِرَ",
       "occurrences": 5,
       "part_of_speech": "V",
       "text": "خَسِرَ",
-      "translation_bh": "",
+      "translation_bh": "izgubio je",
       "translation_en": "he (has) lost "
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "خُسْران",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "خُسْرَانًۭا",
-      "translation_bh": "",
+      "translation_bh": "gubitak",
       "translation_en": "a loss"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)\nخَسِرُوٓا۟ أَنْفُسَهُمْ = „upropastili su sami sebe“.",
       "lemma": "خَسِرَ",
       "occurrences": 8,
       "part_of_speech": "V",
       "text": "خَسِرُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "izgubili su",
       "translation_en": "have lost"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "خاسِر",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "لَّخَـٰسِرُونَ",
-      "translation_bh": "",
+      "translation_bh": "doista gubitnici",
       "translation_en": "(will be) certainly losers"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "أَخْسَر",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْأَخْسَرُونَ",
-      "translation_bh": "",
+      "translation_bh": "najveći gubitnici",
       "translation_en": "(will be) the greatest losers"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "تَخْسِير",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "تَخْسِيرٍۢ",
-      "translation_bh": "",
+      "translation_bh": "gubitka",
       "translation_en": "(in) loss"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "خَسار",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "خَسَارًۭا",
-      "translation_bh": "",
+      "translation_bh": "gubitak (propast)",
       "translation_en": "(in) loss"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "أَخْسَر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِٱلْأَخْسَرِينَ",
-      "translation_bh": "",
+      "translation_bh": "o najvećim gubitnicima",
       "translation_en": "of the greatest losers"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "أَخْسَر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْأَخْسَرِينَ",
-      "translation_bh": "",
+      "translation_bh": "najvećim gubitnicima",
       "translation_en": "the greatest losers"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "خُسْران",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْخُسْرَانُ",
-      "translation_bh": "",
+      "translation_bh": "gubitak",
       "translation_en": "(is) the loss"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "مُخْسِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْمُخْسِرِينَ",
-      "translation_bh": "",
+      "translation_bh": "onih koji zakidaju",
       "translation_en": "those who cause loss"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nPerfekt za siguran budući događaj.",
       "lemma": "خَسِرَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "وَخَسِرَ",
-      "translation_bh": "",
+      "translation_bh": "i bit će na gubitku",
       "translation_en": "and will lose"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "خَسِرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَخْسَرُ",
-      "translation_bh": "",
+      "translation_bh": "bit će na gubitku",
       "translation_en": "will lose"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nJusiv (medžzum)\nUz لَا: „ne zakidajte“.",
       "lemma": "يُخْسِرُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُخْسِرُوا۟",
-      "translation_bh": "",
+      "translation_bh": "zakidajte",
       "translation_en": "make deficient"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "خُسْر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "خُسْرًا",
-      "translation_bh": "",
+      "translation_bh": "gubitak",
       "translation_en": "loss"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "خاسِرَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "خَاسِرَةٌۭ",
-      "translation_bh": "",
+      "translation_bh": "gubitnički (povratak)",
       "translation_en": "losing"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يُخْسِرُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُخْسِرُونَ",
-      "translation_bh": "",
+      "translation_bh": "zakidaju",
       "translation_en": "they give less"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "خُسْر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "خُسْرٍ",
-      "translation_bh": "",
+      "translation_bh": "gubitku",
       "translation_en": "loss"
     }
   ]

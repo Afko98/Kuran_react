@@ -1,479 +1,479 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: ضَرَّ („nauditi“), ضُرّ („nevolja“), ضَرَّاء („nedaća“) i ٱضْطُرَّ („biti primoran“).",
   "id": 146,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip.",
       "lemma": "ضارّ",
-      "translation_bh": ""
+      "translation_bh": "koji nanosi štetu"
     },
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik.",
       "lemma": "يَضُرَّ",
-      "translation_bh": ""
+      "translation_bh": "nauditi; štetiti"
     },
     {
-      "description_bh": "",
+      "description_bh": "VIII glagolski oblik (ٱفْتَعَلَ); ت je prešlo u ط.",
       "lemma": "اضْطُرَّ",
-      "translation_bh": ""
+      "translation_bh": "primorati; (pasiv) biti primoran"
     },
     {
       "description_bh": "",
       "lemma": "ضَرّاء",
-      "translation_bh": ""
+      "translation_bh": "nevolja; nedaća; bolest"
     },
     {
-      "description_bh": "",
+      "description_bh": "Glagolska imenica III oblika.",
       "lemma": "ضِرار",
-      "translation_bh": ""
+      "translation_bh": "nanošenje štete"
     },
     {
-      "description_bh": "",
+      "description_bh": "III glagolski oblik (فَاعَلَ).",
       "lemma": "يُضارَّ",
-      "translation_bh": ""
+      "translation_bh": "nanositi štetu"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip III oblika.",
       "lemma": "مُضارّ",
-      "translation_bh": ""
+      "translation_bh": "koji nanosi štetu"
     },
     {
       "description_bh": "",
       "lemma": "ضَرَر",
-      "translation_bh": ""
+      "translation_bh": "šteta; tjelesni nedostatak"
     },
     {
       "description_bh": "",
       "lemma": "ضَرّ",
-      "translation_bh": ""
+      "translation_bh": "šteta"
     },
     {
       "description_bh": "",
       "lemma": "ضُرّ",
-      "translation_bh": ""
+      "translation_bh": "nevolja; zlo"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasivni particip VIII oblika.",
       "lemma": "مُضْطَرّ",
-      "translation_bh": ""
+      "translation_bh": "koji je u krajnjoj nevolji"
     }
   ],
   "root": "ضرر",
-  "translation_bh": "",
+  "translation_bh": "šteta; nauditi",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nبِ pojačava negaciju: „nisu mogli nikome nauditi“.",
       "lemma": "ضارّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِضَآرِّينَ",
-      "translation_bh": "",
+      "translation_bh": "koji bi mogli nauditi",
       "translation_en": "at all [be those who] harm"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يَضُرَّ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يَضُرُّهُمْ",
-      "translation_bh": "",
+      "translation_bh": "šteti im",
       "translation_en": "harms them"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "اضْطُرَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَضْطَرُّهُۥٓ",
-      "translation_bh": "",
+      "translation_bh": "primorat ću ga",
       "translation_en": "I will force him"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasiv, perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nIza مَنْ ima uvjetno značenje.",
       "lemma": "اضْطُرَّ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "ٱضْطُرَّ",
-      "translation_bh": "",
+      "translation_bh": "bude primoran",
       "translation_en": "(is) forced by necessity"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nGenitiv",
       "lemma": "ضَرّاء",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "وَٱلضَّرَّآءِ",
-      "translation_bh": "",
+      "translation_bh": "i nevolji (bolesti)",
       "translation_en": "and [the] hardship"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nNominativ",
       "lemma": "ضَرّاء",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلضَّرَّآءُ",
-      "translation_bh": "",
+      "translation_bh": "i nevolja",
       "translation_en": "and [the] hardship"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n9:107: مَسْجِدًا ضِرَارًا = „džamija radi nanošenja štete“.",
       "lemma": "ضِرار",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ضِرَارًۭا",
-      "translation_bh": "",
+      "translation_bh": "da biste štetu nanijeli",
       "translation_en": "(to) hurt"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nPasiv, jusiv (medžzum)\n2:233: „majka ne smije trpjeti štetu zbog djeteta“.",
       "lemma": "يُضارَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُضَآرَّ",
-      "translation_bh": "",
+      "translation_bh": "(neka ne) trpi štetu",
       "translation_en": "made to suffer"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nPasiv, jusiv (medžzum)\n2:282: pisaru i svjedoku se ne smije nanositi šteta.",
       "lemma": "يُضارَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُضَآرَّ",
-      "translation_bh": "",
+      "translation_bh": "(neka se ne) nanosi šteta",
       "translation_en": "(should) be harmed"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُو = nastavak za 3. lice množine muškog roda („oni“); alif se izostavlja ispred zamjenice\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nKonjunktiv (mensub)\nUz لَنْ: „neće vam nauditi“.",
       "lemma": "يَضُرَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَضُرُّوكُمْ",
-      "translation_bh": "",
+      "translation_bh": "naudit će vam",
       "translation_en": "will they harm you"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يَضُرَّ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يَضُرُّكُمْ",
-      "translation_bh": "",
+      "translation_bh": "naudit će vam",
       "translation_en": "will harm you"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nKonjunktiv (mensub)\nUz لَنْ: „neće nauditi“.",
       "lemma": "يَضُرَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَضُرَّ",
-      "translation_bh": "",
+      "translation_bh": "naudit će",
       "translation_en": "will he harm"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nKonjunktiv (mensub)\nUz لَنْ: „neće nauditi“.",
       "lemma": "يَضُرَّ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "يَضُرُّوا۟",
-      "translation_bh": "",
+      "translation_bh": "naudit će",
       "translation_en": "will harm"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\n4:12: غَيْرَ مُضَارٍّ = „ne nanoseći štetu“.",
       "lemma": "مُضارّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُضَآرٍّۢ ۚ",
-      "translation_bh": "",
+      "translation_bh": "nanoseći štetu",
       "translation_en": "(being) harmful"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\n4:95: أُو۟لِى ٱلضَّرَرِ = „oni koji imaju opravdan nedostatak“.",
       "lemma": "ضَرَر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلضَّرَرِ",
-      "translation_bh": "",
+      "translation_bh": "(tjelesnog) nedostatka",
       "translation_en": "[the] disabled"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يَضُرَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَضُرُّونَكَ",
-      "translation_bh": "",
+      "translation_bh": "naudit će ti",
       "translation_en": "they will harm you"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُو = nastavak za 3. lice množine muškog roda („oni“); alif se izostavlja ispred zamjenice\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nKonjunktiv (mensub)\nUz لَنْ: „neće ti nauditi“.",
       "lemma": "يَضُرَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَضُرُّوكَ",
-      "translation_bh": "",
+      "translation_bh": "naudit će ti",
       "translation_en": "will they harm you"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "ضَرّ",
       "occurrences": 6,
       "part_of_speech": "N",
       "text": "ضَرًّۭا",
-      "translation_bh": "",
+      "translation_bh": "štetu",
       "translation_en": "any harm"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يَضُرَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَضُرُّكُم",
-      "translation_bh": "",
+      "translation_bh": "naudit će vam",
       "translation_en": "will harm you"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)",
       "lemma": "ضُرّ",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "بِضُرٍّۢ",
-      "translation_bh": "",
+      "translation_bh": "nevoljom",
       "translation_en": "with affliction"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـنَا = zamjenica 1. lica množine („nas“, „naš“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يَضُرَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَضُرُّنَا",
-      "translation_bh": "",
+      "translation_bh": "šteti nam",
       "translation_en": "harms us"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "اضْطُرَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱضْطُرِرْتُمْ",
-      "translation_bh": "",
+      "translation_bh": "primorani ste",
       "translation_en": "you are compelled"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "ضَرّاء",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلضَّرَّآءُ",
-      "translation_bh": "",
+      "translation_bh": "nevolja",
       "translation_en": "the adversity"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "ضَرّ",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ضَرًّا",
-      "translation_bh": "",
+      "translation_bh": "štetu",
       "translation_en": "(power to) harm"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nJusiv (medžzum)\nUz لَا: „nećete Mu nauditi“.",
       "lemma": "يَضُرَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَضُرُّوهُ",
-      "translation_bh": "",
+      "translation_bh": "naudit ćete Mu",
       "translation_en": "you can harm Him"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "ضُرّ",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "ٱلضُّرُّ",
-      "translation_bh": "",
+      "translation_bh": "nevolja",
       "translation_en": "the affliction"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nAkuzativ",
       "lemma": "ضُرّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ضُرَّهُۥ",
-      "translation_bh": "",
+      "translation_bh": "nevolju njegovu",
       "translation_en": "his affliction"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "ضُرّ",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ضُرٍّۢ",
-      "translation_bh": "",
+      "translation_bh": "nevolje",
       "translation_en": "(the) affliction"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv\nDiptot: u genitivu ima fethu.",
       "lemma": "ضَرّاء",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "ضَرَّآءَ",
-      "translation_bh": "",
+      "translation_bh": "nevolje",
       "translation_en": "adversity"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يَضُرَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَضُرُّكَ ۖ",
-      "translation_bh": "",
+      "translation_bh": "šteti ti",
       "translation_en": "harm you"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperfekt (sadašnje / buduće vrijeme)\nUz لَا: „nećete Mu nauditi“.",
       "lemma": "يَضُرَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَضُرُّونَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "naudit ćete Mu",
       "translation_en": "you will harm Him"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "ضَرّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ضَرًّۭا ۚ",
-      "translation_bh": "",
+      "translation_bh": "štetu",
       "translation_en": "(to) harm"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "ضُرّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلضُّرَّ",
-      "translation_bh": "",
+      "translation_bh": "nevolju",
       "translation_en": "the adversity"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "ضُرّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلضُّرِّ",
-      "translation_bh": "",
+      "translation_bh": "nevolje",
       "translation_en": "the misfortunes"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "ضُرّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ضُرٍّۢ ۖ",
-      "translation_bh": "",
+      "translation_bh": "nevolje",
       "translation_en": "(the) adversity"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يَضُرَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَضُرُّهُۥ",
-      "translation_bh": "",
+      "translation_bh": "šteti mu",
       "translation_en": "harms him"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nNominativ",
       "lemma": "ضَرّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ضَرُّهُۥٓ",
-      "translation_bh": "",
+      "translation_bh": "šteta od njega",
       "translation_en": "his harm"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يَضُرَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَضُرُّهُمْ ۗ",
-      "translation_bh": "",
+      "translation_bh": "šteti im",
       "translation_en": "harms them"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يَضُرَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَضُرُّونَ",
-      "translation_bh": "",
+      "translation_bh": "štete",
       "translation_en": "they harm (you)"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "مُضْطَرّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْمُضْطَرَّ",
-      "translation_bh": "",
+      "translation_bh": "nevoljniku",
       "translation_en": "(to) the distressed one"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "ضُرّ",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "ضُرٌّۭ",
-      "translation_bh": "",
+      "translation_bh": "nevolja",
       "translation_en": "hardship"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "اضْطُرَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَضْطَرُّهُمْ",
-      "translation_bh": "",
+      "translation_bh": "primorat ćemo ih",
       "translation_en": "We will force them"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)",
       "lemma": "ضُرّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِضُرٍّ",
-      "translation_bh": "",
+      "translation_bh": "nevoljom",
       "translation_en": "harm"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "ضُرّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ضُرِّهِۦٓ",
-      "translation_bh": "",
+      "translation_bh": "štetu (nevolju) Njegovu",
       "translation_en": "(of) harm (from) Him"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv\nبِ pojačava negaciju: لَيْسَ بِضَآرِّهِمْ = „neće im nauditi“.",
       "lemma": "ضارّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِضَآرِّهِمْ",
-      "translation_bh": "",
+      "translation_bh": "nauditi im",
       "translation_en": "he (can) harm them"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nـهُنَّ = zamjenica 3. lica množine ženskog roda („njih“, „njihov“)\nJusiv (medžzum)\n65:6: وَلَا تُضَآرُّوهُنَّ = „i ne zlostavljajte ih“.",
       "lemma": "يُضارَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُضَآرُّوهُنَّ",
-      "translation_bh": "",
+      "translation_bh": "(ne) zlostavljajte ih",
       "translation_en": "harm them"
     }
   ]

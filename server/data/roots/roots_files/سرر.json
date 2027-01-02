@@ -1,289 +1,289 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: أَسَرَّ („tajiti, povjerljivo reći“), سِرّ („tajna“), سَرَّ („obradovati“), سُرُور („radost“) i سُرُر („počivaljke“).",
   "id": 219,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik.",
       "lemma": "تَسُرُّ",
-      "translation_bh": ""
+      "translation_bh": "radovati; biti ugodan"
     },
     {
-      "description_bh": "",
+      "description_bh": "IV glagolski oblik (أَفْعَلَ).",
       "lemma": "أَسَرَّ",
-      "translation_bh": ""
+      "translation_bh": "tajiti; kriti; povjerljivo reći"
     },
     {
       "description_bh": "",
       "lemma": "سِرّ",
-      "translation_bh": ""
+      "translation_bh": "tajna; potajno"
     },
     {
       "description_bh": "",
       "lemma": "سَرّاء",
-      "translation_bh": ""
+      "translation_bh": "blagostanje; radost"
     },
     {
-      "description_bh": "",
+      "description_bh": "Množina od سَرِير.",
       "lemma": "سُرُر",
-      "translation_bh": ""
+      "translation_bh": "počivaljke; divani"
     },
     {
-      "description_bh": "",
+      "description_bh": "Glagolska imenica IV oblika.",
       "lemma": "إِسْرار",
-      "translation_bh": ""
+      "translation_bh": "povjerljivo kazivanje"
     },
     {
       "description_bh": "",
       "lemma": "سُرُور",
-      "translation_bh": ""
+      "translation_bh": "radost"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasivni particip.",
       "lemma": "مَسْرُور",
-      "translation_bh": ""
+      "translation_bh": "radostan"
     },
     {
-      "description_bh": "",
+      "description_bh": "Množina od سَرِيرَة.",
       "lemma": "سَرائِر",
-      "translation_bh": ""
+      "translation_bh": "tajne"
     }
   ],
   "root": "سرر",
-  "translation_bh": "",
+  "translation_bh": "tajna; radost",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)\n2:69: „veseli one koji je gledaju“.",
       "lemma": "تَسُرُّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَسُرُّ",
-      "translation_bh": "",
+      "translation_bh": "raduje; veseli",
       "translation_en": "pleasing"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَسَرَّ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "يُسِرُّونَ",
-      "translation_bh": "",
+      "translation_bh": "taje",
       "translation_en": "they conceal"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "سِرّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "سِرًّا",
-      "translation_bh": "",
+      "translation_bh": "tajno; potajno",
       "translation_en": "secretly"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "سِرّ",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "سِرًّۭا",
-      "translation_bh": "",
+      "translation_bh": "tajno; potajno",
       "translation_en": "secretly"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "سَرّاء",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلسَّرَّآءِ",
-      "translation_bh": "",
+      "translation_bh": "blagostanju; radosti",
       "translation_en": "[the] ease"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "أَسَرَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَسَرُّوا۟",
-      "translation_bh": "",
+      "translation_bh": "tajili su",
       "translation_en": "they had concealed"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nAkuzativ",
       "lemma": "سِرّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "سِرَّكُمْ",
-      "translation_bh": "",
+      "translation_bh": "tajnu vašu",
       "translation_en": "your secret"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nNominativ",
       "lemma": "سَرّاء",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلسَّرَّآءُ",
-      "translation_bh": "",
+      "translation_bh": "i radost (blagostanje)",
       "translation_en": "and the ease"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nAkuzativ",
       "lemma": "سِرّ",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "سِرَّهُمْ",
-      "translation_bh": "",
+      "translation_bh": "tajnu njihovu",
       "translation_en": "their secret"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)\n10:54, 34:33: „i prikrivat će kajanje“.",
       "lemma": "أَسَرَّ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "وَأَسَرُّوا۟",
-      "translation_bh": "",
+      "translation_bh": "i tajit će (prikrivaju)",
       "translation_en": "and they (will) confide"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُو = nastavak za 3. lice množine muškog roda („oni“); alif se izostavlja ispred zamjenice\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)\n12:19: Jusufa, kao robu.",
       "lemma": "أَسَرَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَأَسَرُّوهُ",
-      "translation_bh": "",
+      "translation_bh": "i sakriše ga",
       "translation_en": "And they hid him"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n12:77: „Jusuf to zadrža u sebi“.",
       "lemma": "أَسَرَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَأَسَرَّهَا",
-      "translation_bh": "",
+      "translation_bh": "pa je to prešutio",
       "translation_en": "But Yusuf kept it secret"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَسَرَّ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "أَسَرَّ",
-      "translation_bh": "",
+      "translation_bh": "taji",
       "translation_en": "conceals"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "سُرُر",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "سُرُرٍۢ",
-      "translation_bh": "",
+      "translation_bh": "počivaljkama",
       "translation_en": "thrones"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "أَسَرَّ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "تُسِرُّونَ",
-      "translation_bh": "",
+      "translation_bh": "tajite",
       "translation_en": "you conceal"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "سِرّ",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلسِّرَّ",
-      "translation_bh": "",
+      "translation_bh": "tajnu",
       "translation_en": "the secret"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ, neodređeno (tanvin)",
       "lemma": "سُرُر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَسُرُرًا",
-      "translation_bh": "",
+      "translation_bh": "i počivaljke",
       "translation_en": "and couches"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nAkuzativ",
       "lemma": "إِسْرار",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "إِسْرَارَهُمْ",
-      "translation_bh": "",
+      "translation_bh": "tajne njihove",
       "translation_en": "their secrets"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)\n67:13: „tajili vi govor svoj ili ga glasno iznosili“.",
       "lemma": "أَسَرَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَأَسِرُّوا۟",
-      "translation_bh": "",
+      "translation_bh": "a tajite",
       "translation_en": "And conceal"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـتُ = nastavak za 1. lice jednine („ja“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "أَسَرَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَأَسْرَرْتُ",
-      "translation_bh": "",
+      "translation_bh": "i povjerljivo sam govorio",
       "translation_en": "and I confided"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nMasdar za pojačanje.",
       "lemma": "إِسْرار",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "إِسْرَارًۭا",
-      "translation_bh": "",
+      "translation_bh": "potajno",
       "translation_en": "secretly"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ, neodređeno (tanvin)",
       "lemma": "سُرُور",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَسُرُورًۭا",
-      "translation_bh": "",
+      "translation_bh": "i radost",
       "translation_en": "and happiness"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "مَسْرُور",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَسْرُورًۭا",
-      "translation_bh": "",
+      "translation_bh": "radostan",
       "translation_en": "happily"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "مَسْرُور",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَسْرُورًا",
-      "translation_bh": "",
+      "translation_bh": "radostan",
       "translation_en": "happy"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ\n86:9: „na Dan kad budu ispitivane tajne“.",
       "lemma": "سَرائِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلسَّرَآئِرُ",
-      "translation_bh": "",
+      "translation_bh": "tajne",
       "translation_en": "the secrets"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "سُرُر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "سُرُرٌۭ",
-      "translation_bh": "",
+      "translation_bh": "počivaljke",
       "translation_en": "(will be) thrones"
     }
   ]

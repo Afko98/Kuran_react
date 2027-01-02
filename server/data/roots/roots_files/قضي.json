@@ -1,354 +1,354 @@
 {
-  "description_bh": "",
+  "description_bh": "قَضَى ima više značenja zavisno od konteksta: „presuditi“, „odrediti“, „izvršiti, završiti“, a uz عَلَى i „usmrtiti“.",
   "id": 174,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik.",
       "lemma": "قَضَى",
-      "translation_bh": ""
+      "translation_bh": "presuditi; odrediti; završiti"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasivni particip.",
       "lemma": "مَقْضِيّ",
-      "translation_bh": ""
+      "translation_bh": "određen; presuđen"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip.",
       "lemma": "قاض",
-      "translation_bh": ""
+      "translation_bh": "koji presuđuje"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip, ženski rod.",
       "lemma": "قاضِيَة",
-      "translation_bh": ""
+      "translation_bh": "konačan kraj (smrt)"
     }
   ],
   "root": "قضي",
-  "translation_bh": "",
+  "translation_bh": "presuditi; odrediti; izvršiti",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n2:117: „kad nešto odluči“. 28:29: „kad je Musa ispunio rok“.",
       "lemma": "قَضَى",
       "occurrences": 5,
       "part_of_speech": "V",
       "text": "قَضَىٰٓ",
-      "translation_bh": "",
+      "translation_bh": "odluči; izvrši",
       "translation_en": "He decrees"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)\n2:200: „kad završite obrede“.",
       "lemma": "قَضَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "قَضَيْتُم",
-      "translation_bh": "",
+      "translation_bh": "završite",
       "translation_en": "you complete[d]"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nPasiv, perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nPerfekt za siguran budući događaj.",
       "lemma": "قَضَى",
       "occurrences": 5,
       "part_of_speech": "V",
       "text": "وَقُضِىَ",
-      "translation_bh": "",
+      "translation_bh": "i bit će okončano",
       "translation_en": "and is decreed"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتَ = nastavak za 2. lice jednine muškog roda („ti“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "قَضَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "قَضَيْتَ",
-      "translation_bh": "",
+      "translation_bh": "presudiš",
       "translation_en": "you (have) decided"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)\n4:103: „kad obavite namaz“.",
       "lemma": "قَضَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "قَضَيْتُمُ",
-      "translation_bh": "",
+      "translation_bh": "obavite",
       "translation_en": "you (have) finished"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nPasiv, perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nUz لَوْ / لَوْلَا.",
       "lemma": "قَضَى",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "لَّقُضِىَ",
-      "translation_bh": "",
+      "translation_bh": "sigurno bi bilo okončano",
       "translation_en": "surely (would) have been decided"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nPasiv, perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nUz لَوْ / لَوْلَا.",
       "lemma": "قَضَى",
       "occurrences": 6,
       "part_of_speech": "V",
       "text": "لَقُضِىَ",
-      "translation_bh": "",
+      "translation_bh": "sigurno bi bilo okončano",
       "translation_en": "surely would have been decided"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nPasiv, konjunktiv (mensub)",
       "lemma": "قَضَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِيُقْضَىٰٓ",
-      "translation_bh": "",
+      "translation_bh": "da bi se ispunio",
       "translation_en": "so that is fulfilled"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "قَضَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِّيَقْضِىَ",
-      "translation_bh": "",
+      "translation_bh": "da bi izvršio",
       "translation_en": "that might accomplish"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "قَضَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِيَقْضِىَ",
-      "translation_bh": "",
+      "translation_bh": "da bi izvršio",
       "translation_en": "that might accomplish"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasiv, perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "قَضَى",
       "occurrences": 6,
       "part_of_speech": "V",
       "text": "قُضِىَ",
-      "translation_bh": "",
+      "translation_bh": "bude okončano; presuđeno",
       "translation_en": "it will be judged"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "قَضَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱقْضُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "izvršite (odluku)!",
       "translation_en": "carry (it out)"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "قَضَى",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "يَقْضِى",
-      "translation_bh": "",
+      "translation_bh": "presudit će",
       "translation_en": "will judge"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "قَضَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "قَضَىٰهَا ۚ",
-      "translation_bh": "",
+      "translation_bh": "koju je zadovoljio (želju)",
       "translation_en": "which he carried out"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)\n15:66, 17:4: „i saopćili smo mu / im“.",
       "lemma": "قَضَى",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "وَقَضَيْنَآ",
-      "translation_bh": "",
+      "translation_bh": "i objavili smo (odredili)",
       "translation_en": "And We conveyed"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n17:23: „Gospodar tvoj naređuje da samo Njega obožavate“.",
       "lemma": "قَضَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "۞ وَقَضَىٰ",
-      "translation_bh": "",
+      "translation_bh": "i naredio je",
       "translation_en": "And has decreed"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "مَقْضِيّ",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "مَّقْضِيًّۭا",
-      "translation_bh": "",
+      "translation_bh": "određeno",
       "translation_en": "decreed.'"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "قَضَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَٱقْضِ",
-      "translation_bh": "",
+      "translation_bh": "pa presudi!",
       "translation_en": "So decree"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\nKrajnje ـِى otpada uz tanvin.",
       "lemma": "قاض",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَاضٍ ۖ",
-      "translation_bh": "",
+      "translation_bh": "koji presuđuješ",
       "translation_en": "(are) decreeing"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "قَضَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَقْضِى",
-      "translation_bh": "",
+      "translation_bh": "možeš presuditi",
       "translation_en": "you can decree"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nPasiv, konjunktiv (mensub)\n20:114: prije nego se objava dovrši. 35:36: „neće im se presuditi (da umru)“.",
       "lemma": "قَضَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُقْضَىٰٓ",
-      "translation_bh": "",
+      "translation_bh": "bude završeno (presuđeno)",
       "translation_en": "is completed"
     },
     {
-      "description_bh": "",
+      "description_bh": "لْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nJusiv (medžzum)\n22:29: „neka sa sebe prljavštinu uklone“.",
       "lemma": "قَضَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لْيَقْضُوا۟",
-      "translation_bh": "",
+      "translation_bh": "neka dovrše",
       "translation_en": "let them end"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n28:15: Musaov udarac.",
       "lemma": "قَضَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَقَضَىٰ",
-      "translation_bh": "",
+      "translation_bh": "pa usmrti",
       "translation_en": "and killed him"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُ = nastavak za 1. lice jednine („ja“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "قَضَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "قَضَيْتُ",
-      "translation_bh": "",
+      "translation_bh": "ispunim",
       "translation_en": "I complete"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n2:117: „kad nešto odluči“. 28:29: „kad je Musa ispunio rok“.",
       "lemma": "قَضَى",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "قَضَىٰ",
-      "translation_bh": "",
+      "translation_bh": "odluči; izvrši",
       "translation_en": "Musa fulfilled"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "قَضَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "قَضَيْنَآ",
-      "translation_bh": "",
+      "translation_bh": "odredili smo",
       "translation_en": "We decreed"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n33:23: قَضَىٰ نَحْبَهُ = „ispunio je zavjet (poginuo)“.",
       "lemma": "قَضَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "قَضَى",
-      "translation_bh": "",
+      "translation_bh": "odredi; izvrši",
       "translation_en": "Allah has decided"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَوْا = nastavak za 3. lice množine muškog roda („oni“) kod glagola sa slabim zadnjim slovom\nPerfekt (prošlo vrijeme)\n33:37: kad se muževi s njima razvedu.",
       "lemma": "قَضَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "قَضَوْا۟",
-      "translation_bh": "",
+      "translation_bh": "zadovolje (potrebu)",
       "translation_en": "they have ended"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "قَضَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "قَضَيْنَا",
-      "translation_bh": "",
+      "translation_bh": "odredili smo",
       "translation_en": "We decreed"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nPasiv, konjunktiv (mensub)\n20:114: prije nego se objava dovrši. 35:36: „neće im se presuditi (da umru)“.",
       "lemma": "قَضَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُقْضَىٰ",
-      "translation_bh": "",
+      "translation_bh": "bude završeno (presuđeno)",
       "translation_en": "is decreed"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "قَضَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَقْضُونَ",
-      "translation_bh": "",
+      "translation_bh": "presuđuju",
       "translation_en": "they judge"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُنَّ = zamjenica 3. lica množine ženskog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n41:12: sedam nebesa.",
       "lemma": "قَضَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَقَضَىٰهُنَّ",
-      "translation_bh": "",
+      "translation_bh": "pa ih dovrši",
       "translation_en": "Then He completed them"
     },
     {
-      "description_bh": "",
+      "description_bh": "لْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nJusiv (medžzum)\n43:77: „neka nas Gospodar tvoj usmrti“.",
       "lemma": "قَضَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِيَقْضِ",
-      "translation_bh": "",
+      "translation_bh": "neka okonča",
       "translation_en": "Let put an end"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nPasiv, perfekt (prošlo vrijeme)\n62:10: „kad se namaz obavi“.",
       "lemma": "قَضَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "قُضِيَتِ",
-      "translation_bh": "",
+      "translation_bh": "bude obavljen",
       "translation_en": "is concluded"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ\n69:27: „da je smrt bila kraj svemu“.",
       "lemma": "قاضِيَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْقَاضِيَةَ",
-      "translation_bh": "",
+      "translation_bh": "konačan kraj",
       "translation_en": "the end"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nJusiv (medžzum)\n80:23: uz لَمَّا: „još nije izvršio“.",
       "lemma": "قَضَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَقْضِ",
-      "translation_bh": "",
+      "translation_bh": "izvršio",
       "translation_en": "he has accomplished"
     }
   ]

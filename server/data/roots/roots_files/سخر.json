@@ -1,257 +1,257 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: سَخَّرَ („potčiniti, staviti u službu“), سَخِرَ („ismijavati se“), سِخْرِيّ („poruga“) i سُخْرِيّ („služenje“).",
   "id": 232,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "Pasivni particip II oblika.",
       "lemma": "مُسَخَّر",
-      "translation_bh": ""
+      "translation_bh": "potčinjen"
     },
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik; uz مِنْ.",
       "lemma": "سَخِرَ",
-      "translation_bh": ""
+      "translation_bh": "ismijavati se; rugati se"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasivni particip II oblika, ženski rod.",
       "lemma": "مُسَخَّرَة",
-      "translation_bh": ""
+      "translation_bh": "potčinjene"
     },
     {
-      "description_bh": "",
+      "description_bh": "II glagolski oblik (فَعَّلَ).",
       "lemma": "سَخَّرَ",
-      "translation_bh": ""
+      "translation_bh": "potčiniti; staviti u službu"
     },
     {
       "description_bh": "",
       "lemma": "سِخْرِيّ",
-      "translation_bh": ""
+      "translation_bh": "predmet poruge"
     },
     {
-      "description_bh": "",
+      "description_bh": "X glagolski oblik (ٱسْتَفْعَلَ).",
       "lemma": "يَسْتَسْخِرُ",
-      "translation_bh": ""
+      "translation_bh": "jako se rugati"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip.",
       "lemma": "ساخِر",
-      "translation_bh": ""
+      "translation_bh": "onaj koji se ruga"
     },
     {
       "description_bh": "",
       "lemma": "سُخْرِيّ",
-      "translation_bh": ""
+      "translation_bh": "onaj koji služi"
     }
   ],
   "root": "سخر",
-  "translation_bh": "",
+  "translation_bh": "potčiniti; ismijavati",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nGenitiv",
       "lemma": "مُسَخَّر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْمُسَخَّرِ",
-      "translation_bh": "",
+      "translation_bh": "potčinjenom",
       "translation_en": "[the] controlled"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "سَخِرَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "وَيَسْخَرُونَ",
-      "translation_bh": "",
+      "translation_bh": "i ismijavaju se",
       "translation_en": "and they ridicule"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "سَخِرَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "سَخِرُوا۟",
-      "translation_bh": "",
+      "translation_bh": "ismijavali su se",
       "translation_en": "scoffed"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nـَات = nastavak za množinu ženskog roda\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru), neodređeno (tanvin)\nAkuzativ stanja.",
       "lemma": "مُسَخَّرَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُسَخَّرَٰتٍۭ",
-      "translation_bh": "",
+      "translation_bh": "potčinjene",
       "translation_en": "subjected"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "سَخِرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَيَسْخَرُونَ",
-      "translation_bh": "",
+      "translation_bh": "pa se ismijavaju",
       "translation_en": "so they ridicule"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n9:79: uzvraća im kaznom za porugu.",
       "lemma": "سَخِرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "سَخِرَ",
-      "translation_bh": "",
+      "translation_bh": "Allah se njima narugao",
       "translation_en": "Allah will ridicule"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nJusiv (medžzum)\n11:38: uz إِنْ: „ako se rugate“.",
       "lemma": "سَخِرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَسْخَرُوا۟",
-      "translation_bh": "",
+      "translation_bh": "se rugate",
       "translation_en": "you ridicule"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "سَخِرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَسْخَرُ",
-      "translation_bh": "",
+      "translation_bh": "se rugamo",
       "translation_en": "can ridicule"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "سَخِرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَسْخَرُونَ",
-      "translation_bh": "",
+      "translation_bh": "se rugate",
       "translation_en": "you ridicule"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "سَخَّرَ",
       "occurrences": 11,
       "part_of_speech": "V",
       "text": "وَسَخَّرَ",
-      "translation_bh": "",
+      "translation_bh": "i potčinio je",
       "translation_en": "and subjected"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nـَات = nastavak za množinu ženskog roda\nNominativ, neodređeno (tanvin)",
       "lemma": "مُسَخَّرَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُسَخَّرَٰتٌۢ",
-      "translation_bh": "",
+      "translation_bh": "potčinjene su",
       "translation_en": "(are) subjected"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "سَخَّرَ",
       "occurrences": 5,
       "part_of_speech": "V",
       "text": "سَخَّرَ",
-      "translation_bh": "",
+      "translation_bh": "potčinio je",
       "translation_en": "subjected"
     },
     {
-      "description_bh": "",
+      "description_bh": "مُـ = prefiks participa\nـَات = nastavak za množinu ženskog roda\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru), neodređeno (tanvin)\nAkuzativ stanja.",
       "lemma": "مُسَخَّرَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُسَخَّرَٰتٍۢ",
-      "translation_bh": "",
+      "translation_bh": "potčinjene",
       "translation_en": "controlled"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "سَخَّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَسَخَّرْنَا",
-      "translation_bh": "",
+      "translation_bh": "i potčinili smo",
       "translation_en": "And We subjected"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme)\n22:36: kurbanske deve.",
       "lemma": "سَخَّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "سَخَّرْنَـٰهَا",
-      "translation_bh": "",
+      "translation_bh": "potčinili smo ih",
       "translation_en": "We have subjected them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n22:37: kurbane. 69:7: „pustio (vjetar) na njih“.",
       "lemma": "سَخَّرَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "سَخَّرَهَا",
-      "translation_bh": "",
+      "translation_bh": "potčinio ih je",
       "translation_en": "He subjected them"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "سِخْرِيّ",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "سِخْرِيًّا",
-      "translation_bh": "",
+      "translation_bh": "porugom (predmetom poruge)",
       "translation_en": "(in) mockery"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "يَسْتَسْخِرُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَسْتَسْخِرُونَ",
-      "translation_bh": "",
+      "translation_bh": "rugaju se",
       "translation_en": "they mock"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "سَخَّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "سَخَّرْنَا",
-      "translation_bh": "",
+      "translation_bh": "potčinili smo",
       "translation_en": "subjected"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "سَخَّرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَسَخَّرْنَا",
-      "translation_bh": "",
+      "translation_bh": "pa smo potčinili",
       "translation_en": "Then We subjected"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "ساخِر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلسَّـٰخِرِينَ",
-      "translation_bh": "",
+      "translation_bh": "od onih koji su se rugali",
       "translation_en": "the mockers"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n43:32: da jedni druge uposle.",
       "lemma": "سُخْرِيّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "سُخْرِيًّۭا ۗ",
-      "translation_bh": "",
+      "translation_bh": "za služenje",
       "translation_en": "(for) service"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nJusiv (medžzum)\nUz لَا: „neka se ne ruga“.",
       "lemma": "سَخِرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَسْخَرْ",
-      "translation_bh": "",
+      "translation_bh": "(neka se ne) ruga",
       "translation_en": "ridicule"
     }
   ]

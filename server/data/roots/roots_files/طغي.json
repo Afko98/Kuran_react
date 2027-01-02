@@ -1,266 +1,266 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: طَغَىٰ („prijeći granicu, osiliti se“), طُغْيَان („bahatost, nasilje“), طَاغُوت („sve što se obožava mimo Allaha“) i طَاغِيَة („strahoviti udar“).",
   "id": 242,
   "lemmas": [
     {
       "description_bh": "",
       "lemma": "طُغْيان",
-      "translation_bh": ""
+      "translation_bh": "bahatost; prekoračenje granica"
     },
     {
       "description_bh": "",
       "lemma": "طاغُوت",
-      "translation_bh": ""
+      "translation_bh": "taghut (lažno božanstvo; silnik)"
     },
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik.",
       "lemma": "طَغَى",
-      "translation_bh": ""
+      "translation_bh": "prijeći granicu; osiliti se"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip.",
       "lemma": "طاغي",
-      "translation_bh": ""
+      "translation_bh": "koji prelazi granice; silnik"
     },
     {
-      "description_bh": "",
+      "description_bh": "IV glagolski oblik (أَفْعَلَ).",
       "lemma": "أَطْغَيْ",
-      "translation_bh": ""
+      "translation_bh": "navesti na prekoračenje"
     },
     {
-      "description_bh": "",
+      "description_bh": "Oblik za poređenje.",
       "lemma": "أَطْغَى",
-      "translation_bh": ""
+      "translation_bh": "bahatiji"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip, ženski rod.",
       "lemma": "طاغِيَة",
-      "translation_bh": ""
+      "translation_bh": "strahoviti (udar)"
     },
     {
       "description_bh": "",
       "lemma": "طَغْوَى",
-      "translation_bh": ""
+      "translation_bh": "bahatost; obijest"
     }
   ],
   "root": "طغي",
-  "translation_bh": "",
+  "translation_bh": "prijeći granicu; bahatost",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "طُغْيان",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "طُغْيَـٰنِهِمْ",
-      "translation_bh": "",
+      "translation_bh": "bahatosti njihovoj",
       "translation_en": "their transgression"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nGenitiv",
       "lemma": "طاغُوت",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِٱلطَّـٰغُوتِ",
-      "translation_bh": "",
+      "translation_bh": "u taghuta (lažno božanstvo)",
       "translation_en": "in false deities"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "طاغُوت",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلطَّـٰغُوتُ",
-      "translation_bh": "",
+      "translation_bh": "taghuti",
       "translation_en": "(are) the evil ones"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nGenitiv",
       "lemma": "طاغُوت",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلطَّـٰغُوتِ",
-      "translation_bh": "",
+      "translation_bh": "i taghuta",
       "translation_en": "and the false deities"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "طاغُوت",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلطَّـٰغُوتِ",
-      "translation_bh": "",
+      "translation_bh": "taghuta",
       "translation_en": "the false deities"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "طاغُوت",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلطَّـٰغُوتَ ۚ",
-      "translation_bh": "",
+      "translation_bh": "taghuta",
       "translation_en": "the false deities"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "طُغْيان",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "طُغْيَـٰنًۭا",
-      "translation_bh": "",
+      "translation_bh": "bahatošću (nepokornošću)",
       "translation_en": "(in) rebellion"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـَوْا = nastavak za 2. lice množine muškog roda („vi“) kod glagola sa slabim zadnjim slovom\nJusiv (medžzum)\nUz لَا: zabrana.",
       "lemma": "طَغَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَطْغَوْا۟ ۚ",
-      "translation_bh": "",
+      "translation_bh": "(ne) prelazite granice",
       "translation_en": "transgress"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "طاغُوت",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلطَّـٰغُوتَ ۖ",
-      "translation_bh": "",
+      "translation_bh": "taghuta",
       "translation_en": "the false deities"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "طَغَى",
       "occurrences": 5,
       "part_of_speech": "V",
       "text": "طَغَىٰ",
-      "translation_bh": "",
+      "translation_bh": "prešao je granice (osilio se)",
       "translation_en": "(has) transgressed"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nKonjunktiv (mensub)\n20:45: „ili da pređe svaku mjeru“.",
       "lemma": "طَغَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَطْغَىٰ",
-      "translation_bh": "",
+      "translation_bh": "pređe granicu",
       "translation_en": "he will transgress"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـَوْا = nastavak za 2. lice množine muškog roda („vi“) kod glagola sa slabim zadnjim slovom\nJusiv (medžzum)\nUz لَا: zabrana.",
       "lemma": "طَغَى",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "تَطْغَوْا۟",
-      "translation_bh": "",
+      "translation_bh": "(ne) prelazite granice",
       "translation_en": "transgress"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nAkuzativ",
       "lemma": "طاغي",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "طَـٰغِينَ",
-      "translation_bh": "",
+      "translation_bh": "silnici; koji prelaze granice",
       "translation_en": "transgressing"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "طاغي",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لِلطَّـٰغِينَ",
-      "translation_bh": "",
+      "translation_bh": "za silnike",
       "translation_en": "for the transgressors"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "طاغُوت",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلطَّـٰغُوتَ",
-      "translation_bh": "",
+      "translation_bh": "taghuta",
       "translation_en": "the false gods"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُ = nastavak za 1. lice jednine („ja“), perfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)\n50:27: uz مَا: „nisam ga ja naveo na zlo“.",
       "lemma": "أَطْغَيْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَطْغَيْتُهُۥ",
-      "translation_bh": "",
+      "translation_bh": "ja sam ga zaveo",
       "translation_en": "I made him transgress"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "طاغي",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "طَاغُونَ",
-      "translation_bh": "",
+      "translation_bh": "silnici; nasilnici",
       "translation_en": "transgressing"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ",
       "lemma": "أَطْغَى",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَأَطْغَىٰ",
-      "translation_bh": "",
+      "translation_bh": "i bahatiji",
       "translation_en": "and more rebellious"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nGenitiv\n69:5: Semud je time uništen.",
       "lemma": "طاغِيَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِٱلطَّاغِيَةِ",
-      "translation_bh": "",
+      "translation_bh": "strahovitim (udarom)",
       "translation_en": "by the overpowering (blast)"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n69:11: voda (Potop).",
       "lemma": "طَغَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "طَغَا",
-      "translation_bh": "",
+      "translation_bh": "preplavila je",
       "translation_en": "overflowed"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "طاغي",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لِّلطَّـٰغِينَ",
-      "translation_bh": "",
+      "translation_bh": "za silnike",
       "translation_en": "For the transgressors"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَوْا = nastavak za 3. lice množine muškog roda („oni“) kod glagola sa slabim zadnjim slovom\nPerfekt (prošlo vrijeme)",
       "lemma": "طَغَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "طَغَوْا۟",
-      "translation_bh": "",
+      "translation_bh": "prešli su granice",
       "translation_en": "transgressed"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nGenitiv\n91:11: ـهَا se odnosi na Semud (pleme, u arapskom ženski rod).",
       "lemma": "طَغْوَى",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِطَغْوَىٰهَآ",
-      "translation_bh": "",
+      "translation_bh": "zbog obijesti svoje",
       "translation_en": "by their transgression"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "طَغَى",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَيَطْغَىٰٓ",
-      "translation_bh": "",
+      "translation_bh": "zaista prelazi granice",
       "translation_en": "surely transgresses"
     }
   ]

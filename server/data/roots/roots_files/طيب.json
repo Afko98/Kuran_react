@@ -1,309 +1,309 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: طَابَ („biti dobar, prijatan“), طَيِّب („dobar, lijep, čist“) i طُوبَى („blago, sreća“).",
   "id": 201,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "Množina: طَيِّبَات = „lijepa jela, dobre stvari“.",
       "lemma": "طَيِّبَة",
-      "translation_bh": ""
+      "translation_bh": "lijepa (dobra) stvar; čista (žena)"
     },
     {
       "description_bh": "",
       "lemma": "طَيِّب",
-      "translation_bh": ""
+      "translation_bh": "dobar; čist; lijep"
     },
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik.",
       "lemma": "طابَ",
-      "translation_bh": ""
+      "translation_bh": "biti po volji; biti dobar"
     },
     {
       "description_bh": "",
       "lemma": "طُوبَى",
-      "translation_bh": ""
+      "translation_bh": "blago (sreća)"
     }
   ],
   "root": "طيب",
-  "translation_bh": "",
+  "translation_bh": "dobro; lijepo; čisto",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "ـَات = nastavak za množinu ženskog roda\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
       "lemma": "طَيِّبَة",
       "occurrences": 6,
       "part_of_speech": "N",
       "text": "طَيِّبَـٰتِ",
-      "translation_bh": "",
+      "translation_bh": "lijepa jela (dozvoljene stvari)",
       "translation_en": "(the) good things"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "طَيِّب",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "طَيِّبًۭا",
-      "translation_bh": "",
+      "translation_bh": "lijepo (dobro)",
       "translation_en": "(and) good"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "طَيِّبَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "طَيِّبَةً ۖ",
-      "translation_bh": "",
+      "translation_bh": "lijepo (dobro)",
       "translation_en": "pure"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "طَيِّب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلطَّيِّبِ ۗ",
-      "translation_bh": "",
+      "translation_bh": "dobroga",
       "translation_en": "the good"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nGenitiv\n4:2: „ne zamjenjujte loše za dobro“.",
       "lemma": "طَيِّب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِٱلطَّيِّبِ ۖ",
-      "translation_bh": "",
+      "translation_bh": "za dobro",
       "translation_en": "with the good"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n4:3: „kako vam je po volji“.",
       "lemma": "طابَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "طَابَ",
-      "translation_bh": "",
+      "translation_bh": "vam se sviđa",
       "translation_en": "seems suitable"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَ = nastavak za 3. lice množine ženskog roda („one“)\nPerfekt (prošlo vrijeme)\n4:4: uz إِنْ: „ako vam one drage volje prepuste“.",
       "lemma": "طابَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "طِبْنَ",
-      "translation_bh": "",
+      "translation_bh": "drage volje ustupe (žene)",
       "translation_en": "they remit"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَات = nastavak za množinu ženskog roda\nAkuzativ, neodređeno (tanvin)\n4:160: zabranili smo im neka lijepa jela.",
       "lemma": "طَيِّبَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "طَيِّبَـٰتٍ",
-      "translation_bh": "",
+      "translation_bh": "lijepa (dobra) jela",
       "translation_en": "good things"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـَات = nastavak za množinu ženskog roda\nNominativ",
       "lemma": "طَيِّبَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلطَّيِّبَـٰتُ ۙ",
-      "translation_bh": "",
+      "translation_bh": "lijepe stvari",
       "translation_en": "the good things"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـَات = nastavak za množinu ženskog roda\nNominativ",
       "lemma": "طَيِّبَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلطَّيِّبَـٰتُ ۖ",
-      "translation_bh": "",
+      "translation_bh": "lijepe stvari",
       "translation_en": "the good things"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "طَيِّب",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "طَيِّبًۭا ۚ",
-      "translation_bh": "",
+      "translation_bh": "lijepo (dobro)",
       "translation_en": "good"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nNominativ\n5:100: „nisu isto loše i dobro“.",
       "lemma": "طَيِّب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلطَّيِّبُ",
-      "translation_bh": "",
+      "translation_bh": "i dobro",
       "translation_en": "and the good"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـَات = nastavak za množinu ženskog roda\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
       "lemma": "طَيِّبَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلطَّيِّبَـٰتِ",
-      "translation_bh": "",
+      "translation_bh": "i lijepa (jela)",
       "translation_en": "and the pure things"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ\n7:58: „iz dobrog predjela raslinje izraste“.",
       "lemma": "طَيِّب",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلطَّيِّبُ",
-      "translation_bh": "",
+      "translation_bh": "dobra (plodna zemlja)",
       "translation_en": "[the] pure"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـَات = nastavak za množinu ženskog roda\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
       "lemma": "طَيِّبَة",
       "occurrences": 6,
       "part_of_speech": "N",
       "text": "ٱلطَّيِّبَـٰتِ",
-      "translation_bh": "",
+      "translation_bh": "lijepe stvari",
       "translation_en": "the pure things"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "طَيِّب",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلطَّيِّبِ",
-      "translation_bh": "",
+      "translation_bh": "dobroga",
       "translation_en": "the good"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "طَيِّبَة",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "طَيِّبَةًۭ",
-      "translation_bh": "",
+      "translation_bh": "lijepo (dobro)",
       "translation_en": "blessed"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "طَيِّبَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "طَيِّبَةٍۢ",
-      "translation_bh": "",
+      "translation_bh": "lijepog; dobrog",
       "translation_en": "good"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ\n13:29: طُوبَىٰ لَهُمْ = „blago njima“.",
       "lemma": "طُوبَى",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "طُوبَىٰ",
-      "translation_bh": "",
+      "translation_bh": "blago (njima)",
       "translation_en": "blessedness"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "طَيِّبَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "طَيِّبَةٍ",
-      "translation_bh": "",
+      "translation_bh": "lijepog; dobrog",
       "translation_en": "good"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nAkuzativ\n16:32: meleci im duše uzimaju dok su čisti.",
       "lemma": "طَيِّب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "طَيِّبِينَ ۙ",
-      "translation_bh": "",
+      "translation_bh": "čisti (dobri)",
       "translation_en": "(when they are) pure"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـَات = nastavak za množinu ženskog roda\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
       "lemma": "طَيِّبَة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلطَّيِّبَـٰتِ ۚ",
-      "translation_bh": "",
+      "translation_bh": "lijepe stvari",
       "translation_en": "the good things"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "طَيِّبَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "طَيِّبَةًۭ ۖ",
-      "translation_bh": "",
+      "translation_bh": "lijepo (dobro)",
       "translation_en": "good"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـَات = nastavak za množinu ženskog roda\nNominativ",
       "lemma": "طَيِّبَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلطَّيِّبَـٰتُ",
-      "translation_bh": "",
+      "translation_bh": "i dobre (čiste) žene",
       "translation_en": "And good women"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "طَيِّب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لِلطَّيِّبِينَ",
-      "translation_bh": "",
+      "translation_bh": "dobrim (čistim) muškarcima",
       "translation_en": "(are) for good men"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "طَيِّب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلطَّيِّبُونَ",
-      "translation_bh": "",
+      "translation_bh": "a dobri muškarci",
       "translation_en": "and good men"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nـَات = nastavak za množinu ženskog roda\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru)",
       "lemma": "طَيِّبَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لِلطَّيِّبَـٰتِ ۚ",
-      "translation_bh": "",
+      "translation_bh": "dobrim (čistim) ženama",
       "translation_en": "(are) for good women"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "طَيِّبَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "طَيِّبَةًۭ ۚ",
-      "translation_bh": "",
+      "translation_bh": "lijepo (dobro)",
       "translation_en": "(and) good"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "طَيِّبَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "طَيِّبَةٌۭ",
-      "translation_bh": "",
+      "translation_bh": "lijepa (dobra)",
       "translation_en": "good"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)\n39:73: meleci na vratima Dženneta.",
       "lemma": "طابَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "طِبْتُمْ",
-      "translation_bh": "",
+      "translation_bh": "bili ste dobri (čisti)",
       "translation_en": "you have done well"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَات = nastavak za množinu ženskog roda\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nAkuzativ\n46:20: uživanja na dunjaluku.",
       "lemma": "طَيِّبَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "طَيِّبَـٰتِكُمْ",
-      "translation_bh": "",
+      "translation_bh": "lijepe stvari vaše",
       "translation_en": "your good things"
     }
   ]

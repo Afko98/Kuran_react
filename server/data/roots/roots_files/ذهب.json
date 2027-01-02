@@ -1,395 +1,395 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: ذَهَبَ („otići“; uz بِ „odnijeti, oduzeti“), أَذْهَبَ („ukloniti“) i ذَهَب („zlato“).",
   "id": 190,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik.",
       "lemma": "ذَهَبَ",
-      "translation_bh": ""
+      "translation_bh": "otići; (uz بِ) odnijeti"
     },
     {
       "description_bh": "",
       "lemma": "ذَهَب",
-      "translation_bh": ""
+      "translation_bh": "zlato"
     },
     {
-      "description_bh": "",
+      "description_bh": "IV glagolski oblik (أَفْعَلَ).",
       "lemma": "أَذْهَبَ",
-      "translation_bh": ""
+      "translation_bh": "ukloniti; odstraniti"
     },
     {
       "description_bh": "",
       "lemma": "ذَهاب",
-      "translation_bh": ""
+      "translation_bh": "uklanjanje; odvođenje"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip.",
       "lemma": "ذاهِب",
-      "translation_bh": ""
+      "translation_bh": "koji ide"
     }
   ],
   "root": "ذهب",
-  "translation_bh": "",
+  "translation_bh": "ići; zlato",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n2:17: „Allah im oduzme svjetlo“.",
       "lemma": "ذَهَبَ",
       "occurrences": 5,
       "part_of_speech": "V",
       "text": "ذَهَبَ",
-      "translation_bh": "",
+      "translation_bh": "ode; (uz بِ) oduzme",
       "translation_en": "took away"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nUz لَوْ: „bi“. 23:91: „svako bi božanstvo otišlo s onim što je stvorilo“.",
       "lemma": "ذَهَبَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَذَهَبَ",
-      "translation_bh": "",
+      "translation_bh": "sigurno bi oduzeo",
       "translation_en": "He would certainly have taken away"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "ذَهَب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلذَّهَبِ",
-      "translation_bh": "",
+      "translation_bh": "zlata",
       "translation_en": "[the] gold"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n3:91: „Zemlja puna zlata“ (akuzativ specifikacije).",
       "lemma": "ذَهَب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ذَهَبًۭا",
-      "translation_bh": "",
+      "translation_bh": "zlata",
       "translation_en": "(of) gold"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nKonjunktiv (mensub)\n4:19: da uzmete dio onoga što ste im dali.",
       "lemma": "ذَهَبَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِتَذْهَبُوا۟",
-      "translation_bh": "",
+      "translation_bh": "da biste uzeli",
       "translation_en": "so that you may take"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nJusiv (medžzum)\nUz إِنْ: „ako hoće, ukloni vas“.",
       "lemma": "أَذْهَبَ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "يُذْهِبْكُمْ",
-      "translation_bh": "",
+      "translation_bh": "ukloni vas",
       "translation_en": "He can take you away"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "ذَهَبَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "فَٱذْهَبْ",
-      "translation_bh": "",
+      "translation_bh": "pa idi!",
       "translation_en": "So go"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "أَذْهَبَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيُذْهِبَ",
-      "translation_bh": "",
+      "translation_bh": "i da odstrani",
       "translation_en": "and take away"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nKonjunktiv (mensub)\n8:46: „pa da izgubite snagu“.",
       "lemma": "ذَهَبَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَتَذْهَبَ",
-      "translation_bh": "",
+      "translation_bh": "i da ode (snaga)",
       "translation_en": "and (would) depart"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nJusiv (medžzum)",
       "lemma": "أَذْهَبَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيُذْهِبْ",
-      "translation_bh": "",
+      "translation_bh": "i odstranit će",
       "translation_en": "And remove"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "ذَهَب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلذَّهَبَ",
-      "translation_bh": "",
+      "translation_bh": "zlato",
       "translation_en": "the gold"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine ženskog roda („one“), imperfekt\nـنَ = nastavak za 3. lice množine ženskog roda („one“)\nImperfekt (sadašnje / buduće vrijeme)\n11:114: „dobra djela uklanjaju loša“.",
       "lemma": "أَذْهَبَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُذْهِبْنَ",
-      "translation_bh": "",
+      "translation_bh": "uklanjaju",
       "translation_en": "remove"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nKonjunktiv (mensub)\n12:13: uz بِهِ.",
       "lemma": "ذَهَبَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَذْهَبُوا۟",
-      "translation_bh": "",
+      "translation_bh": "da ga odvedete",
       "translation_en": "you should take him"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)\nUz بِهِ.",
       "lemma": "ذَهَبَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ذَهَبُوا۟",
-      "translation_bh": "",
+      "translation_bh": "odvedoše ga",
       "translation_en": "they took him"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "ذَهَبَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ذَهَبْنَا",
-      "translation_bh": "",
+      "translation_bh": "otišli smo",
       "translation_en": "[we] went"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "ذَهَبَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "ٱذْهَبُوا۟",
-      "translation_bh": "",
+      "translation_bh": "idite!",
       "translation_en": "Go"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)\n13:17: pjena nestane kao otpad.",
       "lemma": "ذَهَبَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَيَذْهَبُ",
-      "translation_bh": "",
+      "translation_bh": "pa nestane",
       "translation_en": "it passes away"
     },
     {
-      "description_bh": "",
+      "description_bh": "Imperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "ذَهَبَ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "ٱذْهَبْ",
-      "translation_bh": "",
+      "translation_bh": "idi!",
       "translation_en": "Go"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـنَّ = nun potvrde („sigurno“, „nikako“)\n17:86: uz إِنْ: „kad bismo htjeli, oduzeli bismo“.",
       "lemma": "ذَهَبَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَنَذْهَبَنَّ",
-      "translation_bh": "",
+      "translation_bh": "sigurno bismo oduzeli",
       "translation_en": "We (would) have surely taken away"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "ذَهَب",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "ذَهَبٍۢ",
-      "translation_bh": "",
+      "translation_bh": "zlata",
       "translation_en": "gold"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَا = nastavak za 2. lice dvojine („vas dvoje“)\nImperativ (zapovijed)",
       "lemma": "ذَهَبَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "ٱذْهَبَآ",
-      "translation_bh": "",
+      "translation_bh": "idite (vas dvojica)!",
       "translation_en": "Go, both of you"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica dvojine muškog roda („njih dvojica“), imperfekt\nـَا = nastavak za 3. lice dvojine muškog roda („njih dvojica“)\nKonjunktiv (mensub)\n20:63: „da unište vaš uzorni način života“.",
       "lemma": "ذَهَبَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيَذْهَبَا",
-      "translation_bh": "",
+      "translation_bh": "i da uklone (njih dvojica)",
       "translation_en": "and do away"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n2:17: „Allah im oduzme svjetlo“.",
       "lemma": "ذَهَبَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ذَّهَبَ",
-      "translation_bh": "",
+      "translation_bh": "ode; (uz بِ) oduzme",
       "translation_en": "he went"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـنَّ = nun potvrde („sigurno“, „nikako“)\n22:15: „hoće li spletka njegova ukloniti“.",
       "lemma": "أَذْهَبَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُذْهِبَنَّ",
-      "translation_bh": "",
+      "translation_bh": "ukloniti",
       "translation_en": "will remove"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\n23:18: „Mi je možemo i odvesti“.",
       "lemma": "ذَهاب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ذَهَابٍۭ",
-      "translation_bh": "",
+      "translation_bh": "uklanjanja",
       "translation_en": "taking it away"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nUz لَوْ: „bi“. 23:91: „svako bi božanstvo otišlo s onim što je stvorilo“.",
       "lemma": "ذَهَبَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَّذَهَبَ",
-      "translation_bh": "",
+      "translation_bh": "sigurno bi oduzeo",
       "translation_en": "surely (would have) taken away"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)\n24:43: bljesak munje zamalo vid oduzme.",
       "lemma": "ذَهَبَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَذْهَبُ",
-      "translation_bh": "",
+      "translation_bh": "oduzima",
       "translation_en": "takes away"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nJusiv (medžzum)\nUz لَمْ: „nisu otišli“.",
       "lemma": "ذَهَبَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَذْهَبُوا۟",
-      "translation_bh": "",
+      "translation_bh": "(nisu) otišli",
       "translation_en": "they go"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـَا = nastavak za 2. lice dvojine („vas dvoje“)\nImperativ (zapovijed)",
       "lemma": "ذَهَبَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَٱذْهَبَا",
-      "translation_bh": "",
+      "translation_bh": "pa idite (vas dvojica)!",
       "translation_en": "go both of you"
     },
     {
-      "description_bh": "",
+      "description_bh": "Imperativ (zapovijed), 2. lice jednine muškog roda („ti“)\n27:28: „odnesi ovo pismo moje“.",
       "lemma": "ذَهَبَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱذْهَب",
-      "translation_bh": "",
+      "translation_bh": "idi (odnesi)!",
       "translation_en": "Go"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nJusiv (medžzum)\nUz لَمْ: „nisu otišli“.",
       "lemma": "ذَهَبَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَذْهَبُوا۟ ۖ",
-      "translation_bh": "",
+      "translation_bh": "otišli",
       "translation_en": "withdrawn"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nKonjunktiv (mensub)",
       "lemma": "أَذْهَبَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِيُذْهِبَ",
-      "translation_bh": "",
+      "translation_bh": "da odstrani",
       "translation_en": "to remove"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nJusiv (medžzum)\n35:8: uz لَا: „neka ti duša ne izgara od žalosti za njima“.",
       "lemma": "ذَهَبَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَذْهَبْ",
-      "translation_bh": "",
+      "translation_bh": "(neka ne) iščezne",
       "translation_en": "go out"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "أَذْهَبَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَذْهَبَ",
-      "translation_bh": "",
+      "translation_bh": "otklonio je",
       "translation_en": "(has) removed"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\n37:99: „ja idem Gospodaru svome“.",
       "lemma": "ذاهِب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ذَاهِبٌ",
-      "translation_bh": "",
+      "translation_bh": "onaj koji ide",
       "translation_en": "going"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـنَّ = nun potvrde („sigurno“, „nikako“)\n43:41: uz إِمَّا: „ako te uzmemo (usmrtimo)“.",
       "lemma": "ذَهَبَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نَذْهَبَنَّ",
-      "translation_bh": "",
+      "translation_bh": "uzmemo li (te)",
       "translation_en": "We take you away"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "ذَهَب",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ذَهَبٍ",
-      "translation_bh": "",
+      "translation_bh": "zlata",
       "translation_en": "gold"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)\n46:20: „svoja uživanja ste iskoristili“.",
       "lemma": "أَذْهَبَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَذْهَبْتُمْ",
-      "translation_bh": "",
+      "translation_bh": "potrošili ste",
       "translation_en": "You exhausted"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nPerfekt (prošlo vrijeme)\n60:11: „čije su žene otišle“.",
       "lemma": "ذَهَبَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ذَهَبَتْ",
-      "translation_bh": "",
+      "translation_bh": "otišla",
       "translation_en": "have gone"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)\n81:26: „pa kamo onda idete?“",
       "lemma": "ذَهَبَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَذْهَبُونَ",
-      "translation_bh": "",
+      "translation_bh": "idete",
       "translation_en": "are you going"
     }
   ]

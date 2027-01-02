@@ -1,191 +1,191 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: سُلْطَان („vlast, moć; jasan dokaz“) i سَلَّطَ („dati vlast nad nekim“).",
   "id": 245,
   "lemmas": [
     {
       "description_bh": "",
       "lemma": "سُلْطان",
-      "translation_bh": ""
+      "translation_bh": "vlast; dokaz; ovlaštenje"
     },
     {
-      "description_bh": "",
+      "description_bh": "II glagolski oblik (فَعَّلَ).",
       "lemma": "سَلَّطَ",
-      "translation_bh": ""
+      "translation_bh": "dati vlast nad nekim"
     }
   ],
   "root": "سلط",
-  "translation_bh": "",
+  "translation_bh": "vlast; moć; dokaz",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "سُلْطان",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "سُلْطَـٰنًۭا ۖ",
-      "translation_bh": "",
+      "translation_bh": "dokaz; vlast",
       "translation_en": "any authority"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n4:90: uz لَوْ: „da Allah hoće“.",
       "lemma": "سَلَّطَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَسَلَّطَهُمْ",
-      "translation_bh": "",
+      "translation_bh": "sigurno bi im dao vlast",
       "translation_en": "surely He (would have) given them power"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "سُلْطان",
       "occurrences": 9,
       "part_of_speech": "N",
       "text": "سُلْطَـٰنًۭا",
-      "translation_bh": "",
+      "translation_bh": "dokaz; vlast",
       "translation_en": "an authority"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "سُلْطان",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "سُلْطَـٰنًۭا ۚ",
-      "translation_bh": "",
+      "translation_bh": "dokaz; vlast",
       "translation_en": "any authority"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "سُلْطان",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "سُلْطَـٰنٍۢ ۚ",
-      "translation_bh": "",
+      "translation_bh": "dokaza",
       "translation_en": "authority"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "سُلْطان",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "سُلْطَـٰنٍۭ",
-      "translation_bh": "",
+      "translation_bh": "dokaza",
       "translation_en": "authority"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nGenitiv, neodređeno (tanvin)",
       "lemma": "سُلْطان",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "وَسُلْطَـٰنٍۢ",
-      "translation_bh": "",
+      "translation_bh": "i dokazom",
       "translation_en": "and an authority"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "سُلْطان",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "سُلْطَـٰنٍ ۚ",
-      "translation_bh": "",
+      "translation_bh": "dokaza",
       "translation_en": "authority"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)",
       "lemma": "سُلْطان",
       "occurrences": 6,
       "part_of_speech": "N",
       "text": "بِسُلْطَـٰنٍۢ",
-      "translation_bh": "",
+      "translation_bh": "dokaz; s dokazom",
       "translation_en": "an authority"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)",
       "lemma": "سُلْطان",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِسُلْطَـٰنٍ",
-      "translation_bh": "",
+      "translation_bh": "dokaz; s dokazom",
       "translation_en": "an authority"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "سُلْطان",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "سُلْطَـٰنٍ",
-      "translation_bh": "",
+      "translation_bh": "dokaza",
       "translation_en": "authority"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "سُلْطان",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "سُلْطَـٰنٌ",
-      "translation_bh": "",
+      "translation_bh": "vlast; dokaz",
       "translation_en": "any authority"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nNominativ",
       "lemma": "سُلْطان",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "سُلْطَـٰنُهُۥ",
-      "translation_bh": "",
+      "translation_bh": "vlast njegova",
       "translation_en": "his authority"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "سُلْطان",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "سُلْطَـٰنٌۭ ۚ",
-      "translation_bh": "",
+      "translation_bh": "vlast; dokaz",
       "translation_en": "any authority"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)",
       "lemma": "سُلْطان",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِسُلْطَـٰنٍۭ",
-      "translation_bh": "",
+      "translation_bh": "dokaz; s dokazom",
       "translation_en": "with an authority"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "سُلْطان",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "سُلْطَـٰنٍۭ ۖ",
-      "translation_bh": "",
+      "translation_bh": "dokaza",
       "translation_en": "authority"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "سُلْطان",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "سُلْطَـٰنٌۭ",
-      "translation_bh": "",
+      "translation_bh": "vlast; dokaz",
       "translation_en": "an authority"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "سَلَّطَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُسَلِّطُ",
-      "translation_bh": "",
+      "translation_bh": "daje vlast",
       "translation_en": "gives power"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِى = zamjenica 1. lica jednine („moj“)\nNominativ\n69:29: ـهْ na kraju dodaje se radi zastajanja.",
       "lemma": "سُلْطان",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "سُلْطَـٰنِيَهْ",
-      "translation_bh": "",
+      "translation_bh": "vlast moja",
       "translation_en": "my authority"
     }
   ]

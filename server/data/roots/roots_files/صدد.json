@@ -1,287 +1,287 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: صَدَّ („odvraćati, sprečavati; okrenuti se“), صُدُود („okretanje, odbijanje“) i صَدِيد („gnoj“).",
   "id": 233,
   "lemmas": [
     {
       "description_bh": "",
       "lemma": "صَدّ",
-      "translation_bh": ""
+      "translation_bh": "odvraćanje; sprečavanje"
     },
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik; uz عَنْ.",
       "lemma": "صَدَّ",
-      "translation_bh": ""
+      "translation_bh": "odvraćati; okrenuti se (od)"
     },
     {
       "description_bh": "",
       "lemma": "صُدُود",
-      "translation_bh": ""
+      "translation_bh": "okretanje; odbijanje"
     },
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik, pasiv.",
       "lemma": "صُدُّ",
-      "translation_bh": ""
+      "translation_bh": "biti odvraćen"
     },
     {
       "description_bh": "",
       "lemma": "صَدِيد",
-      "translation_bh": ""
+      "translation_bh": "gnojna tekućina"
     }
   ],
   "root": "صدد",
-  "translation_bh": "",
+  "translation_bh": "odvraćati; sprečavati",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nNominativ, neodređeno (tanvin)",
       "lemma": "صَدّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَصَدٌّ",
-      "translation_bh": "",
+      "translation_bh": "a odvraćanje",
       "translation_en": "but hindering (people)"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "صَدَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَصُدُّونَ",
-      "translation_bh": "",
+      "translation_bh": "odvraćate",
       "translation_en": "(do) you hinder"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "صَدَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "صَدَّ",
-      "translation_bh": "",
+      "translation_bh": "okrenuo se (odvraćao)",
       "translation_en": "turned away"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "صَدَّ",
       "occurrences": 5,
       "part_of_speech": "V",
       "text": "يَصُدُّونَ",
-      "translation_bh": "",
+      "translation_bh": "okreću se; odvraćaju",
       "translation_en": "turning away"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nMasdar za pojačanje.",
       "lemma": "صُدُود",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "صُدُودًۭا",
-      "translation_bh": "",
+      "translation_bh": "(sasvim) okretanjem",
       "translation_en": "(in) aversion"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nبِ = prijedlog „s“, „u“, „pomoću“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nGenitiv",
       "lemma": "صَدّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَبِصَدِّهِمْ",
-      "translation_bh": "",
+      "translation_bh": "i zbog odvraćanja njihovog",
       "translation_en": "and for their hindering"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "صَدَّ",
       "occurrences": 5,
       "part_of_speech": "V",
       "text": "وَصَدُّوا۟",
-      "translation_bh": "",
+      "translation_bh": "i odvraćali su",
       "translation_en": "and hinder"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُو = nastavak za 3. lice množine muškog roda („oni“); alif se izostavlja ispred zamjenice\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nPerfekt (prošlo vrijeme)",
       "lemma": "صَدَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "صَدُّوكُمْ",
-      "translation_bh": "",
+      "translation_bh": "spriječili su vas",
       "translation_en": "they stopped you"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nKonjunktiv (mensub)",
       "lemma": "صَدَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيَصُدَّكُمْ",
-      "translation_bh": "",
+      "translation_bh": "i da vas odvrati",
       "translation_en": "and hinders you"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "صَدَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَتَصُدُّونَ",
-      "translation_bh": "",
+      "translation_bh": "i odvraćate",
       "translation_en": "and hindering"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nKonjunktiv (mensub)",
       "lemma": "صَدَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِيَصُدُّوا۟",
-      "translation_bh": "",
+      "translation_bh": "da bi odvratili",
       "translation_en": "to hinder (people)"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "صَدَّ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "وَيَصُدُّونَ",
-      "translation_bh": "",
+      "translation_bh": "i odvraćaju",
       "translation_en": "and hinder (them)"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "صَدَّ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "فَصَدُّوا۟",
-      "translation_bh": "",
+      "translation_bh": "pa odvraćaju",
       "translation_en": "and they hinder (people)"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "صُدُّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَصُدُّوا۟",
-      "translation_bh": "",
+      "translation_bh": "i bili su odvraćeni",
       "translation_en": "and they are hindered"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nـنَا = zamjenica 1. lica množine („nas“, „naš“)\nKonjunktiv (mensub)",
       "lemma": "صَدَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَصُدُّونَا",
-      "translation_bh": "",
+      "translation_bh": "da nas odvratite",
       "translation_en": "hinder us"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\n14:16: مَّآءٍ صَدِيدٍ = „gnojna tekućina“.",
       "lemma": "صَدِيد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "صَدِيدٍۢ",
-      "translation_bh": "",
+      "translation_bh": "gnojne (vode)",
       "translation_en": "purulent"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "صَدَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "صَدَدتُّمْ",
-      "translation_bh": "",
+      "translation_bh": "odvraćali ste",
       "translation_en": "you hindered"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـنَّ = nun potvrde („sigurno“, „nikako“)\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nUz لَا.",
       "lemma": "صَدَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَصُدَّنَّكَ",
-      "translation_bh": "",
+      "translation_bh": "(neka te nikako ne) odvrati",
       "translation_en": "(let) avert you"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "صَدَّ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "فَصَدَّهُمْ",
-      "translation_bh": "",
+      "translation_bh": "pa ih je odvratio",
       "translation_en": "and averted them"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n27:43: kraljicu od Sabe.",
       "lemma": "صَدَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَصَدَّهَا",
-      "translation_bh": "",
+      "translation_bh": "a nju je odvratilo",
       "translation_en": "And has averted her"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُنَّ = nun potvrde („sigurno“, „nikako“); ispred njega otpada množinsko و\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nUz لَا.",
       "lemma": "صَدَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَصُدُّنَّكَ",
-      "translation_bh": "",
+      "translation_bh": "(neka te nikako ne) odvrate",
       "translation_en": "avert you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nPerfekt (prošlo vrijeme)\n34:32: uz أَنَحْنُ: „zar smo mi vas odvratili?“",
       "lemma": "صَدَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "صَدَدْنَـٰكُمْ",
-      "translation_bh": "",
+      "translation_bh": "mi smo vas odvratili",
       "translation_en": "avert you"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nKonjunktiv (mensub)",
       "lemma": "صَدَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَصُدَّكُمْ",
-      "translation_bh": "",
+      "translation_bh": "da vas odvrati",
       "translation_en": "hinder you"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nPasiv, perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "صَدَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَصُدَّ",
-      "translation_bh": "",
+      "translation_bh": "i bio je odvraćen",
       "translation_en": "and he was averted"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "صَدَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَيَصُدُّونَهُمْ",
-      "translation_bh": "",
+      "translation_bh": "sigurno ih odvraćaju",
       "translation_en": "surely, turn them"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)\n43:57: s kesrom (يَصِدُّونَ) znači „galamiti, smijati se“.",
       "lemma": "صَدَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَصِدُّونَ",
-      "translation_bh": "",
+      "translation_bh": "galame (likujući)",
       "translation_en": "laughed aloud"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـنَّ = nun potvrde („sigurno“, „nikako“)\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nUz لَا: „neka vas šejtan ne odvrati“.",
       "lemma": "صَدَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَصُدَّنَّكُمُ",
-      "translation_bh": "",
+      "translation_bh": "(neka vas nikako ne) odvrati",
       "translation_en": "avert you"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُو = nastavak za 3. lice množine muškog roda („oni“); alif se izostavlja ispred zamjenice\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nPerfekt (prošlo vrijeme)",
       "lemma": "صَدَّ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَصَدُّوكُمْ",
-      "translation_bh": "",
+      "translation_bh": "i spriječili su vas",
       "translation_en": "and hindered you"
     }
   ]

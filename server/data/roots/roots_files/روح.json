@@ -1,346 +1,346 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: رُوح („duh“), رِيح („vjetar; miris“), رَوْح („milost, predah“) i رَيْحَان („mirisno bilje“).",
   "id": 189,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "رُوحُ ٱلْقُدُسِ = „Duh Sveti“ (Džibril, a.s.).",
       "lemma": "رُوح",
-      "translation_bh": ""
+      "translation_bh": "duh"
     },
     {
-      "description_bh": "",
+      "description_bh": "Množina: رِيَاح.",
       "lemma": "رِيح",
-      "translation_bh": ""
+      "translation_bh": "vjetar; miris"
     },
     {
       "description_bh": "",
       "lemma": "رَوْح",
-      "translation_bh": ""
+      "translation_bh": "milost; predah"
     },
     {
-      "description_bh": "",
+      "description_bh": "IV glagolski oblik (أَفْعَلَ).",
       "lemma": "تُرِيحُ",
-      "translation_bh": ""
+      "translation_bh": "uveče vraćati (stoku)"
     },
     {
       "description_bh": "",
       "lemma": "رَواح",
-      "translation_bh": ""
+      "translation_bh": "popodnevni hod"
     },
     {
       "description_bh": "",
       "lemma": "رَيْحان",
-      "translation_bh": ""
+      "translation_bh": "mirisno bilje; opskrba"
     }
   ],
   "root": "روح",
-  "translation_bh": "",
+  "translation_bh": "duh; vjetar; odmor",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv\n2:87: Duh Sveti (Džibril, a.s.).",
       "lemma": "رُوح",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "بِرُوحِ",
-      "translation_bh": "",
+      "translation_bh": "Duhom",
       "translation_en": "(with)"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "رِيح",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلرِّيَـٰحِ",
-      "translation_bh": "",
+      "translation_bh": "vjetrova",
       "translation_en": "(of) the winds"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "رِيح",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "رِيحٍۢ",
-      "translation_bh": "",
+      "translation_bh": "vjetra",
       "translation_en": "(of) a wind"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nNominativ, neodređeno (tanvin)\n4:171: „i duh od Njega“.",
       "lemma": "رُوح",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَرُوحٌۭ",
-      "translation_bh": "",
+      "translation_bh": "i duh",
       "translation_en": "and a spirit"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "رِيح",
       "occurrences": 6,
       "part_of_speech": "N",
       "text": "ٱلرِّيَـٰحَ",
-      "translation_bh": "",
+      "translation_bh": "vjetrove",
       "translation_en": "the winds"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nNominativ\n8:46: doslovno „vaš vjetar“, tj. snaga i uspjeh.",
       "lemma": "رِيح",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "رِيحُكُمْ ۖ",
-      "translation_bh": "",
+      "translation_bh": "snaga vaša",
       "translation_en": "your strength"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)",
       "lemma": "رِيح",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بِرِيحٍۢ",
-      "translation_bh": "",
+      "translation_bh": "vjetrom",
       "translation_en": "with a wind"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "رِيح",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "رِيحٌ",
-      "translation_bh": "",
+      "translation_bh": "vjetar",
       "translation_en": "a wind"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv",
       "lemma": "رَوْح",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "رَّوْحِ",
-      "translation_bh": "",
+      "translation_bh": "milosti",
       "translation_en": "(the) Mercy of Allah"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ\n12:94: „osjećam miris Jusufov“.",
       "lemma": "رِيح",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "رِيحَ",
-      "translation_bh": "",
+      "translation_bh": "miris",
       "translation_en": "(the) smell"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "رِيح",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلرِّيحُ",
-      "translation_bh": "",
+      "translation_bh": "vjetar",
       "translation_en": "the wind"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِى = zamjenica 1. lica jednine („moj“)",
       "lemma": "رُوح",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "رُّوحِى",
-      "translation_bh": "",
+      "translation_bh": "duha Moga",
       "translation_en": "My spirit"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nGenitiv",
       "lemma": "رُوح",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِٱلرُّوحِ",
-      "translation_bh": "",
+      "translation_bh": "s Objavom (duhom)",
       "translation_en": "with the inspiration"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "تُرِيحُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُرِيحُونَ",
-      "translation_bh": "",
+      "translation_bh": "uveče vraćate (stoku)",
       "translation_en": "you bring them in"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ",
       "lemma": "رُوح",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "رُوحُ",
-      "translation_bh": "",
+      "translation_bh": "Duh",
       "translation_en": "the Holy Spirit"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "رِيح",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلرِّيحِ",
-      "translation_bh": "",
+      "translation_bh": "vjetra",
       "translation_en": "the wind"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "رُوح",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلرُّوحِ ۖ",
-      "translation_bh": "",
+      "translation_bh": "duši; duhu",
       "translation_en": "the soul"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "رُوح",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "ٱلرُّوحُ",
-      "translation_bh": "",
+      "translation_bh": "duh",
       "translation_en": "The soul"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "رِيح",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلرِّيَـٰحُ ۗ",
-      "translation_bh": "",
+      "translation_bh": "vjetrovi",
       "translation_en": "(by) the winds"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = zamjenica 1. lica množine („nas“, „naš“)\nAkuzativ\n19:17: Džibril, a.s.",
       "lemma": "رُوح",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "رُوحَنَا",
-      "translation_bh": "",
+      "translation_bh": "Duha Našeg",
       "translation_en": "Our Spirit"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "رِيح",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "ٱلرِّيحَ",
-      "translation_bh": "",
+      "translation_bh": "vjetar",
       "translation_en": "the wind"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = zamjenica 1. lica množine („nas“, „naš“)\nGenitiv",
       "lemma": "رُوح",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "رُّوحِنَا",
-      "translation_bh": "",
+      "translation_bh": "duha Našeg",
       "translation_en": "Our Spirit"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "رِيح",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلرِّيَاحَ",
-      "translation_bh": "",
+      "translation_bh": "vjetrove",
       "translation_en": "the winds"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "رِيح",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "رِيحًۭا",
-      "translation_bh": "",
+      "translation_bh": "vjetar",
       "translation_en": "a wind"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "رُوح",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "رُّوحِهِۦ ۖ",
-      "translation_bh": "",
+      "translation_bh": "duha Svoga",
       "translation_en": "His spirit"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nNominativ\n34:12: vjetar Sulejmanov (ـهَا se odnosi na رِيح).",
       "lemma": "رَواح",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَرَوَاحُهَا",
-      "translation_bh": "",
+      "translation_bh": "i popodnevni hod njegov",
       "translation_en": "and its afternoon course"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "رُوح",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلرُّوحَ",
-      "translation_bh": "",
+      "translation_bh": "Objavu (duh)",
       "translation_en": "the inspiration"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n42:52: Kur'an.",
       "lemma": "رُوح",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "رُوحًۭا",
-      "translation_bh": "",
+      "translation_bh": "Duha (Objavu)",
       "translation_en": "an inspiration"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "رِيح",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "رِيحٌۭ",
-      "translation_bh": "",
+      "translation_bh": "vjetar",
       "translation_en": "a wind"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nNominativ",
       "lemma": "رَيْحان",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلرَّيْحَانُ",
-      "translation_bh": "",
+      "translation_bh": "i mirisno bilje",
       "translation_en": "and scented plants"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nNominativ, neodređeno (tanvin)",
       "lemma": "رَوْح",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "فَرَوْحٌۭ",
-      "translation_bh": "",
+      "translation_bh": "onda odmor (radost)",
       "translation_en": "Then rest"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nNominativ, neodređeno (tanvin)",
       "lemma": "رَيْحان",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَرَيْحَانٌۭ",
-      "translation_bh": "",
+      "translation_bh": "i opskrba (mirisna)",
       "translation_en": "and bounty"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)",
       "lemma": "رُوح",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِرُوحٍۢ",
-      "translation_bh": "",
+      "translation_bh": "duhom (potporom)",
       "translation_en": "with a spirit"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nNominativ\nDžibril, a.s.",
       "lemma": "رُوح",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَٱلرُّوحُ",
-      "translation_bh": "",
+      "translation_bh": "i Duh",
       "translation_en": "and the Spirit"
     }
   ]

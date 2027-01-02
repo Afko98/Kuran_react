@@ -1,262 +1,262 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: فَصَلَ („odvojiti, krenuti; presuditi“), فَصَّلَ („potanko objasniti“), فَصْل („razdvajanje, presuda“) i فِصَال („odbijanje od dojke“).",
   "id": 227,
   "lemmas": [
     {
       "description_bh": "",
       "lemma": "فِصال",
-      "translation_bh": ""
+      "translation_bh": "odbijanje od dojke"
     },
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik.",
       "lemma": "فَصَلَ",
-      "translation_bh": ""
+      "translation_bh": "krenuti; odvojiti; presuditi"
     },
     {
-      "description_bh": "",
+      "description_bh": "II glagolski oblik (فَعَّلَ).",
       "lemma": "فَصَّلَ",
-      "translation_bh": ""
+      "translation_bh": "potanko objasniti"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip.",
       "lemma": "فاصِل",
-      "translation_bh": ""
+      "translation_bh": "onaj koji presuđuje"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasivni particip II oblika.",
       "lemma": "مُفَصَّل",
-      "translation_bh": ""
+      "translation_bh": "potanko objašnjen"
     },
     {
-      "description_bh": "",
+      "description_bh": "Glagolska imenica II oblika.",
       "lemma": "تَفْصِيل",
-      "translation_bh": ""
+      "translation_bh": "potanko objašnjenje"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasivni particip, ženski rod.",
       "lemma": "مُفَصَّلَة",
-      "translation_bh": ""
+      "translation_bh": "jasni (odvojeni) znakovi"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَوْمُ ٱلْفَصْلِ = „Dan presude“.",
       "lemma": "فَصْل",
-      "translation_bh": ""
+      "translation_bh": "presuda; razdvajanje"
     },
     {
       "description_bh": "",
       "lemma": "فَصِيلَت",
-      "translation_bh": ""
+      "translation_bh": "uža rodbina"
     }
   ],
   "root": "فصل",
-  "translation_bh": "",
+  "translation_bh": "odvojiti; objasniti; presuditi",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "فِصال",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "فِصَالًا",
-      "translation_bh": "",
+      "translation_bh": "odbijanje (od dojke)",
       "translation_en": "weaning"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n2:249: uz لَمَّا: „kad Talut krenu s vojskom“.",
       "lemma": "فَصَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَصَلَ",
-      "translation_bh": "",
+      "translation_bh": "krenu",
       "translation_en": "set out"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "فَصَّلَ",
       "occurrences": 5,
       "part_of_speech": "V",
       "text": "نُفَصِّلُ",
-      "translation_bh": "",
+      "translation_bh": "potanko objašnjavamo",
       "translation_en": "We explain"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nخَيْرُ ٱلْفَـٰصِلِينَ = „najbolji sudija“.",
       "lemma": "فاصِل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْفَـٰصِلِينَ",
-      "translation_bh": "",
+      "translation_bh": "od onih koji presuđuju",
       "translation_en": "(of) the Deciders"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "فَصَّلَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "فَصَّلْنَا",
-      "translation_bh": "",
+      "translation_bh": "potanko smo objasnili",
       "translation_en": "We have made clear"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "مُفَصَّل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُفَصَّلًۭا ۚ",
-      "translation_bh": "",
+      "translation_bh": "potanko objašnjenu",
       "translation_en": "explained in detail"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "فَصَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَصَّلَ",
-      "translation_bh": "",
+      "translation_bh": "objasnio je",
       "translation_en": "He (has) explained in detail"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ, neodređeno (tanvin)",
       "lemma": "تَفْصِيل",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَتَفْصِيلًۭا",
-      "translation_bh": "",
+      "translation_bh": "i objašnjenje",
       "translation_en": "and an explanation"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)\n7:52: Knjigu (u arapskom muški rod).",
       "lemma": "فَصَّلَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "فَصَّلْنَـٰهُ",
-      "translation_bh": "",
+      "translation_bh": "objasnili smo je",
       "translation_en": "which We have explained"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَات = nastavak za množinu ženskog roda\nGenitiv ili akuzativ (ovaj oblik množine za oba padeža ima kesru), neodređeno (tanvin)\n7:133: jedan za drugim.",
       "lemma": "مُفَصَّلَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُّفَصَّلَـٰتٍۢ",
-      "translation_bh": "",
+      "translation_bh": "jasne (odvojene) znakove",
       "translation_en": "manifest"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "فَصَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَنُفَصِّلُ",
-      "translation_bh": "",
+      "translation_bh": "i potanko objašnjavamo",
       "translation_en": "And We explain in detail"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "فَصَّلَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يُفَصِّلُ",
-      "translation_bh": "",
+      "translation_bh": "potanko objašnjava",
       "translation_en": "He explains"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ",
       "lemma": "تَفْصِيل",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَتَفْصِيلَ",
-      "translation_bh": "",
+      "translation_bh": "i potanko objašnjenje",
       "translation_en": "and a detailed explanation"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nPasiv, perfekt (prošlo vrijeme)\n11:1, 41:3: ajeti Knjige.",
       "lemma": "فَصَّلَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "فُصِّلَتْ",
-      "translation_bh": "",
+      "translation_bh": "potanko su objašnjeni",
       "translation_en": "explained in detail"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nPerfekt (prošlo vrijeme)\n12:94: karavana (ženski rod).",
       "lemma": "فَصَلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَصَلَتِ",
-      "translation_bh": "",
+      "translation_bh": "krenu",
       "translation_en": "departed"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nMasdar za pojačanje.",
       "lemma": "تَفْصِيل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "تَفْصِيلًۭا",
-      "translation_bh": "",
+      "translation_bh": "potanko (potpuno)",
       "translation_en": "(in) detail"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "فَصَلَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "يَفْصِلُ",
-      "translation_bh": "",
+      "translation_bh": "presudit će",
       "translation_en": "will judge"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nNominativ",
       "lemma": "فِصال",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَفِصَـٰلُهُۥ",
-      "translation_bh": "",
+      "translation_bh": "i odbijanje njegovo (od dojke)",
       "translation_en": "and his weaning"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "فَصْل",
       "occurrences": 6,
       "part_of_speech": "N",
       "text": "ٱلْفَصْلِ",
-      "translation_bh": "",
+      "translation_bh": "presude",
       "translation_en": "(of) Judgment"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ\n38:20: وَفَصْلَ ٱلْخِطَابِ = „i sposobnost presuđivanja“.",
       "lemma": "فَصْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَفَصْلَ",
-      "translation_bh": "",
+      "translation_bh": "i jasan (presudan)",
       "translation_en": "and decisive"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv\n70:13: rodbina koja ga štiti.",
       "lemma": "فَصِيلَت",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَفَصِيلَتِهِ",
-      "translation_bh": "",
+      "translation_bh": "i rodbinu svoju",
       "translation_en": "And his nearest kindred"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "فَصْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْفَصْلِ ۖ",
-      "translation_bh": "",
+      "translation_bh": "presude",
       "translation_en": "(of) Judgment"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\n86:13: Kur'an razdvaja istinu od laži.",
       "lemma": "فَصْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "فَصْلٌۭ",
-      "translation_bh": "",
+      "translation_bh": "koji razlučuje; odlučan",
       "translation_en": "decisive"
     }
   ]

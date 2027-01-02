@@ -1,341 +1,341 @@
 {
-  "description_bh": "",
+  "description_bh": "فِتْنَة ima više značenja zavisno od konteksta: „iskušenje, kušnja“, „smutnja“, „progon“ i „kazna“.",
   "id": 180,
   "lemmas": [
     {
       "description_bh": "",
       "lemma": "فِتْنَة",
-      "translation_bh": ""
+      "translation_bh": "iskušenje; smutnja"
     },
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik.",
       "lemma": "فَتَنُ",
-      "translation_bh": ""
+      "translation_bh": "iskušati; zavesti; mučiti"
     },
     {
-      "description_bh": "",
+      "description_bh": "Glagolska imenica.",
       "lemma": "فُتُون",
-      "translation_bh": ""
+      "translation_bh": "iskušavanje"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip.",
       "lemma": "فاتِن",
-      "translation_bh": ""
+      "translation_bh": "koji zavodi"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasivni particip.",
       "lemma": "مَفْتُون",
-      "translation_bh": ""
+      "translation_bh": "zaveden; lud"
     }
   ],
   "root": "فتن",
-  "translation_bh": "",
+  "translation_bh": "iskušenje; smutnja",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "فِتْنَة",
       "occurrences": 8,
       "part_of_speech": "N",
       "text": "فِتْنَةٌۭ",
-      "translation_bh": "",
+      "translation_bh": "iskušenje",
       "translation_en": "(are) a trial"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nNominativ\n2:191: smutnja je teža od ubijanja.",
       "lemma": "فِتْنَة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَٱلْفِتْنَةُ",
-      "translation_bh": "",
+      "translation_bh": "a smutnja (progon)",
       "translation_en": "and [the] oppression"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "فِتْنَة",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "ٱلْفِتْنَةِ",
-      "translation_bh": "",
+      "translation_bh": "smutnje",
       "translation_en": "[the] discord"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nKonjunktiv (mensub)",
       "lemma": "فَتَنُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَفْتِنَكُمُ",
-      "translation_bh": "",
+      "translation_bh": "da vas napadnu (muče)",
       "translation_en": "(may) harm you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nAkuzativ\n5:41: „a kome Allah hoće zabludu“.",
       "lemma": "فِتْنَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "فِتْنَتَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "iskušenje njegovo",
       "translation_en": "his trial"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُو = nastavak za 3. lice množine muškog roda („oni“); alif se izostavlja ispred zamjenice\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nKonjunktiv (mensub)",
       "lemma": "فَتَنُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَفْتِنُوكَ",
-      "translation_bh": "",
+      "translation_bh": "da te odvrate",
       "translation_en": "they tempt you away"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nNominativ\n6:23: njihov odgovor na tom ispitu.",
       "lemma": "فِتْنَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "فِتْنَتُهُمْ",
-      "translation_bh": "",
+      "translation_bh": "izgovor njihov",
       "translation_en": "(for) them a plea"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)\nن korijena stopljen sa ـنَا.",
       "lemma": "فَتَنُ",
       "occurrences": 5,
       "part_of_speech": "V",
       "text": "فَتَنَّا",
-      "translation_bh": "",
+      "translation_bh": "iskušali smo",
       "translation_en": "We try"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـنَّ = nun potvrde („sigurno“, „nikako“)\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nUz لَا: zabrana.",
       "lemma": "فَتَنُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَفْتِنَنَّكُمُ",
-      "translation_bh": "",
+      "translation_bh": "neka vas (ne) zavede",
       "translation_en": "tempt you"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nNominativ",
       "lemma": "فِتْنَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "فِتْنَتُكَ",
-      "translation_bh": "",
+      "translation_bh": "iskušenje Tvoje",
       "translation_en": "Your trial"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "فِتْنَة",
       "occurrences": 8,
       "part_of_speech": "N",
       "text": "فِتْنَةًۭ",
-      "translation_bh": "",
+      "translation_bh": "iskušenje",
       "translation_en": "a trial"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "فِتْنَة",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "ٱلْفِتْنَةَ",
-      "translation_bh": "",
+      "translation_bh": "smutnju",
       "translation_en": "dissension"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nـنِى = zamjenica 1. lica jednine („mene“, „me“)\nJusiv (medžzum)\n9:49: uz لَا: „ne dovodi me u iskušenje“.",
       "lemma": "فَتَنُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَفْتِنِّىٓ ۚ",
-      "translation_bh": "",
+      "translation_bh": "dovodi me u iskušenje",
       "translation_en": "put me to trial"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nPasiv, imperfekt (sadašnje / buduće vrijeme)\n51:13: „na vatri se budu pržili“.",
       "lemma": "فَتَنُ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "يُفْتَنُونَ",
-      "translation_bh": "",
+      "translation_bh": "bivaju iskušani",
       "translation_en": "are tried"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nKonjunktiv (mensub)",
       "lemma": "فَتَنُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَفْتِنَهُمْ ۚ",
-      "translation_bh": "",
+      "translation_bh": "da ih muči (progoni)",
       "translation_en": "they persecute them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "فَتَنُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فُتِنُوا۟",
-      "translation_bh": "",
+      "translation_bh": "bili mučeni",
       "translation_en": "they had been put to trials"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "فَتَنُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَيَفْتِنُونَكَ",
-      "translation_bh": "",
+      "translation_bh": "doista te zamalo odvratiše",
       "translation_en": "tempt you away"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nPerfekt (prošlo vrijeme)",
       "lemma": "فَتَنُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَفَتَنَّـٰكَ",
-      "translation_bh": "",
+      "translation_bh": "i iskušali smo te",
       "translation_en": "and We tried you"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nMasdar koji pojačava glagol.",
       "lemma": "فُتُون",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "فُتُونًۭا ۚ",
-      "translation_bh": "",
+      "translation_bh": "(raznim) kušnjama",
       "translation_en": "(with) a trial"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPasiv, perfekt (prošlo vrijeme)",
       "lemma": "فَتَنُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فُتِنتُم",
-      "translation_bh": "",
+      "translation_bh": "iskušani ste",
       "translation_en": "you are being tested"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nKonjunktiv (mensub)",
       "lemma": "فَتَنُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِنَفْتِنَهُمْ",
-      "translation_bh": "",
+      "translation_bh": "da ih iskušamo",
       "translation_en": "that We may test them"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "فِتْنَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "فِتْنَةًۭ ۖ",
-      "translation_bh": "",
+      "translation_bh": "iskušenje",
       "translation_en": "(as) a trial"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "فِتْنَة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "فِتْنَةٌ",
-      "translation_bh": "",
+      "translation_bh": "iskušenje",
       "translation_en": "a trial"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "فِتْنَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "فِتْنَةً",
-      "translation_bh": "",
+      "translation_bh": "iskušenje",
       "translation_en": "a trial"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "فَتَنُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُفْتَنُونَ",
-      "translation_bh": "",
+      "translation_bh": "bivate iskušani",
       "translation_en": "being tested"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ",
       "lemma": "فِتْنَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "فِتْنَةَ",
-      "translation_bh": "",
+      "translation_bh": "iskušenje; mučenje",
       "translation_en": "(the) trial"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nبِ pojačava negaciju: „ne možete zavesti“.",
       "lemma": "فاتِن",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِفَـٰتِنِينَ",
-      "translation_bh": "",
+      "translation_bh": "koji možete zavesti",
       "translation_en": "can tempt away (anyone)"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "فَتَنُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَتَنَّـٰهُ",
-      "translation_bh": "",
+      "translation_bh": "iskušali smo ga",
       "translation_en": "We (had) tried him"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nAkuzativ\n51:14: „osjetite kaznu svoju“.",
       "lemma": "فِتْنَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "فِتْنَتَكُمْ",
-      "translation_bh": "",
+      "translation_bh": "kaznu vašu",
       "translation_en": "your trial"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "فَتَنُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَتَنتُمْ",
-      "translation_bh": "",
+      "translation_bh": "upropastili ste (sebe)",
       "translation_en": "led to temptation"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "فِتْنَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "فِتْنَةٌۭ ۚ",
-      "translation_bh": "",
+      "translation_bh": "iskušenje",
       "translation_en": "(are) a trial"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ\n68:6: „ko je od vas lud“.",
       "lemma": "مَفْتُون",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْمَفْتُونُ",
-      "translation_bh": "",
+      "translation_bh": "lud (zaveden)",
       "translation_en": "(is) the afflicted one"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = čestica „da bi“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nKonjunktiv (mensub)",
       "lemma": "فَتَنُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لِّنَفْتِنَهُمْ",
-      "translation_bh": "",
+      "translation_bh": "da ih iskušamo",
       "translation_en": "That We might test them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)\n85:10: progon vjernika.",
       "lemma": "فَتَنُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَتَنُوا۟",
-      "translation_bh": "",
+      "translation_bh": "mučili su",
       "translation_en": "persecuted"
     }
   ]

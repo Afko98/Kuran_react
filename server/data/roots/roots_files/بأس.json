@@ -1,193 +1,193 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: بَأْس („sila, kazna, boj“), بَأْسَاء („neimaština“) i بِئْسَ („ružno li je“).",
   "id": 147,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "Nepromjenjiv glagol kojim se nešto kudi.",
       "lemma": "بِئْسَ",
-      "translation_bh": ""
+      "translation_bh": "ružno li je (glagol pokude)"
     },
     {
       "description_bh": "",
       "lemma": "بَأْساء",
-      "translation_bh": ""
+      "translation_bh": "neimaština; bijeda"
     },
     {
       "description_bh": "",
       "lemma": "بَأْس",
-      "translation_bh": ""
+      "translation_bh": "sila; kazna; boj"
     },
     {
       "description_bh": "",
       "lemma": "بَئِيس",
-      "translation_bh": ""
+      "translation_bh": "žestok; težak"
     },
     {
-      "description_bh": "",
+      "description_bh": "VIII glagolski oblik (ٱفْتَعَلَ).",
       "lemma": "تَبْتَئِسْ",
-      "translation_bh": ""
+      "translation_bh": "žalostiti se"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip.",
       "lemma": "بائِس",
-      "translation_bh": ""
+      "translation_bh": "bijednik"
     }
   ],
   "root": "بأس",
-  "translation_bh": "",
+  "translation_bh": "sila; nevolja; zlo",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "بِئْسَ + مَا („ono što“).",
       "lemma": "بِئْسَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "بِئْسَمَا",
-      "translation_bh": "",
+      "translation_bh": "ružno li je ono što",
       "translation_en": "Evil (is) that"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nلَ = čestica potvrde („zaista“, „sigurno“)",
       "lemma": "بِئْسَ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "وَلَبِئْسَ",
-      "translation_bh": "",
+      "translation_bh": "a doista je ružno",
       "translation_en": "And surely evil"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“",
       "lemma": "بِئْسَ",
       "occurrences": 15,
       "part_of_speech": "V",
       "text": "وَبِئْسَ",
-      "translation_bh": "",
+      "translation_bh": "a ružno li je",
       "translation_en": "and evil"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "بَأْساء",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْبَأْسَآءِ",
-      "translation_bh": "",
+      "translation_bh": "neimaštini (bijedi)",
       "translation_en": "[the] suffering"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\n2:177: حِينَ ٱلْبَأْسِ = „u vrijeme boja“.",
       "lemma": "بَأْس",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْبَأْسِ ۗ",
-      "translation_bh": "",
+      "translation_bh": "boja (žestine bitke)",
       "translation_en": "(of) [the] stress"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "بَأْساء",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْبَأْسَآءُ",
-      "translation_bh": "",
+      "translation_bh": "neimaština",
       "translation_en": "[the] adversity"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“",
       "lemma": "بِئْسَ",
       "occurrences": 7,
       "part_of_speech": "V",
       "text": "فَبِئْسَ",
-      "translation_bh": "",
+      "translation_bh": "pa ružno li je",
       "translation_en": "And wretched"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ",
       "lemma": "بَأْس",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بَأْسَ",
-      "translation_bh": "",
+      "translation_bh": "silu",
       "translation_en": "(the) might"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n4:84: أَشَدُّ بَأْسًا = „silniji“.",
       "lemma": "بَأْس",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بَأْسًۭا",
-      "translation_bh": "",
+      "translation_bh": "po sili",
       "translation_en": "(in) Might"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)",
       "lemma": "بِئْسَ",
       "occurrences": 5,
       "part_of_speech": "V",
       "text": "لَبِئْسَ",
-      "translation_bh": "",
+      "translation_bh": "doista je ružno",
       "translation_en": "Surely evil"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nٱلْ = određeni član\nGenitiv",
       "lemma": "بَأْساء",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "بِٱلْبَأْسَآءِ",
-      "translation_bh": "",
+      "translation_bh": "neimaštinom",
       "translation_en": "with adversity"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = zamjenica 1. lica množine („nas“, „naš“)\nNominativ",
       "lemma": "بَأْس",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "بَأْسُنَا",
-      "translation_bh": "",
+      "translation_bh": "kazna Naša",
       "translation_en": "Our punishment"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nNominativ",
       "lemma": "بَأْس",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَأْسُهُۥ",
-      "translation_bh": "",
+      "translation_bh": "kazna Njegova",
       "translation_en": "His wrath"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = zamjenica 1. lica množine („nas“, „naš“)\nAkuzativ",
       "lemma": "بَأْس",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَأْسَنَا ۗ",
-      "translation_bh": "",
+      "translation_bh": "kaznu Našu",
       "translation_en": "Our wrath"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = zamjenica 1. lica množine („nas“, „naš“)\nNominativ",
       "lemma": "بَأْس",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَأْسُنَآ",
-      "translation_bh": "",
+      "translation_bh": "kazna Naša",
       "translation_en": "Our punishment"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\n7:165: عَذَابٍ بَئِيسٍ = „teškom kaznom“.",
       "lemma": "بَئِيس",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَـِٔيسٍۭ",
-      "translation_bh": "",
+      "translation_bh": "žestokom (teškom)",
       "translation_en": "wretched"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica jednine muškog roda („ti“), imperfekt\nJusiv (medžzum)\nUz لَا: „ne žalosti se“.",
       "lemma": "تَبْتَئِسْ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "تَبْتَئِسْ",
-      "translation_bh": "",
+      "translation_bh": "žalosti se",
       "translation_en": "(be) distressed"
     },
     {
@@ -196,115 +196,115 @@
       "occurrences": 5,
       "part_of_speech": "V",
       "text": "بِئْسَ",
-      "translation_bh": "",
+      "translation_bh": "ružno li je",
       "translation_en": "Wretched"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nلَ = čestica potvrde („zaista“, „sigurno“)",
       "lemma": "بِئْسَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَلَبِئْسَ",
-      "translation_bh": "",
+      "translation_bh": "pa doista je ružno",
       "translation_en": "Surely, wretched"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nAkuzativ\n16:81: oklopi koji vas štite u boju.",
       "lemma": "بَأْس",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَأْسَكُمْ ۚ",
-      "translation_bh": "",
+      "translation_bh": "sile (udaraca) vaše",
       "translation_en": "from your (mutual) violence"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\n17:5: أُو۟لِى بَأْسٍ شَدِيدٍ = „veoma moćni“.",
       "lemma": "بَأْس",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "بَأْسٍۢ",
-      "translation_bh": "",
+      "translation_bh": "sile",
       "translation_en": "those of great military might"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = zamjenica 1. lica množine („nas“, „naš“)\nAkuzativ",
       "lemma": "بَأْس",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَأْسَنَآ",
-      "translation_bh": "",
+      "translation_bh": "kaznu Našu",
       "translation_en": "Our torment"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nGenitiv",
       "lemma": "بَأْس",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَأْسِكُمْ ۖ",
-      "translation_bh": "",
+      "translation_bh": "boja vašeg",
       "translation_en": "your battle"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "بائِس",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْبَآئِسَ",
-      "translation_bh": "",
+      "translation_bh": "bijednika (nevoljnika)",
       "translation_en": "the miserable"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "بَأْس",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْبَأْسَ",
-      "translation_bh": "",
+      "translation_bh": "boj",
       "translation_en": "(to) the battle"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv",
       "lemma": "بَأْس",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَأْسِ",
-      "translation_bh": "",
+      "translation_bh": "kazne (sile)",
       "translation_en": "(the) punishment"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = zamjenica 1. lica množine („nas“, „naš“)\nAkuzativ",
       "lemma": "بَأْس",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَأْسَنَا",
-      "translation_bh": "",
+      "translation_bh": "kaznu Našu",
       "translation_en": "Our punishment"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = zamjenica 1. lica množine („nas“, „naš“)\nAkuzativ",
       "lemma": "بَأْس",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَأْسَنَا ۖ",
-      "translation_bh": "",
+      "translation_bh": "kaznu Našu",
       "translation_en": "Our punishment"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "بَأْس",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَأْسٌۭ",
-      "translation_bh": "",
+      "translation_bh": "sila",
       "translation_en": "(is) power"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nNominativ\n59:14: „žestoko je neprijateljstvo među njima“.",
       "lemma": "بَأْس",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بَأْسُهُم",
-      "translation_bh": "",
+      "translation_bh": "sukob njihov",
       "translation_en": "Their violence"
     }
   ]

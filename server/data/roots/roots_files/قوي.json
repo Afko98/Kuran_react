@@ -1,214 +1,214 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: قُوَّة („snaga, moć“), قَوِيّ („snažan, moćan“) i مُقْوِين („putnici u pustinji“).",
   "id": 231,
   "lemmas": [
     {
       "description_bh": "",
       "lemma": "قُوَّة",
-      "translation_bh": ""
+      "translation_bh": "snaga; moć"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْقَوِىُّ je i jedno od Allahovih imena.",
       "lemma": "قَوِيّ",
-      "translation_bh": ""
+      "translation_bh": "snažan; moćan"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip IV oblika.",
       "lemma": "مُقْوي",
-      "translation_bh": ""
+      "translation_bh": "putnik po pustinji"
     }
   ],
   "root": "قوي",
-  "translation_bh": "",
+  "translation_bh": "snaga",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)",
       "lemma": "قُوَّة",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "بِقُوَّةٍۢ",
-      "translation_bh": "",
+      "translation_bh": "snažno; sa snagom",
       "translation_en": "with strength"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "قُوَّة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْقُوَّةَ",
-      "translation_bh": "",
+      "translation_bh": "snaga",
       "translation_en": "the power"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "قَوِيّ",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "قَوِىٌّۭ",
-      "translation_bh": "",
+      "translation_bh": "snažan; Moćni",
       "translation_en": "(is) All-Strong"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "قُوَّة",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "قُوَّةٍۢ",
-      "translation_bh": "",
+      "translation_bh": "snage",
       "translation_en": "force"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nČesto uz أَشَدَّ: „jači po snazi“.",
       "lemma": "قُوَّة",
       "occurrences": 7,
       "part_of_speech": "N",
       "text": "قُوَّةًۭ",
-      "translation_bh": "",
+      "translation_bh": "snagom",
       "translation_en": "(in) strength"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nČesto uz أَشَدَّ: „jači po snazi“.",
       "lemma": "قُوَّة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "قُوَّةً",
-      "translation_bh": "",
+      "translation_bh": "snagom",
       "translation_en": "(in) strength"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nGenitiv",
       "lemma": "قُوَّة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قُوَّتِكُمْ",
-      "translation_bh": "",
+      "translation_bh": "snazi vašoj",
       "translation_en": "your strength"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "قَوِيّ",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "ٱلْقَوِىُّ",
-      "translation_bh": "",
+      "translation_bh": "Moćni",
       "translation_en": "(is) All-Strong"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "قُوَّة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "قُوَّةٍ",
-      "translation_bh": "",
+      "translation_bh": "snage",
       "translation_en": "strength"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ\n18:39: لَا قُوَّةَ إِلَّا بِٱللَّهِ = „nema snage osim s Allahom“.",
       "lemma": "قُوَّة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قُوَّةَ",
-      "translation_bh": "",
+      "translation_bh": "snage",
       "translation_en": "power"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)",
       "lemma": "قُوَّة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِقُوَّةٍ",
-      "translation_bh": "",
+      "translation_bh": "snažno; sa snagom",
       "translation_en": "with strength"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)",
       "lemma": "قُوَّة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِقُوَّةٍۢ ۖ",
-      "translation_bh": "",
+      "translation_bh": "snažno; sa snagom",
       "translation_en": "with strength"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nNominativ, neodređeno (tanvin)",
       "lemma": "قَوِيّ",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "لَقَوِىٌّ",
-      "translation_bh": "",
+      "translation_bh": "zaista snažan (Moćan)",
       "translation_en": "(is) surely All-Strong"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "قُوَّة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْقُوَّةِ",
-      "translation_bh": "",
+      "translation_bh": "snage",
       "translation_en": "possessors of great strength"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "قَوِيّ",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قَوِيًّا",
-      "translation_bh": "",
+      "translation_bh": "Moćan; snažan",
       "translation_en": "All-Strong"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nČesto uz أَشَدَّ: „jači po snazi“.",
       "lemma": "قُوَّة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قُوَّةًۭ ۚ",
-      "translation_bh": "",
+      "translation_bh": "snagom",
       "translation_en": "(in) power"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nČesto uz أَشَدَّ: „jači po snazi“.",
       "lemma": "قُوَّة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قُوَّةً ۖ",
-      "translation_bh": "",
+      "translation_bh": "snagom",
       "translation_en": "(in) strength"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nČesto uz أَشَدَّ: „jači po snazi“.",
       "lemma": "قُوَّة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "قُوَّةًۭ ۖ",
-      "translation_bh": "",
+      "translation_bh": "snagom",
       "translation_en": "(in) strength"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\n53:5: شَدِيدُ ٱلْقُوَىٰ = „onaj silne snage“. Množina od قُوَّة.",
       "lemma": "قُوَّة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْقُوَىٰ",
-      "translation_bh": "",
+      "translation_bh": "snaga (moći)",
       "translation_en": "(in) power"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "مُقْوي",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لِّلْمُقْوِينَ",
-      "translation_bh": "",
+      "translation_bh": "za putnike (po pustinji)",
       "translation_en": "for the wayfarers in the desert"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "قَوِيّ",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "قَوِىٌّ",
-      "translation_bh": "",
+      "translation_bh": "snažan; Moćni",
       "translation_en": "(is) All-Strong"
     }
   ]

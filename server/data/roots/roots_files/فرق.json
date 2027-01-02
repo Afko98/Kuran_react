@@ -1,485 +1,485 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: فَرَقَ („razdvojiti“), فُرْقَان („mjerilo istine i neistine“), فَرِيق („skupina“) i تَفَرَّقَ („razići se“).",
   "id": 152,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik.",
       "lemma": "فَرَقْ",
-      "translation_bh": ""
+      "translation_bh": "razdvojiti; (فَرِقَ) bojati se"
     },
     {
       "description_bh": "",
       "lemma": "فُرْقان",
-      "translation_bh": ""
+      "translation_bh": "Furkan; mjerilo (istine i neistine)"
     },
     {
       "description_bh": "",
       "lemma": "فَرِيق",
-      "translation_bh": ""
+      "translation_bh": "skupina"
     },
     {
-      "description_bh": "",
+      "description_bh": "II glagolski oblik (فَعَّلَ).",
       "lemma": "فَرَّقُ",
-      "translation_bh": ""
+      "translation_bh": "praviti razliku; rascijepiti"
     },
     {
-      "description_bh": "",
+      "description_bh": "V glagolski oblik (تَفَعَّلَ).",
       "lemma": "تَفَرَّقَ",
-      "translation_bh": ""
+      "translation_bh": "razići se; podijeliti se"
     },
     {
-      "description_bh": "",
+      "description_bh": "Glagolska imenica II oblika.",
       "lemma": "تَفْرِيق",
-      "translation_bh": ""
+      "translation_bh": "razdvajanje"
     },
     {
       "description_bh": "",
       "lemma": "فِرْقَة",
-      "translation_bh": ""
+      "translation_bh": "skupina"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip V oblika.",
       "lemma": "مُتَفَرِّق",
-      "translation_bh": ""
+      "translation_bh": "odvojen; različit"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip V oblika, ženski rod.",
       "lemma": "مُتَفَرِّقَة",
-      "translation_bh": ""
+      "translation_bh": "različita; odvojena"
     },
     {
       "description_bh": "",
       "lemma": "فِراق",
-      "translation_bh": ""
+      "translation_bh": "rastanak"
     },
     {
       "description_bh": "",
       "lemma": "فِرْق",
-      "translation_bh": ""
+      "translation_bh": "dio (odvojen)"
     },
     {
-      "description_bh": "",
+      "description_bh": "III glagolski oblik (فَاعَلَ).",
       "lemma": "فارِقُ",
-      "translation_bh": ""
+      "translation_bh": "rastati se"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip, ženski rod.",
       "lemma": "فارِقَة",
-      "translation_bh": ""
+      "translation_bh": "ona koja razdvaja"
     },
     {
-      "description_bh": "",
+      "description_bh": "Glagolska imenica.",
       "lemma": "فَرْق",
-      "translation_bh": ""
+      "translation_bh": "razdvajanje"
     }
   ],
   "root": "فرق",
-  "translation_bh": "",
+  "translation_bh": "razdvojiti; skupina",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "فَرَقْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَرَقْنَا",
-      "translation_bh": "",
+      "translation_bh": "razdvojili smo",
       "translation_en": "We parted"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nAkuzativ",
       "lemma": "فُرْقان",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلْفُرْقَانَ",
-      "translation_bh": "",
+      "translation_bh": "i Furkan",
       "translation_en": "and the Criterion"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "فَرِيق",
       "occurrences": 12,
       "part_of_speech": "N",
       "text": "فَرِيقٌۭ",
-      "translation_bh": "",
+      "translation_bh": "skupina",
       "translation_en": "a party"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "فَرِيق",
       "occurrences": 9,
       "part_of_speech": "N",
       "text": "فَرِيقًۭا",
-      "translation_bh": "",
+      "translation_bh": "skupinu",
       "translation_en": "a party"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nAkuzativ, neodređeno (tanvin)",
       "lemma": "فَرِيق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "فَفَرِيقًۭا",
-      "translation_bh": "",
+      "translation_bh": "pa jednu skupinu",
       "translation_en": "So a party"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ, neodređeno (tanvin)",
       "lemma": "فَرِيق",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَفَرِيقًۭا",
-      "translation_bh": "",
+      "translation_bh": "a jednu skupinu",
       "translation_en": "and a party"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)\n2:102: „razdvajaju muža od žene“.",
       "lemma": "فَرَّقُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُفَرِّقُونَ",
-      "translation_bh": "",
+      "translation_bh": "razdvajaju",
       "translation_en": "[they] causes separation"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)\nUz لَا: „ne pravimo razliku“.",
       "lemma": "فَرَّقُ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "نُفَرِّقُ",
-      "translation_bh": "",
+      "translation_bh": "pravimo razliku",
       "translation_en": "we make distinction"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nGenitiv",
       "lemma": "فُرْقان",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلْفُرْقَانِ ۚ",
-      "translation_bh": "",
+      "translation_bh": "i razlikovanja (istine od neistine)",
       "translation_en": "and the Criterion"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "فُرْقان",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْفُرْقَانَ ۗ",
-      "translation_bh": "",
+      "translation_bh": "Furkan",
       "translation_en": "the Criterion"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nAkuzativ, neodređeno (tanvin)",
       "lemma": "فَرِيق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لَفَرِيقًۭا",
-      "translation_bh": "",
+      "translation_bh": "doista jedna skupina",
       "translation_en": "surely (is) a group "
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "تَفَرَّقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَفَرَّقُوا۟ ۚ",
-      "translation_bh": "",
+      "translation_bh": "razišli su se",
       "translation_en": "be divided"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "تَفَرَّقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَفَرَّقُوا۟",
-      "translation_bh": "",
+      "translation_bh": "razišli su se",
       "translation_en": "became divided"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica dvojine muškog roda („njih dvojica“), imperfekt\nـَا = nastavak za 3. lice dvojine muškog roda („njih dvojica“)\nJusiv (medžzum)\n4:130: ako se bračni drugovi rastanu.",
       "lemma": "تَفَرَّقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَتَفَرَّقَا",
-      "translation_bh": "",
+      "translation_bh": "raziđu se (njih dvoje)",
       "translation_en": "they separate"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nKonjunktiv (mensub)\n4:152: uz لَمْ je jusiv („nisu pravili razliku“).",
       "lemma": "فَرَّقُ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يُفَرِّقُوا۟",
-      "translation_bh": "",
+      "translation_bh": "da prave razliku",
       "translation_en": "they differentiate"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)\n5:25: „presudi između nas i naroda“.",
       "lemma": "فَرَقْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَٱفْرُقْ",
-      "translation_bh": "",
+      "translation_bh": "pa razdvoji!",
       "translation_en": "so (make a) separation"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـَيْنِ = nastavak za dvojinu (akuzativ / genitiv)",
       "lemma": "فَرِيق",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "ٱلْفَرِيقَيْنِ",
-      "translation_bh": "",
+      "translation_bh": "dviju skupina",
       "translation_en": "(of) the two parties"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nتَـ / تُـ = prefiks 3. lica jednine ženskog roda („ona“), imperfekt\nKonjunktiv (mensub)\n6:153: „pa će vas odvojiti od puta Njegova“. Skraćeno od تَتَفَرَّقَ.",
       "lemma": "تَفَرَّقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَتَفَرَّقَ",
-      "translation_bh": "",
+      "translation_bh": "pa će vas odvojiti",
       "translation_en": "then they will separate"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "فَرَّقُ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "فَرَّقُوا۟",
-      "translation_bh": "",
+      "translation_bh": "rascijepali su",
       "translation_en": "divide"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "فَرِيق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "فَرِيقًا",
-      "translation_bh": "",
+      "translation_bh": "skupinu",
       "translation_en": "A group"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ, neodređeno (tanvin)",
       "lemma": "فَرِيق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَفَرِيقًا",
-      "translation_bh": "",
+      "translation_bh": "a jednu skupinu",
       "translation_en": "and a group"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n8:29: sposobnost da razlikujete istinu od neistine.",
       "lemma": "فُرْقان",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "فُرْقَانًۭا",
-      "translation_bh": "",
+      "translation_bh": "mjerilo (za razlikovanje)",
       "translation_en": "a criterion"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\n8:41: يَوْمَ ٱلْفُرْقَانِ = dan pobjede na Bedru.",
       "lemma": "فُرْقان",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْفُرْقَانِ",
-      "translation_bh": "",
+      "translation_bh": "razlikovanja",
       "translation_en": "(of) the criterion"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)\nOd فَرِقَ („bojati se“).",
       "lemma": "فَرَقْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَفْرَقُونَ",
-      "translation_bh": "",
+      "translation_bh": "boje se",
       "translation_en": "(who) are afraid"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ, neodređeno (tanvin)",
       "lemma": "تَفْرِيق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَتَفْرِيقًۢا",
-      "translation_bh": "",
+      "translation_bh": "i radi razdvajanja",
       "translation_en": "and (for) division"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "فَرِيق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "فَرِيقٍۢ",
-      "translation_bh": "",
+      "translation_bh": "skupine",
       "translation_en": "(of) a party"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "فِرْقَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "فِرْقَةٍۢ",
-      "translation_bh": "",
+      "translation_bh": "skupine",
       "translation_en": "group"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ\n12:39: „različiti bogovi“.",
       "lemma": "مُتَفَرِّق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُّتَفَرِّقُونَ",
-      "translation_bh": "",
+      "translation_bh": "razni (različiti)",
       "translation_en": "separate"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\n12:67: „kroz različite kapije“.",
       "lemma": "مُتَفَرِّقَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُّتَفَرِّقَةٍۢ ۖ",
-      "translation_bh": "",
+      "translation_bh": "različitih",
       "translation_en": "different"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)\n17:106: Kur'an je objavljivan dio po dio.",
       "lemma": "فَرَقْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَرَقْنَـٰهُ",
-      "translation_bh": "",
+      "translation_bh": "razdijelili smo ga",
       "translation_en": "We have divided"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ",
       "lemma": "فِراق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "فِرَاقُ",
-      "translation_bh": "",
+      "translation_bh": "rastanak",
       "translation_en": "(is) parting"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتَ = nastavak za 2. lice jednine muškog roda („ti“), perfekt\nPerfekt (prošlo vrijeme)\n20:94: „razdor si unio“.",
       "lemma": "فَرَّقُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَرَّقْتَ",
-      "translation_bh": "",
+      "translation_bh": "razdvojio si",
       "translation_en": "You caused division"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "فُرْقان",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْفُرْقَانَ",
-      "translation_bh": "",
+      "translation_bh": "Furkan",
       "translation_en": "the Criterion"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "فِرْق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "فِرْقٍۢ",
-      "translation_bh": "",
+      "translation_bh": "dio",
       "translation_en": "part"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَانِ = nastavak za dvojinu (nominativ)",
       "lemma": "فَرِيق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "فَرِيقَانِ",
-      "translation_bh": "",
+      "translation_bh": "dvije skupine",
       "translation_en": "(became) two parties"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "تَفَرَّقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَتَفَرَّقُونَ",
-      "translation_bh": "",
+      "translation_bh": "razdvojit će se",
       "translation_en": "they will become separated"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nNominativ, neodređeno (tanvin)",
       "lemma": "فَرِيق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَفَرِيقٌۭ",
-      "translation_bh": "",
+      "translation_bh": "a skupina",
       "translation_en": "and a party"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nJusiv (medžzum)\n42:13: وَلَا تَتَفَرَّقُوا۟ = „i ne dijelite se“.",
       "lemma": "تَفَرَّقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَتَفَرَّقُوا۟",
-      "translation_bh": "",
+      "translation_bh": "razilazite se",
       "translation_en": "be divided"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "تَفَرَّقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَفَرَّقُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "razišli su se",
       "translation_en": "they became divided"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nPasiv, imperfekt (sadašnje / buduće vrijeme)\n44:4: u toj noći se svaki mudri posao razluči.",
       "lemma": "فَرَقْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُفْرَقُ",
-      "translation_bh": "",
+      "translation_bh": "razluči se (odredi se)",
       "translation_en": "is made distinct"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nـهُنَّ = zamjenica 3. lica množine ženskog roda („njih“, „njihov“)\nImperativ (zapovijed)",
       "lemma": "فارِقُ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَارِقُوهُنَّ",
-      "translation_bh": "",
+      "translation_bh": "rastanite se od njih",
       "translation_en": "part with them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "فِراق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْفِرَاقُ",
-      "translation_bh": "",
+      "translation_bh": "rastanak",
       "translation_en": "(is) the parting"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nٱلْ = određeni član\nـَات = nastavak za množinu ženskog roda\nGenitiv\n77:4: dio zakletve.",
       "lemma": "فارِقَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "فَٱلْفَـٰرِقَـٰتِ",
-      "translation_bh": "",
+      "translation_bh": "i onih koji razdvajaju",
       "translation_en": "And those who separate"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nMasdar koji pojačava značenje.",
       "lemma": "فَرْق",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "فَرْقًۭا",
-      "translation_bh": "",
+      "translation_bh": "razdvajanjem (potpunim)",
       "translation_en": "(by the) Criterion"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nGlagol u jednini ispred množinskog subjekta.",
       "lemma": "تَفَرَّقَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَفَرَّقَ",
-      "translation_bh": "",
+      "translation_bh": "razišli su se",
       "translation_en": "became divided"
     }
   ]

@@ -1,264 +1,264 @@
 {
-  "description_bh": "",
+  "description_bh": "أَجَل znači „rok, određeno vrijeme“ (često smrtni čas). مِنْ أَجْلِ znači „zbog“.",
   "id": 192,
   "lemmas": [
     {
       "description_bh": "",
       "lemma": "أَجَل",
-      "translation_bh": ""
+      "translation_bh": "rok; određeno vrijeme"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasivni particip II oblika.",
       "lemma": "مُؤَجَّل",
-      "translation_bh": ""
+      "translation_bh": "određen rokom"
     },
     {
       "description_bh": "",
       "lemma": "أَجْل",
-      "translation_bh": ""
+      "translation_bh": "razlog (مِنْ أَجْلِ = zbog)"
     },
     {
-      "description_bh": "",
+      "description_bh": "II glagolski oblik (فَعَّلَ).",
       "lemma": "أَجَّلَ",
-      "translation_bh": ""
+      "translation_bh": "odrediti rok; odgoditi"
     }
   ],
   "root": "أجل",
-  "translation_bh": "",
+  "translation_bh": "rok; određeno vrijeme",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "ـهُنَّ = zamjenica 3. lica množine ženskog roda („njih“, „njihov“)\nAkuzativ",
       "lemma": "أَجَل",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "أَجَلَهُنَّ",
-      "translation_bh": "",
+      "translation_bh": "rok njihov (iddet)",
       "translation_en": "their (waiting) term"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nAkuzativ\n2:235: „dok ne istekne propisano vrijeme“.",
       "lemma": "أَجَل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَجَلَهُۥ ۚ",
-      "translation_bh": "",
+      "translation_bh": "rok njegov",
       "translation_en": "its end"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "أَجَل",
       "occurrences": 15,
       "part_of_speech": "N",
       "text": "أَجَلٍۢ",
-      "translation_bh": "",
+      "translation_bh": "roka",
       "translation_en": "a term"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv",
       "lemma": "أَجَل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَجَلِهِۦ ۚ",
-      "translation_bh": "",
+      "translation_bh": "roka njegovog",
       "translation_en": "its term"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n3:145: smrt je zapisana s određenim rokom.",
       "lemma": "مُؤَجَّل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مُّؤَجَّلًۭا ۗ",
-      "translation_bh": "",
+      "translation_bh": "s određenim rokom",
       "translation_en": "determined"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv\nمِنْ أَجْلِ ذَٰلِكَ = „zbog toga“.",
       "lemma": "أَجْل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَجْلِ",
-      "translation_bh": "",
+      "translation_bh": "zbog",
       "translation_en": "time"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "أَجَل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَجَلًۭا ۖ",
-      "translation_bh": "",
+      "translation_bh": "rok",
       "translation_en": "a term "
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nNominativ, neodređeno (tanvin)",
       "lemma": "أَجَل",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَأَجَلٌۭ",
-      "translation_bh": "",
+      "translation_bh": "i rok",
       "translation_en": "and a term"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "أَجَل",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "أَجَلٌۭ",
-      "translation_bh": "",
+      "translation_bh": "rok",
       "translation_en": "(the) term"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = zamjenica 1. lica množine („nas“, „naš“)\nAkuzativ",
       "lemma": "أَجَل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَجَلَنَا",
-      "translation_bh": "",
+      "translation_bh": "rok naš",
       "translation_en": "our term"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتَ = nastavak za 2. lice jednine muškog roda („ti“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "أَجَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أَجَّلْتَ",
-      "translation_bh": "",
+      "translation_bh": "Ti si odredio",
       "translation_en": "You appointed"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "أَجَل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَجَلٌۭ ۖ",
-      "translation_bh": "",
+      "translation_bh": "rok",
       "translation_en": "(is a fixed) term"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nNominativ",
       "lemma": "أَجَل",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "أَجَلُهُمْ",
-      "translation_bh": "",
+      "translation_bh": "rok njihov",
       "translation_en": "their term"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "أَجَل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَجَلٍ",
-      "translation_bh": "",
+      "translation_bh": "roka",
       "translation_en": "a (fixed) term"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nNominativ",
       "lemma": "أَجَل",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "أَجَلُهُمْ ۖ",
-      "translation_bh": "",
+      "translation_bh": "rok njihov",
       "translation_en": "their term"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "أَجَل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَجَلٌ ۚ",
-      "translation_bh": "",
+      "translation_bh": "rok",
       "translation_en": "(is) a term"
     },
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nGenitiv, neodređeno (tanvin)",
       "lemma": "أَجَل",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "لِأَجَلٍۢ",
-      "translation_bh": "",
+      "translation_bh": "do roka",
       "translation_en": "for a term"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nAkuzativ",
       "lemma": "أَجَل",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "أَجَلَهَا",
-      "translation_bh": "",
+      "translation_bh": "rok svoj",
       "translation_en": "its term"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "أَجَل",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "أَجَلًۭا",
-      "translation_bh": "",
+      "translation_bh": "rok",
       "translation_en": "a term"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـَيْنِ = nastavak za dvojinu (akuzativ / genitiv)\n28:28: „koji god od dva roka ispunim“.",
       "lemma": "أَجَل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْأَجَلَيْنِ",
-      "translation_bh": "",
+      "translation_bh": "od dva roka",
       "translation_en": "(of) the two terms"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "أَجَل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْأَجَلَ",
-      "translation_bh": "",
+      "translation_bh": "rok",
       "translation_en": "the term"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ\n29:5: أَجَلَ ٱللَّهِ = „Allahov određeni čas“.",
       "lemma": "أَجَل",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "أَجَلَ",
-      "translation_bh": "",
+      "translation_bh": "rok",
       "translation_en": "(the) Term"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nGenitiv, neodređeno (tanvin)",
       "lemma": "أَجَل",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَأَجَلٍۢ",
-      "translation_bh": "",
+      "translation_bh": "i rokom",
       "translation_en": "and (for) a term"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهَا = zamjenica 3. lica jednine ženskog roda („nju“, „njen“; za stvari i množinu: „ih“, „njihov“)\nNominativ",
       "lemma": "أَجَل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَجَلُهَا ۚ",
-      "translation_bh": "",
+      "translation_bh": "rok njen",
       "translation_en": "its term"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُنَّ = zamjenica 3. lica množine ženskog roda („njih“, „njihov“)\nNominativ",
       "lemma": "أَجَل",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "أَجَلُهُنَّ",
-      "translation_bh": "",
+      "translation_bh": "rok njihov",
       "translation_en": "their term"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nPasiv, perfekt (prošlo vrijeme)\n77:12: „do kojeg je dana odgođeno?“",
       "lemma": "أَجَّلَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أُجِّلَتْ",
-      "translation_bh": "",
+      "translation_bh": "odgođeno je",
       "translation_en": "are (these) postponed"
     }
   ]

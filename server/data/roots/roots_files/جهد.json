@@ -1,215 +1,215 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: جَاهَدَ („truditi se, boriti se“), جِهَاد („borba, trud na Allahovom putu“), مُجَاهِد („borac“), جَهْد („svesrdnost“) i جُهْد („trud, ono što se može“).",
   "id": 237,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "III glagolski oblik (فَاعَلَ).",
       "lemma": "جاهَدَ",
-      "translation_bh": ""
+      "translation_bh": "boriti se; truditi se"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip III oblika.",
       "lemma": "مُجاهِد",
-      "translation_bh": ""
+      "translation_bh": "borac"
     },
     {
-      "description_bh": "",
+      "description_bh": "جَهْدَ أَيْمَـٰنِهِمْ = „svojom najtežom zakletvom“.",
       "lemma": "جَهْد",
-      "translation_bh": ""
+      "translation_bh": "najveća svesrdnost"
     },
     {
-      "description_bh": "",
+      "description_bh": "Glagolska imenica III oblika.",
       "lemma": "جِهاد",
-      "translation_bh": ""
+      "translation_bh": "borba; trud (džihad)"
     },
     {
       "description_bh": "",
       "lemma": "جُهْد",
-      "translation_bh": ""
+      "translation_bh": "trud; ono što se može"
     }
   ],
   "root": "جهد",
-  "translation_bh": "",
+  "translation_bh": "truditi se; boriti se",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "جاهَدَ",
       "occurrences": 6,
       "part_of_speech": "V",
       "text": "وَجَـٰهَدُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i borili se",
       "translation_en": "and strove"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "جاهَدَ",
       "occurrences": 5,
       "part_of_speech": "V",
       "text": "جَـٰهَدُوا۟",
-      "translation_bh": "",
+      "translation_bh": "borili su se",
       "translation_en": "strove hard"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nٱلْ = određeni član\nمُـ = prefiks participa\nـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "مُجاهِد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٱلْمُجَـٰهِدُونَ",
-      "translation_bh": "",
+      "translation_bh": "i borci",
       "translation_en": "and the ones who strive"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nمُـ = prefiks participa\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "مُجاهِد",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "ٱلْمُجَـٰهِدِينَ",
-      "translation_bh": "",
+      "translation_bh": "borce",
       "translation_en": "the ones who strive"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "جاهَدَ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "وَجَـٰهِدُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i borite se",
       "translation_en": "and strive hard"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ",
       "lemma": "جَهْد",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "جَهْدَ",
-      "translation_bh": "",
+      "translation_bh": "najtežom (zakletvom)",
       "translation_en": "strongest"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "جاهَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُجَـٰهِدُونَ",
-      "translation_bh": "",
+      "translation_bh": "bore se",
       "translation_en": "striving"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n9:19: uz كَمَنْ: „kao onaj ko se bori“.",
       "lemma": "جاهَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَجَـٰهَدَ",
-      "translation_bh": "",
+      "translation_bh": "i bori se",
       "translation_en": "and strives"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nGenitiv, neodređeno (tanvin)",
       "lemma": "جِهاد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَجِهَادٍۢ",
-      "translation_bh": "",
+      "translation_bh": "i borbe",
       "translation_en": "and striving"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nKonjunktiv (mensub)",
       "lemma": "جاهَدَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يُجَـٰهِدُوا۟",
-      "translation_bh": "",
+      "translation_bh": "da se bore",
       "translation_en": "they strive"
     },
     {
-      "description_bh": "",
+      "description_bh": "Imperativ (zapovijed), 2. lice jednine muškog roda („ti“)\n9:73, 66:9: protiv nevjernika i licemjera.",
       "lemma": "جاهَدَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "جَـٰهِدِ",
-      "translation_bh": "",
+      "translation_bh": "bori se",
       "translation_en": "Strive (against)"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nAkuzativ",
       "lemma": "جُهْد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "جُهْدَهُمْ",
-      "translation_bh": "",
+      "translation_bh": "trud svoj (ono što imaju)",
       "translation_en": "their effort"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nGenitiv\n22:78: حَقَّ جِهَادِهِۦ = „istinskom borbom“.",
       "lemma": "جِهاد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "جِهَادِهِۦ ۚ",
-      "translation_bh": "",
+      "translation_bh": "borbom za Njega",
       "translation_en": "(with the) striving due (to) Him"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperativ (zapovijed), 2. lice jednine muškog roda („ti“)\n25:52: Kur'anom.",
       "lemma": "جاهَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَجَـٰهِدْهُم",
-      "translation_bh": "",
+      "translation_bh": "i bori se protiv njih",
       "translation_en": "and strive (against) them"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nMasdar za pojačanje.",
       "lemma": "جِهاد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "جِهَادًۭا",
-      "translation_bh": "",
+      "translation_bh": "borbom",
       "translation_en": "a striving"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\nUz مَن: „a ko se bori“.",
       "lemma": "جاهَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "جَـٰهَدَ",
-      "translation_bh": "",
+      "translation_bh": "bori se (trudi se)",
       "translation_en": "strives"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "جاهَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُجَـٰهِدُ",
-      "translation_bh": "",
+      "translation_bh": "bori se",
       "translation_en": "he strives"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَا = nastavak za 3. lice dvojine muškog roda („njih dvojica“)\nـكَ = zamjenica 2. lica jednine muškog roda („tebe“, „tvoj“)\nPerfekt (prošlo vrijeme)\n29:8, 31:15: uz إِنْ; roditelji.",
       "lemma": "جاهَدَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "جَـٰهَدَاكَ",
-      "translation_bh": "",
+      "translation_bh": "navaljuju na tebe (njih dvoje)",
       "translation_en": "they both strive against you"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "جِهاد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "جِهَـٰدًۭا",
-      "translation_bh": "",
+      "translation_bh": "(radi) borbe",
       "translation_en": "(to) strive"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "جاهَدَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَتُجَـٰهِدُونَ",
-      "translation_bh": "",
+      "translation_bh": "i da se borite",
       "translation_en": "and strive"
     }
   ]

@@ -1,462 +1,462 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: مَتَاع („uživanje, opskrba, stvari“), مَتَّعَ („dati da uživa“) i تَمَتَّعَ („uživati“).",
   "id": 155,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "Množina: أَمْتِعَة.",
       "lemma": "مَتاع",
-      "translation_bh": ""
+      "translation_bh": "uživanje; opskrba; stvari"
     },
     {
-      "description_bh": "",
+      "description_bh": "II glagolski oblik (فَعَّلَ).",
       "lemma": "مَتَّعْ",
-      "translation_bh": ""
+      "translation_bh": "dati da uživa; opskrbiti"
     },
     {
-      "description_bh": "",
+      "description_bh": "V glagolski oblik (تَفَعَّلَ).",
       "lemma": "تَمَتَّعَ",
-      "translation_bh": ""
+      "translation_bh": "uživati; koristiti se"
     },
     {
-      "description_bh": "",
+      "description_bh": "X glagolski oblik (ٱسْتَفْعَلَ).",
       "lemma": "اسْتَمْتَعَ",
-      "translation_bh": ""
+      "translation_bh": "uživati; okoristiti se"
     }
   ],
   "root": "متع",
-  "translation_bh": "",
+  "translation_bh": "uživanje; opskrba",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nNominativ, neodređeno (tanvin)",
       "lemma": "مَتاع",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "وَمَتَـٰعٌ",
-      "translation_bh": "",
+      "translation_bh": "i opskrba (uživanje)",
       "translation_en": "and a provision"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nأَ / أُ = prefiks 1. lica jednine („ja“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "مَتَّعْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَأُمَتِّعُهُۥ",
-      "translation_bh": "",
+      "translation_bh": "pa ću mu dati da uživa",
       "translation_en": "[then] I will grant him enjoyment"
     },
     {
-      "description_bh": "",
+      "description_bh": "Perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n2:196: hadždž temettu' (umra, odmor, pa hadždž).",
       "lemma": "تَمَتَّعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَمَتَّعَ",
-      "translation_bh": "",
+      "translation_bh": "iskoristi (olakšicu)",
       "translation_en": "took advantage"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nـهُنَّ = zamjenica 3. lica množine ženskog roda („njih“, „njihov“)\nImperativ (zapovijed)\n2:236: dar razvedenoj ženi.",
       "lemma": "مَتَّعْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَمَتِّعُوهُنَّ",
-      "translation_bh": "",
+      "translation_bh": "i dajte im dar",
       "translation_en": "And make provision for them "
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "مَتاع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَتَـٰعًۢا",
-      "translation_bh": "",
+      "translation_bh": "opskrbu (dar)",
       "translation_en": "a provision"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "مَتاع",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "مَّتَـٰعًا",
-      "translation_bh": "",
+      "translation_bh": "opskrbu (dar)",
       "translation_en": "provision"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "مَتاع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَتَـٰعٌۢ",
-      "translation_bh": "",
+      "translation_bh": "uživanje",
       "translation_en": "(is) a provision"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ",
       "lemma": "مَتاع",
       "occurrences": 6,
       "part_of_speech": "N",
       "text": "مَتَـٰعُ",
-      "translation_bh": "",
+      "translation_bh": "uživanje",
       "translation_en": "(is) provision"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "مَتاع",
       "occurrences": 6,
       "part_of_speech": "N",
       "text": "مَتَـٰعٌۭ",
-      "translation_bh": "",
+      "translation_bh": "uživanje",
       "translation_en": "An enjoyment"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "اسْتَمْتَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "ٱسْتَمْتَعْتُم",
-      "translation_bh": "",
+      "translation_bh": "uživali ste",
       "translation_en": "you benefit[ed]"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nGenitiv\nMnožina od مَتَاع.",
       "lemma": "مَتاع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَأَمْتِعَتِكُمْ",
-      "translation_bh": "",
+      "translation_bh": "i prtljagom vašim",
       "translation_en": "and your baggage"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "مَتاع",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "مَتَـٰعًۭا",
-      "translation_bh": "",
+      "translation_bh": "opskrbu (dar)",
       "translation_en": "(as) provision"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "اسْتَمْتَعَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "ٱسْتَمْتَعَ",
-      "translation_bh": "",
+      "translation_bh": "okoristio se",
       "translation_en": "profited"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPerfekt (prošlo vrijeme)",
       "lemma": "اسْتَمْتَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَٱسْتَمْتَعُوا۟",
-      "translation_bh": "",
+      "translation_bh": "pa su uživali",
       "translation_en": "So they enjoyed"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "اسْتَمْتَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَٱسْتَمْتَعْتُم",
-      "translation_bh": "",
+      "translation_bh": "pa ste uživali",
       "translation_en": "and you have enjoyed"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ",
       "lemma": "مَتاع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَّتَـٰعَ",
-      "translation_bh": "",
+      "translation_bh": "uživanje",
       "translation_en": "(the) enjoyment"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "مَتَّعْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَمَتَّعْنَـٰهُمْ",
-      "translation_bh": "",
+      "translation_bh": "i dali smo im da uživaju",
       "translation_en": "and We granted them enjoyment"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـكُمْ = zamjenica 2. lica množine muškog roda („vas“, „vaš“)\nJusiv (medžzum)\nJusiv u odgovoru na naredbu.",
       "lemma": "مَتَّعْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُمَتِّعْكُم",
-      "translation_bh": "",
+      "translation_bh": "dat će vam da uživate",
       "translation_en": "He will let you"
     },
     {
-      "description_bh": "",
+      "description_bh": "سَ = čestica budućeg vremena („će“)\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "مَتَّعْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "سَنُمَتِّعُهُمْ",
-      "translation_bh": "",
+      "translation_bh": "dat ćemo im da uživaju",
       "translation_en": "We will grant enjoyment"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "تَمَتَّعَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "تَمَتَّعُوا۟",
-      "translation_bh": "",
+      "translation_bh": "uživajte!",
       "translation_en": "Enjoy (yourselves)"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = zamjenica 1. lica množine („nas“, „naš“)\nGenitiv",
       "lemma": "مَتاع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَتَـٰعِنَا",
-      "translation_bh": "",
+      "translation_bh": "stvari naših",
       "translation_en": "our possessions"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nAkuzativ",
       "lemma": "مَتاع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَتَـٰعَهُمْ",
-      "translation_bh": "",
+      "translation_bh": "prtljag svoj",
       "translation_en": "their baggage"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = zamjenica 1. lica množine („nas“, „naš“)\nAkuzativ",
       "lemma": "مَتاع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَتَـٰعَنَا",
-      "translation_bh": "",
+      "translation_bh": "stvar našu",
       "translation_en": "our possession"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "مَتاع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَتَـٰعٍۢ",
-      "translation_bh": "",
+      "translation_bh": "oruđa (potrepština)",
       "translation_en": "utensils"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nJusiv (medžzum)",
       "lemma": "تَمَتَّعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيَتَمَتَّعُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i neka uživaju",
       "translation_en": "and enjoy"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "مَتَّعْ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "مَتَّعْنَا",
-      "translation_bh": "",
+      "translation_bh": "dali smo da uživaju",
       "translation_en": "We have bestowed"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "تَمَتَّعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَتَمَتَّعُوا۟ ۖ",
-      "translation_bh": "",
+      "translation_bh": "pa uživajte!",
       "translation_en": "Then enjoy yourselves"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ, neodređeno (tanvin)",
       "lemma": "مَتاع",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَمَتَـٰعًا",
-      "translation_bh": "",
+      "translation_bh": "i opskrbu",
       "translation_en": "and a provision"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتَ = nastavak za 2. lice jednine muškog roda („ti“), perfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "مَتَّعْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "مَّتَّعْتَهُمْ",
-      "translation_bh": "",
+      "translation_bh": "dao si im da uživaju",
       "translation_en": "You gave them comforts"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "مَتَّعْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "مَّتَّعْنَـٰهُمْ",
-      "translation_bh": "",
+      "translation_bh": "dali smo im da uživaju",
       "translation_en": "We let them enjoy"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nPasiv, imperfekt (sadašnje / buduće vrijeme)\nDoslovno: „bilo im je dato da uživaju“.",
       "lemma": "مَتَّعْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُمَتَّعُونَ",
-      "translation_bh": "",
+      "translation_bh": "(to) što su uživali",
       "translation_en": "enjoyment they were given"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nNominativ",
       "lemma": "مَتاع",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "فَمَتَـٰعُ",
-      "translation_bh": "",
+      "translation_bh": "pa to je uživanje",
       "translation_en": "(is) an enjoyment"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "مَتَّعْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "مَّتَّعْنَـٰهُ",
-      "translation_bh": "",
+      "translation_bh": "dali smo mu da uživa",
       "translation_en": "We provided him"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ",
       "lemma": "مَتاع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَتَـٰعَ",
-      "translation_bh": "",
+      "translation_bh": "uživanje",
       "translation_en": "enjoyment"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nلِ = čestica „da bi“\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nKonjunktiv (mensub)\n29:66: ima i prizvuk prijetnje („pa neka uživaju“).",
       "lemma": "تَمَتَّعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَلِيَتَمَتَّعُوا۟ ۖ",
-      "translation_bh": "",
+      "translation_bh": "i da uživaju",
       "translation_en": "and they may enjoy (themselves)"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "تَمَتَّعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَتَمَتَّعُوا۟",
-      "translation_bh": "",
+      "translation_bh": "pa uživajte!",
       "translation_en": "Then enjoy"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "مَتَّعْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "نُمَتِّعُهُمْ",
-      "translation_bh": "",
+      "translation_bh": "dajemo im da uživaju",
       "translation_en": "We grant them enjoyment"
     },
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "مَتَّعْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تُمَتَّعُونَ",
-      "translation_bh": "",
+      "translation_bh": "bit ćete pušteni da uživate",
       "translation_en": "you will be allowed to enjoy"
     },
     {
-      "description_bh": "",
+      "description_bh": "أَ / أُ = prefiks 1. lica jednine („ja“)\nـكُنَّ = zamjenica 2. lica množine ženskog roda („vas“, „vaš“)\nJusiv (medžzum)\n33:28: dar pri razvodu.\nJusiv u odgovoru na naredbu.",
       "lemma": "مَتَّعْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "أُمَتِّعْكُنَّ",
-      "translation_bh": "",
+      "translation_bh": "dat ću vam dar",
       "translation_en": "I will provide for you"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـُو = nastavak za 2. lice množine muškog roda („vi“); alif se izostavlja ispred zamjenice\nـهُنَّ = zamjenica 3. lica množine ženskog roda („njih“, „njihov“)\nImperativ (zapovijed)",
       "lemma": "مَتَّعْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَمَتِّعُوهُنَّ",
-      "translation_bh": "",
+      "translation_bh": "pa im dajte dar",
       "translation_en": "So provide for them"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)",
       "lemma": "مَتَّعْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَمَتَّعْنَـٰهُمْ",
-      "translation_bh": "",
+      "translation_bh": "pa smo im dali da uživaju",
       "translation_en": "so We gave them enjoyment"
     },
     {
-      "description_bh": "",
+      "description_bh": "Imperativ (zapovijed), 2. lice jednine muškog roda („ti“)",
       "lemma": "تَمَتَّعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "تَمَتَّعْ",
-      "translation_bh": "",
+      "translation_bh": "uživaj!",
       "translation_en": "Enjoy"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتُ = nastavak za 1. lice jednine („ja“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "مَتَّعْ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "مَتَّعْتُ",
-      "translation_bh": "",
+      "translation_bh": "dao sam da uživaju",
       "translation_en": "I gave enjoyment"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـسْتَـ = dodatak X glagolskog oblika (ٱسْتَفْعَلَ)\nـتُمْ = nastavak za 2. lice množine muškog roda („vi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "اسْتَمْتَعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَٱسْتَمْتَعْتُم",
-      "translation_bh": "",
+      "translation_bh": "i uživali ste",
       "translation_en": "and you took your pleasures"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "تَمَتَّعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَتَمَتَّعُونَ",
-      "translation_bh": "",
+      "translation_bh": "uživaju",
       "translation_en": "they enjoy"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nAkuzativ, neodređeno (tanvin)",
       "lemma": "مَتاع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَمَتَـٰعًۭا",
-      "translation_bh": "",
+      "translation_bh": "i opskrbu",
       "translation_en": "and a provision"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "تَمَتَّعَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَتَمَتَّعُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i uživajte!",
       "translation_en": "and enjoy yourselves"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "مَتاع",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَّتَـٰعًۭا",
-      "translation_bh": "",
+      "translation_bh": "opskrbu (dar)",
       "translation_en": "(As) a provision"
     }
   ]

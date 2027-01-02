@@ -1,228 +1,228 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: وَاحِد („jedan, Jedini“), وَحْدَ („sam, jedini“) i وَحِيد („usamljen“).",
   "id": 161,
   "lemmas": [
     {
       "description_bh": "",
       "lemma": "واحِد",
-      "translation_bh": ""
+      "translation_bh": "jedan; Jedini"
     },
     {
-      "description_bh": "",
+      "description_bh": "Ženski rod od وَاحِد.",
       "lemma": "واحِدَة",
-      "translation_bh": ""
+      "translation_bh": "jedna"
     },
     {
       "description_bh": "",
       "lemma": "وَحْد",
-      "translation_bh": ""
+      "translation_bh": "sam; jedini"
     },
     {
       "description_bh": "",
       "lemma": "وَحِيد",
-      "translation_bh": ""
+      "translation_bh": "sam; usamljen"
     }
   ],
   "root": "وحد",
-  "translation_bh": "",
+  "translation_bh": "jedan; sam",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "واحِد",
       "occurrences": 6,
       "part_of_speech": "N",
       "text": "وَٰحِدٍۢ",
-      "translation_bh": "",
+      "translation_bh": "jedne",
       "translation_en": "(of) one (kind)"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "واحِد",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "وَٰحِدًۭا",
-      "translation_bh": "",
+      "translation_bh": "jednog (Jedinog)",
       "translation_en": "One"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "واحِد",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "وَٰحِدٌۭ ۖ",
-      "translation_bh": "",
+      "translation_bh": "jedan (Jedini)",
       "translation_en": "one (only)"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nأُمَّةً وَاحِدَةً = „jedna zajednica“.",
       "lemma": "واحِدَة",
       "occurrences": 15,
       "part_of_speech": "N",
       "text": "وَٰحِدَةًۭ",
-      "translation_bh": "",
+      "translation_bh": "jednu",
       "translation_en": "single"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\nنَفْسٍ وَاحِدَةٍ = „jedan čovjek“ (Adem).",
       "lemma": "واحِدَة",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "وَٰحِدَةٍۢ",
-      "translation_bh": "",
+      "translation_bh": "jedne (jednog)",
       "translation_en": "single"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nAkuzativ, neodređeno (tanvin)\n4:3: „onda samo jednu (ženu)“.",
       "lemma": "واحِدَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "فَوَٰحِدَةً",
-      "translation_bh": "",
+      "translation_bh": "onda jednu",
       "translation_en": "then (marry) one"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nأُمَّةً وَاحِدَةً = „jedna zajednica“.",
       "lemma": "واحِدَة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَٰحِدَةًۭ ۚ",
-      "translation_bh": "",
+      "translation_bh": "jednu",
       "translation_en": "single"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "واحِد",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "وَٰحِدٌۭ ۚ",
-      "translation_bh": "",
+      "translation_bh": "jedan (Jedini)",
       "translation_en": "(the) One"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "واحِد",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "وَٰحِدٌۭ",
-      "translation_bh": "",
+      "translation_bh": "jedan (Jedini)",
       "translation_en": "One"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nAkuzativ\nوَحْدَ stoji u akuzativu (stanje): „samoga, jedinog“.",
       "lemma": "وَحْد",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "وَحْدَهُۥ",
-      "translation_bh": "",
+      "translation_bh": "Njega jedinog",
       "translation_en": "Alone"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "واحِد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٰحِدًۭا ۖ",
-      "translation_bh": "",
+      "translation_bh": "jednog (Jedinog)",
       "translation_en": "One God"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\nأُمَّةً وَاحِدَةً = „jedna zajednica“.",
       "lemma": "واحِدَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٰحِدَةًۭ ۖ",
-      "translation_bh": "",
+      "translation_bh": "jednu",
       "translation_en": "one community"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "واحِد",
       "occurrences": 4,
       "part_of_speech": "N",
       "text": "ٱلْوَٰحِدُ",
-      "translation_bh": "",
+      "translation_bh": "Jedini",
       "translation_en": "the One"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv",
       "lemma": "واحِد",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "ٱلْوَٰحِدِ",
-      "translation_bh": "",
+      "translation_bh": "Jedinog",
       "translation_en": "the One"
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)\nنَفْسٍ وَاحِدَةٍ = „jedan čovjek“ (Adem).",
       "lemma": "واحِدَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٰحِدَةٍ ۗ",
-      "translation_bh": "",
+      "translation_bh": "jedne (jednog)",
       "translation_en": "single"
     },
     {
-      "description_bh": "",
+      "description_bh": "بِ = prijedlog „s“, „u“, „pomoću“\nGenitiv, neodređeno (tanvin)\n34:46: „savjetujem vam samo jedno“.",
       "lemma": "واحِدَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "بِوَٰحِدَةٍ ۖ",
-      "translation_bh": "",
+      "translation_bh": "(samo) jedno",
       "translation_en": "for one (thing)"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nNominativ, neodređeno (tanvin)",
       "lemma": "واحِد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "لَوَٰحِدٌۭ",
-      "translation_bh": "",
+      "translation_bh": "doista je Jedan",
       "translation_en": "(is) surely One"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "واحِدَة",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "وَٰحِدَةٌۭ",
-      "translation_bh": "",
+      "translation_bh": "jedna",
       "translation_en": "single"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "واحِد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَٰحِدًا ۖ",
-      "translation_bh": "",
+      "translation_bh": "jednog (Jedinog)",
       "translation_en": "(into) one god"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nAkuzativ\nوَحْدَ stoji u akuzativu (stanje): „samoga, jedinog“.",
       "lemma": "وَحْد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَحْدَهُ",
-      "translation_bh": "",
+      "translation_bh": "Njega jedinog",
       "translation_en": "Alone"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nAkuzativ\nوَحْدَ stoji u akuzativu (stanje): „samoga, jedinog“.",
       "lemma": "وَحْد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَحْدَهُۥٓ",
-      "translation_bh": "",
+      "translation_bh": "Njega jedinog",
       "translation_en": "Alone"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "وَحِيد",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "وَحِيدًۭا",
-      "translation_bh": "",
+      "translation_bh": "samog (jedinog)",
       "translation_en": "alone"
     }
   ]

@@ -1,274 +1,274 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: طَافَ („obilaziti, kružiti“), طَائِف („onaj koji obilazi“), طَائِفَة („skupina“) i طُوفَان („potop“).",
   "id": 235,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip.",
       "lemma": "طائِف",
-      "translation_bh": ""
+      "translation_bh": "onaj koji obilazi"
     },
     {
-      "description_bh": "",
+      "description_bh": "V glagolski oblik (تَفَعَّلَ), s pretapanjem ـتْـ u ط.",
       "lemma": "يَطَّوَّفَ",
-      "translation_bh": ""
+      "translation_bh": "obilaziti (oko)"
     },
     {
       "description_bh": "",
       "lemma": "طائِفَة",
-      "translation_bh": ""
+      "translation_bh": "skupina; grupa"
     },
     {
       "description_bh": "",
       "lemma": "طُوفان",
-      "translation_bh": ""
+      "translation_bh": "potop"
     },
     {
-      "description_bh": "",
+      "description_bh": "Intenzivni oblik.",
       "lemma": "طَوّاف",
-      "translation_bh": ""
+      "translation_bh": "koji stalno obilazi"
     },
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik.",
       "lemma": "طافَ",
-      "translation_bh": ""
+      "translation_bh": "obilaziti; kružiti"
     }
   ],
   "root": "طوف",
-  "translation_bh": "",
+  "translation_bh": "obilaziti; skupina",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "لِ = prijedlog „za“, „radi“, „pripada“\nٱلْ = određeni član\nـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)",
       "lemma": "طائِف",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "لِلطَّآئِفِينَ",
-      "translation_bh": "",
+      "translation_bh": "za one koji obilaze (čine tavaf)",
       "translation_en": "for those who circumambulate"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nKonjunktiv (mensub)\n2:158: hodanje između Safe i Merve.",
       "lemma": "يَطَّوَّفَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَطَّوَّفَ",
-      "translation_bh": "",
+      "translation_bh": "da obiđe",
       "translation_en": "he walks"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "طائِفَة",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "طَّآئِفَةٌۭ",
-      "translation_bh": "",
+      "translation_bh": "skupina",
       "translation_en": "a group"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَانِ = nastavak za dvojinu (nominativ)",
       "lemma": "طائِفَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "طَّآئِفَتَانِ",
-      "translation_bh": "",
+      "translation_bh": "dvije skupine",
       "translation_en": "two parties"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "طائِفَة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "طَآئِفَةًۭ",
-      "translation_bh": "",
+      "translation_bh": "skupina; skupinu",
       "translation_en": "a group"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nNominativ, neodređeno (tanvin)",
       "lemma": "طائِفَة",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "وَطَآئِفَةٌۭ",
-      "translation_bh": "",
+      "translation_bh": "a skupina",
       "translation_en": "while a group"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "طائِفَة",
       "occurrences": 5,
       "part_of_speech": "N",
       "text": "طَآئِفَةٌۭ",
-      "translation_bh": "",
+      "translation_bh": "skupina",
       "translation_en": "a group"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "طائِفَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "طَآئِفَةٌ",
-      "translation_bh": "",
+      "translation_bh": "skupina",
       "translation_en": "a group "
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَيْنِ = nastavak za dvojinu (akuzativ / genitiv)",
       "lemma": "طائِفَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "طَآئِفَتَيْنِ",
-      "translation_bh": "",
+      "translation_bh": "dvije skupine",
       "translation_en": "the two groups"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nAkuzativ",
       "lemma": "طُوفان",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلطُّوفَانَ",
-      "translation_bh": "",
+      "translation_bh": "potop",
       "translation_en": "the flood"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\n7:201: šejtanovo došaptavanje koje obiđe čovjeka.",
       "lemma": "طائِف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "طَـٰٓئِفٌۭ",
-      "translation_bh": "",
+      "translation_bh": "napast (od šejtana)",
       "translation_en": "an evil thought"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nـَيْنِ = nastavak za dvojinu (akuzativ / genitiv)\n8:7: إِحْدَى ٱلطَّآئِفَتَيْنِ = „jednu od dvije skupine“.",
       "lemma": "طائِفَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلطَّآئِفَتَيْنِ",
-      "translation_bh": "",
+      "translation_bh": "od dvije skupine",
       "translation_en": "(of) the two groups "
     },
     {
-      "description_bh": "",
+      "description_bh": "Genitiv, neodređeno (tanvin)",
       "lemma": "طائِفَة",
       "occurrences": 2,
       "part_of_speech": "N",
       "text": "طَآئِفَةٍۢ",
-      "translation_bh": "",
+      "translation_bh": "skupine",
       "translation_en": "a party"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)",
       "lemma": "طائِفَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "طَآئِفَةًۢ",
-      "translation_bh": "",
+      "translation_bh": "skupina; skupinu",
       "translation_en": "a party"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nلْ / لِ = lam zapovijedi („neka“)\nيَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nJusiv (medžzum)\n22:29: tavaf oko Kabe.",
       "lemma": "يَطَّوَّفَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَلْيَطَّوَّفُوا۟",
-      "translation_bh": "",
+      "translation_bh": "i neka obiđu",
       "translation_en": "and circumambulate"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُونَ = nastavak za množinu muškog roda (nominativ)\nNominativ",
       "lemma": "طَوّاف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "طَوَّٰفُونَ",
-      "translation_bh": "",
+      "translation_bh": "(oni) koji stalno obilaze",
       "translation_en": "(as) moving about"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nNominativ",
       "lemma": "طُوفان",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلطُّوفَانُ",
-      "translation_bh": "",
+      "translation_bh": "potop",
       "translation_en": "the flood"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nPasiv, imperfekt (sadašnje / buduće vrijeme)\n37:45: uz عَلَيْهِم: „kružit će oko njih pehar“.",
       "lemma": "طافَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "يُطَافُ",
-      "translation_bh": "",
+      "translation_bh": "služit će se ukrug",
       "translation_en": "Will be circulated"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَانِ = nastavak za dvojinu (nominativ)",
       "lemma": "طائِفَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "طَآئِفَتَانِ",
-      "translation_bh": "",
+      "translation_bh": "dvije skupine",
       "translation_en": "two parties"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)\nGlagol je u jednini jer stoji ispred subjekta.",
       "lemma": "طافَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "۞ وَيَطُوفُ",
-      "translation_bh": "",
+      "translation_bh": "i obilazit će",
       "translation_en": "And will circulate"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "طافَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَطُوفُونَ",
-      "translation_bh": "",
+      "translation_bh": "kružit će",
       "translation_en": "They will go around"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nImperfekt (sadašnje / buduće vrijeme)\nGlagol je u jednini jer stoji ispred subjekta.",
       "lemma": "طافَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَطُوفُ",
-      "translation_bh": "",
+      "translation_bh": "obilazit će",
       "translation_en": "Will circulate"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "طائِفَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "طَّآئِفَةٌۭ ۖ",
-      "translation_bh": "",
+      "translation_bh": "skupina",
       "translation_en": "a group"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n68:19: nesreća je obišla bašču.",
       "lemma": "طافَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَطَافَ",
-      "translation_bh": "",
+      "translation_bh": "pa je obišla",
       "translation_en": "So there came"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)\n68:19.",
       "lemma": "طائِف",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "طَآئِفٌۭ",
-      "translation_bh": "",
+      "translation_bh": "nesreća (pohod)",
       "translation_en": "a visitation"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "طافَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَيُطَافُ",
-      "translation_bh": "",
+      "translation_bh": "i kružit će se",
       "translation_en": "And will be circulated"
     }
   ]

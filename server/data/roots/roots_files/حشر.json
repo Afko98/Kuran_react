@@ -1,273 +1,273 @@
 {
-  "description_bh": "",
+  "description_bh": "Od ovih slova: حَشَرَ („sakupiti, okupiti“; često na Sudnjem danu), حَاشِر („sakupljač“) i حَشْر („okupljanje; progonstvo“).",
   "id": 226,
   "lemmas": [
     {
-      "description_bh": "",
+      "description_bh": "I glagolski oblik.",
       "lemma": "حَشَرَ",
-      "translation_bh": ""
+      "translation_bh": "sakupiti; okupiti"
     },
     {
-      "description_bh": "",
+      "description_bh": "Aktivni particip.",
       "lemma": "حاشِر",
-      "translation_bh": ""
+      "translation_bh": "sakupljač"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasivni particip, ženski rod.",
       "lemma": "مَحْشُورَة",
-      "translation_bh": ""
+      "translation_bh": "okupljena"
     },
     {
       "description_bh": "",
       "lemma": "حَشْر",
-      "translation_bh": ""
+      "translation_bh": "okupljanje; sakupljanje"
     }
   ],
   "root": "حشر",
-  "translation_bh": "",
+  "translation_bh": "sakupiti; okupiti",
   "translation_en": "",
   "words": [
     {
-      "description_bh": "",
+      "description_bh": "تَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "حَشَرَ",
       "occurrences": 8,
       "part_of_speech": "V",
       "text": "تُحْشَرُونَ",
-      "translation_bh": "",
+      "translation_bh": "bit ćete sakupljeni",
       "translation_en": "will be gathered"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nتَـ / تُـ = prefiks 2. lica množine muškog roda („vi“), imperfekt\nـُونَ = nastavak za 2. lice množine muškog roda („vi“)\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "حَشَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَتُحْشَرُونَ",
-      "translation_bh": "",
+      "translation_bh": "i bit ćete sakupljeni",
       "translation_en": "and you will be gathered"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nسَ = čestica budućeg vremena („će“)\nيَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "حَشَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَسَيَحْشُرُهُمْ",
-      "translation_bh": "",
+      "translation_bh": "pa će ih sakupiti",
       "translation_en": "then He will gather them"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "حَشَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "نَحْشُرُهُمْ",
-      "translation_bh": "",
+      "translation_bh": "sakupit ćemo ih",
       "translation_en": "We will gather them"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُونَ = nastavak za 3. lice množine muškog roda („oni“)\nPasiv, imperfekt (sadašnje / buduće vrijeme)",
       "lemma": "حَشَرَ",
       "occurrences": 3,
       "part_of_speech": "V",
       "text": "يُحْشَرُونَ",
-      "translation_bh": "",
+      "translation_bh": "bit će sakupljeni",
       "translation_en": "they will be gathered"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica množine muškog roda („oni“), imperfekt\nـُوا = nastavak za 3. lice množine muškog roda („oni“)\nPasiv, konjunktiv (mensub)",
       "lemma": "حَشَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُحْشَرُوٓا۟",
-      "translation_bh": "",
+      "translation_bh": "da budu sakupljeni",
       "translation_en": "they will be gathered"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nPerfekt (prošlo vrijeme)",
       "lemma": "حَشَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَحَشَرْنَا",
-      "translation_bh": "",
+      "translation_bh": "i sakupili smo",
       "translation_en": "and We gathered"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "حَشَرَ",
       "occurrences": 4,
       "part_of_speech": "V",
       "text": "يَحْشُرُهُمْ",
-      "translation_bh": "",
+      "translation_bh": "sakupit će ih",
       "translation_en": "He will gather them"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـِينَ = nastavak za množinu muškog roda (akuzativ / genitiv)\nAkuzativ\n7:111: ljude koji će sakupiti čarobnjake.",
       "lemma": "حاشِر",
       "occurrences": 3,
       "part_of_speech": "N",
       "text": "حَـٰشِرِينَ",
-      "translation_bh": "",
+      "translation_bh": "sakupljače",
       "translation_en": "gatherers"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "حَشَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يَحْشُرُهُمْ ۚ",
-      "translation_bh": "",
+      "translation_bh": "sakupit će ih",
       "translation_en": "will gather them"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "حَشَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَنَحْشُرُهُمْ",
-      "translation_bh": "",
+      "translation_bh": "i sakupit ćemo ih",
       "translation_en": "And We will gather them"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nـنَا = nastavak za 1. lice množine („mi“), perfekt\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)\nPerfekt (prošlo vrijeme)\n18:47: perfekt za siguran budući događaj.",
       "lemma": "حَشَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَحَشَرْنَـٰهُمْ",
-      "translation_bh": "",
+      "translation_bh": "i sakupit ćemo ih",
       "translation_en": "and We will gather them"
     },
     {
-      "description_bh": "",
+      "description_bh": "لَ = čestica potvrde („zaista“, „sigurno“)\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـنَّ = nun potvrde („sigurno“, „nikako“)\nـهُمْ / ـهِمْ = zamjenica 3. lica množine muškog roda („njih“, „njihov“)",
       "lemma": "حَشَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "لَنَحْشُرَنَّهُمْ",
-      "translation_bh": "",
+      "translation_bh": "sigurno ćemo ih sakupiti",
       "translation_en": "surely, We will gather them"
     },
     {
-      "description_bh": "",
+      "description_bh": "نَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "حَشَرَ",
       "occurrences": 2,
       "part_of_speech": "V",
       "text": "نَحْشُرُ",
-      "translation_bh": "",
+      "translation_bh": "sakupit ćemo",
       "translation_en": "We will gather"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nPasiv, konjunktiv (mensub)\n20:59: „da se narod sakupi prije podne“.",
       "lemma": "حَشَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُحْشَرَ",
-      "translation_bh": "",
+      "translation_bh": "da bude sakupljen (svijet)",
       "translation_en": "will be assembled"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nImperfekt (sadašnje / buduće vrijeme)",
       "lemma": "حَشَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَنَحْشُرُ",
-      "translation_bh": "",
+      "translation_bh": "i sakupit ćemo",
       "translation_en": "and We will gather"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nنَـ / نُـ = prefiks 1. lica množine („mi“)\nـهُ / ـهِ = zamjenica 3. lica jednine muškog roda („njega“, „njegov“)\nImperfekt (sadašnje / buduće vrijeme)\n20:124: slijepim.",
       "lemma": "حَشَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَنَحْشُرُهُۥ",
-      "translation_bh": "",
+      "translation_bh": "i proživjet ćemo ga",
       "translation_en": "and We will gather him"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـتَ = nastavak za 2. lice jednine muškog roda („ti“), perfekt\nـنِى = zamjenica 1. lica jednine („mene“, „me“)\nPerfekt (prošlo vrijeme)",
       "lemma": "حَشَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "حَشَرْتَنِىٓ",
-      "translation_bh": "",
+      "translation_bh": "proživio si me",
       "translation_en": "You raised me"
     },
     {
-      "description_bh": "",
+      "description_bh": "وَ = veznik „i“ / „a“\nPasiv, perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n27:17: Sulejmanove vojske. Glagol je u jednini jer stoji ispred subjekta.",
       "lemma": "حَشَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "وَحُشِرَ",
-      "translation_bh": "",
+      "translation_bh": "i sakupljene su",
       "translation_en": "And were gathered"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـُوا = nastavak za 2. lice množine muškog roda („vi“)\nImperativ (zapovijed)",
       "lemma": "حَشَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "۞ ٱحْشُرُوا۟",
-      "translation_bh": "",
+      "translation_bh": "sakupite",
       "translation_en": "Gather"
     },
     {
-      "description_bh": "",
+      "description_bh": "Akuzativ, neodređeno (tanvin)\n38:19: ptice.",
       "lemma": "مَحْشُورَة",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "مَحْشُورَةًۭ ۖ",
-      "translation_bh": "",
+      "translation_bh": "okupljene",
       "translation_en": "assembled"
     },
     {
-      "description_bh": "",
+      "description_bh": "يَـ / يُـ = prefiks 3. lica jednine muškog roda („on“), imperfekt\nPasiv, imperfekt (sadašnje / buduće vrijeme)\n41:19: glagol je u jednini jer stoji ispred subjekta.",
       "lemma": "حَشَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "يُحْشَرُ",
-      "translation_bh": "",
+      "translation_bh": "bit će sakupljeni",
       "translation_en": "will be gathered"
     },
     {
-      "description_bh": "",
+      "description_bh": "Pasiv, perfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)\n46:6: uz إِذَا.",
       "lemma": "حَشَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "حُشِرَ",
-      "translation_bh": "",
+      "translation_bh": "budu sakupljeni",
       "translation_en": "are gathered"
     },
     {
-      "description_bh": "",
+      "description_bh": "Nominativ, neodređeno (tanvin)",
       "lemma": "حَشْر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "حَشْرٌ",
-      "translation_bh": "",
+      "translation_bh": "okupljanje",
       "translation_en": "(is) a gathering"
     },
     {
-      "description_bh": "",
+      "description_bh": "ٱلْ = određeni član\nGenitiv\n59:2: لِأَوَّلِ ٱلْحَشْرِ = „pri prvom progonstvu“.",
       "lemma": "حَشْر",
       "occurrences": 1,
       "part_of_speech": "N",
       "text": "ٱلْحَشْرِ ۚ",
-      "translation_bh": "",
+      "translation_bh": "progonstva (okupljanja)",
       "translation_en": "gathering"
     },
     {
-      "description_bh": "",
+      "description_bh": "فَ = veznik „pa“ / „zato“\nPerfekt (prošlo vrijeme), 3. lice jednine muškog roda („on“)",
       "lemma": "حَشَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "فَحَشَرَ",
-      "translation_bh": "",
+      "translation_bh": "pa je sakupio",
       "translation_en": "And he gathered"
     },
     {
-      "description_bh": "",
+      "description_bh": "ـَتْ = nastavak za 3. lice jednine ženskog roda („ona“), perfekt\nPasiv, perfekt (prošlo vrijeme)\n81:5: divlje životinje.",
       "lemma": "حَشَرَ",
       "occurrences": 1,
       "part_of_speech": "V",
       "text": "حُشِرَتْ",
-      "translation_bh": "",
+      "translation_bh": "budu sakupljene",
       "translation_en": "are gathered"
     }
   ]
